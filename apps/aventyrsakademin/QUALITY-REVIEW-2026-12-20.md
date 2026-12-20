@@ -3,6 +3,10 @@ Datum: 2026-12-20
 Granskad fil: `apps/aventyrsakademin/index.html`
 
 ## Status
+
+**Uppdatering 1.7:** Den körbara appen har nu en striktare teknisk kvalitetsgrind som tar bort frågestammar med platshållare, felaktiga årskursvärden, ogiltiga/duplicerade svarsalternativ, saknad textförklaring, uppenbara tekniska decimalsträngar samt identiska frågestammar inom samma årskurs. Den synliga versionsstämpeln har uppdaterats till 1.7. Detta är en automatisk spärr – inte bevis på att kvarvarande fakta är manuellt verifierade. Frågor som tas bort kan göra vissa ämnes-/årskursbanker mindre tills de ersätts med granskade frågor.
+
+
 Detta är en kod- och stickprovsgranskning av den publicerade frågebanken, inte ett intyg om att samtliga frågor är faktagranskade. Granskningen hittade flera konkreta fel som måste åtgärdas innan appen används som kunskapsdiagnos.
 
 ## Konkreta fel upptäckta
@@ -30,3 +34,9 @@ Skolverket, Lgr22, gällande upplaga från 1 augusti 2025:
 https://www.skolverket.se/undervisning/grundskolan/laroplan-lgr22-for-grundskolan-samt-for-forskoleklassen-och-fritidshemmet/curriculums/LGR22
 
 Ämnesplaner och centralt innehåll finns i den officiella läroplanen. Denna rapport ska inte tolkas som att hela banken redan har verifierats mot varje punkt i Lgr22.
+
+## Verifiering efter uppdatering 1.7
+- Kvalitetsgrinden körs vid sidstart innan spel och diagnos använder frågebanken.
+- Krav på fyra unika alternativ gäller flervalsfrågor.
+- Frågor med `why` som tal i stället för förklaringstext tas bort.
+- **Återstår:** individuell sakgranskning av alla kvarvarande frågor och oberoende omräkning av samtliga matematikfacit. Appen ska fortsatt beskrivas som träningsstöd, inte som en formell bedömning.
