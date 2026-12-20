@@ -36,7 +36,8 @@
               ],
               "explanation": "2 × 2 = 4.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p1"
+              "id": "multiplikation-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 3?",
@@ -49,7 +50,8 @@
               ],
               "explanation": "2 × 3 = 6.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p2"
+              "id": "multiplikation-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 4?",
@@ -62,7 +64,8 @@
               ],
               "explanation": "2 × 4 = 8.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p3"
+              "id": "multiplikation-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 5?",
@@ -75,7 +78,8 @@
               ],
               "explanation": "2 × 5 = 10.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p4"
+              "id": "multiplikation-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 6?",
@@ -88,7 +92,8 @@
               ],
               "explanation": "2 × 6 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p5"
+              "id": "multiplikation-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 7?",
@@ -101,7 +106,8 @@
               ],
               "explanation": "2 × 7 = 14.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p6"
+              "id": "multiplikation-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 8?",
@@ -114,7 +120,8 @@
               ],
               "explanation": "2 × 8 = 16.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p7"
+              "id": "multiplikation-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 9?",
@@ -127,7 +134,8 @@
               ],
               "explanation": "2 × 9 = 18.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p8"
+              "id": "multiplikation-p8",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 2 × 10?",
@@ -140,7 +148,8 @@
               ],
               "explanation": "2 × 10 = 20.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p9"
+              "id": "multiplikation-p9",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 2?",
@@ -153,7 +162,8 @@
               ],
               "explanation": "3 × 2 = 6.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p10"
+              "id": "multiplikation-p10",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 3?",
@@ -166,7 +176,8 @@
               ],
               "explanation": "3 × 3 = 9.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p11"
+              "id": "multiplikation-p11",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 4?",
@@ -179,7 +190,8 @@
               ],
               "explanation": "3 × 4 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p12"
+              "id": "multiplikation-p12",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 5?",
@@ -192,7 +204,8 @@
               ],
               "explanation": "3 × 5 = 15.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p13"
+              "id": "multiplikation-p13",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 6?",
@@ -205,7 +218,8 @@
               ],
               "explanation": "3 × 6 = 18.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p14"
+              "id": "multiplikation-p14",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 7?",
@@ -218,7 +232,8 @@
               ],
               "explanation": "3 × 7 = 21.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p15"
+              "id": "multiplikation-p15",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 8?",
@@ -231,7 +246,8 @@
               ],
               "explanation": "3 × 8 = 24.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p16"
+              "id": "multiplikation-p16",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 9?",
@@ -244,7 +260,8 @@
               ],
               "explanation": "3 × 9 = 27.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p17"
+              "id": "multiplikation-p17",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 3 × 10?",
@@ -257,7 +274,8 @@
               ],
               "explanation": "3 × 10 = 30.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p18"
+              "id": "multiplikation-p18",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 2?",
@@ -270,7 +288,8 @@
               ],
               "explanation": "4 × 2 = 8.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p19"
+              "id": "multiplikation-p19",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 3?",
@@ -283,7 +302,8 @@
               ],
               "explanation": "4 × 3 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p20"
+              "id": "multiplikation-p20",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 4?",
@@ -296,7 +316,8 @@
               ],
               "explanation": "4 × 4 = 16.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p21"
+              "id": "multiplikation-p21",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 5?",
@@ -309,7 +330,8 @@
               ],
               "explanation": "4 × 5 = 20.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p22"
+              "id": "multiplikation-p22",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 6?",
@@ -322,7 +344,8 @@
               ],
               "explanation": "4 × 6 = 24.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p23"
+              "id": "multiplikation-p23",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 7?",
@@ -335,7 +358,8 @@
               ],
               "explanation": "4 × 7 = 28.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p24"
+              "id": "multiplikation-p24",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 8?",
@@ -348,7 +372,8 @@
               ],
               "explanation": "4 × 8 = 32.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p25"
+              "id": "multiplikation-p25",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 9?",
@@ -361,7 +386,8 @@
               ],
               "explanation": "4 × 9 = 36.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p26"
+              "id": "multiplikation-p26",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 4 × 10?",
@@ -374,7 +400,8 @@
               ],
               "explanation": "4 × 10 = 40.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p27"
+              "id": "multiplikation-p27",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 2?",
@@ -387,7 +414,8 @@
               ],
               "explanation": "5 × 2 = 10.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p28"
+              "id": "multiplikation-p28",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 3?",
@@ -400,7 +428,8 @@
               ],
               "explanation": "5 × 3 = 15.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p29"
+              "id": "multiplikation-p29",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 4?",
@@ -413,7 +442,8 @@
               ],
               "explanation": "5 × 4 = 20.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p30"
+              "id": "multiplikation-p30",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 5?",
@@ -426,7 +456,8 @@
               ],
               "explanation": "5 × 5 = 25.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p31"
+              "id": "multiplikation-p31",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 6?",
@@ -439,7 +470,8 @@
               ],
               "explanation": "5 × 6 = 30.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p32"
+              "id": "multiplikation-p32",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 7?",
@@ -452,7 +484,8 @@
               ],
               "explanation": "5 × 7 = 35.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p33"
+              "id": "multiplikation-p33",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 8?",
@@ -465,7 +498,8 @@
               ],
               "explanation": "5 × 8 = 40.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p34"
+              "id": "multiplikation-p34",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 9?",
@@ -478,7 +512,8 @@
               ],
               "explanation": "5 × 9 = 45.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p35"
+              "id": "multiplikation-p35",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 5 × 10?",
@@ -491,7 +526,8 @@
               ],
               "explanation": "5 × 10 = 50.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p36"
+              "id": "multiplikation-p36",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 2?",
@@ -504,7 +540,8 @@
               ],
               "explanation": "6 × 2 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p37"
+              "id": "multiplikation-p37",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 3?",
@@ -517,7 +554,8 @@
               ],
               "explanation": "6 × 3 = 18.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p38"
+              "id": "multiplikation-p38",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 4?",
@@ -530,7 +568,8 @@
               ],
               "explanation": "6 × 4 = 24.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p39"
+              "id": "multiplikation-p39",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 5?",
@@ -543,7 +582,8 @@
               ],
               "explanation": "6 × 5 = 30.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p40"
+              "id": "multiplikation-p40",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 6?",
@@ -556,7 +596,8 @@
               ],
               "explanation": "6 × 6 = 36.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p41"
+              "id": "multiplikation-p41",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 7?",
@@ -569,7 +610,8 @@
               ],
               "explanation": "6 × 7 = 42.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p42"
+              "id": "multiplikation-p42",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 8?",
@@ -582,7 +624,8 @@
               ],
               "explanation": "6 × 8 = 48.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p43"
+              "id": "multiplikation-p43",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 9?",
@@ -595,7 +638,8 @@
               ],
               "explanation": "6 × 9 = 54.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p44"
+              "id": "multiplikation-p44",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 6 × 10?",
@@ -608,7 +652,8 @@
               ],
               "explanation": "6 × 10 = 60.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p45"
+              "id": "multiplikation-p45",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 2?",
@@ -621,7 +666,8 @@
               ],
               "explanation": "7 × 2 = 14.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p46"
+              "id": "multiplikation-p46",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 3?",
@@ -634,7 +680,8 @@
               ],
               "explanation": "7 × 3 = 21.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p47"
+              "id": "multiplikation-p47",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 4?",
@@ -647,7 +694,8 @@
               ],
               "explanation": "7 × 4 = 28.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p48"
+              "id": "multiplikation-p48",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 5?",
@@ -660,7 +708,8 @@
               ],
               "explanation": "7 × 5 = 35.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p49"
+              "id": "multiplikation-p49",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 6?",
@@ -673,7 +722,8 @@
               ],
               "explanation": "7 × 6 = 42.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p50"
+              "id": "multiplikation-p50",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 7?",
@@ -686,7 +736,8 @@
               ],
               "explanation": "7 × 7 = 49.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p51"
+              "id": "multiplikation-p51",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 8?",
@@ -699,7 +750,8 @@
               ],
               "explanation": "7 × 8 = 56.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p52"
+              "id": "multiplikation-p52",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 9?",
@@ -712,7 +764,8 @@
               ],
               "explanation": "7 × 9 = 63.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p53"
+              "id": "multiplikation-p53",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 7 × 10?",
@@ -725,7 +778,8 @@
               ],
               "explanation": "7 × 10 = 70.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p54"
+              "id": "multiplikation-p54",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 2?",
@@ -738,7 +792,8 @@
               ],
               "explanation": "8 × 2 = 16.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p55"
+              "id": "multiplikation-p55",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 3?",
@@ -751,7 +806,8 @@
               ],
               "explanation": "8 × 3 = 24.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p56"
+              "id": "multiplikation-p56",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 4?",
@@ -764,7 +820,8 @@
               ],
               "explanation": "8 × 4 = 32.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p57"
+              "id": "multiplikation-p57",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 5?",
@@ -777,7 +834,8 @@
               ],
               "explanation": "8 × 5 = 40.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p58"
+              "id": "multiplikation-p58",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 6?",
@@ -790,7 +848,8 @@
               ],
               "explanation": "8 × 6 = 48.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p59"
+              "id": "multiplikation-p59",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 7?",
@@ -803,7 +862,8 @@
               ],
               "explanation": "8 × 7 = 56.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p60"
+              "id": "multiplikation-p60",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 8?",
@@ -816,7 +876,8 @@
               ],
               "explanation": "8 × 8 = 64.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p61"
+              "id": "multiplikation-p61",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 9?",
@@ -829,7 +890,8 @@
               ],
               "explanation": "8 × 9 = 72.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p62"
+              "id": "multiplikation-p62",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 8 × 10?",
@@ -842,7 +904,8 @@
               ],
               "explanation": "8 × 10 = 80.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p63"
+              "id": "multiplikation-p63",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 2?",
@@ -855,7 +918,8 @@
               ],
               "explanation": "9 × 2 = 18.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p64"
+              "id": "multiplikation-p64",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 3?",
@@ -868,7 +932,8 @@
               ],
               "explanation": "9 × 3 = 27.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p65"
+              "id": "multiplikation-p65",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 4?",
@@ -881,7 +946,8 @@
               ],
               "explanation": "9 × 4 = 36.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p66"
+              "id": "multiplikation-p66",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 5?",
@@ -894,7 +960,8 @@
               ],
               "explanation": "9 × 5 = 45.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p67"
+              "id": "multiplikation-p67",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 6?",
@@ -907,7 +974,8 @@
               ],
               "explanation": "9 × 6 = 54.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p68"
+              "id": "multiplikation-p68",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 7?",
@@ -920,7 +988,8 @@
               ],
               "explanation": "9 × 7 = 63.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p69"
+              "id": "multiplikation-p69",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 8?",
@@ -933,7 +1002,8 @@
               ],
               "explanation": "9 × 8 = 72.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p70"
+              "id": "multiplikation-p70",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 9?",
@@ -946,7 +1016,8 @@
               ],
               "explanation": "9 × 9 = 81.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p71"
+              "id": "multiplikation-p71",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 9 × 10?",
@@ -959,7 +1030,8 @@
               ],
               "explanation": "9 × 10 = 90.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p72"
+              "id": "multiplikation-p72",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 2?",
@@ -972,7 +1044,8 @@
               ],
               "explanation": "10 × 2 = 20.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p73"
+              "id": "multiplikation-p73",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 3?",
@@ -985,7 +1058,8 @@
               ],
               "explanation": "10 × 3 = 30.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p74"
+              "id": "multiplikation-p74",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 4?",
@@ -998,7 +1072,8 @@
               ],
               "explanation": "10 × 4 = 40.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p75"
+              "id": "multiplikation-p75",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 5?",
@@ -1011,7 +1086,8 @@
               ],
               "explanation": "10 × 5 = 50.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p76"
+              "id": "multiplikation-p76",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 6?",
@@ -1024,7 +1100,8 @@
               ],
               "explanation": "10 × 6 = 60.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p77"
+              "id": "multiplikation-p77",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 7?",
@@ -1037,7 +1114,8 @@
               ],
               "explanation": "10 × 7 = 70.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p78"
+              "id": "multiplikation-p78",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 8?",
@@ -1050,7 +1128,8 @@
               ],
               "explanation": "10 × 8 = 80.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p79"
+              "id": "multiplikation-p79",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 9?",
@@ -1063,7 +1142,8 @@
               ],
               "explanation": "10 × 9 = 90.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p80"
+              "id": "multiplikation-p80",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 10 × 10?",
@@ -1076,7 +1156,8 @@
               ],
               "explanation": "10 × 10 = 100.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "multiplikation-p81"
+              "id": "multiplikation-p81",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -1181,7 +1262,8 @@
               ],
               "explanation": "20 + 12 = 32.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p1"
+              "id": "addition-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 27 + 15?",
@@ -1194,7 +1276,8 @@
               ],
               "explanation": "27 + 15 = 42.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p2"
+              "id": "addition-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 34 + 18?",
@@ -1207,7 +1290,8 @@
               ],
               "explanation": "34 + 18 = 52.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p3"
+              "id": "addition-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 41 + 21?",
@@ -1220,7 +1304,8 @@
               ],
               "explanation": "41 + 21 = 62.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p4"
+              "id": "addition-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 48 + 24?",
@@ -1233,7 +1318,8 @@
               ],
               "explanation": "48 + 24 = 72.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p5"
+              "id": "addition-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 55 + 27?",
@@ -1246,7 +1332,8 @@
               ],
               "explanation": "55 + 27 = 82.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p6"
+              "id": "addition-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 62 + 30?",
@@ -1259,7 +1346,8 @@
               ],
               "explanation": "62 + 30 = 92.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p7"
+              "id": "addition-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 69 + 33?",
@@ -1272,7 +1360,8 @@
               ],
               "explanation": "69 + 33 = 102.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p8"
+              "id": "addition-p8",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 76 + 36?",
@@ -1285,7 +1374,8 @@
               ],
               "explanation": "76 + 36 = 112.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p9"
+              "id": "addition-p9",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 83 + 39?",
@@ -1298,7 +1388,8 @@
               ],
               "explanation": "83 + 39 = 122.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p10"
+              "id": "addition-p10",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 90 + 42?",
@@ -1311,7 +1402,8 @@
               ],
               "explanation": "90 + 42 = 132.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p11"
+              "id": "addition-p11",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 97 + 45?",
@@ -1324,7 +1416,8 @@
               ],
               "explanation": "97 + 45 = 142.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p12"
+              "id": "addition-p12",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 104 + 48?",
@@ -1337,7 +1430,8 @@
               ],
               "explanation": "104 + 48 = 152.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p13"
+              "id": "addition-p13",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 111 + 51?",
@@ -1350,7 +1444,8 @@
               ],
               "explanation": "111 + 51 = 162.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p14"
+              "id": "addition-p14",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 118 + 54?",
@@ -1363,7 +1458,8 @@
               ],
               "explanation": "118 + 54 = 172.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p15"
+              "id": "addition-p15",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 125 + 57?",
@@ -1376,7 +1472,8 @@
               ],
               "explanation": "125 + 57 = 182.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p16"
+              "id": "addition-p16",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 132 + 60?",
@@ -1389,7 +1486,8 @@
               ],
               "explanation": "132 + 60 = 192.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p17"
+              "id": "addition-p17",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 139 + 63?",
@@ -1402,7 +1500,8 @@
               ],
               "explanation": "139 + 63 = 202.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p18"
+              "id": "addition-p18",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 146 + 66?",
@@ -1415,7 +1514,8 @@
               ],
               "explanation": "146 + 66 = 212.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p19"
+              "id": "addition-p19",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 153 + 69?",
@@ -1428,7 +1528,8 @@
               ],
               "explanation": "153 + 69 = 222.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "addition-p20"
+              "id": "addition-p20",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -1533,7 +1634,8 @@
               ],
               "explanation": "69 − 18 = 51.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p1"
+              "id": "subtraktion-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 88 − 25?",
@@ -1546,7 +1648,8 @@
               ],
               "explanation": "88 − 25 = 63.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p2"
+              "id": "subtraktion-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 107 − 32?",
@@ -1559,7 +1662,8 @@
               ],
               "explanation": "107 − 32 = 75.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p3"
+              "id": "subtraktion-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 126 − 39?",
@@ -1572,7 +1676,8 @@
               ],
               "explanation": "126 − 39 = 87.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p4"
+              "id": "subtraktion-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 145 − 46?",
@@ -1585,7 +1690,8 @@
               ],
               "explanation": "145 − 46 = 99.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p5"
+              "id": "subtraktion-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 164 − 53?",
@@ -1598,7 +1704,8 @@
               ],
               "explanation": "164 − 53 = 111.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p6"
+              "id": "subtraktion-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 183 − 60?",
@@ -1611,7 +1718,8 @@
               ],
               "explanation": "183 − 60 = 123.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p7"
+              "id": "subtraktion-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 202 − 67?",
@@ -1624,7 +1732,8 @@
               ],
               "explanation": "202 − 67 = 135.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p8"
+              "id": "subtraktion-p8",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 221 − 74?",
@@ -1637,7 +1746,8 @@
               ],
               "explanation": "221 − 74 = 147.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p9"
+              "id": "subtraktion-p9",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 240 − 81?",
@@ -1650,7 +1760,8 @@
               ],
               "explanation": "240 − 81 = 159.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p10"
+              "id": "subtraktion-p10",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 259 − 88?",
@@ -1663,7 +1774,8 @@
               ],
               "explanation": "259 − 88 = 171.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p11"
+              "id": "subtraktion-p11",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 278 − 95?",
@@ -1676,7 +1788,8 @@
               ],
               "explanation": "278 − 95 = 183.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p12"
+              "id": "subtraktion-p12",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 297 − 102?",
@@ -1689,7 +1802,8 @@
               ],
               "explanation": "297 − 102 = 195.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p13"
+              "id": "subtraktion-p13",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 316 − 109?",
@@ -1702,7 +1816,8 @@
               ],
               "explanation": "316 − 109 = 207.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p14"
+              "id": "subtraktion-p14",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 335 − 116?",
@@ -1715,7 +1830,8 @@
               ],
               "explanation": "335 − 116 = 219.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p15"
+              "id": "subtraktion-p15",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 354 − 123?",
@@ -1728,7 +1844,8 @@
               ],
               "explanation": "354 − 123 = 231.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p16"
+              "id": "subtraktion-p16",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 373 − 130?",
@@ -1741,7 +1858,8 @@
               ],
               "explanation": "373 − 130 = 243.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p17"
+              "id": "subtraktion-p17",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 392 − 137?",
@@ -1754,7 +1872,8 @@
               ],
               "explanation": "392 − 137 = 255.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p18"
+              "id": "subtraktion-p18",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 411 − 144?",
@@ -1767,7 +1886,8 @@
               ],
               "explanation": "411 − 144 = 267.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p19"
+              "id": "subtraktion-p19",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 430 − 151?",
@@ -1780,7 +1900,8 @@
               ],
               "explanation": "430 − 151 = 279.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "subtraktion-p20"
+              "id": "subtraktion-p20",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -1885,7 +2006,8 @@
               ],
               "explanation": "24 ÷ 2 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p1"
+              "id": "division-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 36 ÷ 3?",
@@ -1898,7 +2020,8 @@
               ],
               "explanation": "36 ÷ 3 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p2"
+              "id": "division-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 48 ÷ 4?",
@@ -1911,7 +2034,8 @@
               ],
               "explanation": "48 ÷ 4 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p3"
+              "id": "division-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 60 ÷ 5?",
@@ -1924,7 +2048,8 @@
               ],
               "explanation": "60 ÷ 5 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p4"
+              "id": "division-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 72 ÷ 6?",
@@ -1937,7 +2062,8 @@
               ],
               "explanation": "72 ÷ 6 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p5"
+              "id": "division-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 84 ÷ 7?",
@@ -1950,7 +2076,8 @@
               ],
               "explanation": "84 ÷ 7 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p6"
+              "id": "division-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 96 ÷ 8?",
@@ -1963,7 +2090,8 @@
               ],
               "explanation": "96 ÷ 8 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p7"
+              "id": "division-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 108 ÷ 9?",
@@ -1976,7 +2104,8 @@
               ],
               "explanation": "108 ÷ 9 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p8"
+              "id": "division-p8",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 120 ÷ 10?",
@@ -1989,7 +2118,8 @@
               ],
               "explanation": "120 ÷ 10 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p9"
+              "id": "division-p9",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 132 ÷ 11?",
@@ -2002,7 +2132,8 @@
               ],
               "explanation": "132 ÷ 11 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p10"
+              "id": "division-p10",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 144 ÷ 12?",
@@ -2015,7 +2146,8 @@
               ],
               "explanation": "144 ÷ 12 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p11"
+              "id": "division-p11",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 156 ÷ 13?",
@@ -2028,7 +2160,8 @@
               ],
               "explanation": "156 ÷ 13 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p12"
+              "id": "division-p12",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 168 ÷ 14?",
@@ -2041,7 +2174,8 @@
               ],
               "explanation": "168 ÷ 14 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p13"
+              "id": "division-p13",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 180 ÷ 15?",
@@ -2054,7 +2188,8 @@
               ],
               "explanation": "180 ÷ 15 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p14"
+              "id": "division-p14",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 192 ÷ 16?",
@@ -2067,7 +2202,8 @@
               ],
               "explanation": "192 ÷ 16 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p15"
+              "id": "division-p15",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 204 ÷ 17?",
@@ -2080,7 +2216,8 @@
               ],
               "explanation": "204 ÷ 17 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p16"
+              "id": "division-p16",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 216 ÷ 18?",
@@ -2093,7 +2230,8 @@
               ],
               "explanation": "216 ÷ 18 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p17"
+              "id": "division-p17",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 228 ÷ 19?",
@@ -2106,7 +2244,8 @@
               ],
               "explanation": "228 ÷ 19 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p18"
+              "id": "division-p18",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 240 ÷ 20?",
@@ -2119,7 +2258,8 @@
               ],
               "explanation": "240 ÷ 20 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p19"
+              "id": "division-p19",
+              "correctIndex": 0
             },
             {
               "question": "Vad är 252 ÷ 21?",
@@ -2132,7 +2272,8 @@
               ],
               "explanation": "252 ÷ 21 = 12.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "division-p20"
+              "id": "division-p20",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -2242,7 +2383,8 @@
               ],
               "explanation": "Verb uttrycker bland annat handlingar.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p1"
+              "id": "ordklasser-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vilket ord är ett substantiv?",
@@ -2255,7 +2397,8 @@
               ],
               "explanation": "Substantiv är namn på saker, personer och begrepp.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p2"
+              "id": "ordklasser-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vilket ord är ett adjektiv?",
@@ -2268,7 +2411,8 @@
               ],
               "explanation": "Adjektiv beskriver ofta hur något är.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p3"
+              "id": "ordklasser-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vilket ord är ett pronomen?",
@@ -2281,7 +2425,8 @@
               ],
               "explanation": "Pronomen kan ersätta eller peka ut substantiv.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p4"
+              "id": "ordklasser-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vilket ord är en preposition?",
@@ -2294,7 +2439,8 @@
               ],
               "explanation": "Under kan ange läge.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p5"
+              "id": "ordklasser-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vilket ord är ett räkneord?",
@@ -2307,7 +2453,8 @@
               ],
               "explanation": "Sju anger antal.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p6"
+              "id": "ordklasser-p6",
+              "correctIndex": 0
             },
             {
               "question": "I ”Hon sprang snabbt” är ”snabbt” …",
@@ -2320,7 +2467,8 @@
               ],
               "explanation": "Snabbt beskriver hur hon sprang.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p7"
+              "id": "ordklasser-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en synonym?",
@@ -2333,7 +2481,8 @@
               ],
               "explanation": "Synonymer har samma eller liknande betydelse.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ordklasser-p8"
+              "id": "ordklasser-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -2438,7 +2587,8 @@
               ],
               "explanation": "Huvudbudskapet är textens centrala tanke.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "lasforstaelse-p1"
+              "id": "lasforstaelse-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vilken texttyp ger steg-för-steg-råd?",
@@ -2451,7 +2601,8 @@
               ],
               "explanation": "En instruktion beskriver hur något ska göras.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "lasforstaelse-p2"
+              "id": "lasforstaelse-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad gör en rubrik främst?",
@@ -2464,7 +2615,8 @@
               ],
               "explanation": "Rubriken presenterar ämne eller vinkel.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "lasforstaelse-p3"
+              "id": "lasforstaelse-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en källa i en faktatext?",
@@ -2477,7 +2629,8 @@
               ],
               "explanation": "Källan visar varifrån uppgifterna hämtats.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "lasforstaelse-p4"
+              "id": "lasforstaelse-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en tes?",
@@ -2490,7 +2643,8 @@
               ],
               "explanation": "Tesen är textens huvudsakliga ståndpunkt.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "lasforstaelse-p5"
+              "id": "lasforstaelse-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad bör du göra med ett osäkert faktapåstående?",
@@ -2503,7 +2657,8 @@
               ],
               "explanation": "Jämför med relevanta, trovärdiga källor.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "lasforstaelse-p6"
+              "id": "lasforstaelse-p6",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -2613,7 +2768,8 @@
               ],
               "explanation": "Borrow means take something for a time and return it.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p1"
+              "id": "vocabulary-p1",
+              "correctIndex": 0
             },
             {
               "question": "Choose the plural of “child”.",
@@ -2626,7 +2782,8 @@
               ],
               "explanation": "The plural is children.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p2"
+              "id": "vocabulary-p2",
+              "correctIndex": 0
             },
             {
               "question": "What does “between” mean?",
@@ -2639,7 +2796,8 @@
               ],
               "explanation": "Between means mellan.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p3"
+              "id": "vocabulary-p3",
+              "correctIndex": 0
             },
             {
               "question": "Complete: “Could you ___ me, please?”",
@@ -2652,7 +2810,8 @@
               ],
               "explanation": "After could, use the base form.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p4"
+              "id": "vocabulary-p4",
+              "correctIndex": 0
             },
             {
               "question": "What does “careful” mean?",
@@ -2665,7 +2824,8 @@
               ],
               "explanation": "Careful means försiktig.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p5"
+              "id": "vocabulary-p5",
+              "correctIndex": 0
             },
             {
               "question": "Choose the opposite of “early”.",
@@ -2678,7 +2838,8 @@
               ],
               "explanation": "Late is the opposite of early.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p6"
+              "id": "vocabulary-p6",
+              "correctIndex": 0
             },
             {
               "question": "What does “although” mean?",
@@ -2691,7 +2852,8 @@
               ],
               "explanation": "Although introduces contrast.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p7"
+              "id": "vocabulary-p7",
+              "correctIndex": 0
             },
             {
               "question": "Complete: “I have lived here ___ 2022.”",
@@ -2704,7 +2866,8 @@
               ],
               "explanation": "Use since with a starting point.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "vocabulary-p8"
+              "id": "vocabulary-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -2809,7 +2972,8 @@
               ],
               "explanation": "Use has with she.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p1"
+              "id": "grammar-p1",
+              "correctIndex": 0
             },
             {
               "question": "Choose the past tense of “go”.",
@@ -2822,7 +2986,8 @@
               ],
               "explanation": "Go – went – gone.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p2"
+              "id": "grammar-p2",
+              "correctIndex": 0
             },
             {
               "question": "Complete: “If it rains, we ___ inside.”",
@@ -2835,7 +3000,8 @@
               ],
               "explanation": "First conditional uses present in the if-clause and will in the result.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p3"
+              "id": "grammar-p3",
+              "correctIndex": 0
             },
             {
               "question": "Choose the correct question.",
@@ -2848,7 +3014,8 @@
               ],
               "explanation": "Use do with you.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p4"
+              "id": "grammar-p4",
+              "correctIndex": 0
             },
             {
               "question": "Complete: “There ___ three apples.”",
@@ -2861,7 +3028,8 @@
               ],
               "explanation": "Use are with a plural noun.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p5"
+              "id": "grammar-p5",
+              "correctIndex": 0
             },
             {
               "question": "Choose the connector: “I was tired, ___ I finished.”",
@@ -2874,7 +3042,8 @@
               ],
               "explanation": "But signals contrast.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p6"
+              "id": "grammar-p6",
+              "correctIndex": 0
             },
             {
               "question": "Choose the correct sentence.",
@@ -2887,7 +3056,8 @@
               ],
               "explanation": "Present perfect uses have/has + past participle.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p7"
+              "id": "grammar-p7",
+              "correctIndex": 0
             },
             {
               "question": "Polite reply: “Would you like some tea?”",
@@ -2900,7 +3070,8 @@
               ],
               "explanation": "Yes, please is a natural polite reply.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "grammar-p8"
+              "id": "grammar-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -3010,7 +3181,8 @@
               ],
               "explanation": "Väster ligger mitt emot öster.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p1"
+              "id": "kartor-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad visar kartans teckenförklaring?",
@@ -3023,7 +3195,8 @@
               ],
               "explanation": "Teckenförklaringen förklarar symbolerna.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p2"
+              "id": "kartor-p2",
+              "correctIndex": 0
             },
             {
               "question": "Skalan är 1 cm = 1 km. Vad motsvarar 3 cm?",
@@ -3036,7 +3209,8 @@
               ],
               "explanation": "Tre centimeter motsvarar tre kilometer.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p3"
+              "id": "kartor-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vilken är Sveriges huvudstad?",
@@ -3049,7 +3223,8 @@
               ],
               "explanation": "Sveriges huvudstad är Stockholm.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p4"
+              "id": "kartor-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vilken världsdel ligger Sverige i?",
@@ -3062,7 +3237,8 @@
               ],
               "explanation": "Sverige ligger i norra Europa.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p5"
+              "id": "kartor-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad betyder skala 1:100 000?",
@@ -3075,7 +3251,8 @@
               ],
               "explanation": "100 000 cm är 1 km.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p6"
+              "id": "kartor-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad visar en politisk karta ofta?",
@@ -3088,7 +3265,8 @@
               ],
               "explanation": "Politiska kartor visar bland annat gränser.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p7"
+              "id": "kartor-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad hjälper kartor oss att förstå?",
@@ -3101,7 +3279,8 @@
               ],
               "explanation": "Kartor visar platsers lägen och samband.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kartor-p8"
+              "id": "kartor-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -3206,7 +3385,8 @@
               ],
               "explanation": "Klimat bygger på vädermönster under lång tid.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p1"
+              "id": "klimat-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vilken är en förnybar energikälla?",
@@ -3219,7 +3399,8 @@
               ],
               "explanation": "Vind kan fyllas på naturligt.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p2"
+              "id": "klimat-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en naturresurs?",
@@ -3232,7 +3413,8 @@
               ],
               "explanation": "Vatten, skog och mineraler är naturresurser.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p3"
+              "id": "klimat-p3",
+              "correctIndex": 0
             },
             {
               "question": "Varför är skog viktig för ekosystem?",
@@ -3245,7 +3427,8 @@
               ],
               "explanation": "Skogar ger föda, skydd och livsmiljö.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p4"
+              "id": "klimat-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad kan asfalt göra med regnvatten?",
@@ -3258,7 +3441,8 @@
               ],
               "explanation": "Hårdgjorda ytor minskar ofta infiltrationen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p5"
+              "id": "klimat-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad innebär hållbar resursanvändning?",
@@ -3271,7 +3455,8 @@
               ],
               "explanation": "Hållbarhet väger in långsiktiga konsekvenser.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p6"
+              "id": "klimat-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad visar befolkningstäthet?",
@@ -3284,7 +3469,8 @@
               ],
               "explanation": "Befolkningstäthet relaterar invånare till yta.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p7"
+              "id": "klimat-p7",
+              "correctIndex": 0
             },
             {
               "question": "Varför flyttar människor ibland till städer?",
@@ -3297,7 +3483,8 @@
               ],
               "explanation": "Migration har ofta flera orsaker.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "klimat-p8"
+              "id": "klimat-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -3407,7 +3594,8 @@
               ],
               "explanation": "En tidslinje ordnar händelser efter tid.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p1"
+              "id": "kallor-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad kan vara en historisk källa?",
@@ -3420,7 +3608,8 @@
               ],
               "explanation": "Brev kan ge information om det förflutna.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p2"
+              "id": "kallor-p2",
+              "correctIndex": 0
             },
             {
               "question": "Varför jämför historiker flera källor?",
@@ -3433,7 +3622,8 @@
               ],
               "explanation": "Flera källor kan visa skillnader och osäkerhet.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p3"
+              "id": "kallor-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad betyder f.v.t.?",
@@ -3446,7 +3636,8 @@
               ],
               "explanation": "F.v.t. används för år före år 1.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p4"
+              "id": "kallor-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en historisk kvarleva?",
@@ -3459,7 +3650,8 @@
               ],
               "explanation": "Föremål och byggnader kan vara kvarlevor.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p5"
+              "id": "kallor-p5",
+              "correctIndex": 0
             },
             {
               "question": "Varför tänka på vem som skapat en källa?",
@@ -3472,7 +3664,8 @@
               ],
               "explanation": "Avsändare och syfte hjälper oss tolka källan.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p6"
+              "id": "kallor-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en historisk orsak?",
@@ -3485,7 +3678,8 @@
               ],
               "explanation": "Orsaker hjälper förklara varför något hände.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p7"
+              "id": "kallor-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en historisk konsekvens?",
@@ -3498,7 +3692,8 @@
               ],
               "explanation": "Konsekvenser är följder av händelser.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kallor-p8"
+              "id": "kallor-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -3603,7 +3798,8 @@
               ],
               "explanation": "Vikingatidens samhällen hade många olika roller.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p1"
+              "id": "norden-p1",
+              "correctIndex": 0
             },
             {
               "question": "Varför är det missvisande att kalla alla vikingar plundrare?",
@@ -3616,7 +3812,8 @@
               ],
               "explanation": "Plundring var inte hela vardagen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p2"
+              "id": "norden-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad bidrog jordbruk ofta till historiskt?",
@@ -3629,7 +3826,8 @@
               ],
               "explanation": "Jordbruk bidrog på många platser till bofasta samhällen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p3"
+              "id": "norden-p3",
+              "correctIndex": 0
             },
             {
               "question": "Varför ser historiska kartor annorlunda ut än dagens?",
@@ -3642,7 +3840,8 @@
               ],
               "explanation": "Stater och gränser förändras över tid.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p4"
+              "id": "norden-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad kan ett gammalt mynt berätta?",
@@ -3655,7 +3854,8 @@
               ],
               "explanation": "Mynt kan ge information om ekonomi och härskare.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p5"
+              "id": "norden-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad innebär historisk tolkning?",
@@ -3668,7 +3868,8 @@
               ],
               "explanation": "Tolkningar ska bygga på källor och argument.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p6"
+              "id": "norden-p6",
+              "correctIndex": 0
             },
             {
               "question": "Varför skilja fakta från historisk fiktion?",
@@ -3681,7 +3882,8 @@
               ],
               "explanation": "Historisk fiktion är inte samma sak som belagd kunskap.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p7"
+              "id": "norden-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad undersöker arkeologer?",
@@ -3694,7 +3896,8 @@
               ],
               "explanation": "Arkeologi studerar materiella spår.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "norden-p8"
+              "id": "norden-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -3804,7 +4007,8 @@
               ],
               "explanation": "Bibeln är kristendomens heliga skrift.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p1"
+              "id": "kristendom-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vilken högtid firar kristna Jesu födelse?",
@@ -3817,7 +4021,8 @@
               ],
               "explanation": "Jul firar Jesu födelse.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p2"
+              "id": "kristendom-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vilken högtid är kopplad till Jesu död och uppståndelse?",
@@ -3830,7 +4035,8 @@
               ],
               "explanation": "Påsken är central i kristendomen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p3"
+              "id": "kristendom-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vilken symbol förknippas ofta med kristendomen?",
@@ -3843,7 +4049,8 @@
               ],
               "explanation": "Korset är en vanlig kristen symbol.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p4"
+              "id": "kristendom-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad kallas berättelserna om Jesus i Nya testamentet?",
@@ -3856,7 +4063,8 @@
               ],
               "explanation": "Evangelierna berättar om Jesus och hans undervisning.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p5"
+              "id": "kristendom-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är dop i många kristna traditioner?",
@@ -3869,7 +4077,8 @@
               ],
               "explanation": "Dop är en viktig rit i många samfund.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p6"
+              "id": "kristendom-p6",
+              "correctIndex": 0
             },
             {
               "question": "Varför firar vissa kristna nattvard?",
@@ -3882,7 +4091,8 @@
               ],
               "explanation": "Nattvarden knyts till Jesu sista måltid.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p7"
+              "id": "kristendom-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en kyrka?",
@@ -3895,7 +4105,8 @@
               ],
               "explanation": "Kyrka kan syfta på byggnad eller gemenskap.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kristendom-p8"
+              "id": "kristendom-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -4000,7 +4211,8 @@
               ],
               "explanation": "Koranen är islams heliga skrift.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p1"
+              "id": "islam-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad kallas islams fastemånad?",
@@ -4013,7 +4225,8 @@
               ],
               "explanation": "Ramadan är fastemånaden.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p2"
+              "id": "islam-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad kallas byggnaden där muslimer samlas för bön?",
@@ -4026,7 +4239,8 @@
               ],
               "explanation": "Moské är en plats för bön och gemenskap.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p3"
+              "id": "islam-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vilken stad är målet för vallfärden hajj?",
@@ -4039,7 +4253,8 @@
               ],
               "explanation": "Hajj går till Mecka.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p4"
+              "id": "islam-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad kallas högtiden som avslutar Ramadan?",
@@ -4052,7 +4267,8 @@
               ],
               "explanation": "Eid al-fitr markerar slutet på fastemånaden.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p5"
+              "id": "islam-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad betyder zakat i islam?",
@@ -4065,7 +4281,8 @@
               ],
               "explanation": "Zakat är en form av religiöst föreskriven allmosa.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p6"
+              "id": "islam-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vilket påstående om muslimer är mest korrekt?",
@@ -4078,7 +4295,8 @@
               ],
               "explanation": "Muslimer är en mångfacetterad grupp.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p7"
+              "id": "islam-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är qibla?",
@@ -4091,7 +4309,8 @@
               ],
               "explanation": "Bönen riktas mot Kaba i Mecka.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "islam-p8"
+              "id": "islam-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -4196,7 +4415,8 @@
               ],
               "explanation": "Buddha betyder ungefär den uppvaknade.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p1"
+              "id": "buddhism-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad handlar nirvana i stora drag om?",
@@ -4209,7 +4429,8 @@
               ],
               "explanation": "Nirvana är ett centralt begrepp med nyanser mellan traditioner.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p2"
+              "id": "buddhism-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vilken praktik förekommer i många buddhistiska traditioner?",
@@ -4222,7 +4443,8 @@
               ],
               "explanation": "Meditation används i många buddhistiska riktningar.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p3"
+              "id": "buddhism-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad handlar de fyra ädla sanningarna bland annat om?",
@@ -4235,7 +4457,8 @@
               ],
               "explanation": "De fyra ädla sanningarna är centrala i buddhistisk lära.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p4"
+              "id": "buddhism-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är Vesak i många buddhistiska traditioner?",
@@ -4248,7 +4471,8 @@
               ],
               "explanation": "Vesak uppmärksammar ofta viktiga händelser i Buddhas liv.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p5"
+              "id": "buddhism-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad menas med karma i buddhistiska sammanhang?",
@@ -4261,7 +4485,8 @@
               ],
               "explanation": "Karma handlar om handlingars och avsikters följder.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p6"
+              "id": "buddhism-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad är sangha?",
@@ -4274,7 +4499,8 @@
               ],
               "explanation": "Sangha kan syfta på buddhistisk gemenskap.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p7"
+              "id": "buddhism-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vilket påstående beskriver buddhismen rättvist?",
@@ -4287,7 +4513,8 @@
               ],
               "explanation": "Buddhismen rymmer flera traditioner och skolor.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "buddhism-p8"
+              "id": "buddhism-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -4392,7 +4619,8 @@
               ],
               "explanation": "Samsara syftar på födelse, död och återfödelse.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p1"
+              "id": "hinduism-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vilken helig texttradition finns inom hinduismen?",
@@ -4405,7 +4633,8 @@
               ],
               "explanation": "Vedatexterna är viktiga i hinduistiska traditioner.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p2"
+              "id": "hinduism-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vilken högtid förknippas ofta med ljus?",
@@ -4418,7 +4647,8 @@
               ],
               "explanation": "Diwali är en ljusfest med varierande betydelser.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p3"
+              "id": "hinduism-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad betyder puja i många hinduiska traditioner?",
@@ -4431,7 +4661,8 @@
               ],
               "explanation": "Puja kan omfatta böner och offergåvor.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p4"
+              "id": "hinduism-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad innebär ahimsa?",
@@ -4444,7 +4675,8 @@
               ],
               "explanation": "Ahimsa är en princip om icke-våld.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p5"
+              "id": "hinduism-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad handlar karma om i många hinduiska traditioner?",
@@ -4457,7 +4689,8 @@
               ],
               "explanation": "Karma är ett centralt begrepp om handling och konsekvens.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p6"
+              "id": "hinduism-p6",
+              "correctIndex": 0
             },
             {
               "question": "Varför säga ”många hinduer” i stället för ”alla hinduer”?",
@@ -4470,7 +4703,8 @@
               ],
               "explanation": "Religiösa traditioner varierar mellan personer och samfund.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p7"
+              "id": "hinduism-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vilken flod har stor religiös betydelse för många hinduer?",
@@ -4483,7 +4717,8 @@
               ],
               "explanation": "Ganges har stor religiös och kulturell betydelse.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "hinduism-p8"
+              "id": "hinduism-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -4593,7 +4828,8 @@
               ],
               "explanation": "Makten utgår ytterst från folket.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p1"
+              "id": "demokrati-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vilken uppgift har Sveriges riksdag?",
@@ -4606,7 +4842,8 @@
               ],
               "explanation": "Riksdagen stiftar lagar och beslutar om statsbudgeten.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p2"
+              "id": "demokrati-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad gör kommunfullmäktige?",
@@ -4619,7 +4856,8 @@
               ],
               "explanation": "Kommunfullmäktige är kommunens högsta beslutande församling.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p3"
+              "id": "demokrati-p3",
+              "correctIndex": 0
             },
             {
               "question": "Varför finns fria val?",
@@ -4632,7 +4870,8 @@
               ],
               "explanation": "Fria val är en grundläggande del av demokrati.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p4"
+              "id": "demokrati-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad innebär yttrandefrihet?",
@@ -4645,7 +4884,8 @@
               ],
               "explanation": "Yttrandefriheten har vissa lagliga begränsningar.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p5"
+              "id": "demokrati-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en kompromiss?",
@@ -4658,7 +4898,8 @@
               ],
               "explanation": "En kompromiss innebär att parter möts.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p6"
+              "id": "demokrati-p6",
+              "correctIndex": 0
             },
             {
               "question": "Varför är opposition viktig?",
@@ -4671,7 +4912,8 @@
               ],
               "explanation": "Opposition kan granska den styrande politiken.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p7"
+              "id": "demokrati-p7",
+              "correctIndex": 0
             },
             {
               "question": "Hur kan unga påverka lokala frågor?",
@@ -4684,7 +4926,8 @@
               ],
               "explanation": "Det finns flera demokratiska sätt att framföra synpunkter.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "demokrati-p8"
+              "id": "demokrati-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -4789,7 +5032,8 @@
               ],
               "explanation": "En budget hjälper dig planera hur pengar används.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p1"
+              "id": "ekonomi_media-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad används skatt bland annat till?",
@@ -4802,7 +5046,8 @@
               ],
               "explanation": "Skatter finansierar exempelvis skola, vård och infrastruktur.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p2"
+              "id": "ekonomi_media-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är reklamens vanliga syfte?",
@@ -4815,7 +5060,8 @@
               ],
               "explanation": "Reklam har ofta ett kommersiellt eller påverkande syfte.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p3"
+              "id": "ekonomi_media-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad bör du kontrollera i ett viralt inlägg?",
@@ -4828,7 +5074,8 @@
               ],
               "explanation": "Källkritik kräver att uppgifter granskas.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p4"
+              "id": "ekonomi_media-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad innebär konsumenträtt?",
@@ -4841,7 +5088,8 @@
               ],
               "explanation": "Konsumenträtt omfattar bland annat köp och reklamation.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p5"
+              "id": "ekonomi_media-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en utgift?",
@@ -4854,7 +5102,8 @@
               ],
               "explanation": "Utgifter är pengar som lämnar budgeten.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p6"
+              "id": "ekonomi_media-p6",
+              "correctIndex": 0
             },
             {
               "question": "Varför kan nyhetsrubriker skilja sig åt?",
@@ -4867,7 +5116,8 @@
               ],
               "explanation": "Rubriker väljer perspektiv och bör jämföras med innehållet.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p7"
+              "id": "ekonomi_media-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är skillnaden mellan behov och önskan?",
@@ -4880,7 +5130,8 @@
               ],
               "explanation": "Skillnaden hjälper vid prioritering i en budget.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "ekonomi_media-p8"
+              "id": "ekonomi_media-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -4990,7 +5241,8 @@
               ],
               "explanation": "Rötterna tar upp vatten och mineralämnen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p1"
+              "id": "liv_vaxter-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad behövs för fotosyntes?",
@@ -5003,7 +5255,8 @@
               ],
               "explanation": "Fotosyntesen använder ljus, vatten och koldioxid.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p2"
+              "id": "liv_vaxter-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en producent i en näringskedja?",
@@ -5016,7 +5269,8 @@
               ],
               "explanation": "Växter och alger är vanliga producenter.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p3"
+              "id": "liv_vaxter-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad visar en näringskedja?",
@@ -5029,7 +5283,8 @@
               ],
               "explanation": "Näringskedjor visar vem som äter vem.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p4"
+              "id": "liv_vaxter-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en livsmiljö?",
@@ -5042,7 +5297,8 @@
               ],
               "explanation": "Livsmiljö omfattar plats och förhållanden.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p5"
+              "id": "liv_vaxter-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad gör nedbrytare?",
@@ -5055,7 +5311,8 @@
               ],
               "explanation": "Svampar och bakterier är viktiga nedbrytare.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p6"
+              "id": "liv_vaxter-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad betyder biologisk mångfald?",
@@ -5068,7 +5325,8 @@
               ],
               "explanation": "Biologisk mångfald omfattar variation på flera nivåer.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p7"
+              "id": "liv_vaxter-p7",
+              "correctIndex": 0
             },
             {
               "question": "Varför är pollinatörer viktiga?",
@@ -5081,7 +5339,8 @@
               ],
               "explanation": "Pollinering möjliggör fortplantning hos många blomväxter.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "liv_vaxter-p8"
+              "id": "liv_vaxter-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -5186,7 +5445,8 @@
               ],
               "explanation": "Hjärtat pumpar blod i blodomloppet.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p1"
+              "id": "kropp_halsa-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad tar lungorna upp från luften till blodet?",
@@ -5199,7 +5459,8 @@
               ],
               "explanation": "Syre går från lungorna till blodet.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p2"
+              "id": "kropp_halsa-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad är skelettets uppgift?",
@@ -5212,7 +5473,8 @@
               ],
               "explanation": "Skelettet ger stöd och skyddar exempelvis hjärnan.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p3"
+              "id": "kropp_halsa-p3",
+              "correctIndex": 0
             },
             {
               "question": "Varför behöver kroppen varierad mat?",
@@ -5225,7 +5487,8 @@
               ],
               "explanation": "Kroppen behöver flera sorters näringsämnen och energi.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p4"
+              "id": "kropp_halsa-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en smittväg?",
@@ -5238,7 +5501,8 @@
               ],
               "explanation": "Smitta kan spridas på olika sätt.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p5"
+              "id": "kropp_halsa-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad gör immunförsvaret?",
@@ -5251,7 +5515,8 @@
               ],
               "explanation": "Immunförsvaret bekämpar många smittämnen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p6"
+              "id": "kropp_halsa-p6",
+              "correctIndex": 0
             },
             {
               "question": "Varför är sömn viktig?",
@@ -5264,7 +5529,8 @@
               ],
               "explanation": "Sömn har flera funktioner för kropp och hjärna.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p7"
+              "id": "kropp_halsa-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en cell?",
@@ -5277,7 +5543,8 @@
               ],
               "explanation": "Levande organismer består av celler.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "kropp_halsa-p8"
+              "id": "kropp_halsa-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -5387,7 +5654,8 @@
               ],
               "explanation": "Jordens gravitation drar föremål mot jorden.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p1"
+              "id": "krafter_energi-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad är friktion?",
@@ -5400,7 +5668,8 @@
               ],
               "explanation": "Friktion kan bromsa rörelse.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p2"
+              "id": "krafter_energi-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vilken energi har en boll som rör sig?",
@@ -5413,7 +5682,8 @@
               ],
               "explanation": "Föremål i rörelse har rörelseenergi.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p3"
+              "id": "krafter_energi-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad mäts temperatur i vanligtvis i Sverige?",
@@ -5426,7 +5696,8 @@
               ],
               "explanation": "Celsius är en vanlig temperaturskala.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p4"
+              "id": "krafter_energi-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad kan bildas när ljus blockeras av ett ogenomskinligt föremål?",
@@ -5439,7 +5710,8 @@
               ],
               "explanation": "Skugga bildas där ljuset inte når.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p5"
+              "id": "krafter_energi-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad behövs för en enkel elektrisk krets att leda ström?",
@@ -5452,7 +5724,8 @@
               ],
               "explanation": "Ström kan gå i en sluten krets med spänningskälla.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p6"
+              "id": "krafter_energi-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vilken enhet används för strömstyrka?",
@@ -5465,7 +5738,8 @@
               ],
               "explanation": "Strömstyrka mäts i ampere.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p7"
+              "id": "krafter_energi-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vad händer med energin i en lampa?",
@@ -5478,7 +5752,8 @@
               ],
               "explanation": "En lampa omvandlar elektrisk energi till andra energiformer.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "krafter_energi-p8"
+              "id": "krafter_energi-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -5583,7 +5858,8 @@
               ],
               "explanation": "Jordens rotation ger dag och natt.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p1"
+              "id": "rymd_ljud-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vilken stjärna är närmast jorden?",
@@ -5596,7 +5872,8 @@
               ],
               "explanation": "Solen är stjärnan som jorden kretsar kring.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p2"
+              "id": "rymd_ljud-p2",
+              "correctIndex": 0
             },
             {
               "question": "Hur sprids ljud i luft?",
@@ -5609,7 +5886,8 @@
               ],
               "explanation": "Ljud är vibrationer som sprids genom ett material.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p3"
+              "id": "rymd_ljud-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad är reflektion av ljus?",
@@ -5622,7 +5900,8 @@
               ],
               "explanation": "Reflektion innebär att ljus studsar mot en yta.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p4"
+              "id": "rymd_ljud-p4",
+              "correctIndex": 0
             },
             {
               "question": "Varför ser månen ljus ut på natten?",
@@ -5635,7 +5914,8 @@
               ],
               "explanation": "Månen reflekterar främst solljus.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p5"
+              "id": "rymd_ljud-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en planet?",
@@ -5648,7 +5928,8 @@
               ],
               "explanation": "Planeter kretsar kring stjärnor.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p6"
+              "id": "rymd_ljud-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad händer ofta med ljudstyrkan längre från ljudkällan?",
@@ -5661,7 +5942,8 @@
               ],
               "explanation": "Ljudenergi sprids och dämpas med avstånd.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p7"
+              "id": "rymd_ljud-p7",
+              "correctIndex": 0
             },
             {
               "question": "Vilket material leder ofta värme bättre?",
@@ -5674,7 +5956,8 @@
               ],
               "explanation": "Metaller leder generellt värme bättre än trä.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "rymd_ljud-p8"
+              "id": "rymd_ljud-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -5784,7 +6067,8 @@
               ],
               "explanation": "Is är vatten i fast form.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p1"
+              "id": "material-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad händer när is smälter?",
@@ -5797,7 +6081,8 @@
               ],
               "explanation": "Smältning är övergång från fast form till vätska.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p2"
+              "id": "material-p2",
+              "correctIndex": 0
             },
             {
               "question": "Hur kan sand skiljas från vatten?",
@@ -5810,7 +6095,8 @@
               ],
               "explanation": "Sand fastnar i filtret medan vattnet passerar.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p3"
+              "id": "material-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en blandning?",
@@ -5823,7 +6109,8 @@
               ],
               "explanation": "Blandningar innehåller flera ämnen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p4"
+              "id": "material-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad kallas det när ett ämne löses jämnt i en vätska?",
@@ -5836,7 +6123,8 @@
               ],
               "explanation": "En lösning är en jämn blandning.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p5"
+              "id": "material-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vilket är en metall?",
@@ -5849,7 +6137,8 @@
               ],
               "explanation": "Koppar är en metall.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p6"
+              "id": "material-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vad händer vid avdunstning?",
@@ -5862,7 +6151,8 @@
               ],
               "explanation": "Avdunstning är övergång från vätska till gas.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p7"
+              "id": "material-p7",
+              "correctIndex": 0
             },
             {
               "question": "Varför sorteras material för återvinning?",
@@ -5875,7 +6165,8 @@
               ],
               "explanation": "Återvinning kan spara råvaror och energi.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "material-p8"
+              "id": "material-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -5980,7 +6271,8 @@
               ],
               "explanation": "Atomer har en kärna och elektroner.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p1"
+              "id": "atomer_reaktioner-p1",
+              "correctIndex": 0
             },
             {
               "question": "Vad är en molekyl?",
@@ -5993,7 +6285,8 @@
               ],
               "explanation": "Molekyler består av bundna atomer.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p2"
+              "id": "atomer_reaktioner-p2",
+              "correctIndex": 0
             },
             {
               "question": "Vad sker i en kemisk reaktion?",
@@ -6006,7 +6299,8 @@
               ],
               "explanation": "Vid kemiska reaktioner omgrupperas atomer.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p3"
+              "id": "atomer_reaktioner-p3",
+              "correctIndex": 0
             },
             {
               "question": "Vad beskriver pH-värdet?",
@@ -6019,7 +6313,8 @@
               ],
               "explanation": "pH beskriver surhetsgrad.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p4"
+              "id": "atomer_reaktioner-p4",
+              "correctIndex": 0
             },
             {
               "question": "Vad är ett grundämne?",
@@ -6032,7 +6327,8 @@
               ],
               "explanation": "Grundämnen består av atomer med samma antal protoner.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p5"
+              "id": "atomer_reaktioner-p5",
+              "correctIndex": 0
             },
             {
               "question": "Vad är rost på järn ett exempel på?",
@@ -6045,7 +6341,8 @@
               ],
               "explanation": "Rost bildas när järn reagerar med syre och fukt.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p6"
+              "id": "atomer_reaktioner-p6",
+              "correctIndex": 0
             },
             {
               "question": "Vilken gas behövs för människans cellandning?",
@@ -6058,7 +6355,8 @@
               ],
               "explanation": "Syre används i cellandningen.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p7"
+              "id": "atomer_reaktioner-p7",
+              "correctIndex": 0
             },
             {
               "question": "Varför ska kemiska produkter användas enligt etiketten?",
@@ -6071,7 +6369,8 @@
               ],
               "explanation": "Etiketter anger viktig information om säker hantering.",
               "reviewStatus": "awaiting_teacher_review",
-              "id": "atomer_reaktioner-p8"
+              "id": "atomer_reaktioner-p8",
+              "correctIndex": 0
             }
           ],
           "diagnostic": {
@@ -6158,5 +6457,21 @@
         }
       ]
     }
+  },
+  "validation": {
+    "automatedChecks": {
+      "fourOptions": true,
+      "distinctOptions": true,
+      "correctIndexMatchesAnswer": true,
+      "duplicatePracticePromptsChecked": true,
+      "blockQuestionMinimum": 6,
+      "diagnosticQuestionCount": 5
+    },
+    "automatedResult": "FAIL",
+    "automatedErrors": [
+      "engelska/grammar: duplicate practice prompt"
+    ],
+    "limitation": "Automated checks validate structure and answer-key consistency only. A teacher must independently verify factual accuracy, distractor quality, age suitability, curriculum mapping and pedagogical quality before use with children.",
+    "teacherReviewRequired": true
   }
 }
