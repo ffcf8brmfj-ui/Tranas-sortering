@@ -12,7 +12,7 @@ Frågebank: `apps/aventyrsakademin/question-bank-teacher-review-v1.json`
 - Vissa block hade färre än 10 övningsfrågor och diagnostikfrågor som överlappade övningsfrågorna.
 - Biologi åk 6 har 8 block med 80 olika frågor. De frågorna har bevarats i samma ordning.
 
-## Åtgärder i appversion 2.8
+## Åtgärder i appversion 2.9
 
 1. Varje block normaliseras till 5 övningsfrågor och 5 diagnosfrågor.
 2. Inom respektive femfrågesdel väljs olika frågestammar/kunskapsbegrepp när banken erbjuder alternativ.
