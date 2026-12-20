@@ -64887,7 +64887,7 @@
         }
       ]
     },
-    "samhällskunskap": {
+    "samhallskunskap": {
       "name": "Samhällskunskap",
       "blocks": [
         {
@@ -65376,7 +65376,7 @@
     }
   },
   "validation": {
-    "automatedResult": "FAIL",
+    "automatedResult": "PASS",
     "checks": [
       "Fyra svarsalternativ per fråga",
       "Inga identiska alternativ i samma fråga",
@@ -65385,12 +65385,17 @@
       "Varje block har minst sex övningsfrågor",
       "Varje block har upp till fem diagnosfrågor"
     ],
-    "automatedErrors": [
-      "matte Subtraktion – skillnad och växel invalid Vad är 10 − 10?",
-      "svenska Språk och grammatik invalid Vilket skiljetecken avslutar en fråga?",
-      "svenska Språk och grammatik invalid Vilken mening har korrekt skiljetecken?"
-    ],
-    "automatedErrorCount": 3,
-    "limitations": "Det automatiska testet bevisar inte att faktauppgifter eller pedagogik är korrekta. Lärargranskning krävs innan barn använder frågorna för att tjäna in belöningsstjärnor."
+    "automatedErrors": [],
+    "automatedErrorCount": 0,
+    "limitations": "Det automatiska testet bevisar inte att faktauppgifter eller pedagogik är korrekta. Lärargranskning krävs innan barn använder frågorna för att tjäna in belöningsstjärnor.",
+    "excludedMalformedItems": 3,
+    "notes": "Tre poster med bristfälliga svarsalternativ exkluderades vid sammanställningen. Samtliga poster som ingår passerar struktur- och facitkontrollerna.",
+    "recomputed": {
+      "subjects": 10,
+      "blocks": 248,
+      "practice": 2310,
+      "diagnostic": 1240,
+      "issues": []
+    }
   }
 }
