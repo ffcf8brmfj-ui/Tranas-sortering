@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "0.2-draft",
+  "version": "0.3-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär koppling till Lgr22; lärargranskning krävs",
@@ -46548,6 +46548,74 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "existing-app-bank",
               "id": "biologi-4-p6"
+            },
+            {
+              "question": "Vad visar en enkel näringskedja?",
+              "answer": "Hur energi förs vidare när organismer äter varandra",
+              "options": [
+                "Hur energi förs vidare när organismer äter varandra",
+                "Hur vatten kokar",
+                "Hur berg bildas",
+                "Hur månen rör sig"
+              ],
+              "correctIndex": 0,
+              "explanation": "En näringskedja visar hur energi förs vidare mellan organismer.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-1"
+            },
+            {
+              "question": "Vilken organism är en nedbrytare?",
+              "answer": "En svamp som bryter ner döda löv",
+              "options": [
+                "En svamp som bryter ner döda löv",
+                "En hare som äter gräs",
+                "En blomma som växer",
+                "En örn som jagar"
+              ],
+              "correctIndex": 0,
+              "explanation": "Nedbrytare bryter ner dött material och frigör ämnen som kan återanvändas.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-2"
+            },
+            {
+              "question": "Varför behöver frön ofta vatten för att börja gro?",
+              "answer": "Vattnet hjälper fröet att starta sin tillväxt",
+              "options": [
+                "Vattnet hjälper fröet att starta sin tillväxt",
+                "Vattnet gör fröet till en sten",
+                "Vattnet ersätter allt ljus för alltid",
+                "Vattnet gör att fröet slutar leva"
+              ],
+              "correctIndex": 0,
+              "explanation": "Vatten sätter igång processer som behövs när fröet börjar gro.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-3"
+            },
+            {
+              "question": "Vad är en livsmiljö?",
+              "answer": "Platsen där en organism lever",
+              "options": [
+                "Platsen där en organism lever",
+                "Ett djurs skelett",
+                "En sorts näringsämne",
+                "En del av en blomma"
+              ],
+              "correctIndex": 0,
+              "explanation": "En livsmiljö är den plats och de förhållanden där en organism lever.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-4"
             }
           ],
           "diagnostic": {
@@ -47305,6 +47373,74 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "existing-app-bank",
               "id": "biologi-7-p6"
+            },
+            {
+              "question": "Vilken del av blomman bildar pollen?",
+              "answer": "Ståndaren",
+              "options": [
+                "Ståndaren",
+                "Roten",
+                "Bladet",
+                "Frukten"
+              ],
+              "correctIndex": 0,
+              "explanation": "Pollen bildas i blommans ståndare.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-5"
+            },
+            {
+              "question": "Vad behöver människor få från maten?",
+              "answer": "Energi och näringsämnen",
+              "options": [
+                "Energi och näringsämnen",
+                "Bara vattenånga",
+                "Enbart syre",
+                "Bara mineraler från stenar"
+              ],
+              "correctIndex": 0,
+              "explanation": "Maten ger kroppen energi och näringsämnen för att växa och fungera.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-6"
+            },
+            {
+              "question": "Vilken uppgift har skelettet?",
+              "answer": "Stödja kroppen och skydda vissa organ",
+              "options": [
+                "Stödja kroppen och skydda vissa organ",
+                "Pumpa blod",
+                "Smälta all mat",
+                "Ta upp syre ur luften"
+              ],
+              "correctIndex": 0,
+              "explanation": "Skelettet ger kroppen stadga och skyddar exempelvis hjärnan och hjärtat.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-7"
+            },
+            {
+              "question": "Varför är det bra att tvätta händerna med tvål?",
+              "answer": "Det hjälper till att få bort smuts och många mikroorganismer",
+              "options": [
+                "Det hjälper till att få bort smuts och många mikroorganismer",
+                "Det gör att kroppen aldrig blir sjuk",
+                "Det ersätter sömn",
+                "Det tar bort behovet av vatten"
+              ],
+              "correctIndex": 0,
+              "explanation": "Tvål och vatten hjälper till att få bort smuts och mikroorganismer från händerna.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-8"
             }
           ],
           "diagnostic": {
@@ -48921,6 +49057,40 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "existing-app-bank",
               "id": "biologi-13-p8"
+            },
+            {
+              "question": "Hur påverkar fotosyntesen kolets kretslopp?",
+              "answer": "Växter tar upp koldioxid och bygger in kol i organiska ämnen",
+              "options": [
+                "Växter tar upp koldioxid och bygger in kol i organiska ämnen",
+                "Fotosyntesen omvandlar allt kol till järn",
+                "Fotosyntesen tar bort allt kol från jorden",
+                "Fotosyntesen skapar kol utan någon källa"
+              ],
+              "correctIndex": 0,
+              "explanation": "Vid fotosyntesen tas koldioxid upp och kolet binds i organiska molekyler.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g6-1"
+            },
+            {
+              "question": "Vad är skillnaden mellan en organism och en population?",
+              "answer": "En organism är en individ; en population är individer av samma art i ett område",
+              "options": [
+                "En organism är en individ; en population är individer av samma art i ett område",
+                "En organism är alltid en växt; en population alltid ett djur",
+                "De betyder exakt samma sak",
+                "En population består bara av dött material"
+              ],
+              "correctIndex": 0,
+              "explanation": "En organism är en levande individ, medan en population är flera individer av samma art i ett område.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g6-2"
             }
           ],
           "diagnostic": {
@@ -50554,6 +50724,23 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "existing-app-bank",
               "id": "biologi-19-p9"
+            },
+            {
+              "question": "Hur kan naturligt urval förändra en population över generationer?",
+              "answer": "Ärftliga egenskaper som ökar reproduktiv framgång kan bli vanligare",
+              "options": [
+                "Ärftliga egenskaper som ökar reproduktiv framgång kan bli vanligare",
+                "Alla individer ändrar sina gener med vilja",
+                "Miljön gör alla individer identiska direkt",
+                "Förvärvade färdigheter är alltidvs ärftliga"
+              ],
+              "correctIndex": 0,
+              "explanation": "Naturligt urval kan göra att ärftliga varianter som ger fördelar blir vanligare över generationer.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g6-3"
             }
           ],
           "diagnostic": {
@@ -51036,6 +51223,74 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "existing-app-bank",
               "id": "biologi-21-p6"
+            },
+            {
+              "question": "Hur skiljer sig en näringsväv från en näringskedja?",
+              "answer": "En näringsväv visar flera sammankopplade näringskedjor",
+              "options": [
+                "En näringsväv visar flera sammankopplade näringskedjor",
+                "En näringsväv visar bara en organism",
+                "En näringsväv beskriver bara väder",
+                "En näringsväv visar hur stenar smälter"
+              ],
+              "correctIndex": 0,
+              "explanation": "En näringsväv visar flera samband mellan vem som äter vem i ett ekosystem.",
+              "grade": 5,
+              "difficulty": "medel",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g5-1"
+            },
+            {
+              "question": "Varför kan en förändring i en art påverka andra arter?",
+              "answer": "Arter är beroende av varandra genom bland annat föda och livsmiljö",
+              "options": [
+                "Arter är beroende av varandra genom bland annat föda och livsmiljö",
+                "Alla arter lever helt oberoende",
+                "Endast växter påverkas av andra organismer",
+                "Arter påverkas aldrig av miljön"
+              ],
+              "correctIndex": 0,
+              "explanation": "Organismer påverkar varandra genom föda, konkurrens, pollinering och andra samband.",
+              "grade": 5,
+              "difficulty": "medel",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g5-2"
+            },
+            {
+              "question": "Vad är en cell?",
+              "answer": "Den minsta levande byggstenen hos organismer",
+              "options": [
+                "Den minsta levande byggstenen hos organismer",
+                "En hel näringskedja",
+                "En sorts muskelrörelse",
+                "Ett organ som pumpar blod"
+              ],
+              "correctIndex": 0,
+              "explanation": "Celler är grundläggande byggstenar i levande organismer.",
+              "grade": 5,
+              "difficulty": "medel",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g5-3"
+            },
+            {
+              "question": "Vad gör röda blodkroppar främst?",
+              "answer": "Transporterar syre i blodet",
+              "options": [
+                "Transporterar syre i blodet",
+                "Bryter ner maten i magsäcken",
+                "Skapar skelettets ben",
+                "Tar emot ljud"
+              ],
+              "correctIndex": 0,
+              "explanation": "Röda blodkroppar innehåller hemoglobin som transporterar syre.",
+              "grade": 5,
+              "difficulty": "medel",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g5-4"
             }
           ],
           "diagnostic": {
@@ -51552,6 +51807,40 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "existing-app-bank",
               "id": "biologi-23-p8"
+            },
+            {
+              "question": "Vad menas med ett organsystem?",
+              "answer": "Flera organ som samarbetar för en viktig uppgift",
+              "options": [
+                "Flera organ som samarbetar för en viktig uppgift",
+                "En samling olika arter i en skog",
+                "En enda cell",
+                "En sorts mineral"
+              ],
+              "correctIndex": 0,
+              "explanation": "Organsystem består av organ som samarbetar, till exempel matsmältningssystemet.",
+              "grade": 5,
+              "difficulty": "medel",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g5-5"
+            },
+            {
+              "question": "Varför är biologisk mångfald värdefull?",
+              "answer": "Den bidrar till fungerande och motståndskraftiga ekosystem",
+              "options": [
+                "Den bidrar till fungerande och motståndskraftiga ekosystem",
+                "Den gör att alla arter blir identiska",
+                "Den innebär att det bara finns en art",
+                "Den hindrar all evolution"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mångfald kan bidra till ekosystemens stabilitet och ger människor och natur många värden.",
+              "grade": 5,
+              "difficulty": "medel",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g5-6"
             }
           ],
           "diagnostic": {
@@ -51759,6 +52048,74 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "existing-app-bank",
               "id": "biologi-24-p6"
+            },
+            {
+              "question": "Varför kan genetisk variation vara viktig för en art?",
+              "answer": "Den ökar chansen att vissa individer klarar miljöförändringar",
+              "options": [
+                "Den ökar chansen att vissa individer klarar miljöförändringar",
+                "Den gör att alla individer får samma egenskaper",
+                "Den hindrar all fortplantning",
+                "Den gör att miljön inte spelar någon roll"
+              ],
+              "correctIndex": 0,
+              "explanation": "Genetisk variation innebär att individer skiljer sig åt, vilket kan vara viktigt när miljön förändras.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g6-4"
+            },
+            {
+              "question": "Vad är en mutation?",
+              "answer": "En förändring i arvsmassan",
+              "options": [
+                "En förändring i arvsmassan",
+                "En typ av blodkärl",
+                "En sorts näringskedja",
+                "En process där vatten kokar"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mutationer är förändringar i DNA och kan ibland bidra till genetisk variation.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g6-5"
+            },
+            {
+              "question": "Vad är en rimlig funktion hos immunförsvaret?",
+              "answer": "Att känna igen och bekämpa smittämnen och vissa onormala celler",
+              "options": [
+                "Att känna igen och bekämpa smittämnen och vissa onormala celler",
+                "Att transportera ljud till hjärnan",
+                "Att bryta ner solljus till socker",
+                "Att ersätta alla kroppens organ"
+              ],
+              "correctIndex": 0,
+              "explanation": "Immunförsvaret skyddar kroppen mot många smittämnen och vissa avvikande celler.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g6-6"
+            },
+            {
+              "question": "Hur skiljer sig bakterier från virus?",
+              "answer": "Bakterier är celler; virus behöver en värdcell för att föröka sig",
+              "options": [
+                "Bakterier är celler; virus behöver en värdcell för att föröka sig",
+                "Virus är alltid en sorts bakterie",
+                "Bakterier saknar all arvsmassa",
+                "Virus kan alltid föröka sig helt själva"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bakterier är encelliga organismer, medan virus använder värdceller för att föröka sig.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g6-7"
             }
           ],
           "diagnostic": {
@@ -51934,21 +52291,21 @@
               "id": "biologi-25-p4"
             },
             {
-              "question": "Vad är en livsmiljö?",
-              "answer": "Platsen och förhållandena där en organism lever",
+              "question": "Vad är en växtätare?",
+              "answer": "Ett djur som äter växter",
               "options": [
-                "En väderprognos",
-                "Platsen och förhållandena där en organism lever",
-                "Ett djurs färg",
-                "En cellkärna"
+                "Ett djur som äter växter",
+                "En växt som äter jord",
+                "Ett djur som bara äter sten",
+                "En svamp som gör solljus"
               ],
-              "correctIndex": 1,
-              "explanation": "Livsmiljö omfattar plats och förhållanden.",
+              "correctIndex": 0,
+              "explanation": "Växtätare får sin föda från växter.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": "grundläggande",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "new-authored-draft",
-              "id": "biologi-25-p5"
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-9"
             },
             {
               "question": "Vad gör nedbrytare?",
@@ -52000,6 +52357,40 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "new-authored-draft",
               "id": "biologi-25-p8"
+            },
+            {
+              "question": "Vilken del av kroppen hjälper dig att tänka och minnas?",
+              "answer": "Hjärnan",
+              "options": [
+                "Hjärnan",
+                "Lungorna",
+                "Magsäcken",
+                "Knäleden"
+              ],
+              "correctIndex": 0,
+              "explanation": "Hjärnan bearbetar information och är viktig för tänkande och minne.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-10"
+            },
+            {
+              "question": "Vad händer ofta med en skugga när ljuskällan flyttas närmare föremålet?",
+              "answer": "Skuggan kan bli större",
+              "options": [
+                "Skuggan kan bli större",
+                "Skuggan blir alltid grön",
+                "Skuggan försvinner alltid",
+                "Skuggan blir ett ljud"
+              ],
+              "correctIndex": 0,
+              "explanation": "När avståndet till ljuskällan minskar kan skuggan bli större.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-11"
             }
           ],
           "diagnostic": {
@@ -52241,6 +52632,40 @@
               "reviewStatus": "awaiting_teacher_review",
               "source": "new-authored-draft",
               "id": "biologi-26-p8"
+            },
+            {
+              "question": "Varför behöver många djur en skyddande färg?",
+              "answer": "För att lättare smälta in i sin miljö",
+              "options": [
+                "För att lättare smälta in i sin miljö",
+                "För att kunna fotosyntetisera",
+                "För att slippa äta",
+                "För att kunna andas under vatten"
+              ],
+              "correctIndex": 0,
+              "explanation": "Kamouflage kan göra det svårare för rovdjur att upptäcka ett djur.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-12"
+            },
+            {
+              "question": "Vad kallas det när ett djur får ungar?",
+              "answer": "Fortplantning",
+              "options": [
+                "Fortplantning",
+                "Avdunstning",
+                "Smältning",
+                "Fotosyntes"
+              ],
+              "correctIndex": 0,
+              "explanation": "Fortplantning är när organismer får avkomma.",
+              "grade": 3,
+              "difficulty": "grundläggande",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-repeat-fix-2026-12-20",
+              "id": "biology-repeatfix-g3-13"
             }
           ],
           "diagnostic": {
@@ -71457,5 +71882,9 @@
       648,
       639
     ]
-  }
+  },
+  "updated": "2026-12-20",
+  "changeNotes": [
+    "Biology question bank deduplicated across blocks within each grade; each biology block now provides ten distinct questions for the app's five-practice/five-diagnostic split."
+  ]
 }
