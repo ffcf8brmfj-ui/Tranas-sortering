@@ -1908,11 +1908,11 @@ function showQuestion(){
  $('feedback').classList.add('hidden');$('next').classList.add('hidden');$('next').textContent='Nästa fråga';
  const p=getBlockProgress();
  if(!activeBlock){$('question').textContent='Det finns inga publicerade block för ämnet och årskursen.';$('answers').innerHTML='';return;}
- if(p.blockQuestionIndex>=10){$('question').textContent='Du har gjort alla övningsfrågor i blocket. Gör diagnosen för att gå vidare.';$('answers').innerHTML='';$('next').textContent='Starta diagnos';$('next').classList.remove('hidden');$('next').onclick=startBlockDiagnostic;renderAll();return;}
+ if(p.blockQuestionIndex>=activeBlock.practiceQuestions.length){$('question').textContent='Du har gjort alla övningsfrågor i blocket. Gör diagnosen för att gå vidare.';$('answers').innerHTML='';$('next').textContent='Starta diagnos';$('next').classList.remove('hidden');$('next').onclick=startBlockDiagnostic;renderAll();return;}
  const q=activeBlock.practiceQuestions[p.blockQuestionIndex];
  if(!q){$('question').textContent='Det saknas övningsfrågor i detta block.';$('answers').innerHTML='';return;}
  current=mapBlockQuestion(q);
- $('who').textContent=activeBlock.title+' · Övning '+(p.blockQuestionIndex+1)+' av 10;
+ $('who').textContent=activeBlock.title+' · Övning '+(p.blockQuestionIndex+1)+' av 10';
  $('score').textContent='⭐ '+profile().stars;
  $('progress').textContent='Block '+(p.blockIndex+1)+' av '+availableBlocks().length+' · Diagnos efter 10 frågor';
  $('question').textContent=current.q;
@@ -1929,7 +1929,7 @@ function answer(n){
  p.history.push({q:current.q,answer:current.a[n],ok,why:current.why,block:activeBlock.id});
  p.blockQuestionIndex++;save();renderAll();
  $('next').textContent=p.blockQuestionIndex>=10?'Starta diagnos':'Nästa fråga';
- $('next').onclick=p.blockQuestionIndex>=10?startBlockDiagnostic:()=>showQuestion();
+ $('next').onclick=p.blockQuestionIndex>=activeBlock.practiceQuestions.length?startBlockDiagnostic:()=>showQuestion();
  $('next').classList.remove('hidden');
 }
 function startBlockDiagnostic(){
