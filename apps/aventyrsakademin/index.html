@@ -1747,6 +1747,16 @@ bank.kemi.push(
    seen.add(k);delete q.__duplicateStem;return true;
   });
  });
+
+ // Handkontrollerade korrigeringar av upptäckta fel i alternativ.
+ const corrections=[
+  ['matte',6,'En rektangel är 4 cm lång och 3 cm bred. Vad är arean?',q=>{q.a=['12','14','7','10'];q.c=0;q.why='Area = längd × bredd = 4 × 3 = 12 cm².'}],
+  ['matte',6,'En resa är 10 km och tar 9 timmar. Vad är medelhastigheten?',q=>{q.a=['Cirka 1,1 km/h','90 km/h','1 km/h','2 km/h'];q.c=0;q.why='Medelhastighet = sträcka ÷ tid = 10 ÷ 9 ≈ 1,1 km/h.'}],
+  ['engelska',3,'What does “book” mean in Swedish?',q=>{q.a=['springa','simma','gul','bok'];q.c=3}],
+  ['engelska',6,'What does “book” mean in Swedish?',q=>{q.a=['springa','simma','gul','bok'];q.c=3}]
+ ];
+ corrections.forEach(([sub,g,stem,fn])=>{const q=(bank[sub]||[]).find(x=>x.g===g&&x.q===stem);if(q)fn(q)});
+
  window.__questionAudit={version:'1.5',total,invalid,keysFixed,duplicatesRemoved,optionIssues,remaining:Object.values(bank).reduce((n,a)=>n+a.length,0)};
 })();
 
