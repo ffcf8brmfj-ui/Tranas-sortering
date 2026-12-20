@@ -6,15 +6,14 @@ Filstorlek vid kontroll: 354098 tecken.
 Innehållsbankens begreppsposter som matchar strukturen `["etikett","beskrivning","rätt svar","felalternativ"...]`: 300.
 Detta är en **statisk kod- och strukturkontroll**. Ingen webbläsarkörning, fullständig exekvering av appen eller individuell sakgranskning av alla frågor har genomförts. Antalet begreppsposter får inte förväxlas med antalet fungerande, unika och faktagranskade frågor.
 
-## Befintliga frågor i den statiska banken
-| Bank | Totalt | Åk 3 | Åk 5 | Åk 6 |
-|---|---:|---:|---:|---:|
-| matte | 9 | 3 | 3 | 3 |
-| svenska | 9 | 3 | 3 | 3 |
-| engelska | 9 | 3 | 3 | 3 |
-| so | 9 | 3 | 3 | 3 |
-| no | 1190 | 366 | 366 | 458 |
-| **Summa** | **1226** | **378** | **378** | **470** |
+## Inventering av frågebanken – antal ej fastställt
+
+Den första regex-baserade räkningen av bankposter visade sig inte vara tillförlitlig: den räknade delar av den stora NO-banken felaktigt. Därför ska inga totalsiffror från den första räkningen användas. Filen innehåller:
+- en grundbank med fem äldre nycklar: `matte`, `svenska`, `engelska`, `so` och `no`;
+- tilläggsfrågor som lagts in i separata `push`-anrop;
+- en utökad begreppsbank med poster av formen `["etikett","beskrivning","rätt svar", ...]`.
+
+Den här granskningen har **inte** fastställt ett exakt antal unika, giltiga frågor per ämne och årskurs. För att göra det korrekt måste appens faktiska JavaScript köras och varje resulterande bankpost valideras. Det vore missvisande att presentera en uppskattad siffra som verifierad.
 
 ## Identifierade risker
 1. Äldre banknycklar `so` och `no` är grova ämnesgrupper. De måste mappas explicit till geografi, historia, religionskunskap, samhällskunskap, biologi, fysik och kemi; klassning med sökord är inte tillräcklig.
