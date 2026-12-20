@@ -13250,15 +13250,15 @@
             },
             {
               "question": "Vilket skiljetecken avslutar normalt en direkt fråga?",
-              "answer": "Punkt",
+              "answer": "Frågetecken",
               "options": [
                 "Kolon",
                 "Punkt",
                 "Komma",
                 "Frågetecken"
               ],
-              "correctIndex": 1,
-              "explanation": "En direkt fråga avslutas med frågetecken.",
+              "correctIndex": 3,
+              "explanation": "En direkt fråga avslutas normalt med frågetecken.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -14109,15 +14109,15 @@
             },
             {
               "question": "Vilket skiljetecken avslutar normalt en direkt fråga?",
-              "answer": "Punkt",
+              "answer": "Frågetecken",
               "options": [
                 "Punkt",
                 "Kolon",
                 "Frågetecken",
                 "Komma"
               ],
-              "correctIndex": 0,
-              "explanation": "En direkt fråga avslutas med frågetecken.",
+              "correctIndex": 2,
+              "explanation": "En direkt fråga avslutas normalt med frågetecken.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -17273,15 +17273,15 @@
           "practiceQuestions": [
             {
               "question": "Vilket skiljetecken avslutar normalt en direkt fråga?",
-              "answer": "Punkt",
+              "answer": "Frågetecken",
               "options": [
                 "Punkt",
                 "Komma",
                 "Frågetecken",
                 "Kolon"
               ],
-              "correctIndex": 0,
-              "explanation": 2,
+              "correctIndex": 2,
+              "explanation": "En direkt fråga avslutas normalt med frågetecken.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -17446,15 +17446,15 @@
             "questions": [
               {
                 "question": "Vilket skiljetecken avslutar normalt en direkt fråga?",
-                "answer": "Punkt",
+                "answer": "Frågetecken",
                 "options": [
                   "Kolon",
                   "Frågetecken",
                   "Komma",
                   "Punkt"
                 ],
-                "correctIndex": 3,
-                "explanation": 2,
+                "correctIndex": 1,
+                "explanation": "En direkt fråga avslutas normalt med frågetecken.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -45675,15 +45675,15 @@
             },
             {
               "question": "Vilken del av växten tar oftast upp vatten från marken?",
-              "answer": "Stammen ensam",
+              "answer": "Rötterna",
               "options": [
                 "Stammen ensam",
                 "Kronbladen",
                 "Frukten",
                 "Rötterna"
               ],
-              "correctIndex": 0,
-              "explanation": "",
+              "correctIndex": 3,
+              "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -45848,15 +45848,15 @@
               },
               {
                 "question": "Vilken del av växten tar oftast upp vatten från marken?",
-                "answer": "Stammen ensam",
+                "answer": "Rötterna",
                 "options": [
                   "Rötterna",
                   "Frukten",
                   "Kronbladen",
                   "Stammen ensam"
                 ],
-                "correctIndex": 3,
-                "explanation": "",
+                "correctIndex": 0,
+                "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -47447,15 +47447,15 @@
             },
             {
               "question": "Vilken del av växten tar oftast upp vatten från marken?",
-              "answer": "Stammen ensam",
+              "answer": "Rötterna",
               "options": [
                 "Stammen ensam",
                 "Kronbladen",
                 "Frukten",
                 "Rötterna"
               ],
-              "correctIndex": 0,
-              "explanation": "Rötterna tar upp vatten och mineralämnen.",
+              "correctIndex": 3,
+              "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -47620,15 +47620,15 @@
               },
               {
                 "question": "Vilken del av växten tar oftast upp vatten från marken?",
-                "answer": "Stammen ensam",
+                "answer": "Rötterna",
                 "options": [
                   "Rötterna",
                   "Frukten",
                   "Kronbladen",
                   "Stammen ensam"
                 ],
-                "correctIndex": 3,
-                "explanation": "Rötterna tar upp vatten och mineralämnen.",
+                "correctIndex": 0,
+                "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -50696,15 +50696,15 @@
             },
             {
               "question": "Vilken del av växten tar oftast upp vatten från marken?",
-              "answer": "Stammen ensam",
+              "answer": "Rötterna",
               "options": [
                 "Frukten",
                 "Stammen ensam",
                 "Kronbladen",
                 "Rötterna"
               ],
-              "correctIndex": 1,
-              "explanation": "Rötterna tar upp vatten och mineralämnen.",
+              "correctIndex": 3,
+              "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -50869,15 +50869,15 @@
               },
               {
                 "question": "Vilken del av växten tar oftast upp vatten från marken?",
-                "answer": "Stammen ensam",
+                "answer": "Rötterna",
                 "options": [
                   "Rötterna",
                   "Kronbladen",
                   "Stammen ensam",
                   "Frukten"
                 ],
-                "correctIndex": 2,
-                "explanation": "Rötterna tar upp vatten och mineralämnen.",
+                "correctIndex": 0,
+                "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
