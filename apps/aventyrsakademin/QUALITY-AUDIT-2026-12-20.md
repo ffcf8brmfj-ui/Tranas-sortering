@@ -39,3 +39,20 @@ Skolverket, Lgr22: https://www.skolverket.se/undervisning/grundskolan/laroplan-l
 
 ## Slutsats
 Den befintliga koden kan inte på egen hand styrka att 1 500 nya frågor finns eller att alla frågor och facit är korrekta. Rapporten är en kontrollinventering och åtgärdsplan, inte ett intyg om fullständig faktagranskning.
+
+
+## Kompletterande maskinell strukturkontroll
+
+Körning 20 december 2026 mot den aktuella filen gav följande verifierbara resultat:
+
+- HTML-filen innehåller en inline-JavaScript-del på cirka 343 000 tecken och inga externa script- eller HTTP-länkade CSS-beroenden identifierades.
+- Appen deklarerar 10 ämnen: matematik, svenska, engelska, geografi, historia, religion, samhällskunskap, biologi, fysik och kemi.
+- Begreppsdatat innehåller 300 poster som matchar den förväntade sexsträngsformen. I dessa 300 matchade poster hittades inga tomma etiketter/beskrivningar/facit och inga identiska svarsalternativ efter normalisering.
+- I samma avgränsade datamängd hittades inga identiska normaliserade beskrivningar. Det bevisar inte att två olika formuleringar inte testar samma kunskapsmål.
+- Koden innehåller gräns för diagnosens 20 frågor och en omstartsknapp. Förekomst i källkoden är inte samma sak som verifierad fungerande interaktion.
+
+## Kvarstående blockerare för ett fullständigt kvalitetsgodkännande
+
+Det går inte att godkänna innehållet som fullständigt faktagranskat på grundval av dessa kontroller. Ingen verklig webbläsarkörning kunde genomföras i den här kontrollmiljön, och facit till samtliga frågor har inte oberoende verifierats mot ämneskällor. Inte heller har full täckning mot Lgr22 kartlagts fråga för fråga. Därför är appen **inte certifierad som felfri eller färdig för skarp undervisningsbedömning**.
+
+Följande ska inte beskrivas som genomfört: individuell faktakontroll av alla facit, komplett kontroll av alla distraktorer, verklig iPhone/Safari-testning eller fullständig Lgr22-mappning.
