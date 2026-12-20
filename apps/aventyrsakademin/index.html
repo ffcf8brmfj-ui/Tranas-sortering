@@ -1700,6 +1700,56 @@ bank.kemi.push(
  window.__extraQuestionCount=added;
 })();
 
+
+/* KVALITETSKONTROLL 1.5
+   - Samma frågestam ska inte ge olika facit bara för att svarsalternativen roterats.
+   - För återkommande frågestammar används det första kuraterade facit som kan matchas.
+   - Exakta dubletter inom samma årskurs tas bort.
+   - Alla frågor får en ämnesdel för progression och diagnosöversikt.
+*/
+(function auditQuestionBank(){
+ const norm=s=>String(s||'').toLocaleLowerCase('sv-SE').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\\s+/g,' ').trim();
+ const strandRules={
+  matte:[['Tal och räknesätt',/tal|räkne|addition|subtraktion|multiplik|division|bråk|decimal|procent|negativt tal|potens/],['Geometri och mätning',/geometri|omkrets|area|volym|vinkel|triangel|rektangel|cm|meter|liter|skala/],['Mönster och algebra',/mönster|uttryck|ekvation|variabel|formel|samband/],['Statistik och sannolikhet',/diagram|medelvärde|median|sannolik|chans|statistik/]],
+  svenska:[['Läsförståelse och text',/text|berätt|dikt|budskap|huvudperson|källa|stycke|rubrik|läs/],['Språk och grammatik',/ordklass|verb|substantiv|adjektiv|pronomen|mening|sats|stavning|tecken/],['Skriva och bearbeta',/skriv|argument|insändare|inledning|styckeindelning|respons/]],
+  engelska:[['Ordförråd och uttryck',/what|which|word|means|meaning|translate|say|vocabulary|ordet|uttryck/],['Grammatik och meningsbyggnad',/verb|tense|plural|pronoun|sentence|does|did|has|have|is|are/],['Läsning och kommunikation',/read|dialog|conversation|text|understand|fråga|samtal/]],
+  geografi:[['Kartor och rumsliga samband',/karta|väderstreck|skala|koordinat|världsdel|världshav|landskap|plats|avstånd/],['Natur och klimat',/klimat|väder|natur|naturresurs|vatten|berg|miljö|kretslopp/],['Människor och hållbarhet',/befolkning|migration|stad|landsbygd|hållbar|transport|resurs/]],
+  historia:[['Tidslinjer och historiska källor',/källa|tidslinje|årtal|förhistor|primär|sekundär|brev|föremål/],['Historiska samhällen och förändring',/förr|medeltid|viking|jordbruk|samhälle|orsak|konsekvens|förändring/],['Historiebruk och perspektiv',/historiebruk|perspektiv|tolkning|minne|identitet/]],
+  religion:[['Religioner och uttryck',/religion|religi|helig|högtid|symbol|tradition|ritual|byggnad/],['Livsåskådning och etik',/etik|etisk|dilemma|livsåskådning|värde|moral|ansvar/],['Religion och samhälle',/religionsfrihet|samhälle|sekulär|tolerans|likhet|skillnad/]],
+  samhällskunskap:[['Demokrati och påverkan',/demokrati|val|rösta|kommun|riksdag|regering|påverka|beslut/],['Rättigheter, regler och lagar',/rättighet|lag|regel|ansvar|barnkonvention|diskriminering|yttrandefrihet/],['Ekonomi och samhällsresurser',/skatt|pengar|budget|pris|arbete|ekonomi|konsumtion|media|reklam/]],
+  biologi:[['Kropp och hälsa',/kropp|hjärta|lung|hälsa|mat|näring|cell|organ/],['Ekologi och livets processer',/fotosyntes|växt|djur|näringskedja|ekosystem|pollin|livscykel|art|natur/],['Evolution och naturvetenskapliga metoder',/anpassning|evolution|art|undersök|observation|hypotes/]],
+  fysik:[['Krafter, rörelse och energi',/kraft|rörelse|friktion|energi|ljud|ljus|värme|temperatur|elektr/],['Jorden och rymden',/sol|måne|planet|rymden|jordens|dag och natt|årstid/],['Teknik och undersökningar',/undersök|mät|modell|material|teknik/]],
+  kemi:[['Material och ämnen',/ämne|material|blandning|lösning|metall|plast|gas|fast form|vätska/],['Partiklar och kemiska förändringar',/atom|molekyl|partikel|reaktion|förbränning|sur|bas|ph/],['Kemi i vardagen och miljön',/kemikal|återvinn|miljö|vatten|rengör|märkning|risk/]]
+ };
+ const normalizeAnswer=s=>norm(s);
+ let total=0,invalid=0,duplicatesRemoved=0,keysFixed=0,optionIssues=0;
+ Object.keys(bank).forEach(sub=>{
+  const arr=bank[sub]||[], firstByStem=new Map();
+  arr.forEach(q=>{
+   total++;
+   q.strand=(strandRules[sub]||[]).find(r=>r[1].test((q.q||'')+' '+(q.why||'')))?.[0]||'Begrepp och problemlösning';
+   if(!Array.isArray(q.a)||q.a.length<2||!Number.isInteger(q.c)||q.c<0||q.c>=q.a.length){invalid++;return}
+   if(new Set(q.a.map(normalizeAnswer)).size!==q.a.length)optionIssues++;
+   const stem=norm(q.q);
+   if(!firstByStem.has(stem)){firstByStem.set(stem,{canonical:q.a[q.c],byGrade:new Set([q.g])});return}
+   const root=firstByStem.get(stem), correct=root.canonical;
+   if(q.a.some(a=>normalizeAnswer(a)===normalizeAnswer(correct))){
+    const newC=q.a.findIndex(a=>normalizeAnswer(a)===normalizeAnswer(correct));
+    if(newC!==q.c){q.c=newC;keysFixed++}
+   }
+   if(root.byGrade.has(q.g)){q.__duplicateStem=true;duplicatesRemoved++}
+   root.byGrade.add(q.g);
+  });
+  const seen=new Set();
+  bank[sub]=arr.filter(q=>{
+   const k=norm(q.q)+'|'+q.g;
+   if(seen.has(k))return false;
+   seen.add(k);delete q.__duplicateStem;return true;
+  });
+ });
+ window.__questionAudit={version:'1.5',total,invalid,keysFixed,duplicatesRemoved,optionIssues,remaining:Object.values(bank).reduce((n,a)=>n+a.length,0)};
+})();
+
 const goals={matte:{3:'Taluppfattning, de fyra räknesätten och problemlösning.',5:'Bråk, decimaler, geometri och beräkningar.',6:'Procent, bråk, proportionalitet och resonemang.'},svenska:{3:'Läsa, skriva, stavning och ordklasser.',5:'Texttyper, språkstruktur, läsförståelse och källor.',6:'Textanalys, skrivande och källkritik.'},engelska:{3:'Vanliga ord, fraser och enkla samtal.',5:'Ordförråd, grammatik, läsning och kommunikation.',6:'Förstå texter och uttrycka åsikter.'},geografi:{3:'Kartor, väderstreck och närområdet.',5:'Landskap, naturresurser och klimat.',6:'Geografiska mönster och hållbar utveckling.'},historia:{3:'Dåtid, nutid, tidslinjer och källor.',5:'Nordens historia och historiska källor.',6:'Historiska förändringar, orsaker och konsekvenser.'},religion:{3:'Berättelser, högtider och traditioner.',5:'Religioner, symboler och människors liv.',6:'Livsåskådningar, etik och religion i samhället.'},samhallskunskap:{3:'Regler, rättigheter och samhället nära eleven.',5:'Demokrati, kommun, skatt och medier.',6:'Demokrati, ekonomi, samhällsstrukturer och källkritik.'},biologi:{3:'Växter, djur, kroppen och naturen.',5:'Ekosystem, livets villkor och hälsa.',6:'Biologisk mångfald och ekologiska samband.'},fysik:{3:'Ljus, ljud, krafter och rörelse.',5:'Rymden, energi och elektricitet.',6:'Energiomvandlingar och fysikaliska förklaringar.'},kemi:{3:'Material, vatten och enkla förändringar.',5:'Ämnen, blandningar och separation.',6:'Materiens egenskaper och kemiska förändringar.'}};
 const fresh=()=>({stars:0,level:1,streak:0,total:0,correct:0,levelQuestions:0,bySubject:{},lastDiagnostic:null,diagnosticDue:false,recentQuestions:{},subjectProgress:{}});
 let state={active:'9',subject:'matte',profiles:{}};try{state=Object.assign(state,JSON.parse(localStorage.getItem('aventyrsakademin-v2')||'{}'))}catch(e){};children.forEach(c=>{state.profiles[c.id]=Object.assign(fresh(),state.profiles?.[c.id]||{});const p=state.profiles[c.id];p.bySubject=p.bySubject||{};p.subjectProgress=p.subjectProgress||{};subjects.forEach(sub=>{if(!p.subjectProgress[sub.id])p.subjectProgress[sub.id]={level:sub.id===state.subject?(p.level||1):1,levelQuestions:sub.id===state.subject?(p.levelQuestions||0):0,diagnosticDue:false,lastDiagnostic:null}})});
