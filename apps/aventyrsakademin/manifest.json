@@ -1,0 +1,13 @@
+{
+  "name": "Äventyrsakademin",
+  "short_name": "Äventyr",
+  "description": "Äventyrsträning i matte, svenska, engelska, SO och NO.",
+  "lang": "sv-SE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7fb",
+  "theme_color": "#172554",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
