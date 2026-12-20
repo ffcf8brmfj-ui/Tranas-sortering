@@ -1773,16 +1773,16 @@ for(const [bankKey,items] of Object.entries(bank)){
   bank[bankKey]=items.filter(q=>{
     const prompt=String(q.q||'').trim();
     const opts=Array.isArray(q.a)?q.a.map(x=>String(x).trim()):[];
-    const normalized=prompt.toLocaleLowerCase('sv').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\\s+/g,' ').trim();
-    const invalid=!prompt || /\\{[^}]+\\}|\\bTODO\\b|\\[.*?\\]/i.test(prompt) ||
+    const normalized=prompt.toLocaleLowerCase('sv').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+    const invalid=!prompt || /\{[^}]+\}|\bTODO\b|\[.*?\]/i.test(prompt) ||
       !Number.isInteger(q.g) || ![3,5,6].includes(q.g) ||
       !Number.isInteger(q.d) && q.d!==undefined ||
       typeof q.why!=='string' || !q.why.trim() ||
       (q.type==='text' ? !String(q.answer||'').trim() :
         (!Array.isArray(q.a)||opts.length!==4||!Number.isInteger(q.c)||q.c<0||q.c>=opts.length||
          new Set(opts.map(x=>x.toLocaleLowerCase('sv').trim())).size!==4)) ||
-      opts.some(x=>/^-?\\d+\\.\\d{7,}$/.test(x)) ||
-      /(?:^|\\s)-?\\d+\\s*[−-]\\s*\\d+\\s*=\\s*-\\d+/u.test(prompt);
+      opts.some(x=>/^-?\d+\.\d{7,}$/.test(x)) ||
+      /(?:^|\s)-?\d+\s*[−-]\s*\d+\s*=\s*-\d+/u.test(prompt);
     if(invalid){questionAudit.removed.invalid++;return false;}
     const key=String(q.g)+'|'+normalized;
     if(seen.has(key)){questionAudit.removed.duplicate++;return false;}
