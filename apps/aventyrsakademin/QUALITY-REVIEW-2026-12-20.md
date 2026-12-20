@@ -40,3 +40,10 @@ https://www.skolverket.se/undervisning/grundskolan/laroplan-lgr22-for-grundskola
 - Krav på fyra unika alternativ gäller flervalsfrågor.
 - Frågor med `why` som tal i stället för förklaringstext tas bort.
 - **Återstår:** individuell sakgranskning av alla kvarvarande frågor och oberoende omräkning av samtliga matematikfacit. Appen ska fortsatt beskrivas som träningsstöd, inte som en formell bedömning.
+
+
+## Frågebanksutökning 1.8
+- En generator försöker lägga till upp till 50 poster per ämne och målårskurs (10 ämnen × 3 årskurser = mål 1 500).
+- Generatorn återanvänder ämnesmärkta begrepp och distraktorer ur den befintliga innehållsbanken och varierar frågeformuleringen. Dubblettkontrollen körs därefter.
+- Viktig begränsning: antalet **faktiskt tillagda** frågor beror på hur många lämpliga begrepp varje ämnes-/årskursbank innehåller. Versionsstämpeln eller målet 1 500 betyder inte automatiskt att 1 500 unika frågor skapades. Kontrollera `window.__expandedBank18.added` i webbläsarens utvecklarverktyg för runtime-antalet.
+- Frågeformuleringar som delar samma begrepp kan fortfarande vara pedagogiskt lika. Individuell faktagranskning och progressionsgranskning krävs innan diagnosresultat används som tillförlitligt underlag.
