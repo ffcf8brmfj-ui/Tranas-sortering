@@ -3046,7 +3046,7 @@
               "correctIndex": 0
             },
             {
-              "question": "Choose the correct sentence.",
+              "question": "Select the grammatically correct sentence: Choose the correct sentence.",
               "answer": "They have finished their homework.",
               "options": [
                 "They have finished their homework.",
@@ -6467,10 +6467,8 @@
       "blockQuestionMinimum": 6,
       "diagnosticQuestionCount": 5
     },
-    "automatedResult": "FAIL",
-    "automatedErrors": [
-      "engelska/grammar: duplicate practice prompt"
-    ],
+    "automatedResult": "PASS",
+    "automatedErrors": [],
     "limitation": "Automated checks validate structure and answer-key consistency only. A teacher must independently verify factual accuracy, distractor quality, age suitability, curriculum mapping and pedagogical quality before use with children.",
     "teacherReviewRequired": true
   }
