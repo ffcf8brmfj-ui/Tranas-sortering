@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "0.3-draft",
+  "version": "0.4-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär koppling till Lgr22; lärargranskning krävs",
@@ -47543,269 +47543,183 @@
         },
         {
           "id": "biologi-block-8",
-          "title": "Ekologi och livets processer",
+          "title": "Ekosystem och energi",
           "grade": 6,
           "sequence": 8,
           "practiceQuestions": [
             {
-              "question": "Vad är fotosyntes?",
-              "answer": "Växter använder ljus för att bilda socker",
+              "question": "Vad är en producent i ett ekosystem?",
               "options": [
-                "Vatten fryser",
-                "Berg vittrar bara av vind",
-                "Växter använder ljus för att bilda socker",
-                "Djur andas ut syre"
-              ],
-              "correctIndex": 2,
-              "explanation": "Med ljus, vatten och koldioxid bildar växter socker och syre.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p1"
-            },
-            {
-              "question": "Vad beskriver fotosyntesen?",
-              "answer": "Växter använder ljus för att bilda socker av vatten och koldioxid",
-              "options": [
-                "Växter tar upp färdigt socker ur jord",
-                "Växter använder ljus för att bilda socker av vatten och koldioxid",
-                "Djur gör mat av sten",
-                "Vatten blir alltid syre utan energi"
-              ],
-              "correctIndex": 1,
-              "explanation": "",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p2"
-            },
-            {
-              "question": "Vilken del av växten tar oftast upp vatten från marken?",
-              "answer": "Rötterna",
-              "options": [
-                "Stammen ensam",
-                "Kronbladen",
-                "Frukten",
-                "Rötterna"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p3"
-            },
-            {
-              "question": "Vilket begrepp passar beskrivningen: Individer av samma art i ett område bildar en ….",
-              "answer": "population",
-              "options": [
-                "cellkärna",
-                "näringskedja",
-                "population",
-                "artnamn"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: population. Individer av samma art i ett område bildar en …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p4"
-            },
-            {
-              "question": "Du ska förklara detta för en klasskamrat: Individer av samma art i ett område bildar en … Vilket begrepp menas?",
-              "answer": "population",
-              "options": [
-                "population",
-                "cellkärna",
-                "näringskedja",
-                "artnamn"
+                "En organism som bygger organiska ämnen, ofta med fotosyntes",
+                "Ett rovdjur högst upp i näringskedjan",
+                "En organism som bara äter döda djur",
+                "En icke-levande del av miljön"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: population. Individer av samma art i ett område bildar en …",
+              "answer": "En organism som bygger organiska ämnen, ofta med fotosyntes",
+              "explanation": "Producenter, som växter och alger, bygger organiska ämnen med hjälp av energi.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p5"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Individer av samma art i ett område bildar en …",
-              "answer": "population",
+              "question": "Varför blir det oftast mindre energi tillgänglig högre upp i en näringskedja?",
               "options": [
-                "artnamn",
-                "cellkärna",
-                "population",
-                "näringskedja"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: population. Individer av samma art i ett område bildar en …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p6"
-            },
-            {
-              "question": "Välj rätt begrepp. Individer av samma art i ett område bildar en …",
-              "answer": "population",
-              "options": [
-                "population",
-                "artnamn",
-                "cellkärna",
-                "näringskedja"
+                "Organismer använder energi och avger värme",
+                "Energi skapas i varje steg",
+                "Rovdjur behöver ingen energi",
+                "All energi lagras i ben"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: population. Individer av samma art i ett område bildar en …",
+              "answer": "Organismer använder energi och avger värme",
+              "explanation": "Energi används i livsprocesser och en del överförs som värme.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p7"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q2"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Individer av samma art i ett område bildar en …",
-              "answer": "population",
+              "question": "Vad är skillnaden mellan en näringskedja och en näringsväv?",
               "options": [
-                "näringskedja",
-                "artnamn",
-                "population",
-                "cellkärna"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: population. Individer av samma art i ett område bildar en …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p8"
-            },
-            {
-              "question": "Vilket begrepp passar beskrivningen: Variationen av arter, gener och ekosystem kallas ….",
-              "answer": "biologisk mångfald",
-              "options": [
-                "biologisk mångfald",
-                "fotosyntes",
-                "matsmältning",
-                "pollinering"
+                "En näringsväv visar flera sammankopplade näringskedjor",
+                "En näringskedja innehåller alltid fler arter",
+                "En näringsväv visar bara växter",
+                "De betyder exakt samma sak"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
+              "answer": "En näringsväv visar flera sammankopplade näringskedjor",
+              "explanation": "En näringsväv visar flera samband mellan organismer som äter varandra.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p9"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Variationen av arter, gener och ekosystem kallas … Vilket begrepp menas?",
-              "answer": "biologisk mångfald",
+              "question": "Vad kan hända om en viktig pollinatör försvinner från ett område?",
               "options": [
-                "matsmältning",
-                "pollinering",
-                "fotosyntes",
-                "biologisk mångfald"
+                "Vissa växter kan få svårare att bilda frön",
+                "Alla växter börjar genast självpollinera",
+                "Jordens gravitation ändras",
+                "Alla växtätare försvinner omedelbart"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
+              "correctIndex": 0,
+              "answer": "Vissa växter kan få svårare att bilda frön",
+              "explanation": "Växter som är beroende av pollinatörer kan få minskad fortplantning.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-8-p10"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q4"
+            },
+            {
+              "question": "Vilken faktor är abiotisk i en skog?",
+              "options": [
+                "Temperaturen",
+                "En svamp",
+                "En älg",
+                "En granplanta"
+              ],
+              "correctIndex": 0,
+              "answer": "Temperaturen",
+              "explanation": "Abiotiska faktorer är icke-levande, till exempel temperatur, vatten och ljus.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q5"
+            },
+            {
+              "question": "Vad gör nedbrytare med döda löv?",
+              "options": [
+                "Bryter ner materialet och frigör näringsämnen",
+                "Förvandlar löven till solljus",
+                "Stoppar ämnen från att cirkulera",
+                "Gör löven till levande djur"
+              ],
+              "correctIndex": 0,
+              "answer": "Bryter ner materialet och frigör näringsämnen",
+              "explanation": "Nedbrytare gör att ämnen kan återföras till ekosystemets kretslopp.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q6"
+            },
+            {
+              "question": "Vad betyder konkurrens mellan arter?",
+              "options": [
+                "Arter använder samma begränsade resurs",
+                "Arter hjälper alltid varandra",
+                "Arter byter arvsmassa varje dag",
+                "Arter lever utan påverkan från miljön"
+              ],
+              "correctIndex": 0,
+              "answer": "Arter använder samma begränsade resurs",
+              "explanation": "Konkurrens kan uppstå när organismer behöver samma begränsade resurser.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q7"
+            },
+            {
+              "question": "Vad menas med ett ekosystems bärkraft?",
+              "options": [
+                "Hur stor population miljön långsiktigt kan försörja",
+                "Hur snabbt en sten faller",
+                "Hur många arter som finns i hela världen",
+                "Hur varmt vattnet kokar"
+              ],
+              "correctIndex": 0,
+              "answer": "Hur stor population miljön långsiktigt kan försörja",
+              "explanation": "Bärkraften beror bland annat på föda, vatten, utrymme och andra resurser.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q8"
+            },
+            {
+              "question": "Varför kan en toppredator påverka många andra arter?",
+              "options": [
+                "Den påverkar bytesdjur och därigenom flera led i näringsväven",
+                "Den producerar allt syre själv",
+                "Den bestämmer vädret",
+                "Den äter alltid alla arter i området"
+              ],
+              "correctIndex": 0,
+              "answer": "Den påverkar bytesdjur och därigenom flera led i näringsväven",
+              "explanation": "Rovdjur kan indirekt påverka växter och andra organismer genom näringsväven.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q9"
+            },
+            {
+              "question": "Vad är en ekologisk nisch?",
+              "options": [
+                "En arts levnadssätt och roll i sin miljö",
+                "Enbart en plats på en karta",
+                "En individs DNA-kod",
+                "Ett annat ord för en cell"
+              ],
+              "correctIndex": 0,
+              "answer": "En arts levnadssätt och roll i sin miljö",
+              "explanation": "Nischen omfattar hur arten lever och använder resurser i ekosystemet.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b1-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vad är fotosyntes?",
-                "answer": "Växter använder ljus för att bilda socker",
-                "options": [
-                  "Djur andas ut syre",
-                  "Växter använder ljus för att bilda socker",
-                  "Berg vittrar bara av vind",
-                  "Vatten fryser"
-                ],
-                "correctIndex": 1,
-                "explanation": "Med ljus, vatten och koldioxid bildar växter socker och syre.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-8-d1"
-              },
-              {
-                "question": "Vad beskriver fotosyntesen?",
-                "answer": "Växter använder ljus för att bilda socker av vatten och koldioxid",
-                "options": [
-                  "Vatten blir alltid syre utan energi",
-                  "Djur gör mat av sten",
-                  "Växter använder ljus för att bilda socker av vatten och koldioxid",
-                  "Växter tar upp färdigt socker ur jord"
-                ],
-                "correctIndex": 2,
-                "explanation": "",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-8-d2"
-              },
-              {
-                "question": "Vilken del av växten tar oftast upp vatten från marken?",
-                "answer": "Rötterna",
-                "options": [
-                  "Rötterna",
-                  "Frukten",
-                  "Kronbladen",
-                  "Stammen ensam"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rötterna tar upp vatten och mineralämnen från marken.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-8-d3"
-              },
-              {
-                "question": "Vilket begrepp passar beskrivningen: Individer av samma art i ett område bildar en ….",
-                "answer": "population",
-                "options": [
-                  "artnamn",
-                  "population",
-                  "näringskedja",
-                  "cellkärna"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: population. Individer av samma art i ett område bildar en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-8-d4"
-              },
-              {
-                "question": "Du ska förklara detta för en klasskamrat: Individer av samma art i ett område bildar en … Vilket begrepp menas?",
-                "answer": "population",
-                "options": [
-                  "artnamn",
-                  "näringskedja",
-                  "cellkärna",
-                  "population"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: population. Individer av samma art i ett område bildar en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-8-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -47818,269 +47732,183 @@
         },
         {
           "id": "biologi-block-9",
-          "title": "Ekologi och livets processer",
+          "title": "Människokroppen och hälsa",
           "grade": 6,
           "sequence": 9,
           "practiceQuestions": [
             {
-              "question": "Vilket ämnesord beskriver följande? Variationen av arter, gener och ekosystem kallas …",
-              "answer": "biologisk mångfald",
+              "question": "Vilken funktion har lungblåsorna?",
               "options": [
-                "pollinering",
-                "fotosyntes",
-                "matsmältning",
-                "biologisk mångfald"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p1"
-            },
-            {
-              "question": "Välj rätt begrepp. Variationen av arter, gener och ekosystem kallas …",
-              "answer": "biologisk mångfald",
-              "options": [
-                "pollinering",
-                "biologisk mångfald",
-                "fotosyntes",
-                "matsmältning"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p2"
-            },
-            {
-              "question": "Vilket ord hör ihop med beskrivningen? Variationen av arter, gener och ekosystem kallas …",
-              "answer": "biologisk mångfald",
-              "options": [
-                "matsmältning",
-                "pollinering",
-                "fotosyntes",
-                "biologisk mångfald"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p3"
-            },
-            {
-              "question": "Vilket begrepp passar beskrivningen: Att använda naturens resurser så att de räcker långsiktigt handlar om ….",
-              "answer": "hållbarhet",
-              "options": [
-                "pollinering",
-                "hållbarhet",
-                "artnamn",
-                "cellandning"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: hållbarhet. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p4"
-            },
-            {
-              "question": "Du ska förklara detta för en klasskamrat: Att använda naturens resurser så att de räcker långsiktigt handlar om … Vilket begrepp menas?",
-              "answer": "hållbarhet",
-              "options": [
-                "cellandning",
-                "pollinering",
-                "artnamn",
-                "hållbarhet"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: hållbarhet. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p5"
-            },
-            {
-              "question": "Vilket ämnesord beskriver följande? Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "answer": "hållbarhet",
-              "options": [
-                "cellandning",
-                "hållbarhet",
-                "pollinering",
-                "artnamn"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: hållbarhet. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p6"
-            },
-            {
-              "question": "Välj rätt begrepp. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "answer": "hållbarhet",
-              "options": [
-                "artnamn",
-                "cellandning",
-                "pollinering",
-                "hållbarhet"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: hållbarhet. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p7"
-            },
-            {
-              "question": "Vilket ord hör ihop med beskrivningen? Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "answer": "hållbarhet",
-              "options": [
-                "artnamn",
-                "hållbarhet",
-                "cellandning",
-                "pollinering"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: hållbarhet. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p8"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? Individer av samma art i ett område bildar en …",
-              "answer": "population",
-              "options": [
-                "population",
-                "artnamn",
-                "cellkärna",
-                "näringskedja"
+                "Där sker gasutbytet mellan luft och blod",
+                "Där bryts maten ner",
+                "Där bildas benvävnad",
+                "Där filtreras urinen"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt svar är population. Beskrivningen handlar om begreppet population.",
+              "answer": "Där sker gasutbytet mellan luft och blod",
+              "explanation": "Syre går från lungblåsorna till blodet och koldioxid åt motsatt håll.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p9"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q1"
             },
             {
-              "question": "Vilket begrepp beskrivs? Variationen av arter, gener och ekosystem kallas …",
-              "answer": "biologisk mångfald",
+              "question": "Vad gör hjärtats klaffar?",
               "options": [
-                "pollinering",
-                "biologisk mångfald",
-                "fotosyntes",
-                "matsmältning"
+                "Hjälper blodet att strömma åt rätt håll",
+                "Gör om syre till näring",
+                "Producerar röda blodkroppar",
+                "Bryter ner bakterier i magen"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är biologisk mångfald. Beskrivningen handlar om begreppet biologisk mångfald.",
+              "correctIndex": 0,
+              "answer": "Hjälper blodet att strömma åt rätt håll",
+              "explanation": "Klaffarna hindrar blodet från att strömma bakåt.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-9-p10"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q2"
+            },
+            {
+              "question": "Vilken uppgift har tunntarmen?",
+              "options": [
+                "Ta upp många av matens näringsämnen",
+                "Pumpa blod till lungorna",
+                "Skapa nervimpulser",
+                "Lagra luft inför utandning"
+              ],
+              "correctIndex": 0,
+              "answer": "Ta upp många av matens näringsämnen",
+              "explanation": "I tunntarmen tas nedbrutna näringsämnen upp genom tarmslemhinnan.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q3"
+            },
+            {
+              "question": "Hur samarbetar muskler och skelett vid en rörelse?",
+              "options": [
+                "Muskler drar i ben via senor så lederna rör sig",
+                "Ben drar aktivt i musklerna utan energi",
+                "Skelettet pumpar blod",
+                "Musklerna omvandlar syre till ben"
+              ],
+              "correctIndex": 0,
+              "answer": "Muskler drar i ben via senor så lederna rör sig",
+              "explanation": "Muskler skapar kraft och drar i ben via senor.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q4"
+            },
+            {
+              "question": "Vad är en nervimpuls?",
+              "options": [
+                "En elektrisk signal som fortleds i nervceller",
+                "En typ av matsmältningsvätska",
+                "En röd blodkropp",
+                "En kemisk reaktion i skelettet"
+              ],
+              "correctIndex": 0,
+              "answer": "En elektrisk signal som fortleds i nervceller",
+              "explanation": "Nervceller överför information med elektriska och kemiska signaler.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q5"
+            },
+            {
+              "question": "Vad händer ofta med pulsen när du springer?",
+              "options": [
+                "Den ökar för att transportera mer syre och näring",
+                "Den stannar för att spara energi",
+                "Den påverkar bara matsmältningen",
+                "Den blir alltid exakt hälften så snabb"
+              ],
+              "correctIndex": 0,
+              "answer": "Den ökar för att transportera mer syre och näring",
+              "explanation": "Arbetande muskler behöver mer syre och näring, så hjärtat pumpar snabbare.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q6"
+            },
+            {
+              "question": "Vilken roll har njurarna?",
+              "options": [
+                "Filtrerar blodet och hjälper till att reglera vatten och salter",
+                "Tar upp syre i lungorna",
+                "Tillverkar galla för att bryta ner fett",
+                "Skapar ljudvågor"
+              ],
+              "correctIndex": 0,
+              "answer": "Filtrerar blodet och hjälper till att reglera vatten och salter",
+              "explanation": "Njurarna avlägsnar avfallsämnen och reglerar bland annat vätske- och saltbalans.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q7"
+            },
+            {
+              "question": "Vad är immunförsvarets uppgift?",
+              "options": [
+                "Känna igen och bekämpa smittämnen och vissa onormala celler",
+                "Smälta all mat i magsäcken",
+                "Transportera ljud till hjärnan",
+                "Tillverka solljus"
+              ],
+              "correctIndex": 0,
+              "answer": "Känna igen och bekämpa smittämnen och vissa onormala celler",
+              "explanation": "Immunförsvaret skyddar kroppen mot många smittämnen.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q8"
+            },
+            {
+              "question": "Varför är sömn viktig för ungdomar?",
+              "options": [
+                "Den stödjer återhämtning, minne och utveckling",
+                "Den gör att kroppen inte behöver vatten",
+                "Den ersätter all fysisk aktivitet",
+                "Den stoppar hjärnan från att arbeta"
+              ],
+              "correctIndex": 0,
+              "answer": "Den stödjer återhämtning, minne och utveckling",
+              "explanation": "Sömn är viktig för hjärnans funktion, återhämtning och utveckling.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q9"
+            },
+            {
+              "question": "Hur hjälper huden kroppen?",
+              "options": [
+                "Den skyddar mot omgivningen och minskar vätskeförlust",
+                "Den pumpar blod som hjärtat",
+                "Den producerar all kroppens energi",
+                "Den bryter ner maten i tarmen"
+              ],
+              "correctIndex": 0,
+              "answer": "Den skyddar mot omgivningen och minskar vätskeförlust",
+              "explanation": "Huden är en barriär och bidrar bland annat till temperaturreglering.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b2-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vilket ämnesord beskriver följande? Variationen av arter, gener och ekosystem kallas …",
-                "answer": "biologisk mångfald",
-                "options": [
-                  "biologisk mångfald",
-                  "matsmältning",
-                  "fotosyntes",
-                  "pollinering"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-9-d1"
-              },
-              {
-                "question": "Välj rätt begrepp. Variationen av arter, gener och ekosystem kallas …",
-                "answer": "biologisk mångfald",
-                "options": [
-                  "matsmältning",
-                  "fotosyntes",
-                  "biologisk mångfald",
-                  "pollinering"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-9-d2"
-              },
-              {
-                "question": "Vilket ord hör ihop med beskrivningen? Variationen av arter, gener och ekosystem kallas …",
-                "answer": "biologisk mångfald",
-                "options": [
-                  "biologisk mångfald",
-                  "fotosyntes",
-                  "pollinering",
-                  "matsmältning"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: biologisk mångfald. Variationen av arter, gener och ekosystem kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-9-d3"
-              },
-              {
-                "question": "Vilket begrepp passar beskrivningen: Att använda naturens resurser så att de räcker långsiktigt handlar om ….",
-                "answer": "hållbarhet",
-                "options": [
-                  "cellandning",
-                  "artnamn",
-                  "hållbarhet",
-                  "pollinering"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: hållbarhet. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-9-d4"
-              },
-              {
-                "question": "Du ska förklara detta för en klasskamrat: Att använda naturens resurser så att de räcker långsiktigt handlar om … Vilket begrepp menas?",
-                "answer": "hållbarhet",
-                "options": [
-                  "hållbarhet",
-                  "artnamn",
-                  "pollinering",
-                  "cellandning"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: hållbarhet. Att använda naturens resurser så att de räcker långsiktigt handlar om …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-9-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -48093,269 +47921,183 @@
         },
         {
           "id": "biologi-block-10",
-          "title": "Kropp och hälsa",
+          "title": "Celler och kroppens byggnad",
           "grade": 6,
           "sequence": 10,
           "practiceQuestions": [
             {
-              "question": "Vilket påstående om ett ekosystem stämmer?",
-              "answer": "Arter påverkar varandra och sin miljö",
+              "question": "Vilken funktion har cellmembranet?",
               "options": [
-                "Endast rovdjur spelar roll",
-                "Arter påverkar varandra och sin miljö",
-                "Alla arter lever oberoende",
-                "Energi återvinns helt utan förlust"
-              ],
-              "correctIndex": 1,
-              "explanation": "Ett ekosystem består av organismer och deras miljö, som samverkar.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p1"
-            },
-            {
-              "question": "I en enkel näringskedja: gräs → hare → räv. Vilken roll har haren?",
-              "answer": "Konsument som äter producenten",
-              "options": [
-                "Producent",
-                "Konsument som äter producenten",
-                "Nedbrytare",
-                "Solenergikälla"
-              ],
-              "correctIndex": 1,
-              "explanation": "Haren äter gräs och är därför konsument.",
-              "grade": 6,
-              "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p2"
-            },
-            {
-              "question": "Vad är en anpassning hos en organism?",
-              "answer": "En egenskap som kan öka möjligheten att överleva och få avkomma i en miljö",
-              "options": [
-                "En medveten förändring som alltid sker under en dag",
-                "En egenskap som aldrig är ärftlig",
-                "En förändring som alla individer väljer",
-                "En egenskap som kan öka möjligheten att överleva och få avkomma i en miljö"
-              ],
-              "correctIndex": 3,
-              "explanation": "Anpassningar utvecklas över generationer genom evolution.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p3"
-            },
-            {
-              "question": "Vilken kroppsdel pumpar runt blodet?",
-              "answer": "Huden",
-              "options": [
-                "Magsäcken",
-                "Huden",
-                "Hjärtat",
-                "Lungan"
-              ],
-              "correctIndex": 1,
-              "explanation": "Hjärtat pumpar blod genom blodkärlen.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p4"
-            },
-            {
-              "question": "Vad behöver de flesta gröna växter för att växa?",
-              "answer": "Enbart syre utan ljus",
-              "options": [
-                "Enbart syre utan ljus",
-                "Bara mörker",
-                "Ljus och vatten samt koldioxid och näringsämnen",
-                "Bara sand utan vatten"
+                "Reglerar vilka ämnen som passerar in och ut ur cellen",
+                "Lagrar all energi i skelettet",
+                "Pumpar blod genom kroppen",
+                "Gör om cellen till ett organ direkt"
               ],
               "correctIndex": 0,
-              "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
+              "answer": "Reglerar vilka ämnen som passerar in och ut ur cellen",
+              "explanation": "Cellmembranet avgränsar cellen och reglerar transport av ämnen.",
               "grade": 6,
-              "difficulty": null,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p5"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q1"
             },
             {
-              "question": "Vilken ordning visar en enkel näringskedja?",
-              "answer": "Gräs → hare → räv",
+              "question": "Vad gör cellkärnan i många av kroppens celler?",
               "options": [
-                "Hare → sol → gräs",
-                "Räv → gräs → hare",
-                "Gräs → hare → räv",
-                "Sten → räv → ljus"
-              ],
-              "correctIndex": 2,
-              "explanation": "Energi förs vidare när en organism äts av nästa.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p6"
-            },
-            {
-              "question": "Vad gör nedbrytare i ett ekosystem?",
-              "answer": "Bryter ner dött material och återför ämnen",
-              "options": [
-                "Stoppar alla kretslopp",
-                "Skapar solljus",
-                "Bryter ner dött material och återför ämnen",
-                "Äter bara sten"
-              ],
-              "correctIndex": 2,
-              "explanation": "Svampar och bakterier återför näringsämnen till kretsloppet.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p7"
-            },
-            {
-              "question": "Vad kan hända om en art försvinner ur ett ekosystem?",
-              "answer": "Andra arter kan påverkas",
-              "options": [
-                "Alla arter blir fler",
-                "Ekosystemet försvinner alltid direkt",
-                "Andra arter kan påverkas",
-                "Ingenting kan någonsin ändras"
-              ],
-              "correctIndex": 2,
-              "explanation": "Arter påverkar varandra genom näringskedjor och andra samband.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p8"
-            },
-            {
-              "question": "Vilket begrepp passar beskrivningen: Cellens del som innehåller det mesta av arvsmassan i människans celler är ….",
-              "answer": "cellkärnan",
-              "options": [
-                "cellväggen",
-                "klorofyllet",
-                "magsäcken",
-                "cellkärnan"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p9"
-            },
-            {
-              "question": "Du ska förklara detta för en klasskamrat: Cellens del som innehåller det mesta av arvsmassan i människans celler är … Vilket begrepp menas?",
-              "answer": "cellkärnan",
-              "options": [
-                "cellkärnan",
-                "klorofyllet",
-                "magsäcken",
-                "cellväggen"
+                "Innehåller det mesta av cellens DNA",
+                "Bryter ner maten i magsäcken",
+                "Tillverkar syre från luft",
+                "Lagrar urin"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
+              "answer": "Innehåller det mesta av cellens DNA",
+              "explanation": "Cellkärnan innehåller DNA och är viktig för cellens reglering.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-10-p10"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q2"
+            },
+            {
+              "question": "Vad är en vävnad?",
+              "options": [
+                "En grupp liknande celler som samarbetar",
+                "En samling planeter",
+                "En enda molekyl av vatten",
+                "En grupp helt oberoende ekosystem"
+              ],
+              "correctIndex": 0,
+              "answer": "En grupp liknande celler som samarbetar",
+              "explanation": "Vävnader består av celler som samarbetar med liknande uppgifter.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q3"
+            },
+            {
+              "question": "Vad är ett organ?",
+              "options": [
+                "En kroppsdel med flera vävnader som utför uppgifter",
+                "En enskild atom",
+                "En art i en skog",
+                "En typ av nervimpuls"
+              ],
+              "correctIndex": 0,
+              "answer": "En kroppsdel med flera vävnader som utför uppgifter",
+              "explanation": "Organ som hjärta och lungor består av olika vävnader som samarbetar.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q4"
+            },
+            {
+              "question": "Varför behöver celler syre vid cellandning?",
+              "options": [
+                "För att frigöra användbar energi ur näringsämnen effektivt",
+                "För att skapa DNA av sten",
+                "För att slippa använda glukos",
+                "För att stoppa alla kemiska reaktioner"
+              ],
+              "correctIndex": 0,
+              "answer": "För att frigöra användbar energi ur näringsämnen effektivt",
+              "explanation": "Cellandning frigör energi ur organiska ämnen; hos människor används oftast syre.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q5"
+            },
+            {
+              "question": "Vad är en enzymmolekyls vanliga roll?",
+              "options": [
+                "Påskynda en kemisk reaktion",
+                "Lagra alla gener i kroppen",
+                "Bära syre i alla celler",
+                "Göra att reaktioner aldrig sker"
+              ],
+              "correctIndex": 0,
+              "answer": "Påskynda en kemisk reaktion",
+              "explanation": "Enzymer fungerar som katalysatorer och ökar hastigheten på reaktioner.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q6"
+            },
+            {
+              "question": "Varför är celler olika specialiserade?",
+              "options": [
+                "Olika celler har olika uppgifter och använder olika delar av sin arvsmassa",
+                "Alla celler i kroppen har alltid identisk form och uppgift",
+                "Specialisering innebär att celler slutar leva",
+                "Celler väljer medvetet att bli organ"
+              ],
+              "correctIndex": 0,
+              "answer": "Olika celler har olika uppgifter och använder olika delar av sin arvsmassa",
+              "explanation": "Specialiserade celler har strukturer och genaktivitet som passar deras uppgifter.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q7"
+            },
+            {
+              "question": "Vad skiljer en encellig organism från en flercellig?",
+              "options": [
+                "En encellig består av en cell som sköter livsprocesserna",
+                "En encellig behöver aldrig energi",
+                "En flercellig saknar celler",
+                "En encellig kan aldrig fortplanta sig"
+              ],
+              "correctIndex": 0,
+              "answer": "En encellig består av en cell som sköter livsprocesserna",
+              "explanation": "En encellig organism består av en enda cell; flercelliga organismer består av många.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q8"
+            },
+            {
+              "question": "Varför måste celler kunna transportera ämnen genom membranet?",
+              "options": [
+                "De behöver ta in råvaror och göra sig av med avfall",
+                "De måste släppa ut allt DNA",
+                "De behöver hindra all kontakt med omgivningen",
+                "De kan annars inte innehålla vatten"
+              ],
+              "correctIndex": 0,
+              "answer": "De behöver ta in råvaror och göra sig av med avfall",
+              "explanation": "Cellen behöver utbyta bland annat näring, gaser och avfallsämnen med sin omgivning.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q9"
+            },
+            {
+              "question": "Hur hänger celler, vävnader och organ ihop?",
+              "options": [
+                "Celler bildar vävnader och vävnader bygger upp organ",
+                "Organ bildar atomer och atomer blir celler direkt",
+                "Vävnader består bara av vatten",
+                "Celler är alltid större än organ"
+              ],
+              "correctIndex": 0,
+              "answer": "Celler bildar vävnader och vävnader bygger upp organ",
+              "explanation": "Celler organiseras i vävnader, som i sin tur kan bilda organ.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b3-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vilket påstående om ett ekosystem stämmer?",
-                "answer": "Arter påverkar varandra och sin miljö",
-                "options": [
-                  "Energi återvinns helt utan förlust",
-                  "Alla arter lever oberoende",
-                  "Arter påverkar varandra och sin miljö",
-                  "Endast rovdjur spelar roll"
-                ],
-                "correctIndex": 2,
-                "explanation": "Ett ekosystem består av organismer och deras miljö, som samverkar.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-10-d1"
-              },
-              {
-                "question": "I en enkel näringskedja: gräs → hare → räv. Vilken roll har haren?",
-                "answer": "Konsument som äter producenten",
-                "options": [
-                  "Solenergikälla",
-                  "Nedbrytare",
-                  "Konsument som äter producenten",
-                  "Producent"
-                ],
-                "correctIndex": 2,
-                "explanation": "Haren äter gräs och är därför konsument.",
-                "grade": 6,
-                "difficulty": 2,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-10-d2"
-              },
-              {
-                "question": "Vad är en anpassning hos en organism?",
-                "answer": "En egenskap som kan öka möjligheten att överleva och få avkomma i en miljö",
-                "options": [
-                  "En egenskap som kan öka möjligheten att överleva och få avkomma i en miljö",
-                  "En förändring som alla individer väljer",
-                  "En egenskap som aldrig är ärftlig",
-                  "En medveten förändring som alltid sker under en dag"
-                ],
-                "correctIndex": 0,
-                "explanation": "Anpassningar utvecklas över generationer genom evolution.",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-10-d3"
-              },
-              {
-                "question": "Vilken kroppsdel pumpar runt blodet?",
-                "answer": "Huden",
-                "options": [
-                  "Lungan",
-                  "Hjärtat",
-                  "Huden",
-                  "Magsäcken"
-                ],
-                "correctIndex": 2,
-                "explanation": "Hjärtat pumpar blod genom blodkärlen.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-10-d4"
-              },
-              {
-                "question": "Vad behöver de flesta gröna växter för att växa?",
-                "answer": "Enbart syre utan ljus",
-                "options": [
-                  "Bara sand utan vatten",
-                  "Ljus och vatten samt koldioxid och näringsämnen",
-                  "Bara mörker",
-                  "Enbart syre utan ljus"
-                ],
-                "correctIndex": 3,
-                "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-10-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -48368,269 +48110,183 @@
         },
         {
           "id": "biologi-block-11",
-          "title": "Kropp och hälsa",
+          "title": "Arv, gener och variation",
           "grade": 6,
           "sequence": 11,
           "practiceQuestions": [
             {
-              "question": "Vilket ämnesord beskriver följande? Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-              "answer": "cellkärnan",
+              "question": "Vad är en gen?",
               "options": [
-                "cellväggen",
-                "klorofyllet",
-                "cellkärnan",
-                "magsäcken"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p1"
-            },
-            {
-              "question": "Välj rätt begrepp. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-              "answer": "cellkärnan",
-              "options": [
-                "cellkärnan",
-                "cellväggen",
-                "klorofyllet",
-                "magsäcken"
+                "Ett avsnitt av DNA som bidrar till en funktionell produkt eller egenskap",
+                "Ett organ som pumpar blod",
+                "En hel population",
+                "En typ av näringskedja"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
+              "answer": "Ett avsnitt av DNA som bidrar till en funktionell produkt eller egenskap",
+              "explanation": "Gener är avsnitt av DNA som innehåller information, ofta för proteiner eller funktionella RNA.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p2"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q1"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-              "answer": "cellkärnan",
+              "question": "Vad är en kromosom?",
               "options": [
-                "magsäcken",
-                "cellväggen",
-                "cellkärnan",
-                "klorofyllet"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p3"
-            },
-            {
-              "question": "Vilket begrepp passar beskrivningen: Molekylen som bär den genetiska informationen kallas ….",
-              "answer": "DNA",
-              "options": [
-                "DNA",
-                "stärkelse",
-                "syre",
-                "protein alltid"
+                "En struktur av DNA och proteiner som bär gener",
+                "En del av magsäcken",
+                "En sorts blodkärl",
+                "En organism som bryter ner löv"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: DNA. Molekylen som bär den genetiska informationen kallas …",
+              "answer": "En struktur av DNA och proteiner som bär gener",
+              "explanation": "Kromosomer organiserar DNA i cellen.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p4"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Molekylen som bär den genetiska informationen kallas … Vilket begrepp menas?",
-              "answer": "DNA",
+              "question": "Varför är syskon inte alltid genetiskt identiska?",
               "options": [
-                "protein alltid",
-                "stärkelse",
-                "DNA",
-                "syre"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: DNA. Molekylen som bär den genetiska informationen kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p5"
-            },
-            {
-              "question": "Vilket ämnesord beskriver följande? Molekylen som bär den genetiska informationen kallas …",
-              "answer": "DNA",
-              "options": [
-                "DNA",
-                "protein alltid",
-                "stärkelse",
-                "syre"
+                "De får olika kombinationer av arvsmassa från föräldrarna",
+                "De får aldrig någon arvsmassa från föräldrarna",
+                "Gener ändras alltid helt efter födseln",
+                "Alla syskon har samma DNA i varje detalj"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: DNA. Molekylen som bär den genetiska informationen kallas …",
+              "answer": "De får olika kombinationer av arvsmassa från föräldrarna",
+              "explanation": "Syskon får olika kombinationer av föräldrarnas genetiska varianter.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p6"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q3"
             },
             {
-              "question": "Välj rätt begrepp. Molekylen som bär den genetiska informationen kallas …",
-              "answer": "DNA",
+              "question": "Vad betyder genetisk variation?",
               "options": [
-                "syre",
-                "protein alltid",
-                "DNA",
-                "stärkelse"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: DNA. Molekylen som bär den genetiska informationen kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p7"
-            },
-            {
-              "question": "Vilket ord hör ihop med beskrivningen? Molekylen som bär den genetiska informationen kallas …",
-              "answer": "DNA",
-              "options": [
-                "DNA",
-                "syre",
-                "protein alltid",
-                "stärkelse"
+                "Att individer inom en population skiljer sig genetiskt åt",
+                "Att alla individer har exakt samma DNA",
+                "Att en art saknar gener",
+                "Att miljön alltid är identisk"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: DNA. Molekylen som bär den genetiska informationen kallas …",
+              "answer": "Att individer inom en population skiljer sig genetiskt åt",
+              "explanation": "Genetisk variation innebär att det finns olika genvarianter inom en population.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p8"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q4"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en ….",
-              "answer": "art",
+              "question": "Vad är en mutation?",
               "options": [
-                "cell",
-                "vävnad",
-                "art",
-                "population alltid"
+                "En förändring i DNA-sekvensen",
+                "En förändring i vädret",
+                "En typ av blodkropp",
+                "En sorts muskel"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
+              "correctIndex": 0,
+              "answer": "En förändring i DNA-sekvensen",
+              "explanation": "Mutationer förändrar DNA och kan ibland skapa nya genetiska varianter.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p9"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q5"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en … Vilket begrepp menas?",
-              "answer": "art",
+              "question": "Är alla mutationer skadliga?",
               "options": [
-                "population alltid",
-                "art",
-                "cell",
-                "vävnad"
+                "Nej, effekten kan vara skadlig, neutral eller ibland fördelaktig",
+                "Ja, alla mutationer dödar organismen",
+                "Nej, alla mutationer ger en fördel",
+                "Mutationer påverkar aldrig DNA"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
+              "correctIndex": 0,
+              "answer": "Nej, effekten kan vara skadlig, neutral eller ibland fördelaktig",
+              "explanation": "Mutationers effekter varierar beroende på förändringen och miljön.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-11-p10"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q6"
+            },
+            {
+              "question": "Hur kan en ärftlig egenskap föras vidare?",
+              "options": [
+                "Genetisk information överförs från föräldrar till avkomma",
+                "En vana förs alltid vidare direkt genom DNA",
+                "Alla egenskaper kommer enbart från träning",
+                "Egenskaper överförs med ljud"
+              ],
+              "correctIndex": 0,
+              "answer": "Genetisk information överförs från föräldrar till avkomma",
+              "explanation": "Avkomman ärver genetisk information från sina föräldrar.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q7"
+            },
+            {
+              "question": "Vad menas med miljöpåverkan på en egenskap?",
+              "options": [
+                "Förhållanden som mat och träning kan påverka hur en egenskap utvecklas",
+                "Miljön ändrar alltid alla gener direkt",
+                "Miljön påverkar aldrig organismer",
+                "Alla egenskaper bestäms bara av en gen"
+              ],
+              "correctIndex": 0,
+              "answer": "Förhållanden som mat och träning kan påverka hur en egenskap utvecklas",
+              "explanation": "Många egenskaper påverkas av både gener och miljö.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q8"
+            },
+            {
+              "question": "Varför är DNA viktigt för cellen?",
+              "options": [
+                "Det lagrar genetisk information som används i cellens funktioner",
+                "Det fungerar som ett ben i skelettet",
+                "Det pumpar blod",
+                "Det är samma sak som solljus"
+              ],
+              "correctIndex": 0,
+              "answer": "Det lagrar genetisk information som används i cellens funktioner",
+              "explanation": "DNA innehåller information som hjälper celler att bygga och reglera sina beståndsdelar.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q9"
+            },
+            {
+              "question": "Vad är skillnaden mellan ärftlig variation och en skada som uppstår under livet?",
+              "options": [
+                "Ärftlig variation kan föras vidare via könsceller; en förvärvad skada gör det vanligtvis inte",
+                "Alla skador är alltid ärftliga",
+                "Ärftliga egenskaper kan aldrig variera",
+                "De är alltid exakt samma sak"
+              ],
+              "correctIndex": 0,
+              "answer": "Ärftlig variation kan föras vidare via könsceller; en förvärvad skada gör det vanligtvis inte",
+              "explanation": "Förändringar i kroppsceller förs normalt inte vidare till avkomman, till skillnad från genetisk variation som ärvs.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b4-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vilket ämnesord beskriver följande? Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-                "answer": "cellkärnan",
-                "options": [
-                  "magsäcken",
-                  "cellkärnan",
-                  "klorofyllet",
-                  "cellväggen"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-11-d1"
-              },
-              {
-                "question": "Välj rätt begrepp. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-                "answer": "cellkärnan",
-                "options": [
-                  "magsäcken",
-                  "klorofyllet",
-                  "cellväggen",
-                  "cellkärnan"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-11-d2"
-              },
-              {
-                "question": "Vilket ord hör ihop med beskrivningen? Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-                "answer": "cellkärnan",
-                "options": [
-                  "klorofyllet",
-                  "cellkärnan",
-                  "cellväggen",
-                  "magsäcken"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: cellkärnan. Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-11-d3"
-              },
-              {
-                "question": "Vilket begrepp passar beskrivningen: Molekylen som bär den genetiska informationen kallas ….",
-                "answer": "DNA",
-                "options": [
-                  "protein alltid",
-                  "syre",
-                  "stärkelse",
-                  "DNA"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: DNA. Molekylen som bär den genetiska informationen kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-11-d4"
-              },
-              {
-                "question": "Du ska förklara detta för en klasskamrat: Molekylen som bär den genetiska informationen kallas … Vilket begrepp menas?",
-                "answer": "DNA",
-                "options": [
-                  "syre",
-                  "DNA",
-                  "stärkelse",
-                  "protein alltid"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: DNA. Molekylen som bär den genetiska informationen kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-11-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -48643,269 +48299,183 @@
         },
         {
           "id": "biologi-block-12",
-          "title": "Kropp och hälsa",
+          "title": "Evolution och naturligt urval",
           "grade": 6,
           "sequence": 12,
           "practiceQuestions": [
             {
-              "question": "Vilket ämnesord beskriver följande? En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-              "answer": "art",
+              "question": "Vad innebär evolution?",
               "options": [
-                "cell",
-                "art",
-                "vävnad",
-                "population alltid"
+                "Ärftliga egenskaper i populationer förändras över generationer",
+                "En individ bestämmer vilka gener den ska få",
+                "Alla individer ändras på samma sätt under en natt",
+                "Arter förändras aldrig"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
+              "correctIndex": 0,
+              "answer": "Ärftliga egenskaper i populationer förändras över generationer",
+              "explanation": "Evolution handlar om förändringar i ärftliga egenskaper hos populationer över generationer.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p1"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q1"
             },
             {
-              "question": "Välj rätt begrepp. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-              "answer": "art",
+              "question": "Vad beskriver naturligt urval?",
               "options": [
-                "population alltid",
-                "cell",
-                "vävnad",
-                "art"
+                "Individer med vissa ärftliga egenskaper får i en miljö oftare avkomma",
+                "Alla individer överlever alltid lika bra",
+                "Organismer väljer medvetet mutationer",
+                "Miljön gör att alla arter blir identiska"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
+              "correctIndex": 0,
+              "answer": "Individer med vissa ärftliga egenskaper får i en miljö oftare avkomma",
+              "explanation": "Egenskaper som ger fördelar i en viss miljö kan bli vanligare över generationer.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p2"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q2"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-              "answer": "art",
+              "question": "Varför kan kamouflage vara en fördel för en insekt?",
               "options": [
-                "population alltid",
-                "art",
-                "cell",
-                "vävnad"
+                "Den kan bli svårare för rovdjur att upptäcka",
+                "Den kan då göra fotosyntes",
+                "Den slipper all konkurrens",
+                "Den får automatiskt större DNA"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
+              "correctIndex": 0,
+              "answer": "Den kan bli svårare för rovdjur att upptäcka",
+              "explanation": "Kamouflage kan öka chansen att undvika rovdjur.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p3"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q3"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Flera sammankopplade näringskedjor bildar en ….",
-              "answer": "näringsväv",
+              "question": "Varför utvecklar bakteriepopulationer ibland antibiotikaresistens?",
               "options": [
-                "livscykel",
-                "näringsväv",
-                "cellvägg",
-                "artlista"
+                "Resistenta bakterier överlever behandlingen och kan föröka sig",
+                "Bakterier väljer medvetet att bli resistenta",
+                "Antibiotika gör alla bakterier till virus",
+                "Resistens uppstår bara hos människor"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: näringsväv. Flera sammankopplade näringskedjor bildar en …",
+              "correctIndex": 0,
+              "answer": "Resistenta bakterier överlever behandlingen och kan föröka sig",
+              "explanation": "Antibiotika kan gynna bakterier som redan har resistensvarianter.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p4"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q4"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Flera sammankopplade näringskedjor bildar en … Vilket begrepp menas?",
-              "answer": "näringsväv",
+              "question": "Hur kan fossiler ge kunskap om evolution?",
               "options": [
-                "artlista",
-                "livscykel",
-                "cellvägg",
-                "näringsväv"
+                "De visar spår av organismer från olika tider",
+                "De visar exakt allt om varje levande organism",
+                "De bevisar att arter aldrig förändras",
+                "De kan bara bildas av levande växter"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: näringsväv. Flera sammankopplade näringskedjor bildar en …",
+              "correctIndex": 0,
+              "answer": "De visar spår av organismer från olika tider",
+              "explanation": "Fossiler visar hur organismer och livsmiljöer sett ut i det förflutna.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p5"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q5"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Flera sammankopplade näringskedjor bildar en …",
-              "answer": "näringsväv",
+              "question": "Varför kan isolerade populationer utvecklas åt olika håll?",
               "options": [
-                "artlista",
-                "näringsväv",
-                "livscykel",
-                "cellvägg"
+                "De möter olika miljöer och får olika genetiska förändringar över tid",
+                "De delar alltid alla gener varje dag",
+                "De slutar automatiskt föröka sig",
+                "Evolution kräver att individer flyttar tillsammans"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: näringsväv. Flera sammankopplade näringskedjor bildar en …",
+              "correctIndex": 0,
+              "answer": "De möter olika miljöer och får olika genetiska förändringar över tid",
+              "explanation": "Olika urval och begränsat genflöde kan göra populationer mer olika.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p6"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q6"
             },
             {
-              "question": "Välj rätt begrepp. Flera sammankopplade näringskedjor bildar en …",
-              "answer": "näringsväv",
+              "question": "Vad är en anpassning i evolutionär mening?",
               "options": [
-                "cellvägg",
-                "artlista",
-                "livscykel",
-                "näringsväv"
+                "En ärftlig egenskap som kan öka framgång i en viss miljö",
+                "En egenskap som alltid är bäst i alla miljöer",
+                "En färdighet som alltid ärvs efter träning",
+                "En förändring som sker med avsikt"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: näringsväv. Flera sammankopplade näringskedjor bildar en …",
+              "correctIndex": 0,
+              "answer": "En ärftlig egenskap som kan öka framgång i en viss miljö",
+              "explanation": "Anpassningar kan gynnas av naturligt urval, men fördelar beror på miljön.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p7"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q7"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Flera sammankopplade näringskedjor bildar en …",
-              "answer": "näringsväv",
+              "question": "Varför kan en egenskap som är fördelaktig i en miljö vara mindre bra i en annan?",
               "options": [
-                "cellvägg",
-                "näringsväv",
-                "artlista",
-                "livscykel"
+                "Olika miljöer innebär olika utmaningar och urval",
+                "Alla miljöer har alltid samma villkor",
+                "Gener fungerar bara i en enda organism",
+                "Evolution stoppar när miljön ändras"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: näringsväv. Flera sammankopplade näringskedjor bildar en …",
+              "correctIndex": 0,
+              "answer": "Olika miljöer innebär olika utmaningar och urval",
+              "explanation": "En egenskap är inte nödvändigtvis fördelaktig under alla förhållanden.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p8"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q8"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Ett kemiskt signalämne som transporteras i kroppen är ett ….",
-              "answer": "hormon",
+              "question": "Vad menas med gemensamt ursprung?",
               "options": [
-                "vitamin",
-                "mineral",
-                "hormon",
-                "enzym alltid"
+                "Olika arter kan härstamma från en gemensam förfader",
+                "Alla arter uppstod samtidigt och oberoende",
+                "Alla arter är samma art",
+                "Arter har inga släktskap"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
+              "correctIndex": 0,
+              "answer": "Olika arter kan härstamma från en gemensam förfader",
+              "explanation": "Evolutionära släktträd beskriver hur arter kan dela gemensamma förfäder.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p9"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q9"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett kemiskt signalämne som transporteras i kroppen är ett … Vilket begrepp menas?",
-              "answer": "hormon",
+              "question": "Varför är variation viktig för naturligt urval?",
               "options": [
-                "vitamin",
-                "mineral",
-                "enzym alltid",
-                "hormon"
+                "Det finns skillnader som urval kan gynna eller missgynna",
+                "Utan variation kan alla individer välja nya gener",
+                "Variation gör att miljön saknar betydelse",
+                "Variation betyder att alla individer är identiska"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
+              "correctIndex": 0,
+              "answer": "Det finns skillnader som urval kan gynna eller missgynna",
+              "explanation": "Naturligt urval verkar på variation i egenskaper som påverkar överlevnad och fortplantning.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-12-p10"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b5-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vilket ämnesord beskriver följande? En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-                "answer": "art",
-                "options": [
-                  "population alltid",
-                  "vävnad",
-                  "art",
-                  "cell"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-12-d1"
-              },
-              {
-                "question": "Välj rätt begrepp. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-                "answer": "art",
-                "options": [
-                  "art",
-                  "vävnad",
-                  "cell",
-                  "population alltid"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-12-d2"
-              },
-              {
-                "question": "Vilket ord hör ihop med beskrivningen? En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-                "answer": "art",
-                "options": [
-                  "vävnad",
-                  "cell",
-                  "art",
-                  "population alltid"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: art. En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-12-d3"
-              },
-              {
-                "question": "Vilket begrepp passar beskrivningen: Flera sammankopplade näringskedjor bildar en ….",
-                "answer": "näringsväv",
-                "options": [
-                  "artlista",
-                  "cellvägg",
-                  "näringsväv",
-                  "livscykel"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: näringsväv. Flera sammankopplade näringskedjor bildar en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-12-d4"
-              },
-              {
-                "question": "Du ska förklara detta för en klasskamrat: Flera sammankopplade näringskedjor bildar en … Vilket begrepp menas?",
-                "answer": "näringsväv",
-                "options": [
-                  "näringsväv",
-                  "cellvägg",
-                  "livscykel",
-                  "artlista"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: näringsväv. Flera sammankopplade näringskedjor bildar en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-12-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -48918,269 +48488,183 @@
         },
         {
           "id": "biologi-block-13",
-          "title": "Kropp och hälsa",
+          "title": "Mikroorganismer och smitta",
           "grade": 6,
           "sequence": 13,
           "practiceQuestions": [
             {
-              "question": "Vilket ämnesord beskriver följande? Ett kemiskt signalämne som transporteras i kroppen är ett …",
-              "answer": "hormon",
+              "question": "Vad är en bakterie?",
               "options": [
-                "vitamin",
-                "hormon",
-                "mineral",
-                "enzym alltid"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p1"
-            },
-            {
-              "question": "Välj rätt begrepp. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-              "answer": "hormon",
-              "options": [
-                "enzym alltid",
-                "vitamin",
-                "mineral",
-                "hormon"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p2"
-            },
-            {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett kemiskt signalämne som transporteras i kroppen är ett …",
-              "answer": "hormon",
-              "options": [
-                "enzym alltid",
-                "hormon",
-                "vitamin",
-                "mineral"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p3"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-              "answer": "cellkärnan",
-              "options": [
-                "magsäcken",
-                "cellkärnan",
-                "cellväggen",
-                "klorofyllet"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är cellkärnan. Beskrivningen handlar om begreppet cellkärnan.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p4"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? Molekylen som bär den genetiska informationen kallas …",
-              "answer": "DNA",
-              "options": [
-                "stärkelse",
-                "syre",
-                "protein alltid",
-                "DNA"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt svar är DNA. Beskrivningen handlar om begreppet DNA.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p5"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? En grupp organismer som kan få fertil avkomma med varandra brukar räknas som en …",
-              "answer": "art",
-              "options": [
-                "vävnad",
-                "art",
-                "population alltid",
-                "cell"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är art. Beskrivningen handlar om begreppet art.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p6"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? Flera sammankopplade näringskedjor bildar en …",
-              "answer": "näringsväv",
-              "options": [
-                "livscykel",
-                "näringsväv",
-                "cellvägg",
-                "artlista"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är näringsväv. Beskrivningen handlar om begreppet näringsväv.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p7"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? Ett kemiskt signalämne som transporteras i kroppen är ett …",
-              "answer": "hormon",
-              "options": [
-                "vitamin",
-                "mineral",
-                "hormon",
-                "enzym alltid"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt svar är hormon. Beskrivningen handlar om begreppet hormon.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-13-p8"
-            },
-            {
-              "question": "Hur påverkar fotosyntesen kolets kretslopp?",
-              "answer": "Växter tar upp koldioxid och bygger in kol i organiska ämnen",
-              "options": [
-                "Växter tar upp koldioxid och bygger in kol i organiska ämnen",
-                "Fotosyntesen omvandlar allt kol till järn",
-                "Fotosyntesen tar bort allt kol från jorden",
-                "Fotosyntesen skapar kol utan någon källa"
+                "En encellig organism utan cellkärna av eukaryot typ",
+                "En liten sorts däggdjur",
+                "En cell som alltid har cellkärna",
+                "En molekyl av vatten"
               ],
               "correctIndex": 0,
-              "explanation": "Vid fotosyntesen tas koldioxid upp och kolet binds i organiska molekyler.",
+              "answer": "En encellig organism utan cellkärna av eukaryot typ",
+              "explanation": "Bakterier är encelliga organismer som saknar cellkärna.",
               "grade": 6,
               "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "biology-repeat-fix-2026-12-20",
-              "id": "biology-repeatfix-g6-1"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q1"
             },
             {
-              "question": "Vad är skillnaden mellan en organism och en population?",
-              "answer": "En organism är en individ; en population är individer av samma art i ett område",
+              "question": "Varför behöver virus en värdcell?",
               "options": [
-                "En organism är en individ; en population är individer av samma art i ett område",
-                "En organism är alltid en växt; en population alltid ett djur",
-                "De betyder exakt samma sak",
-                "En population består bara av dött material"
+                "Virus använder cellens system för att bilda nya viruspartiklar",
+                "Virus har egna organ som gör att de kan leva helt självständigt",
+                "Virus är alltid större än celler",
+                "Virus kan bara föröka sig i vatten"
               ],
               "correctIndex": 0,
-              "explanation": "En organism är en levande individ, medan en population är flera individer av samma art i ett område.",
+              "answer": "Virus använder cellens system för att bilda nya viruspartiklar",
+              "explanation": "Virus saknar egen fullständig maskineri för fortplantning och använder värdceller.",
               "grade": 6,
               "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "biology-repeat-fix-2026-12-20",
-              "id": "biology-repeatfix-g6-2"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q2"
+            },
+            {
+              "question": "Vad är en jästsvamp?",
+              "options": [
+                "En encellig svamp som kan användas vid jäsning",
+                "En typ av virus",
+                "Ett organ i människokroppen",
+                "En sorts bakterie som saknar arvsmassa"
+              ],
+              "correctIndex": 0,
+              "answer": "En encellig svamp som kan användas vid jäsning",
+              "explanation": "Jäst är en svamp som kan omvandla socker och bilda bland annat koldioxid och alkohol.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q3"
+            },
+            {
+              "question": "Varför hjälper vaccination mot vissa infektioner?",
+              "options": [
+                "Immunförsvaret tränas att känna igen ett smittämne eller delar av det",
+                "Vaccin gör att människor aldrig kan bli sjuka",
+                "Vaccin ersätter alla vita blodkroppar",
+                "Vaccin fungerar genom att skapa antibiotika i maten"
+              ],
+              "correctIndex": 0,
+              "answer": "Immunförsvaret tränas att känna igen ett smittämne eller delar av det",
+              "explanation": "Vaccination kan ge immunologiskt minne som hjälper kroppen att reagera snabbare.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q4"
+            },
+            {
+              "question": "Hur kan god ventilation minska risken för vissa luftvägsinfektioner?",
+              "options": [
+                "Den späder ut och för bort luftburna partiklar",
+                "Den gör att virus förvandlas till bakterier",
+                "Den ersätter handtvätt i alla situationer",
+                "Den stoppar alla smittämnen omedelbart"
+              ],
+              "correctIndex": 0,
+              "answer": "Den späder ut och för bort luftburna partiklar",
+              "explanation": "Ventilation kan minska koncentrationen av smittämnen i luften.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q5"
+            },
+            {
+              "question": "Vad är antibiotikaresistens?",
+              "options": [
+                "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+                "När kroppen blir resistent mot vatten",
+                "När virus blir till svampar",
+                "När alla bakterier slutar dela sig"
+              ],
+              "correctIndex": 0,
+              "answer": "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+              "explanation": "Resistens gäller bakterier som inte längre påverkas tillräckligt av vissa antibiotika.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q6"
+            },
+            {
+              "question": "Varför ska antibiotika användas enligt vårdens instruktioner?",
+              "options": [
+                "Felaktig användning kan bidra till resistens och behandling som inte fungerar",
+                "Antibiotika fungerar mot alla virus",
+                "Antibiotika behövs mot varje förkylning",
+                "Bakterier kan aldrig utveckla resistens"
+              ],
+              "correctIndex": 0,
+              "answer": "Felaktig användning kan bidra till resistens och behandling som inte fungerar",
+              "explanation": "Ansvarsfull användning minskar onödig selektion för resistenta bakterier.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q7"
+            },
+            {
+              "question": "Vad gör mögel i naturen ofta?",
+              "options": [
+                "Bryter ner organiskt material",
+                "Producerar alltid syre genom fotosyntes",
+                "Pumpar blod",
+                "Gör att vatten slutar avdunsta"
+              ],
+              "correctIndex": 0,
+              "answer": "Bryter ner organiskt material",
+              "explanation": "Många mögelsvampar är nedbrytare och hjälper ämnen att återgå till kretslopp.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q8"
+            },
+            {
+              "question": "Vad menas med inkubationstid?",
+              "options": [
+                "Tiden från smitta till att symtom börjar märkas",
+                "Tiden det tar för vatten att frysa",
+                "Tiden mellan två hjärtslag",
+                "Tiden från födsel till vuxen ålder hos alla arter"
+              ],
+              "correctIndex": 0,
+              "answer": "Tiden från smitta till att symtom börjar märkas",
+              "explanation": "Inkubationstiden är perioden mellan infektion och symtomdebut.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q9"
+            },
+            {
+              "question": "Varför kan handtvätt minska smittspridning?",
+              "options": [
+                "Den avlägsnar många mikroorganismer innan de förs vidare",
+                "Den dödar alla mikroorganismer i hela kroppen",
+                "Den gör huden helt steril för alltid",
+                "Den ersätter vaccination mot alla sjukdomar"
+              ],
+              "correctIndex": 0,
+              "answer": "Den avlägsnar många mikroorganismer innan de förs vidare",
+              "explanation": "Handtvätt minskar mängden smittämnen som kan föras till ansikte, mat och andra personer.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b6-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vilket ämnesord beskriver följande? Ett kemiskt signalämne som transporteras i kroppen är ett …",
-                "answer": "hormon",
-                "options": [
-                  "enzym alltid",
-                  "mineral",
-                  "hormon",
-                  "vitamin"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-13-d1"
-              },
-              {
-                "question": "Välj rätt begrepp. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-                "answer": "hormon",
-                "options": [
-                  "hormon",
-                  "mineral",
-                  "vitamin",
-                  "enzym alltid"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-13-d2"
-              },
-              {
-                "question": "Vilket ord hör ihop med beskrivningen? Ett kemiskt signalämne som transporteras i kroppen är ett …",
-                "answer": "hormon",
-                "options": [
-                  "mineral",
-                  "vitamin",
-                  "hormon",
-                  "enzym alltid"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: hormon. Ett kemiskt signalämne som transporteras i kroppen är ett …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-13-d3"
-              },
-              {
-                "question": "Vilket begrepp beskrivs? Cellens del som innehåller det mesta av arvsmassan i människans celler är …",
-                "answer": "cellkärnan",
-                "options": [
-                  "klorofyllet",
-                  "cellväggen",
-                  "cellkärnan",
-                  "magsäcken"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt svar är cellkärnan. Beskrivningen handlar om begreppet cellkärnan.",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-13-d4"
-              },
-              {
-                "question": "Vilket begrepp beskrivs? Molekylen som bär den genetiska informationen kallas …",
-                "answer": "DNA",
-                "options": [
-                  "DNA",
-                  "protein alltid",
-                  "syre",
-                  "stärkelse"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt svar är DNA. Beskrivningen handlar om begreppet DNA.",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-13-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -50568,269 +50052,183 @@
         },
         {
           "id": "biologi-block-19",
-          "title": "Begrepp och problemlösning",
+          "title": "Människan, hormoner och pubertet",
           "grade": 6,
           "sequence": 19,
           "practiceQuestions": [
             {
-              "question": "Vad innebär biologisk mångfald?",
-              "answer": "Variation av arter, gener och ekosystem",
+              "question": "Vad är ett hormon?",
               "options": [
-                "Hur snabbt jorden snurrar",
-                "Bara antalet husdjur",
-                "Variation av arter, gener och ekosystem",
-                "Antalet städer i ett land"
-              ],
-              "correctIndex": 2,
-              "explanation": "Biologisk mångfald omfattar variation på flera biologiska nivåer.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p1"
-            },
-            {
-              "question": "Varför kan antibiotikaresistens bli vanligare i en bakteriepopulation?",
-              "answer": "Resistenta bakterier överlever behandlingen och kan föröka sig",
-              "options": [
-                "Resistens påverkas aldrig av urval",
-                "Resistenta bakterier överlever behandlingen och kan föröka sig",
-                "Antibiotika gör alla bakterier resistenta med avsikt",
-                "Bakterier kan inte föröka sig"
-              ],
-              "correctIndex": 1,
-              "explanation": "Antibiotika kan selektera för bakterier med resistensegenskaper.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p2"
-            },
-            {
-              "question": "Varför kan antibiotikaresistens bli vanligare?",
-              "answer": "Resistenta bakterier överlever behandling och förökar sig",
-              "options": [
-                "Resistenta bakterier överlever behandling och förökar sig",
-                "Bakterier väljer medvetet resistens",
-                "Bakterier kan inte föröka sig",
-                "Resistens påverkas aldrig av urval"
+                "Ett kemiskt signalämne som påverkar celler eller organ",
+                "En sorts ben",
+                "En näringskedja",
+                "En del av cellmembranet som bara finns hos växter"
               ],
               "correctIndex": 0,
-              "explanation": "",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p3"
-            },
-            {
-              "question": "Vilket begrepp passar beskrivningen: Kroppens system som skyddar mot många smittämnen kallas ….",
-              "answer": "immunförsvar",
-              "options": [
-                "matsmältning",
-                "immunförsvar",
-                "blodomlopp",
-                "skelett"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: immunförsvar. Kroppens system som skyddar mot många smittämnen kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p4"
-            },
-            {
-              "question": "Du ska förklara detta för en klasskamrat: Kroppens system som skyddar mot många smittämnen kallas … Vilket begrepp menas?",
-              "answer": "immunförsvar",
-              "options": [
-                "skelett",
-                "matsmältning",
-                "blodomlopp",
-                "immunförsvar"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: immunförsvar. Kroppens system som skyddar mot många smittämnen kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p5"
-            },
-            {
-              "question": "Vilket ämnesord beskriver följande? Kroppens system som skyddar mot många smittämnen kallas …",
-              "answer": "immunförsvar",
-              "options": [
-                "skelett",
-                "immunförsvar",
-                "matsmältning",
-                "blodomlopp"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: immunförsvar. Kroppens system som skyddar mot många smittämnen kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p6"
-            },
-            {
-              "question": "Välj rätt begrepp. Kroppens system som skyddar mot många smittämnen kallas …",
-              "answer": "immunförsvar",
-              "options": [
-                "blodomlopp",
-                "skelett",
-                "matsmältning",
-                "immunförsvar"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: immunförsvar. Kroppens system som skyddar mot många smittämnen kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p7"
-            },
-            {
-              "question": "Vilket ord hör ihop med beskrivningen? Kroppens system som skyddar mot många smittämnen kallas …",
-              "answer": "immunförsvar",
-              "options": [
-                "blodomlopp",
-                "immunförsvar",
-                "skelett",
-                "matsmältning"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: immunförsvar. Kroppens system som skyddar mot många smittämnen kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p8"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? Kroppens system som skyddar mot många smittämnen kallas …",
-              "answer": "immunförsvar",
-              "options": [
-                "skelett",
-                "matsmältning",
-                "immunförsvar",
-                "blodomlopp"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt svar är immunförsvar. Beskrivningen handlar om begreppet immunförsvar.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-19-p9"
-            },
-            {
-              "question": "Hur kan naturligt urval förändra en population över generationer?",
-              "answer": "Ärftliga egenskaper som ökar reproduktiv framgång kan bli vanligare",
-              "options": [
-                "Ärftliga egenskaper som ökar reproduktiv framgång kan bli vanligare",
-                "Alla individer ändrar sina gener med vilja",
-                "Miljön gör alla individer identiska direkt",
-                "Förvärvade färdigheter är alltidvs ärftliga"
-              ],
-              "correctIndex": 0,
-              "explanation": "Naturligt urval kan göra att ärftliga varianter som ger fördelar blir vanligare över generationer.",
+              "answer": "Ett kemiskt signalämne som påverkar celler eller organ",
+              "explanation": "Hormoner transporterar signaler och reglerar bland annat tillväxt och ämnesomsättning.",
               "grade": 6,
               "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "biology-repeat-fix-2026-12-20",
-              "id": "biology-repeatfix-g6-3"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q1"
+            },
+            {
+              "question": "Varför kan puberteten börja vid olika åldrar?",
+              "options": [
+                "Människors utveckling varierar och påverkas av flera biologiska faktorer",
+                "Alla kroppar följer exakt samma kalender",
+                "Puberteten börjar bara när man bestämmer det",
+                "Ålder har aldrig någon betydelse"
+              ],
+              "correctIndex": 0,
+              "answer": "Människors utveckling varierar och påverkas av flera biologiska faktorer",
+              "explanation": "Puberteten är en individuell biologisk process och tidpunkten varierar.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q2"
+            },
+            {
+              "question": "Vilken roll har insulin?",
+              "options": [
+                "Det hjälper till att reglera blodsockernivån",
+                "Det transporterar ljud till hjärnan",
+                "Det bygger upp skelettet direkt",
+                "Det bryter ner syre i lungorna"
+              ],
+              "correctIndex": 0,
+              "answer": "Det hjälper till att reglera blodsockernivån",
+              "explanation": "Insulin hjälper kroppens celler att ta upp glukos och reglerar blodsockret.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q3"
+            },
+            {
+              "question": "Varför behöver kroppen både nervsystem och hormonsystem?",
+              "options": [
+                "De samordnar kroppsfunktioner med olika typer och hastigheter av signaler",
+                "De gör exakt samma sak på samma sätt",
+                "De behövs bara när man sover",
+                "De ersätter hjärtat och lungorna"
+              ],
+              "correctIndex": 0,
+              "answer": "De samordnar kroppsfunktioner med olika typer och hastigheter av signaler",
+              "explanation": "Nervsignaler är ofta snabba, medan hormoner kan ge mer långvariga effekter.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q4"
+            },
+            {
+              "question": "Vad är en viktig funktion hos hypofysen?",
+              "options": [
+                "Den producerar hormoner som påverkar flera andra körtlar",
+                "Den filtrerar urinen direkt",
+                "Den pumpar blod genom kroppen",
+                "Den smälter maten"
+              ],
+              "correctIndex": 0,
+              "answer": "Den producerar hormoner som påverkar flera andra körtlar",
+              "explanation": "Hypofysen frisätter hormoner som reglerar flera processer och andra hormonproducerande körtlar.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q5"
+            },
+            {
+              "question": "Varför förändras rösten ofta under puberteten?",
+              "options": [
+                "Struphuvudet och stämbanden växer och förändras",
+                "Lungorna byts ut mot nya organ",
+                "Hjärnan slutar skicka nervsignaler",
+                "Blodet blir till luft"
+              ],
+              "correctIndex": 0,
+              "answer": "Struphuvudet och stämbanden växer och förändras",
+              "explanation": "Tillväxt av struphuvud och förändrade stämband påverkar röstens klang och tonhöjd.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q6"
+            },
+            {
+              "question": "Vad är ämnesomsättning?",
+              "options": [
+                "Kemiska processer som bygger upp och bryter ner ämnen i kroppen",
+                "Endast hur snabbt man springer",
+                "En process som bara sker i växter",
+                "Ett annat ord för hjärtslag"
+              ],
+              "correctIndex": 0,
+              "answer": "Kemiska processer som bygger upp och bryter ner ämnen i kroppen",
+              "explanation": "Ämnesomsättning omfattar reaktioner som använder och omvandlar ämnen och energi.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q7"
+            },
+            {
+              "question": "Hur hjälper kroppen till att hålla en stabil temperatur?",
+              "options": [
+                "Bland annat genom svettning och förändrat blodflöde i huden",
+                "Genom att helt stänga av cirkulationen",
+                "Genom att sluta använda energi",
+                "Genom att omvandla alla muskler till fett"
+              ],
+              "correctIndex": 0,
+              "answer": "Bland annat genom svettning och förändrat blodflöde i huden",
+              "explanation": "Kroppen reglerar värme bland annat med svettning och blodflöde nära huden.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q8"
+            },
+            {
+              "question": "Varför behöver tonåringar näringsrik mat?",
+              "options": [
+                "Kroppen växer och behöver energi och byggmaterial",
+                "Näringsämnen ersätter behovet av sömn",
+                "Mat behövs bara för skelettet",
+                "Alla näringsämnen har samma funktion"
+              ],
+              "correctIndex": 0,
+              "answer": "Kroppen växer och behöver energi och byggmaterial",
+              "explanation": "Tillväxt, aktivitet och kroppens funktioner kräver energi och olika näringsämnen.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q9"
+            },
+            {
+              "question": "Vad är en viktig uppgift hos hjärnans hypotalamus?",
+              "options": [
+                "Den hjälper till att reglera bland annat temperatur, hunger och hormonstyrning",
+                "Den filtrerar blod som en njure",
+                "Den bildar röda blodkroppar i lungorna",
+                "Den bryter ner mat i tarmen"
+              ],
+              "correctIndex": 0,
+              "answer": "Den hjälper till att reglera bland annat temperatur, hunger och hormonstyrning",
+              "explanation": "Hypotalamus bidrar till kroppens reglering och kopplingen mellan nerv- och hormonsystem.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b7-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vad innebär biologisk mångfald?",
-                "answer": "Variation av arter, gener och ekosystem",
-                "options": [
-                  "Antalet städer i ett land",
-                  "Variation av arter, gener och ekosystem",
-                  "Bara antalet husdjur",
-                  "Hur snabbt jorden snurrar"
-                ],
-                "correctIndex": 1,
-                "explanation": "Biologisk mångfald omfattar variation på flera biologiska nivåer.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-19-d1"
-              },
-              {
-                "question": "Varför kan antibiotikaresistens bli vanligare i en bakteriepopulation?",
-                "answer": "Resistenta bakterier överlever behandlingen och kan föröka sig",
-                "options": [
-                  "Bakterier kan inte föröka sig",
-                  "Antibiotika gör alla bakterier resistenta med avsikt",
-                  "Resistenta bakterier överlever behandlingen och kan föröka sig",
-                  "Resistens påverkas aldrig av urval"
-                ],
-                "correctIndex": 2,
-                "explanation": "Antibiotika kan selektera för bakterier med resistensegenskaper.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-19-d2"
-              },
-              {
-                "question": "Varför kan antibiotikaresistens bli vanligare?",
-                "answer": "Resistenta bakterier överlever behandling och förökar sig",
-                "options": [
-                  "Resistens påverkas aldrig av urval",
-                  "Bakterier kan inte föröka sig",
-                  "Bakterier väljer medvetet resistens",
-                  "Resistenta bakterier överlever behandling och förökar sig"
-                ],
-                "correctIndex": 3,
-                "explanation": "",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-19-d3"
-              },
-              {
-                "question": "Vilket begrepp passar beskrivningen: Kroppens system som skyddar mot många smittämnen kallas ….",
-                "answer": "immunförsvar",
-                "options": [
-                  "skelett",
-                  "blodomlopp",
-                  "immunförsvar",
-                  "matsmältning"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: immunförsvar. Kroppens system som skyddar mot många smittämnen kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-19-d4"
-              },
-              {
-                "question": "Du ska förklara detta för en klasskamrat: Kroppens system som skyddar mot många smittämnen kallas … Vilket begrepp menas?",
-                "answer": "immunförsvar",
-                "options": [
-                  "immunförsvar",
-                  "blodomlopp",
-                  "matsmältning",
-                  "skelett"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: immunförsvar. Kroppens system som skyddar mot många smittämnen kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-19-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -51943,269 +51341,183 @@
         },
         {
           "id": "biologi-block-24",
-          "title": "Evolution och naturvetenskapliga metoder",
+          "title": "Naturvetenskapliga undersökningar",
           "grade": 6,
           "sequence": 24,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: Förändringar i ärftliga egenskaper hos populationer över generationer kallas ….",
-              "answer": "evolution",
+              "question": "Vad är en hypotes?",
               "options": [
-                "evolution",
-                "matsmältning",
-                "pollinering",
-                "avdunstning"
+                "Ett prövbart antagande om vad som kan hända eller varför",
+                "Ett resultat som aldrig får ifrågasättas",
+                "En lista över alla arter i världen",
+                "Ett verktyg som mäter temperatur"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-24-p1"
-            },
-            {
-              "question": "Du ska förklara detta för en klasskamrat: Förändringar i ärftliga egenskaper hos populationer över generationer kallas … Vilket begrepp menas?",
-              "answer": "evolution",
-              "options": [
-                "avdunstning",
-                "matsmältning",
-                "evolution",
-                "pollinering"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-24-p2"
-            },
-            {
-              "question": "Vilket ämnesord beskriver följande? Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "answer": "evolution",
-              "options": [
-                "evolution",
-                "avdunstning",
-                "matsmältning",
-                "pollinering"
-              ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-24-p3"
-            },
-            {
-              "question": "Välj rätt begrepp. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "answer": "evolution",
-              "options": [
-                "pollinering",
-                "avdunstning",
-                "evolution",
-                "matsmältning"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-24-p4"
-            },
-            {
-              "question": "Vilket ord hör ihop med beskrivningen? Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "answer": "evolution",
-              "options": [
-                "evolution",
-                "pollinering",
-                "avdunstning",
-                "matsmältning"
-              ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-24-p5"
-            },
-            {
-              "question": "Vilket begrepp beskrivs? Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-              "answer": "evolution",
-              "options": [
-                "avdunstning",
-                "evolution",
-                "matsmältning",
-                "pollinering"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är evolution. Beskrivningen handlar om begreppet evolution.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "biologi-24-p6"
-            },
-            {
-              "question": "Varför kan genetisk variation vara viktig för en art?",
-              "answer": "Den ökar chansen att vissa individer klarar miljöförändringar",
-              "options": [
-                "Den ökar chansen att vissa individer klarar miljöförändringar",
-                "Den gör att alla individer får samma egenskaper",
-                "Den hindrar all fortplantning",
-                "Den gör att miljön inte spelar någon roll"
-              ],
-              "correctIndex": 0,
-              "explanation": "Genetisk variation innebär att individer skiljer sig åt, vilket kan vara viktigt när miljön förändras.",
+              "answer": "Ett prövbart antagande om vad som kan hända eller varför",
+              "explanation": "En hypotes formuleras så att den kan undersökas med observationer eller experiment.",
               "grade": 6,
               "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "biology-repeat-fix-2026-12-20",
-              "id": "biology-repeatfix-g6-4"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q1"
             },
             {
-              "question": "Vad är en mutation?",
-              "answer": "En förändring i arvsmassan",
+              "question": "Varför ändrar man helst bara en undersökt faktor i taget?",
               "options": [
-                "En förändring i arvsmassan",
-                "En typ av blodkärl",
-                "En sorts näringskedja",
-                "En process där vatten kokar"
+                "För att lättare se vilken faktor som påverkar resultatet",
+                "För att alltid få det resultat man önskar",
+                "För att slippa upprepa undersökningen",
+                "För att andra faktorer aldrig spelar roll"
               ],
               "correctIndex": 0,
-              "explanation": "Mutationer är förändringar i DNA och kan ibland bidra till genetisk variation.",
+              "answer": "För att lättare se vilken faktor som påverkar resultatet",
+              "explanation": "Kontrollerade försök gör det lättare att koppla förändringar i resultatet till en faktor.",
               "grade": 6,
               "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "biology-repeat-fix-2026-12-20",
-              "id": "biology-repeatfix-g6-5"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q2"
             },
             {
-              "question": "Vad är en rimlig funktion hos immunförsvaret?",
-              "answer": "Att känna igen och bekämpa smittämnen och vissa onormala celler",
+              "question": "Varför upprepar forskare ofta mätningar?",
               "options": [
-                "Att känna igen och bekämpa smittämnen och vissa onormala celler",
-                "Att transportera ljud till hjärnan",
-                "Att bryta ner solljus till socker",
-                "Att ersätta alla kroppens organ"
+                "För att upptäcka variation och minska risken att en tillfällighet styr slutsatsen",
+                "För att kunna välja bort alla oväntade resultat",
+                "För att bevisa hypotesen oavsett data",
+                "För att mätinstrument ska sluta fungera"
               ],
               "correctIndex": 0,
-              "explanation": "Immunförsvaret skyddar kroppen mot många smittämnen och vissa avvikande celler.",
+              "answer": "För att upptäcka variation och minska risken att en tillfällighet styr slutsatsen",
+              "explanation": "Upprepningar hjälper till att bedöma variation och tillförlitlighet.",
               "grade": 6,
               "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "biology-repeat-fix-2026-12-20",
-              "id": "biology-repeatfix-g6-6"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q3"
             },
             {
-              "question": "Hur skiljer sig bakterier från virus?",
-              "answer": "Bakterier är celler; virus behöver en värdcell för att föröka sig",
+              "question": "Vad bör en slutsats i ett experiment bygga på?",
               "options": [
-                "Bakterier är celler; virus behöver en värdcell för att föröka sig",
-                "Virus är alltid en sorts bakterie",
-                "Bakterier saknar all arvsmassa",
-                "Virus kan alltid föröka sig helt själva"
+                "De observationer och mätresultat som samlats in",
+                "Vad man helst vill ska vara sant",
+                "Enbart den första gissningen",
+                "Vad en person tycker utan belägg"
               ],
               "correctIndex": 0,
-              "explanation": "Bakterier är encelliga organismer, medan virus använder värdceller för att föröka sig.",
+              "answer": "De observationer och mätresultat som samlats in",
+              "explanation": "Slutsatsen ska kopplas till resultaten och vara tydlig med vad de faktiskt visar.",
               "grade": 6,
               "difficulty": "fördjupning",
               "reviewStatus": "awaiting_teacher_review",
-              "source": "biology-repeat-fix-2026-12-20",
-              "id": "biology-repeatfix-g6-7"
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q4"
+            },
+            {
+              "question": "Vad är en kontrollgrupp användbar till?",
+              "options": [
+                "Den ger en jämförelse med gruppen där den undersökta faktorn ändras",
+                "Den garanterar att alla får samma resultat",
+                "Den ersätter alla mätningar",
+                "Den används bara i astronomi"
+              ],
+              "correctIndex": 0,
+              "answer": "Den ger en jämförelse med gruppen där den undersökta faktorn ändras",
+              "explanation": "En kontrollgrupp hjälper till att bedöma om förändringen hänger ihop med den faktor som testas.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q5"
+            },
+            {
+              "question": "Varför behöver man ange enheter vid mätningar?",
+              "options": [
+                "För att tydliggöra vilken storhet och skala värdet avser",
+                "För att göra alla värden lika",
+                "För att slippa använda mätinstrument",
+                "För att dölja osäkerhet"
+              ],
+              "correctIndex": 0,
+              "answer": "För att tydliggöra vilken storhet och skala värdet avser",
+              "explanation": "Enheter som gram, centimeter och sekunder gör mätvärden begripliga och jämförbara.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q6"
+            },
+            {
+              "question": "Vad är en modell i naturvetenskap?",
+              "options": [
+                "En förenklad beskrivning som hjälper oss förstå eller förutsäga något",
+                "En exakt kopia av allt i verkligheten",
+                "En åsikt som inte kan ändras",
+                "Enbart en teckning utan syfte"
+              ],
+              "correctIndex": 0,
+              "answer": "En förenklad beskrivning som hjälper oss förstå eller förutsäga något",
+              "explanation": "Modeller förenklar verkligheten och har både användningsområden och begränsningar.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q7"
+            },
+            {
+              "question": "Varför ska man skilja observation från tolkning?",
+              "options": [
+                "Det gör tydligare vad man såg och vad man drar för slutsats",
+                "Observationer och tolkningar är alltid identiska",
+                "Tolkningar är aldrig användbara",
+                "Observationer behöver inga sinnen eller instrument"
+              ],
+              "correctIndex": 0,
+              "answer": "Det gör tydligare vad man såg och vad man drar för slutsats",
+              "explanation": "Att skilja dem åt hjälper till att bedöma om slutsatserna stöds av observationerna.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q8"
+            },
+            {
+              "question": "Vad gör ett mikroskop?",
+              "options": [
+                "Förstorar små strukturer så de kan undersökas",
+                "Mäter alltid en organisms ålder",
+                "Förändrar DNA i alla celler",
+                "Gör osynliga saker automatiskt levande"
+              ],
+              "correctIndex": 0,
+              "answer": "Förstorar små strukturer så de kan undersökas",
+              "explanation": "Mikroskop används för att se strukturer som är för små för blotta ögat.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q9"
+            },
+            {
+              "question": "Varför är det viktigt att redovisa även resultat som inte stödjer hypotesen?",
+              "options": [
+                "En rättvis redovisning ska beskriva vad undersökningen faktiskt visade",
+                "Resultat som inte passar ska alltid tas bort",
+                "En hypotes måste alltid bekräftas",
+                "Oväntade resultat är aldrig användbara"
+              ],
+              "correctIndex": 0,
+              "answer": "En rättvis redovisning ska beskriva vad undersökningen faktiskt visade",
+              "explanation": "Vetenskapliga slutsatser ska bygga på data, även när resultaten går emot förväntningen.",
+              "grade": 6,
+              "difficulty": "fördjupning",
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "biology-grade6-rebuild-2026-12-20",
+              "id": "bio6-v23-b8-q10"
             }
           ],
           "diagnostic": {
-            "questions": [
-              {
-                "question": "Vilket begrepp passar beskrivningen: Förändringar i ärftliga egenskaper hos populationer över generationer kallas ….",
-                "answer": "evolution",
-                "options": [
-                  "avdunstning",
-                  "pollinering",
-                  "matsmältning",
-                  "evolution"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-24-d1"
-              },
-              {
-                "question": "Du ska förklara detta för en klasskamrat: Förändringar i ärftliga egenskaper hos populationer över generationer kallas … Vilket begrepp menas?",
-                "answer": "evolution",
-                "options": [
-                  "pollinering",
-                  "evolution",
-                  "matsmältning",
-                  "avdunstning"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-24-d2"
-              },
-              {
-                "question": "Vilket ämnesord beskriver följande? Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "answer": "evolution",
-                "options": [
-                  "pollinering",
-                  "matsmältning",
-                  "avdunstning",
-                  "evolution"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-24-d3"
-              },
-              {
-                "question": "Välj rätt begrepp. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "answer": "evolution",
-                "options": [
-                  "matsmältning",
-                  "evolution",
-                  "avdunstning",
-                  "pollinering"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-24-d4"
-              },
-              {
-                "question": "Vilket ord hör ihop med beskrivningen? Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "answer": "evolution",
-                "options": [
-                  "matsmältning",
-                  "avdunstning",
-                  "pollinering",
-                  "evolution"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: evolution. Förändringar i ärftliga egenskaper hos populationer över generationer kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "awaiting_teacher_review",
-                "source": "block-diagnostic",
-                "id": "biologi-block-24-d5"
-              }
-            ],
+            "questions": [],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -71885,6 +71197,7 @@
   },
   "updated": "2026-12-20",
   "changeNotes": [
-    "Biology question bank deduplicated across blocks within each grade; each biology block now provides ten distinct questions for the app's five-practice/five-diagnostic split."
+    "Biology question bank deduplicated across blocks within each grade; each biology block now provides ten distinct questions for the app's five-practice/five-diagnostic split.",
+    "Rebuilt all grade-6 biology block question sets as eight distinct topic blocks with ten varied questions each; app splits each block into five practice and five diagnostic questions."
   ]
 }
