@@ -1702,57 +1702,41 @@ bank.kemi.push(
 
 
 
-/* FRÅGEBANK 1.8 — utökning mot 1 500 poster.
-   Utgår från ämnes-/årskursmärkta begrepp i den lokala innehållsbanken.
-   Behåller eget facit och förklaring; dubbletter filtreras efteråt.
-   Obs: variation i frågeform är inte samma sak som 1 500 manuellt sakgranskade frågor.
+/* FRÅGEBANK 1.9 — kvalitetsprioriterad utökning.
+   Skapar inte artificiella varianter genom att bara skriva om samma fråga.
+   Varje grundbegrepp får högst en genererad fråga per ämne och årskurs.
+   Fler frågor kräver nya, självständiga uppgifter och facit.
 */
-(function expandBank1500(){
- const prompts=[
-  d=>"Vilket begrepp passar bäst till beskrivningen: "+d,
-  d=>"En elev beskriver följande: "+d+" Vilket ämnesbegrepp avses?",
-  d=>"Läs beskrivningen noga: "+d+" Välj det mest precisa begreppet.",
-  d=>"Vilket ord eller begrepp förklaras här? "+d,
-  d=>"Du ska para ihop en beskrivning med rätt begrepp: "+d,
-  d=>"Vilket alternativ stämmer bäst med följande beskrivning? "+d,
-  d=>"Vilket begrepp skulle du använda i en ämnestext om detta? "+d,
-  d=>"Tänk på vad beskrivningen faktiskt säger: "+d+" Vad kallas det?",
-  d=>"Vilket ämnesord sammanfattar beskrivningen? "+d,
-  d=>"Välj begreppet som har rätt betydelse: "+d
- ];
+(function expandBankQualityFirst(){
  const norm=s=>String(s||"").toLocaleLowerCase("sv-SE").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
  const seen=new Set();
- Object.keys(bank).forEach(k=>(bank[k]||[]).forEach(q=>seen.add(k+"|"+q.g+"|"+norm(q.q))));
- let added=0,attempted=0;
- subjects.forEach(sub=>{
-  bank[sub.id]=bank[sub.id]||[];
-  [3,5,6].forEach(g=>{
-   const concepts=(data[sub.id]&&data[sub.id][g])||[];
-   if(!concepts.length)return;
-   let bucketAdded=0,round=0;
-   // 50 nya frågeposter per ämne och målårskurs, med varierad formulering.
-   while(bucketAdded<50 && round<concepts.length*prompts.length*3){
-    const idx=round%concepts.length, form=Math.floor(round/concepts.length)%prompts.length;
-    const concept=concepts[idx]; round++; attempted++;
-    if(!Array.isArray(concept)||concept.length<5)continue;
-    const [label,desc,correct,...wrongRaw]=concept;
-    const wrong=wrongRaw.filter(x=>String(x).trim()&&norm(x)!==norm(correct));
-    if(wrong.length<3)continue;
-    const q=prompts[form](String(desc).trim());
-    const key=sub.id+"|"+g+"|"+norm(q);
-    if(seen.has(key))continue;
-    // Distraktorer hämtas ur samma begreppspost, aldrig från ett annat ämne.
-    const options=[String(correct),String(wrong[(form)%wrong.length]),String(wrong[(form+1)%wrong.length]),String(wrong[(form+2)%wrong.length])];
-    if(new Set(options.map(norm)).size!==4)continue;
-    const shift=(idx+form+g)%4, a=options.slice(shift).concat(options.slice(0,shift));
-    bank[sub.id].push({g,d:g===3?1:g===5?2:3,q,a,c:a.indexOf(String(correct)),why:"Rätt svar är "+correct+". "+String(desc).trim(),strand:String(label||"Begrepp")});
-    seen.add(key);bucketAdded++;added++;
-   }
-  });
+ Object.keys(bank).forEach(sub=>(bank[sub]||[]).forEach(q=>{
+   seen.add(sub+"|"+q.g+"|"+norm(q.q));
+ }));
+ let added=0, skipped=0;
+ Object.keys(data).forEach(sub=>{
+   bank[sub]=bank[sub]||[];
+   [3,5,6].forEach(g=>{
+     const concepts=(data[sub]&&data[sub][g])||[];
+     concepts.forEach(concept=>{
+       if(!Array.isArray(concept)||concept.length<6){skipped++;return}
+       const [label,desc,correct,...wrongRaw]=concept;
+       const stem=String(desc||"").trim();
+       const wrong=wrongRaw.map(String).filter(x=>x.trim()&&norm(x)!==norm(correct));
+       const key=sub+"|"+g+"|"+norm(stem);
+       if(!stem||!String(correct||"").trim()||wrong.length<3||seen.has(key)){skipped++;return}
+       const opts=[String(correct),wrong[0],wrong[1],wrong[2]];
+       if(new Set(opts.map(norm)).size!==4){skipped++;return}
+       const shift=(added+g)%4;
+       const shuffled=opts.slice(shift).concat(opts.slice(0,shift));
+       bank[sub].push({g,d:g===3?1:g===5?2:3,q:stem,a:shuffled,c:shuffled.findIndex(x=>norm(x)===norm(correct)),why:"Rätt svar är "+correct+". "+stem,strand:String(label||"Begrepp")});
+       seen.add(key);added++;
+     });
+   });
  });
- window.__expandedBank18={added,attempted,goal:1500,version:"1.8"};
+ window.__expandedBank19={added,skipped,goal:1500,policy:"inga omskrivna dubbletter"};
 })();
-
+ 
 /* KVALITETSKONTROLL 1.5
    - Samma frågestam ska inte ge olika facit bara för att svarsalternativen roterats.
    - För återkommande frågestammar används det första kuraterade facit som kan matchas.
