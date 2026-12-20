@@ -56,3 +56,13 @@ Körning 20 december 2026 mot den aktuella filen gav följande verifierbara resu
 Det går inte att godkänna innehållet som fullständigt faktagranskat på grundval av dessa kontroller. Ingen verklig webbläsarkörning kunde genomföras i den här kontrollmiljön, och facit till samtliga frågor har inte oberoende verifierats mot ämneskällor. Inte heller har full täckning mot Lgr22 kartlagts fråga för fråga. Därför är appen **inte certifierad som felfri eller färdig för skarp undervisningsbedömning**.
 
 Följande ska inte beskrivas som genomfört: individuell faktakontroll av alla facit, komplett kontroll av alla distraktorer, verklig iPhone/Safari-testning eller fullständig Lgr22-mappning.
+
+## Efterföljande kodändring
+
+Efter den strukturella kontrollen har frågegeneratorn ändrats så att genererade begreppsfrågor formuleras som en tydlig fråga: **”Vilket begrepp beskrivs?”** följt av beskrivningen. Förklaringen har också gjorts mer direkt. Dubblettnyckeln använder nu den färdiga frågetexten. Ändringen är incheckad i appens HTML, men den har ännu inte verifierats genom körning i en webbläsare.
+
+## Lgr22-kontroll
+
+Skolverkets aktuella Lgr22-sida anger att den gällande versionen gäller från 1 augusti 2025. Kursplanerna betonar både ämnesspecifikt centralt innehåll och förmågor, exempelvis problemlösning och resonemang i matematik samt reception och kommunikation i engelska. Appens generella etikett ”Inriktad mot Lgr22” är därför en rimlig ambitionsbeskrivning men kan inte tolkas som verifierad full täckning. Ingen fråga-för-fråga-mappning till kursplanernas centrala innehåll och progression har ännu genomförts.
+
+Källa: Skolverkets Lgr22 och kursplaner: https://www.skolverket.se/undervisning/grundskolan/laroplan-lgr22-for-grundskolan-samt-for-forskoleklassen-och-fritidshemmet/curriculums/LGR22
