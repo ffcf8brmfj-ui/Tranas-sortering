@@ -19,6 +19,7 @@
 <script>
 
 
+
 const children=[{id:'9',name:'Äventyraren',age:9,grade:3,emoji:'🦊'},{id:'11',name:'Upptäckaren',age:11,grade:5,emoji:'🐉'},{id:'12',name:'Forskaren',age:12,grade:6,emoji:'🦉'}];
 const subjects=[{id:'matte',name:'Matte',icon:'🔢'},{id:'svenska',name:'Svenska',icon:'📚'},{id:'engelska',name:'Engelska',icon:'🇬🇧'},{id:'geografi',name:'Geografi',icon:'🗺️'},{id:'historia',name:'Historia',icon:'🏺'},{id:'religion',name:'Religion',icon:'🕊️'},{id:'samhallskunskap',name:'Samhällskunskap',icon:'🏛️'},{id:'biologi',name:'Biologi',icon:'🌱'},{id:'fysik',name:'Fysik',icon:'⚡'},{id:'kemi',name:'Kemi',icon:'🧪'}];
 const bank={
@@ -1806,7 +1807,16 @@ const profile=()=>state.profiles[state.active];
 const subject=()=>subjects.find(s=>s.id===state.subject);
 const sp=(id=state.subject)=>profile().subjectProgress[id];
 function save(){try{localStorage.setItem('aventyrsakademin-v2',JSON.stringify(state))}catch(e){}}
-function poolFor(id=state.subject){return (bank[id]||[]).filter(q=>q.g<=child().grade)}
+function poolFor(id=state.subject){
+ const grade=child().grade,seen=new Set(),out=[];
+ const norm=s=>String(s||'').toLocaleLowerCase('sv-SE').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\\s+/g,' ').trim();
+ (bank[id]||[]).filter(q=>q.g<=grade).forEach(q=>{
+   const key=norm(q.q);
+   if(!key||seen.has(key))return;
+   seen.add(key);out.push(q);
+ });
+ return out;
+}
 function renderProfiles(){$('profiles').innerHTML=children.map(c=>'<button class="pick '+(state.active===c.id?'active':'')+'" data-child="'+c.id+'"><span>'+c.emoji+'</span><strong>'+c.age+' år · Åk '+c.grade+'</strong><small>'+c.name+'</small></button>').join('');document.querySelectorAll('[data-child]').forEach(b=>b.onclick=()=>{state.active=b.dataset.child;current=null;answered=false;diagnostic=null;renderAll();showQuestion()})}
 function renderSubjects(){$('subjects').innerHTML=subjects.map(s=>'<button class="pick '+(state.subject===s.id?'active':'')+'" data-sub="'+s.id+'"><span>'+s.icon+'</span><strong>'+s.name+'</strong></button>').join('');document.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{state.subject=b.dataset.sub;current=null;answered=false;diagnostic=null;renderAll();showQuestion()})}
 function renderAll(){renderProfiles();renderSubjects();const p=sp();$('who').textContent=subject().name+' · nivå '+p.level+' · fråga '+(p.levelQuestions+1)+' av 6';$('score').textContent='⭐ '+profile().stars;$('progress').textContent='Framsteg: '+p.levelQuestions+'/6 frågor på den här nivån';$('diagnosticBtn').textContent=p.diagnosticDue?'Gör nivådiagnos nu':'Gör ämnesdiagnos';$('parent').classList.add('hidden')}
@@ -1824,6 +1834,7 @@ $('diagnosticBtn').onclick=startDiagnostic;
 $('parentBtn').onclick=renderParent;
 $('reset').onclick=()=>{if(confirm('Nollställa framstegen för den valda eleven?')){state.profiles[state.active]={stars:0,total:0,correct:0,bySubject:{},subjectProgress:{}};subjects.forEach(s=>state.profiles[state.active].subjectProgress[s.id]=makeProgress());save();renderAll();showQuestion()}};
 renderAll();showQuestion();
+
 
 
 </script>
