@@ -23,7 +23,7 @@ const child=()=>children.find(c=>c.id===data.active)||children[0];
 const player=()=>data.profiles[data.active];
 const subject=()=>subjectInfo.find(s=>s[0]===data.subject)||subjectInfo[0];
 const progress=()=>{const p=player().progress[data.subject]||(player().progress[data.subject]={blockIndex:0,questionIndex:0,completed:[],history:[],lastDiagnostic:null});return p};
-const available=()=>{if(!bank)return[];const s=bank.subjects[data.subject];return s?s.blocks.filter(b=>b.grade<=child().grade):[]};
+const available=()=>{if(!bank)return[];const s=bank.subjects[data.subject];return s?s.blocks.filter(b=>b.grade===child().grade):[]};
 const currentBlock=()=>available()[progress().blockIndex]||null;
 function renderProfiles(){$('profiles').innerHTML=children.map(c=>'<button class="btn '+(c.id===data.active?'active':'')+'" data-profile="'+c.id+'">'+c.emoji+'<br>'+c.age+' år · Åk '+c.grade+'<br><span class="small">'+c.name+'</span></button>').join('');document.querySelectorAll('[data-profile]').forEach(b=>b.onclick=()=>{data.active=b.dataset.profile;save();renderAll();showQuestion()})}
 function renderSubjects(){$('subjects').innerHTML=subjectInfo.map(s=>'<button class="btn '+(s[0]===data.subject?'active':'')+'" data-subject="'+s[0]+'">'+s[2]+'<br>'+s[1]+'</button>').join('');document.querySelectorAll('[data-subject]').forEach(b=>b.onclick=()=>{data.subject=b.dataset.subject;save();renderAll();showQuestion()})}
