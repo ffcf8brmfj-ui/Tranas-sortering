@@ -1708,6 +1708,8 @@ bank.kemi.push(
    - Alla frågor får en ämnesdel för progression och diagnosöversikt.
 */
 (function auditQuestionBank(){
+ // De äldre samlingsbankerna SO/NO är ersatta av separata ämnen och används inte längre.
+ bank.so=[];bank.no=[];
  const norm=s=>String(s||'').toLocaleLowerCase('sv-SE').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
  const strandRules={
   matte:[['Tal och räknesätt',/tal|räkne|addition|subtraktion|multiplik|division|bråk|decimal|procent|negativt tal|potens/],['Geometri och mätning',/geometri|omkrets|area|volym|vinkel|triangel|rektangel|cm|meter|liter|skala/],['Mönster och algebra',/mönster|uttryck|ekvation|variabel|formel|samband/],['Statistik och sannolikhet',/diagram|medelvärde|median|sannolik|chans|statistik/]],
