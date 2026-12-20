@@ -1723,13 +1723,14 @@ bank.kemi.push(
        const [label,desc,correct,...wrongRaw]=concept;
        const stem=String(desc||"").trim();
        const wrong=wrongRaw.map(String).filter(x=>x.trim()&&norm(x)!==norm(correct));
-       const key=sub+"|"+g+"|"+norm(stem);
+       const prompt="Vilket begrepp beskrivs? "+stem;
+       const key=sub+"|"+g+"|"+norm(prompt);
        if(!stem||!String(correct||"").trim()||wrong.length<3||seen.has(key)){skipped++;return}
        const opts=[String(correct),wrong[0],wrong[1],wrong[2]];
        if(new Set(opts.map(norm)).size!==4){skipped++;return}
        const shift=(added+g)%4;
        const shuffled=opts.slice(shift).concat(opts.slice(0,shift));
-       bank[sub].push({g,d:g===3?1:g===5?2:3,q:"Vilket begrepp beskrivs? "+stem,a:shuffled,c:shuffled.findIndex(x=>norm(x)===norm(correct)),why:"Rätt svar är "+correct+". Beskrivningen handlar om begreppet "+correct+".",strand:String(label||"Begrepp")});
+       bank[sub].push({g,d:g===3?1:g===5?2:3,q:prompt,a:shuffled,c:shuffled.findIndex(x=>norm(x)===norm(correct)),why:"Rätt svar är "+correct+". Beskrivningen handlar om begreppet "+correct+".",strand:String(label||"Begrepp")});
        seen.add(key);added++;
      });
    });
