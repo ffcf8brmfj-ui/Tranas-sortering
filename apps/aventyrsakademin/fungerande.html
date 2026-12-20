@@ -1862,7 +1862,120 @@ $('next').onclick=()=>{if(diagnostic){if(diagIndex>=diagnostic.length-1)finishDi
 $('diagnosticBtn').onclick=startDiagnostic;
 $('parentBtn').onclick=renderParent;
 $('reset').onclick=()=>{if(confirm('Nollställa framstegen för den valda eleven?')){state.profiles[state.active]={stars:0,total:0,correct:0,bySubject:{},subjectProgress:{}};subjects.forEach(s=>state.profiles[state.active].subjectProgress[s.id]=makeProgress());save();renderAll();showQuestion()}};
-renderAll();showQuestion();save();
+
+let blockBank=null, blockMode=false, activeBlock=null, blockDiagMode=false, blockDiagIndex=0, blockDiagCorrect=0;
+async function loadBlockBank(){
+ const response=await fetch('./question-bank-teacher-review-v1.json',{cache:'no-store'});
+ if(!response.ok)throw new Error('Frågebanken kunde inte laddas ('+response.status+').');
+ const data=await response.json();
+ if(!data.subjects||Object.keys(data.subjects).length<10)throw new Error('Frågebanken verkar ofullständig.');
+ blockBank=data.subjects;blockMode=true;
+}
+function getBlockProgress(){
+ const p=sp();
+ if(!Number.isInteger(p.blockIndex)||p.blockIndex<0)p.blockIndex=0;
+ if(!Number.isInteger(p.blockQuestionIndex)||p.blockQuestionIndex<0)p.blockQuestionIndex=0;
+ if(!Array.isArray(p.completedBlocks))p.completedBlocks=[];
+ return p;
+}
+function availableBlocks(){
+ const key=state.subject==='samhallskunskap'?'samhallskunskap':state.subject;
+ const subjectData=blockBank&&blockBank[key];
+ if(!subjectData)return [];
+ return subjectData.blocks.filter(b=>b.grade<=child().grade);
+}
+function currentBlock(){
+ const p=getBlockProgress(),blocks=availableBlocks();
+ if(!blocks.length)return null;
+ if(p.blockIndex>=blocks.length)p.blockIndex=blocks.length-1;
+ return blocks[p.blockIndex];
+}
+function mapBlockQuestion(q){
+ return {id:q.id,q:q.question,a:q.options,c:q.correctIndex,why:q.explanation||'',answer:q.answer,source:'block-bank'};
+}
+function renderAll(){
+ renderProfiles();renderSubjects();
+ const p=getBlockProgress(),b=currentBlock();
+ $('score').textContent='⭐ '+profile().stars;
+ $('who').textContent=b?(b.title+' · '+(blockDiagMode?'DIAGNOS':('övning '+Math.min(p.blockQuestionIndex+1,10)+' av 10'))):subject().name;
+ $('progress').textContent=b?('Block '+(p.blockIndex+1)+' av '+availableBlocks().length+' · '+p.completedBlocks.length+' godkända block'):'Inga block för denna årskurs ännu.';
+ $('diagnosticBtn').textContent=b?(blockDiagMode?'Diagnos pågår':'Gör diagnos för aktuellt block'):'Diagnos';
+ $('parent').classList.add('hidden');
+}
+function showQuestion(){
+ if(!blockMode){return;}
+ blockDiagMode=false;activeBlock=currentBlock();answered=false;
+ $('feedback').classList.add('hidden');$('next').classList.add('hidden');$('next').textContent='Nästa fråga';
+ const p=getBlockProgress();
+ if(!activeBlock){$('question').textContent='Det finns inga publicerade block för ämnet och årskursen.';$('answers').innerHTML='';return;}
+ if(p.blockQuestionIndex>=10){$('question').textContent='Du har gjort alla övningsfrågor i blocket. Gör diagnosen för att gå vidare.';$('answers').innerHTML='';$('next').textContent='Starta diagnos';$('next').classList.remove('hidden');$('next').onclick=startBlockDiagnostic;renderAll();return;}
+ const q=activeBlock.practiceQuestions[p.blockQuestionIndex];
+ if(!q){$('question').textContent='Det saknas övningsfrågor i detta block.';$('answers').innerHTML='';return;}
+ current=mapBlockQuestion(q);
+ $('who').textContent=activeBlock.title+' · Övning '+(p.blockQuestionIndex+1)+' av 10;
+ $('score').textContent='⭐ '+profile().stars;
+ $('progress').textContent='Block '+(p.blockIndex+1)+' av '+availableBlocks().length+' · Diagnos efter 10 frågor';
+ $('question').textContent=current.q;
+ $('answers').innerHTML=current.a.map((a,i)=>'<button class="answer" data-answer="'+i+'">'+a+'</button>').join('');
+ document.querySelectorAll('[data-answer]').forEach(btn=>btn.onclick=()=>answer(Number(btn.dataset.answer)));
+}
+function answer(n){
+ if(answered||!current||blockDiagMode)return;
+ answered=true;const ok=n===current.c;
+ document.querySelectorAll('[data-answer]').forEach((btn,i)=>{btn.disabled=true;if(i===current.c)btn.classList.add('correct');else if(i===n)btn.classList.add('wrong')});
+ $('feedback').textContent=(ok?'Rätt svar! ⭐ ':'Inte riktigt. Facit: '+current.a[current.c]+'. ')+(current.why||'');
+ $('feedback').classList.remove('hidden');
+ const p=getBlockProgress();p.total++;profile().total++;if(ok){p.correct++;profile().correct++;profile().stars++;}
+ p.history.push({q:current.q,answer:current.a[n],ok,why:current.why,block:activeBlock.id});
+ p.blockQuestionIndex++;save();renderAll();
+ $('next').textContent=p.blockQuestionIndex>=10?'Starta diagnos':'Nästa fråga';
+ $('next').onclick=p.blockQuestionIndex>=10?startBlockDiagnostic:()=>showQuestion();
+ $('next').classList.remove('hidden');
+}
+function startBlockDiagnostic(){
+ activeBlock=currentBlock();
+ if(!activeBlock)return;
+ if(getBlockProgress().blockQuestionIndex<10){$('feedback').textContent='Gör först blockets 10 övningsfrågor.';$('feedback').classList.remove('hidden');return;}
+ blockDiagMode=true;blockDiagIndex=0;blockDiagCorrect=0;showBlockDiagnosticQuestion();
+}
+function showBlockDiagnosticQuestion(){
+ const qs=activeBlock.diagnostic.questions;
+ if(blockDiagIndex>=qs.length){finishBlockDiagnostic();return;}
+ const q=mapBlockQuestion(qs[blockDiagIndex]);current=q;answered=false;
+ $('who').textContent=activeBlock.title+' · Diagnos '+(blockDiagIndex+1)+' av '+qs.length;
+ $('progress').textContent='Diagnos: fråga '+(blockDiagIndex+1)+' av '+qs.length;
+ $('question').textContent=q.q;$('feedback').classList.add('hidden');$('next').classList.add('hidden');
+ $('answers').innerHTML=q.a.map((a,i)=>'<button class="answer" data-diag="'+i+'">'+a+'</button>').join('');
+ document.querySelectorAll('[data-diag]').forEach(btn=>btn.onclick=()=>{
+  if(answered)return;answered=true;const chosen=Number(btn.dataset.diag),ok=chosen===q.c;if(ok)blockDiagCorrect++;
+  document.querySelectorAll('[data-diag]').forEach((x,i)=>{x.disabled=true;if(i===q.c)x.classList.add('correct');else if(i===chosen)x.classList.add('wrong')});
+  $('feedback').textContent=(ok?'Rätt. ':'Inte riktigt. Facit: '+q.a[q.c]+'. ')+(q.why||'');$('feedback').classList.remove('hidden');
+  $('next').textContent=blockDiagIndex===qs.length-1?'Visa diagnosresultat':'Nästa diagnosfråga';
+  $('next').onclick=()=>{blockDiagIndex++;showBlockDiagnosticQuestion()};$('next').classList.remove('hidden');
+ });
+}
+function finishBlockDiagnostic(){
+ const p=getBlockProgress(),passed=blockDiagCorrect>=4;
+ p.lastDiagnostic={correct:blockDiagCorrect,total:activeBlock.diagnostic.questions.length,date:new Date().toISOString().slice(0,10),blockId:activeBlock.id,passed};
+ if(passed){if(!p.completedBlocks.includes(activeBlock.id))p.completedBlocks.push(activeBlock.id);p.blockIndex++;p.blockQuestionIndex=0;}
+ else p.blockQuestionIndex=0;
+ save();blockDiagMode=false;current=null;renderAll();
+ $('who').textContent=passed?'BLOCK GODKÄNT':'ÖVA LITE TILL';
+ $('question').textContent=passed?('Godkänt! '+blockDiagCorrect+' av 5 rätt. Du har låst upp nästa block.'):(blockDiagCorrect+' av 5 rätt. Du behöver minst 4 rätt. Öva blocket igen och gör om diagnosen.');
+ $('answers').innerHTML='<p class="status">'+(passed?'Bra jobbat! Stjärnorna finns kvar på din profil.':'Du behåller dina stjärnor. Övningsblocket startar om så att du kan träna igen.')+'</p>';
+ $('feedback').classList.add('hidden');$('next').textContent=passed?'Nästa block':'Träna blocket igen';$('next').onclick=showQuestion;$('next').classList.remove('hidden');
+ if(p.blockIndex>=availableBlocks().length&&passed){$('next').textContent='Välj ett annat ämne';$('next').onclick=()=>{state.subject=subjects.find(s=>availableBlocks().length===0&&s.id!==state.subject)?.id||'matte';renderAll();showQuestion()};}
+}
+function startDiagnostic(){startBlockDiagnostic();}
+function renderParent(){
+ const box=$('parent');box.classList.toggle('hidden');if(box.classList.contains('hidden'))return;
+ box.innerHTML=children.map(c=>{const p=state.profiles[c.id];return '<div class="panel"><strong>'+c.emoji+' '+c.age+' år · Åk '+c.grade+'</strong><p>⭐ '+p.stars+' stjärnor · '+p.correct+'/'+p.total+' rätt totalt</p>'+subjects.map(s=>{const x=p.subjectProgress[s.id];return '<p>'+s.icon+' '+s.name+': '+(x.completedBlocks||[]).length+' godkända block'+(x.lastDiagnostic?' · senaste diagnos '+x.lastDiagnostic.correct+'/'+x.lastDiagnostic.total:'')+'</p>'}).join('')+'</div>'}).join('');
+}
+$('next').onclick=()=>showQuestion();
+$('diagnosticBtn').onclick=startBlockDiagnostic;
+$('parentBtn').onclick=renderParent;
+
+loadBlockBank().then(()=>{renderAll();showQuestion();save()}).catch(err=>{console.error(err);$('question').textContent='Frågebanken kunde inte laddas. Kontrollera nätanslutningen och ladda om sidan.';$('answers').innerHTML='';$('feedback').textContent=err.message;$('feedback').classList.remove('hidden')});
 window.addEventListener('pagehide',save);window.addEventListener('beforeunload',save);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
 
 
