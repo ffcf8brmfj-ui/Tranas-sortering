@@ -20,6 +20,7 @@
 
 
 
+
 const children=[{id:'9',name:'Äventyraren',age:9,grade:3,emoji:'🦊'},{id:'11',name:'Upptäckaren',age:11,grade:5,emoji:'🐉'},{id:'12',name:'Forskaren',age:12,grade:6,emoji:'🦉'}];
 const subjects=[{id:'matte',name:'Matte',icon:'🔢'},{id:'svenska',name:'Svenska',icon:'📚'},{id:'engelska',name:'Engelska',icon:'🇬🇧'},{id:'geografi',name:'Geografi',icon:'🗺️'},{id:'historia',name:'Historia',icon:'🏺'},{id:'religion',name:'Religion',icon:'🕊️'},{id:'samhallskunskap',name:'Samhällskunskap',icon:'🏛️'},{id:'biologi',name:'Biologi',icon:'🌱'},{id:'fysik',name:'Fysik',icon:'⚡'},{id:'kemi',name:'Kemi',icon:'🧪'}];
 const bank={
@@ -1797,7 +1798,7 @@ bank.kemi.push(
 const goals={matte:{3:'Taluppfattning, de fyra räknesätten och problemlösning.',5:'Bråk, decimaler, geometri och beräkningar.',6:'Procent, bråk, proportionalitet och resonemang.'},svenska:{3:'Läsa, skriva, stavning och ordklasser.',5:'Texttyper, språkstruktur, läsförståelse och källor.',6:'Textanalys, skrivande och källkritik.'},engelska:{3:'Vanliga ord, fraser och enkla samtal.',5:'Ordförråd, grammatik, läsning och kommunikation.',6:'Förstå texter och uttrycka åsikter.'},geografi:{3:'Kartor, väderstreck och närområdet.',5:'Landskap, naturresurser och klimat.',6:'Geografiska mönster och hållbar utveckling.'},historia:{3:'Dåtid, nutid, tidslinjer och källor.',5:'Nordens historia och historiska källor.',6:'Historiska förändringar, orsaker och konsekvenser.'},religion:{3:'Berättelser, högtider och traditioner.',5:'Religioner, symboler och människors liv.',6:'Livsåskådningar, etik och religion i samhället.'},samhallskunskap:{3:'Regler, rättigheter och samhället nära eleven.',5:'Demokrati, kommun, skatt och medier.',6:'Demokrati, ekonomi, samhällsstrukturer och källkritik.'},biologi:{3:'Växter, djur, kroppen och naturen.',5:'Ekosystem, livets villkor och hälsa.',6:'Biologisk mångfald och ekologiska samband.'},fysik:{3:'Ljus, ljud, krafter och rörelse.',5:'Rymden, energi och elektricitet.',6:'Energiomvandlingar och fysikaliska förklaringar.'},kemi:{3:'Material, vatten och enkla förändringar.',5:'Ämnen, blandningar och separation.',6:'Materiens egenskaper och kemiska förändringar.'}};
 const makeProgress=()=>({level:1,levelQuestions:0,correct:0,total:0,stars:0,history:[],recent:[],diagnosticDue:false,lastDiagnostic:null});
 let state={active:'9',subject:'matte',profiles:{}};
-try{const old=JSON.parse(localStorage.getItem('aventyrsakademin-v2')||'{}');if(old&&old.profiles)state=Object.assign(state,old)}catch(e){}
+restoreProgress();
 children.forEach(c=>{state.profiles[c.id]=state.profiles[c.id]||{stars:0,total:0,correct:0,bySubject:{},subjectProgress:{}};const p=state.profiles[c.id];p.bySubject=p.bySubject||{};p.subjectProgress=p.subjectProgress||{};subjects.forEach(s=>{p.subjectProgress[s.id]=Object.assign(makeProgress(),p.subjectProgress[s.id]||{})})});
 if(!subjects.some(s=>s.id===state.subject))state.subject='matte';
 let current=null,answered=false,diagnostic=null,diagIndex=0,diagAnswers=[];
@@ -1806,7 +1807,20 @@ const child=()=>children.find(c=>c.id===state.active);
 const profile=()=>state.profiles[state.active];
 const subject=()=>subjects.find(s=>s.id===state.subject);
 const sp=(id=state.subject)=>profile().subjectProgress[id];
-function save(){try{localStorage.setItem('aventyrsakademin-v2',JSON.stringify(state))}catch(e){}}
+function save(){
+ const payload=JSON.stringify(state);
+ try{localStorage.setItem('aventyrsakademin-v2',payload);sessionStorage.setItem('aventyrsakademin-last',payload);return true}
+ catch(e){try{sessionStorage.setItem('aventyrsakademin-last',payload)}catch(_){}return false}
+}
+function restoreProgress(){
+ try{
+  const a=localStorage.getItem('aventyrsakademin-v2');
+  const b=sessionStorage.getItem('aventyrsakademin-last');
+  const raw=a||b;
+  if(raw){const old=JSON.parse(raw);if(old&&old.profiles)state=Object.assign(state,old)}
+ }catch(e){}
+}
+
 function poolFor(id=state.subject){
  const grade=child().grade,seen=new Set(),out=[];
  const norm=s=>String(s||'').toLocaleLowerCase('sv-SE').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\\s+/g,' ').trim();
@@ -1833,7 +1847,9 @@ $('next').onclick=()=>{if(diagnostic){if(diagIndex>=diagnostic.length-1)finishDi
 $('diagnosticBtn').onclick=startDiagnostic;
 $('parentBtn').onclick=renderParent;
 $('reset').onclick=()=>{if(confirm('Nollställa framstegen för den valda eleven?')){state.profiles[state.active]={stars:0,total:0,correct:0,bySubject:{},subjectProgress:{}};subjects.forEach(s=>state.profiles[state.active].subjectProgress[s.id]=makeProgress());save();renderAll();showQuestion()}};
-renderAll();showQuestion();
+renderAll();showQuestion();save();
+window.addEventListener('pagehide',save);window.addEventListener('beforeunload',save);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
+
 
 
 
