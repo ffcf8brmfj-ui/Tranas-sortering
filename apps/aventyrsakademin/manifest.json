@@ -1,7 +1,7 @@
 {
   "name": "Äventyrsakademin",
   "short_name": "Äventyr",
-  "description": "Äventyrsträning i matte, svenska, engelska, SO och NO.",
+  "description": "Äventyrsträning i matematik, svenska, engelska, geografi, historia, religionskunskap, samhällskunskap, biologi, fysik och kemi.",
   "lang": "sv-SE",
   "start_url": "./index.html",
   "scope": "./",
@@ -9,5 +9,12 @@
   "orientation": "portrait",
   "background_color": "#f5f7fb",
   "theme_color": "#172554",
-  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
