@@ -29,8 +29,9 @@ Simulering av normaliseringslogiken mot frågebanken:
 - 269 block kontrollerade.
 - 5 övningsfrågor och 5 diagnosfrågor per block.
 - 0 identiska frågetexter inom samma block.
-- 0 upptäckta dubbletter av normaliserat begrepp inom respektive femfrågesdel.
+- 0 dubbletter av normaliserat begrepp i den statiska grunduppsättningen inom respektive femfrågesdel.
 - 0 fel i kontrollen av fyra svarsalternativ och att `options[correctIndex]` matchar `answer`.
+- Separat simulering av profilernas löpande frågehistorik visar att 161 frågeplatser fortfarande saknar en tidigare oanvänd exakt frågetext i den befintliga banken. Efter att unika texter tagit slut uppstår dessutom 74 fall där ett kunskapsbegrepp återkommer inom en femfrågedel. Detta är innehållsbrister, inte tekniska dubbletter som en formatteringsändring bör dölja.
 - Biologi åk 6 bevarad.
 
 Detta är en statisk kontroll/simulering av data och kodlogik, inte en fullständig körning i Safari på varje enhet. Facitens ämnesmässiga korrekthet har inte faktagranskats fråga för fråga.
@@ -55,4 +56,4 @@ Uppskattat antal nya unika frågetexter som behövs för att fylla hela nuvarand
 | Samhällskunskap | 5 | 1 | 0 |
 | **Totalt** | **78** | **46** | **37** |
 
-Dessa är uppskattade luckor utifrån antal unika befintliga frågetexter jämfört med 10 frågor per block. Nästa innehållspass ska skriva nya, ämnesrelevanta frågor för dessa luckor och fortsätta granska dubbletter mellan block. Vi ska inte fylla luckorna med mekaniska omformuleringar som bara ser nya ut.
+Dessa är uppskattade luckor utifrån antal unika befintliga frågetexter jämfört med 10 frågor per block. De 161 luckorna räknar bara exakta frågetexter; de täcker inte fullt ut behovet av nya kunskapsbegrepp. Nästa innehållspass ska skriva nya, ämnesrelevanta frågor för dessa luckor och särskilt förbättra religion åk 5, där bristen är störst. Vi ska inte fylla luckorna med mekaniska omformuleringar som bara ser nya ut.
