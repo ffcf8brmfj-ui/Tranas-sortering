@@ -1680,6 +1680,7 @@ bank.kemi.push(
  Object.keys(bank).forEach(k=>(bank[k]||[]).forEach(q=>existing.add(k+"|"+q.g+"|"+q.q)));
  let added=0;
  Object.keys(data).forEach(sub=>{
+  bank[sub]=bank[sub]||[];
   [3,5,6].forEach(grade=>{
    const concepts=data[sub][grade];
    for(let i=0;i<concepts.length;i++){
