@@ -1765,26 +1765,32 @@ bank.kemi.push(
 
 const goals={matte:{3:'Taluppfattning, de fyra räknesätten och problemlösning.',5:'Bråk, decimaler, geometri och beräkningar.',6:'Procent, bråk, proportionalitet och resonemang.'},svenska:{3:'Läsa, skriva, stavning och ordklasser.',5:'Texttyper, språkstruktur, läsförståelse och källor.',6:'Textanalys, skrivande och källkritik.'},engelska:{3:'Vanliga ord, fraser och enkla samtal.',5:'Ordförråd, grammatik, läsning och kommunikation.',6:'Förstå texter och uttrycka åsikter.'},geografi:{3:'Kartor, väderstreck och närområdet.',5:'Landskap, naturresurser och klimat.',6:'Geografiska mönster och hållbar utveckling.'},historia:{3:'Dåtid, nutid, tidslinjer och källor.',5:'Nordens historia och historiska källor.',6:'Historiska förändringar, orsaker och konsekvenser.'},religion:{3:'Berättelser, högtider och traditioner.',5:'Religioner, symboler och människors liv.',6:'Livsåskådningar, etik och religion i samhället.'},samhallskunskap:{3:'Regler, rättigheter och samhället nära eleven.',5:'Demokrati, kommun, skatt och medier.',6:'Demokrati, ekonomi, samhällsstrukturer och källkritik.'},biologi:{3:'Växter, djur, kroppen och naturen.',5:'Ekosystem, livets villkor och hälsa.',6:'Biologisk mångfald och ekologiska samband.'},fysik:{3:'Ljus, ljud, krafter och rörelse.',5:'Rymden, energi och elektricitet.',6:'Energiomvandlingar och fysikaliska förklaringar.'},kemi:{3:'Material, vatten och enkla förändringar.',5:'Ämnen, blandningar och separation.',6:'Materiens egenskaper och kemiska förändringar.'}};
 const fresh=()=>({stars:0,level:1,streak:0,total:0,correct:0,levelQuestions:0,bySubject:{},lastDiagnostic:null,diagnosticDue:false,recentQuestions:{},subjectProgress:{}});
-// Automatisk kvalitetsgrind för frågebanken (version 1.6).
-// Tar bort mallfel, ogiltiga svaralternativ och upprepade frågestammar innan spelstart.
-const questionAudit={removed:{invalid:0,duplicate:0},kept:0};
+// KVALITETSGRIND 1.7 – teknisk kontroll, inte automatisk faktavalidering.
+const questionAudit={removed:{invalid:0,duplicate:0,ambiguous:0},kept:0};
 for(const [bankKey,items] of Object.entries(bank)){
   if(!Array.isArray(items)) continue;
   const seen=new Set();
   bank[bankKey]=items.filter(q=>{
     const prompt=String(q.q||'').trim();
     const opts=Array.isArray(q.a)?q.a.map(x=>String(x).trim()):[];
-    const normalized=prompt.toLocaleLowerCase('sv').replace(/[^a-zåäö0-9]+/g,' ').trim();
-    const invalid=!prompt || /\{x\}|\bTODO\b|\[.*?\]/i.test(prompt) ||
-      (q.type==='text' ? !String(q.answer||'').trim() : (!Number.isInteger(q.c)||q.c<0||q.c>=opts.length||opts.length<2||new Set(opts.map(x=>x.toLocaleLowerCase('sv'))).size!==opts.length)) ||
-      (typeof q.why!=='string' || !q.why.trim()) ||
-      opts.some(x=>/^-?\d+\.\d{8,}$/.test(x));
+    const normalized=prompt.toLocaleLowerCase('sv').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\\s+/g,' ').trim();
+    const invalid=!prompt || /\\{[^}]+\\}|\\bTODO\\b|\\[.*?\\]/i.test(prompt) ||
+      !Number.isInteger(q.g) || ![3,5,6].includes(q.g) ||
+      !Number.isInteger(q.d) && q.d!==undefined ||
+      typeof q.why!=='string' || !q.why.trim() ||
+      (q.type==='text' ? !String(q.answer||'').trim() :
+        (!Array.isArray(q.a)||opts.length!==4||!Number.isInteger(q.c)||q.c<0||q.c>=opts.length||
+         new Set(opts.map(x=>x.toLocaleLowerCase('sv').trim())).size!==4)) ||
+      opts.some(x=>/^-?\\d+\\.\\d{7,}$/.test(x)) ||
+      /(?:^|\\s)-?\\d+\\s*[−-]\\s*\\d+\\s*=\\s*-\\d+/u.test(prompt);
     if(invalid){questionAudit.removed.invalid++;return false;}
     const key=String(q.g)+'|'+normalized;
     if(seen.has(key)){questionAudit.removed.duplicate++;return false;}
     seen.add(key);questionAudit.kept++;return true;
   });
 }
+// Förhindra att en ämnesdiagnos råkar innehålla samma normaliserade frågestam två gånger.
+window.__questionAudit={...(window.__questionAudit||{}),version:'1.7',runtime:questionAudit};
 let state={active:'9',subject:'matte',profiles:{}};try{state=Object.assign(state,JSON.parse(localStorage.getItem('aventyrsakademin-v2')||'{}'))}catch(e){};children.forEach(c=>{state.profiles[c.id]=Object.assign(fresh(),state.profiles?.[c.id]||{});const p=state.profiles[c.id];p.bySubject=p.bySubject||{};p.subjectProgress=p.subjectProgress||{};subjects.forEach(sub=>{if(!p.subjectProgress[sub.id])p.subjectProgress[sub.id]={level:sub.id===state.subject?(p.level||1):1,levelQuestions:sub.id===state.subject?(p.levelQuestions||0):0,diagnosticDue:false,lastDiagnostic:null}})});
 if(state.subject==='so')state.subject='samhallskunskap';if(state.subject==='no')state.subject='biologi';
 let current=null,answered=false,diag=null,diagIndex=0,diagResults=[];
