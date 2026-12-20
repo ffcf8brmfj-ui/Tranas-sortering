@@ -1728,8 +1728,9 @@ bank.kemi.push(
   arr.forEach(q=>{
    total++;
    q.strand=(strandRules[sub]||[]).find(r=>r[1].test((q.q||'')+' '+(q.why||'')))?.[0]||'Begrepp och problemlösning';
+   if(q.type==='text'||q.type==='explain')return;
    if(!Array.isArray(q.a)||q.a.length<2||!Number.isInteger(q.c)||q.c<0||q.c>=q.a.length){invalid++;return}
-   if(new Set(q.a.map(normalizeAnswer)).size!==q.a.length)optionIssues++;
+   if(new Set(q.a.map(a=>String(a).trim().toLocaleLowerCase('sv-SE'))).size!==q.a.length)optionIssues++;
    const stem=norm(q.q);
    if(!firstByStem.has(stem)){firstByStem.set(stem,{canonical:q.a[q.c],byGrade:new Set([q.g])});return}
    const root=firstByStem.get(stem), correct=root.canonical;
