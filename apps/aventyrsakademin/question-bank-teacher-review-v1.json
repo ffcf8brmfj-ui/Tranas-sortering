@@ -19583,14 +19583,14 @@
             },
             {
               "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
-              "answer": "go",
+              "answer": "went",
               "options": [
                 "going",
                 "go",
                 "went",
                 "goes"
               ],
-              "correctIndex": 1,
+              "correctIndex": 2,
               "explanation": "The past tense of go is went.",
               "grade": 3,
               "difficulty": null,
@@ -19634,14 +19634,14 @@
             },
             {
               "question": "Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She finishing.",
                 "She finish yesterday.",
                 "She has finished.",
                 "She have finished."
               ],
-              "correctIndex": 3,
+              "correctIndex": 2,
               "explanation": "Use has with she in the present perfect.",
               "grade": 3,
               "difficulty": null,
@@ -19651,14 +19651,14 @@
             },
             {
               "question": "Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "The bus leaves at noon.",
                 "The shop opens at nine.",
                 "This is the most exciting book ever.",
                 "Water contains hydrogen and oxygen."
               ],
-              "correctIndex": 1,
+              "correctIndex": 2,
               "explanation": "A judgement such as most exciting is an opinion.",
               "grade": 3,
               "difficulty": null,
@@ -21542,14 +21542,14 @@
             },
             {
               "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
-              "answer": "go",
+              "answer": "went",
               "options": [
                 "went",
                 "going",
                 "go",
                 "goes"
               ],
-              "correctIndex": 2,
+              "correctIndex": 0,
               "explanation": 2,
               "grade": 5,
               "difficulty": null,
@@ -21698,14 +21698,14 @@
             },
             {
               "question": "Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She has finished.",
                 "She finish yesterday.",
                 "She have finished.",
                 "She finishing."
               ],
-              "correctIndex": 2,
+              "correctIndex": 0,
               "explanation": "Use has with she in the present perfect.",
               "grade": 5,
               "difficulty": null,
@@ -21715,14 +21715,14 @@
             },
             {
               "question": "Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "This is the most exciting book ever.",
                 "The shop opens at nine.",
                 "Water contains hydrogen and oxygen.",
                 "The bus leaves at noon."
               ],
-              "correctIndex": 1,
+              "correctIndex": 0,
               "explanation": "A judgement such as most exciting is an opinion.",
               "grade": 5,
               "difficulty": null,
@@ -23090,14 +23090,14 @@
             },
             {
               "question": "Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She have finished.",
                 "She has finished.",
                 "She finishing.",
                 "She finish yesterday."
               ],
-              "correctIndex": 0,
+              "correctIndex": 1,
               "explanation": 1,
               "grade": 6,
               "difficulty": null,
@@ -23107,14 +23107,14 @@
             },
             {
               "question": "Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "Water contains hydrogen and oxygen.",
                 "This is the most exciting book ever.",
                 "The bus leaves at noon.",
                 "The shop opens at nine."
               ],
-              "correctIndex": 3,
+              "correctIndex": 1,
               "explanation": 2,
               "grade": 6,
               "difficulty": null,
@@ -23141,14 +23141,14 @@
             },
             {
               "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
-              "answer": "go",
+              "answer": "went",
               "options": [
                 "going",
                 "go",
                 "went",
                 "goes"
               ],
-              "correctIndex": 1,
+              "correctIndex": 2,
               "explanation": "The past tense of go is went.",
               "grade": 6,
               "difficulty": null,
@@ -26517,14 +26517,14 @@
             },
             {
               "question": "Vilken karta hjälper dig hitta en gata i en stad?",
-              "answer": "Berggrundskarta",
+              "answer": "Stadskarta",
               "options": [
                 "Stadskarta",
                 "Berggrundskarta",
                 "Klimatkarta",
                 "Världskarta"
               ],
-              "correctIndex": 1,
+              "correctIndex": 0,
               "explanation": "",
               "grade": 3,
               "difficulty": null,
@@ -29681,14 +29681,14 @@
             },
             {
               "question": "Vilken karta hjälper dig hitta en gata i en stad?",
-              "answer": "Berggrundskarta",
+              "answer": "Stadskarta",
               "options": [
                 "Världskarta",
                 "Stadskarta",
                 "Berggrundskarta",
                 "Klimatkarta"
               ],
-              "correctIndex": 2,
+              "correctIndex": 1,
               "explanation": "En stadskarta visar gator och platser i detalj.",
               "grade": 5,
               "difficulty": null,
@@ -30954,14 +30954,14 @@
             },
             {
               "question": "Vilken karta hjälper dig hitta en gata i en stad?",
-              "answer": "Berggrundskarta",
+              "answer": "Stadskarta",
               "options": [
                 "Stadskarta",
                 "Världskarta",
                 "Klimatkarta",
                 "Berggrundskarta"
               ],
-              "correctIndex": 3,
+              "correctIndex": 0,
               "explanation": "En stadskarta visar gator och platser i detalj.",
               "grade": 6,
               "difficulty": null,
