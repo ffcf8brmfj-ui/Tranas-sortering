@@ -40180,7 +40180,7 @@
               "id": "religion-6-p1"
             },
             {
-              "question": "Vad menas med en livsåskådning?",
+              "question": "Vilka frågor kan en livsåskådning hjälpa människor att fundera över?",
               "answer": "Tankar om livet, människan och vad som är viktigt",
               "options": [
                 "En sorts karta",
@@ -40197,7 +40197,7 @@
               "id": "religion-6-p2"
             },
             {
-              "question": "Vad betyder religionsfrihet?",
+              "question": "Vilken rättighet innebär att en person själv får välja sin tro eller att inte tro?",
               "answer": "Rätten att ha, byta eller avstå från religion inom lagens ramar",
               "options": [
                 "Att alla måste tro lika",
@@ -40231,7 +40231,7 @@
               "id": "religion-6-p4"
             },
             {
-              "question": "Vad kan en religiös symbol uttrycka?",
+              "question": "Vad kan en symbol inom en religion hjälpa människor att uttrycka?",
               "answer": "En idé, berättelse eller gemenskap",
               "options": [
                 "En idé, berättelse eller gemenskap",
@@ -40248,7 +40248,7 @@
               "id": "religion-6-p5"
             },
             {
-              "question": "Vad är en tradition?",
+              "question": "Vad kallas en sed eller vana som förs vidare mellan generationer?",
               "answer": "Något människor brukar göra och föra vidare",
               "options": [
                 "En väderkarta",
@@ -40265,7 +40265,7 @@
               "id": "religion-6-p6"
             },
             {
-              "question": "Varför kan människor fira olika högtider?",
+              "question": "Vilken anledning kan göra att två familjer firar olika högtider?",
               "answer": "De har olika religioner, kulturer och familjetraditioner",
               "options": [
                 "Högtider bestäms dagligen av vädret",
@@ -40282,7 +40282,7 @@
               "id": "religion-6-p7"
             },
             {
-              "question": "Vad är en helig byggnad?",
+              "question": "Vad skiljer en helig byggnad från en byggnad utan religiös betydelse?",
               "answer": "En plats med särskild religiös betydelse",
               "options": [
                 "En räkneoperation",
@@ -40299,7 +40299,7 @@
               "id": "religion-6-p8"
             },
             {
-              "question": "Hur jämför man religioner sakligt?",
+              "question": "Vad bör man göra när man jämför två religioner i ett skolarbete?",
               "answer": "Beskriva likheter och skillnader utan stereotyper",
               "options": [
                 "Utgå från rykten",
@@ -40316,7 +40316,7 @@
               "id": "religion-6-p9"
             },
             {
-              "question": "Varför kan människor inom samma religion tolka den olika?",
+              "question": "Varför kan två personer som tillhör samma religion ändå ha olika uppfattningar?",
               "answer": "Traditioner och individer kan ha olika tolkningar",
               "options": [
                 "Tolkningar påverkas aldrig av samhälle",
@@ -40438,7 +40438,7 @@
           "sequence": 7,
           "practiceQuestions": [
             {
-              "question": "Vad är ett icke-religiöst livsåskådningsperspektiv?",
+              "question": "Hur kan en människa skapa mening i livet utan religiös tro?",
               "answer": "Ett sätt att tänka om livet utan att bygga på religion",
               "options": [
                 "Ett naturvetenskapligt instrument",
@@ -41229,7 +41229,7 @@
               "id": "religion-10-p2"
             },
             {
-              "question": "Hur jämför man religioner sakligt?",
+              "question": "Vilket arbetssätt minskar risken för fördomar när religioner jämförs?",
               "answer": "Beskriva likheter och skillnader utan stereotyper",
               "options": [
                 "Rangordna människors värde",
@@ -41246,7 +41246,7 @@
               "id": "religion-10-p3"
             },
             {
-              "question": "Varför kan människor inom samma religion tolka den olika?",
+              "question": "Vad kan förklara att troende inom samma religion inte alltid tänker lika?",
               "answer": "Traditioner och individer kan ha olika tolkningar",
               "options": [
                 "Religion saknar historia",
@@ -41263,7 +41263,7 @@
               "id": "religion-10-p4"
             },
             {
-              "question": "Vad är ett icke-religiöst livsåskådningsperspektiv?",
+              "question": "Vilket perspektiv på livet bygger inte på religiös tro?",
               "answer": "Ett sätt att tänka om livet utan att bygga på religion",
               "options": [
                 "Ett naturvetenskapligt instrument",
@@ -41280,7 +41280,7 @@
               "id": "religion-10-p5"
             },
             {
-              "question": "Vad är en tradition?",
+              "question": "Vad kallas en vana som en grupp håller vid liv genom att föra den vidare?",
               "answer": "Något människor brukar göra och föra vidare",
               "options": [
                 "En väderkarta",
@@ -41297,7 +41297,7 @@
               "id": "religion-10-p6"
             },
             {
-              "question": "Varför kan människor fira olika högtider?",
+              "question": "Vad kan förklara att människor uppmärksammar olika högtider?",
               "answer": "De har olika religioner, kulturer och familjetraditioner",
               "options": [
                 "Alla måste fira samma sak",
@@ -41314,7 +41314,7 @@
               "id": "religion-10-p7"
             },
             {
-              "question": "Vad är en helig byggnad?",
+              "question": "Vad gör en plats till en helig byggnad för en religiös grupp?",
               "answer": "En plats med särskild religiös betydelse",
               "options": [
                 "Ett väderfenomen",
@@ -41331,7 +41331,7 @@
               "id": "religion-10-p8"
             },
             {
-              "question": "Vad betyder religionsfrihet?",
+              "question": "Vilken frihet skyddar rätten att både tro och avstå från tro?",
               "answer": "Rätten att ha eller avstå från religion",
               "options": [
                 "Att religion alltid är förbjuden",
@@ -41348,7 +41348,7 @@
               "id": "religion-10-p9"
             },
             {
-              "question": "Vad kan en religiös symbol uttrycka?",
+              "question": "Vilken roll kan en religiös symbol ha för människor?",
               "answer": "En idé, berättelse eller gemenskap",
               "options": [
                 "En idé, berättelse eller gemenskap",
@@ -41470,7 +41470,7 @@
           "sequence": 11,
           "practiceQuestions": [
             {
-              "question": "Vad menas med en livsåskådning?",
+              "question": "Vilket begrepp beskriver människors tankar om livets mening och vad som är viktigt?",
               "answer": "Tankar om livet, människan och vad som är viktigt",
               "options": [
                 "Tankar om livet, människan och vad som är viktigt",
@@ -42003,7 +42003,7 @@
           "sequence": 13,
           "practiceQuestions": [
             {
-              "question": "Vad är ett etiskt dilemma?",
+              "question": "När två viktiga värden står mot varandra och inget val känns enkelt, vad kallas situationen?",
               "answer": "Ett svårt val där viktiga värden står mot varandra",
               "options": [
                 "Att välja favoritfärg",
@@ -48768,14 +48768,14 @@
             },
             {
               "question": "Vilken kroppsdel pumpar runt blodet?",
-              "answer": "Huden",
+              "answer": "Hjärtat",
               "options": [
                 "Magsäcken",
                 "Lungan",
                 "Hjärtat",
                 "Huden"
               ],
-              "correctIndex": 3,
+              "correctIndex": 2,
               "explanation": "Hjärtat pumpar blod genom blodkärlen.",
               "grade": 5,
               "difficulty": null,
@@ -48785,12 +48785,12 @@
             },
             {
               "question": "Vad behöver de flesta gröna växter för att växa?",
-              "answer": "Enbart syre utan ljus",
+              "answer": "Ljus, vatten, koldioxid och lämpliga näringsämnen",
               "options": [
                 "Bara mörker",
                 "Bara sand utan vatten",
                 "Ljus och vatten samt koldioxid och näringsämnen",
-                "Enbart syre utan ljus"
+                "Ljus, vatten, koldioxid och lämpliga näringsämnen"
               ],
               "correctIndex": 3,
               "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
@@ -67184,11 +67184,11 @@
             {
               "title": "Demokrati, regler och rättigheter",
               "question": "Vem kan hjälpa till att bestämma i en kommun?",
-              "answer": "Ingen, kommuner saknar styre",
+              "answer": "Kommunfullmäktige och kommunstyrelse",
               "options": [
                 "En slumpmässig besökare",
                 "Kommunfullmäktige, som väljs av invånarna",
-                "Ingen, kommuner saknar styre",
+                "Kommunfullmäktige och kommunstyrelse",
                 "En enda privatperson alltid"
               ],
               "correctIndex": 2,
@@ -68054,9 +68054,9 @@
             {
               "title": "Ekonomi, reklam och medier",
               "question": "Vad innebär att ta ansvar i ett grupparbete?",
-              "answer": "Ändra allt utan att berätta",
+              "answer": "Göra sin del och kommunicera med gruppen",
               "options": [
-                "Ändra allt utan att berätta",
+                "Göra sin del och kommunicera med gruppen",
                 "Låta andra göra allt",
                 "Göra sin del och samarbeta",
                 "Vägra lyssna"
@@ -70320,9 +70320,9 @@
             {
               "title": "Demokrati, regler och rättigheter",
               "question": "Vem kan hjälpa till att bestämma i en kommun?",
-              "answer": "Ingen, kommuner saknar styre",
+              "answer": "Kommunfullmäktige och kommunstyrelse",
               "options": [
-                "Ingen, kommuner saknar styre",
+                "Kommunfullmäktige och kommunstyrelse",
                 "Kommunfullmäktige, som väljs av invånarna",
                 "En slumpmässig besökare",
                 "En enda privatperson alltid"
@@ -70592,12 +70592,12 @@
             {
               "title": "Ekonomi, reklam och medier",
               "question": "Vad innebär att ta ansvar i ett grupparbete?",
-              "answer": "Ändra allt utan att berätta",
+              "answer": "Göra sin del och kommunicera med gruppen",
               "options": [
                 "Låta andra göra allt",
                 "Vägra lyssna",
                 "Göra sin del och samarbeta",
-                "Ändra allt utan att berätta"
+                "Göra sin del och kommunicera med gruppen"
               ],
               "correctIndex": 3,
               "explanation": "Ansvar innebär att bidra och ta hänsyn till gruppen.",
