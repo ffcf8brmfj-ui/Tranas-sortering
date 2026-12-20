@@ -21,6 +21,7 @@
 
 
 
+
 const children=[{id:'9',name:'Äventyraren',age:9,grade:3,emoji:'🦊'},{id:'11',name:'Upptäckaren',age:11,grade:5,emoji:'🐉'},{id:'12',name:'Forskaren',age:12,grade:6,emoji:'🦉'}];
 const subjects=[{id:'matte',name:'Matte',icon:'🔢'},{id:'svenska',name:'Svenska',icon:'📚'},{id:'engelska',name:'Engelska',icon:'🇬🇧'},{id:'geografi',name:'Geografi',icon:'🗺️'},{id:'historia',name:'Historia',icon:'🏺'},{id:'religion',name:'Religion',icon:'🕊️'},{id:'samhallskunskap',name:'Samhällskunskap',icon:'🏛️'},{id:'biologi',name:'Biologi',icon:'🌱'},{id:'fysik',name:'Fysik',icon:'⚡'},{id:'kemi',name:'Kemi',icon:'🧪'}];
 const bank={
@@ -1834,7 +1835,21 @@ function poolFor(id=state.subject){
 function renderProfiles(){$('profiles').innerHTML=children.map(c=>'<button class="pick '+(state.active===c.id?'active':'')+'" data-child="'+c.id+'"><span>'+c.emoji+'</span><strong>'+c.age+' år · Åk '+c.grade+'</strong><small>'+c.name+'</small></button>').join('');document.querySelectorAll('[data-child]').forEach(b=>b.onclick=()=>{state.active=b.dataset.child;current=null;answered=false;diagnostic=null;renderAll();showQuestion()})}
 function renderSubjects(){$('subjects').innerHTML=subjects.map(s=>'<button class="pick '+(state.subject===s.id?'active':'')+'" data-sub="'+s.id+'"><span>'+s.icon+'</span><strong>'+s.name+'</strong></button>').join('');document.querySelectorAll('[data-sub]').forEach(b=>b.onclick=()=>{state.subject=b.dataset.sub;current=null;answered=false;diagnostic=null;renderAll();showQuestion()})}
 function renderAll(){renderProfiles();renderSubjects();const p=sp();$('who').textContent=subject().name+' · nivå '+p.level+' · fråga '+(p.levelQuestions+1)+' av 6';$('score').textContent='⭐ '+profile().stars;$('progress').textContent='Framsteg: '+p.levelQuestions+'/6 frågor på den här nivån';$('diagnosticBtn').textContent=p.diagnosticDue?'Gör nivådiagnos nu':'Gör ämnesdiagnos';$('parent').classList.add('hidden')}
-function pickQuestion(){const p=sp(),all=poolFor(),seen=new Set(p.recent||[]);let fresh=all.filter(q=>!seen.has(q.q));if(!fresh.length){$('question').textContent='Du har arbetat dig igenom alla tillgängliga frågor i det här ämnet för din årskurs. Fler unika frågor behöver läggas till för att fortsätta utan upprepning.';$('answers').innerHTML='';$('feedback').classList.add('hidden');$('next').classList.add('hidden');current=null;return null}const tier=p.level<=3?1:p.level<=6?2:3;const eligible=fresh.filter(q=>(q.d|| (q.g<=3?1:q.g<=5?2:3))<=Math.min(tier,child().grade<=3?2:3));return (eligible.length?eligible:fresh)[Math.floor(Math.random()*(eligible.length?eligible:fresh).length)]}
+function pickQuestion(){
+ const p=sp(),all=poolFor(),seen=new Set(p.recent||[]);
+ let fresh=all.filter(q=>!seen.has(q.q));
+ if(!all.length){$('question').textContent='Det finns ännu inga frågor i det här ämnet för din årskurs. Frågebanken behöver byggas ut.';$('answers').innerHTML='';$('feedback').classList.add('hidden');$('next').classList.add('hidden');current=null;return null}
+ if(!fresh.length){
+  // Never leave the question panel blank: start a new round only after every unique item was used.
+  p.recent=[];save();fresh=all.slice();
+  $('feedback').textContent='Du har gått igenom alla unika frågor som finns just nu. En ny omgång börjar; fler frågor behöver läggas till för att undvika upprepningar.';
+  $('feedback').classList.remove('hidden');
+ }
+ const tier=p.level<=3?1:p.level<=6?2:3;
+ const eligible=fresh.filter(q=>(q.d||(q.g<=3?1:q.g<=5?2:3))<=Math.min(tier,child().grade<=3?2:3));
+ const choices=eligible.length?eligible:fresh;
+ return choices[Math.floor(Math.random()*choices.length)];
+}
 function showQuestion(){answered=false;diagnostic=null;$('feedback').classList.add('hidden');$('next').classList.add('hidden');const p=sp();$('who').textContent=subject().name+' · nivå '+p.level+' · fråga '+(p.levelQuestions+1)+' av 6';$('score').textContent='⭐ '+profile().stars;$('progress').textContent='Framsteg: '+p.levelQuestions+'/6 frågor på den här nivån';current=pickQuestion();if(!current)return;$('question').textContent=current.q;if(current.type==='text'){$('answers').innerHTML='<input id="typed" class="answer" placeholder="Skriv ditt svar"><button id="submitTyped" class="primary">Kontrollera svar</button>';$('submitTyped').onclick=()=>gradeText()}else{$('answers').innerHTML=(current.a||[]).map((a,i)=>'<button class="answer" data-answer="'+i+'">'+a+'</button>').join('');document.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>answer(Number(b.dataset.answer)))}}
 function record(q,ok){const p=sp();p.total++;if(ok){p.correct++;profile().stars++;profile().correct++;}profile().total++;p.history.push({q:q.q,answer:q.type==='text'?String($('typed')?.value||''):q.a?.[q.c],ok,why:q.why,level:p.level});if(p.history.length>300)p.history=p.history.slice(-300);p.recent.push(q.q);if(p.recent.length>500)p.recent=p.recent.slice(-500);p.levelQuestions++;if(p.levelQuestions>=6){p.level++;p.levelQuestions=0;if((p.level-1)%5===0)p.diagnosticDue=true}save();renderAll()}
 function answer(n){if(answered||!current)return;answered=true;const ok=n===current.c;document.querySelectorAll('[data-answer]').forEach((b,i)=>{b.disabled=true;if(i===current.c)b.classList.add('correct');else if(i===n)b.classList.add('wrong')});$('feedback').textContent=(ok?'Rätt svar! ⭐ ':'Inte riktigt. ')+(current.why||'Fundera på hur du kom fram till svaret.');$('feedback').classList.remove('hidden');record(current,ok);$('next').classList.remove('hidden')}
@@ -1849,6 +1864,7 @@ $('parentBtn').onclick=renderParent;
 $('reset').onclick=()=>{if(confirm('Nollställa framstegen för den valda eleven?')){state.profiles[state.active]={stars:0,total:0,correct:0,bySubject:{},subjectProgress:{}};subjects.forEach(s=>state.profiles[state.active].subjectProgress[s.id]=makeProgress());save();renderAll();showQuestion()}};
 renderAll();showQuestion();save();
 window.addEventListener('pagehide',save);window.addEventListener('beforeunload',save);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
+
 
 
 
