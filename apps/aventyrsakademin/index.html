@@ -1729,7 +1729,7 @@ bank.kemi.push(
        if(new Set(opts.map(norm)).size!==4){skipped++;return}
        const shift=(added+g)%4;
        const shuffled=opts.slice(shift).concat(opts.slice(0,shift));
-       bank[sub].push({g,d:g===3?1:g===5?2:3,q:stem,a:shuffled,c:shuffled.findIndex(x=>norm(x)===norm(correct)),why:"Rätt svar är "+correct+". "+stem,strand:String(label||"Begrepp")});
+       bank[sub].push({g,d:g===3?1:g===5?2:3,q:"Vilket begrepp beskrivs? "+stem,a:shuffled,c:shuffled.findIndex(x=>norm(x)===norm(correct)),why:"Rätt svar är "+correct+". Beskrivningen handlar om begreppet "+correct+".",strand:String(label||"Begrepp")});
        seen.add(key);added++;
      });
    });
