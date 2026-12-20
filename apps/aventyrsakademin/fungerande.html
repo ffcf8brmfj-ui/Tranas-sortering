@@ -18,6 +18,7 @@
 <section class="panel"><div class="toprow"><span id="who" class="eyebrow">Matte · nivå 1</span><strong id="score">⭐ 0</strong></div><div id="question" class="question">Välj en äventyrare och ett ämne!</div><div id="answers" class="answers"></div><div id="feedback" class="status hidden" role="status"></div><button id="next" class="primary hidden">Nästa fråga</button><button id="diagnosticBtn" class="secondary">Gör ämnesdiagnos</button><button id="parentBtn" class="secondary">Föräldraöversikt</button><div id="parent" class="hidden"></div><button id="reset" class="secondary">Starta om elevens framsteg</button></section>
 <script>
 
+
 const children=[{id:'9',name:'Äventyraren',age:9,grade:3,emoji:'🦊'},{id:'11',name:'Upptäckaren',age:11,grade:5,emoji:'🐉'},{id:'12',name:'Forskaren',age:12,grade:6,emoji:'🦉'}];
 const subjects=[{id:'matte',name:'Matte',icon:'🔢'},{id:'svenska',name:'Svenska',icon:'📚'},{id:'engelska',name:'Engelska',icon:'🇬🇧'},{id:'geografi',name:'Geografi',icon:'🗺️'},{id:'historia',name:'Historia',icon:'🏺'},{id:'religion',name:'Religion',icon:'🕊️'},{id:'samhallskunskap',name:'Samhällskunskap',icon:'🏛️'},{id:'biologi',name:'Biologi',icon:'🌱'},{id:'fysik',name:'Fysik',icon:'⚡'},{id:'kemi',name:'Kemi',icon:'🧪'}];
 const bank={
@@ -1619,7 +1620,7 @@ bank.kemi.push(
    Frågorna är nyskrivna, inte kopierade från Elevspel. De följer breda innehållsområden i Lgr22;
    de är övningsuppgifter och inte en officiell bedömning. */
 (function addCurriculumQuestionBank(){
- const data={
+ window.data={
  matte:{
   3:[["multiplikation","Multiplikation betyder att lika stora grupper läggs ihop.","multiplikation","addition","division","subtraktion"],["division","Division används för att dela lika stora delar.","division","multiplikation","omkrets","bråk"],["omkrets","Omkrets är längden runt en figur.","omkrets","area","volym","vinkel"],["bråk","Ett tal som visar delar av en helhet kallas …","bråk","decimal","produkt","kvot"],["symmetri","En figur som kan delas i spegelbildslika delar har …","symmetri","omkrets","volym","skala"],["vinkel","Måttet mellan två strålar som möts kallas …","vinkel","sida","yta","bråk"],["kilogram","Enheten som ofta används för att mäta en vuxens massa är …","kilogram","liter","meter","minut"],["liter","Enheten som passar för mängden mjölk i ett paket är …","liter","kilogram","centimeter","grad"],["tabell","En ordnad uppställning av uppgifter i rader och kolumner är en …","tabell","vinkel","bråk","skala"],["avrundning","Att ersätta ett tal med ett närliggande enklare tal kallas …","avrundning","multiplikation","symmetri","division"]],
   5:[["decimalform","Talet 0,25 är en fjärdedel skriven i …","decimalform","procentform","bråkstreck","omkrets"],["procent","Ordet som betyder hundradelar är …","procent","kvot","produkt","medelvärde"],["medelvärde","Summan av flera tal delad med antalet tal kallas …","medelvärde","skillnad","produkt","omkrets"],["koordinat","Ett talpar som anger en punkt i ett koordinatsystem är en …","koordinat","vinkel","skala","tabell"],["area","Storleken på en yta mäts som …","area","omkrets","volym","massa"],["volym","Hur mycket som ryms i en behållare beskriver dess …","volym","area","omkrets","vinkel"],["skala","Förhållandet mellan avstånd på karta och i verkligheten kallas …","skala","medelvärde","procent","kvot"],["bråk","Talet 3/4 är ett exempel på ett …","bråk","decimaltal","negativt tal","primtal"],["prioriteringsregel","Regler som avgör vilken räkneoperation som görs först är …","prioriteringsregler","avrundning","symmetri","skala"],["omkrets","Summan av alla sidors längder i en polygon är dess …","omkrets","area","volym","medelvärde"]],
@@ -1671,10 +1672,10 @@ bank.kemi.push(
  const existing=new Set();
  Object.keys(bank).forEach(k=>(bank[k]||[]).forEach(q=>existing.add(k+"|"+q.g+"|"+q.q)));
  let added=0;
- Object.keys(data).forEach(sub=>{
+ Object.keys(window.data).forEach(sub=>{
   bank[sub]=bank[sub]||[];
   [3,5,6].forEach(grade=>{
-   const concepts=data[sub][grade];
+   const concepts=window.data[sub][grade];
    for(let i=0;i<concepts.length;i++){
     const [label,desc,correct,...wrong]=concepts[i];
     for(let v=0;v<5;v++){
@@ -1706,10 +1707,10 @@ bank.kemi.push(
    seen.add(sub+"|"+q.g+"|"+norm(q.q));
  }));
  let added=0, skipped=0;
- Object.keys(data).forEach(sub=>{
+ Object.keys(window.data).forEach(sub=>{
    bank[sub]=bank[sub]||[];
    [3,5,6].forEach(g=>{
-     const concepts=(data[sub]&&data[sub][g])||[];
+     const concepts=(window.data[sub]&&window.data[sub][g])||[];
      concepts.forEach(concept=>{
        if(!Array.isArray(concept)||concept.length<6){skipped++;return}
        const [label,desc,correct,...wrongRaw]=concept;
@@ -1823,6 +1824,7 @@ $('diagnosticBtn').onclick=startDiagnostic;
 $('parentBtn').onclick=renderParent;
 $('reset').onclick=()=>{if(confirm('Nollställa framstegen för den valda eleven?')){state.profiles[state.active]={stars:0,total:0,correct:0,bySubject:{},subjectProgress:{}};subjects.forEach(s=>state.profiles[state.active].subjectProgress[s.id]=makeProgress());save();renderAll();showQuestion()}};
 renderAll();showQuestion();
+
 
 </script>
 </body></html>
