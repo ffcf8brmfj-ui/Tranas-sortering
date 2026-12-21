@@ -74946,6 +74946,5032 @@
           }
         }
       ]
+    },
+    "franska": {
+      "name": "Franska",
+      "blocks": [
+        {
+          "id": "franska-block-1",
+          "title": "Bonjour et salutations – språk och förståelse",
+          "grade": 6,
+          "sequence": 1,
+          "practiceQuestions": [
+            {
+              "question": "Hur säger man ”hej/god dag” på franska?",
+              "answer": "Bonjour",
+              "options": [
+                "Bonjour",
+                "Merci",
+                "Au revoir",
+                "Pardon"
+              ],
+              "correctIndex": 0,
+              "explanation": "Bonjour betyder hej eller god dag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p1",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Bonjour"
+            },
+            {
+              "question": "Vilket franskt ord är ett informellt ”hej”?",
+              "answer": "Salut",
+              "options": [
+                "Bonsoir",
+                "Salut",
+                "Merci",
+                "Oui"
+              ],
+              "correctIndex": 1,
+              "explanation": "Salut används informellt för hej.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p2",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Salut"
+            },
+            {
+              "question": "Vad betyder ”Au revoir”?",
+              "answer": "Hej då",
+              "options": [
+                "God morgon",
+                "Tack",
+                "Hej då",
+                "Snälla"
+              ],
+              "correctIndex": 2,
+              "explanation": "Au revoir betyder hej då.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p3",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Au revoir"
+            },
+            {
+              "question": "Vad betyder ”Merci”?",
+              "answer": "Tack",
+              "options": [
+                "Tack",
+                "Förlåt",
+                "Ja",
+                "Nej"
+              ],
+              "correctIndex": 0,
+              "explanation": "Merci betyder tack.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p4",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Merci"
+            },
+            {
+              "question": "Hur säger man artigt ”snälla/var så god” till någon?",
+              "answer": "S'il vous plaît",
+              "options": [
+                "Bonsoir",
+                "Pardon",
+                "À bientôt",
+                "S'il vous plaît"
+              ],
+              "correctIndex": 3,
+              "explanation": "S'il vous plaît är ett artigt sätt att säga snälla.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p5",
+              "topic": "Bonjour et salutations",
+              "answerWord": "S'il vous plaît"
+            },
+            {
+              "question": "Vad betyder ”Bonsoir”?",
+              "answer": "God kväll",
+              "options": [
+                "God natt",
+                "God kväll",
+                "God morgon",
+                "Hej då"
+              ],
+              "correctIndex": 1,
+              "explanation": "Bonsoir betyder god kväll.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p6",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Bonsoir"
+            },
+            {
+              "question": "Vilket ord betyder ”ja” på franska?",
+              "answer": "Oui",
+              "options": [
+                "Non",
+                "Peut-être",
+                "Oui",
+                "Merci"
+              ],
+              "correctIndex": 2,
+              "explanation": "Oui betyder ja.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p7",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Oui"
+            },
+            {
+              "question": "Vad betyder ”Non”?",
+              "answer": "Nej",
+              "options": [
+                "Nej",
+                "Ja",
+                "Tack",
+                "Hej"
+              ],
+              "correctIndex": 0,
+              "explanation": "Non betyder nej.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p8",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Non"
+            },
+            {
+              "question": "Vilket ord kan betyda ”ursäkta/förlåt”?",
+              "answer": "Pardon",
+              "options": [
+                "Demain",
+                "Pardon",
+                "Bonsoir",
+                "Livre"
+              ],
+              "correctIndex": 1,
+              "explanation": "Pardon används för ursäkta eller förlåt.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p9",
+              "topic": "Bonjour et salutations",
+              "answerWord": "Pardon"
+            },
+            {
+              "question": "Vad betyder ”À bientôt”?",
+              "answer": "Vi ses snart",
+              "options": [
+                "God kväll",
+                "Tack så mycket",
+                "Hej då för alltid",
+                "Vi ses snart"
+              ],
+              "correctIndex": 3,
+              "explanation": "À bientôt betyder vi ses snart.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-1-p10",
+              "topic": "Bonjour et salutations",
+              "answerWord": "À bientôt"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-2",
+          "title": "Se présenter – språk och förståelse",
+          "grade": 6,
+          "sequence": 2,
+          "practiceQuestions": [
+            {
+              "question": "Hur börjar du säga ”Jag heter …” på franska?",
+              "answer": "Je m'appelle…",
+              "options": [
+                "Je suis … ans",
+                "Je m'appelle…",
+                "J'habite…",
+                "J'aime…"
+              ],
+              "correctIndex": 1,
+              "explanation": "Je m'appelle betyder jag heter.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p1",
+              "topic": "Se présenter",
+              "answerWord": "Je m'appelle…"
+            },
+            {
+              "question": "Vad frågar ”Comment tu t'appelles ?”?",
+              "answer": "Vad heter du?",
+              "options": [
+                "Var bor du?",
+                "Hur mår du?",
+                "Vad heter du?",
+                "Hur gammal är du?"
+              ],
+              "correctIndex": 2,
+              "explanation": "Frågan betyder vad heter du?",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p2",
+              "topic": "Se présenter",
+              "answerWord": "Comment tu t'appelles ?"
+            },
+            {
+              "question": "Vad betyder ”J'ai douze ans”?",
+              "answer": "Jag är tolv år",
+              "options": [
+                "Jag är tolv år",
+                "Jag har tolv böcker",
+                "Jag bor här",
+                "Jag heter tolv"
+              ],
+              "correctIndex": 0,
+              "explanation": "På franska säger man bokstavligen att man har tolv år.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p3",
+              "topic": "Se présenter",
+              "answerWord": "J'ai douze ans"
+            },
+            {
+              "question": "Vad betyder ”J'habite en Suède”?",
+              "answer": "Jag bor i Sverige",
+              "options": [
+                "Jag gillar Sverige",
+                "Jag kommer imorgon",
+                "Jag talar svenska",
+                "Jag bor i Sverige"
+              ],
+              "correctIndex": 3,
+              "explanation": "J'habite en Suède betyder jag bor i Sverige.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p4",
+              "topic": "Se présenter",
+              "answerWord": "J'habite en Suède"
+            },
+            {
+              "question": "Vad betyder ”Je suis suédois” när en pojke säger det?",
+              "answer": "Jag är svensk",
+              "options": [
+                "Jag är fransk",
+                "Jag är svensk",
+                "Jag är hungrig",
+                "Jag är trött"
+              ],
+              "correctIndex": 1,
+              "explanation": "Suédois är svensk i maskulin form.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p5",
+              "topic": "Se présenter",
+              "answerWord": "Je suis suédois"
+            },
+            {
+              "question": "Vad betyder ”Comment ça va ?”?",
+              "answer": "Hur mår du?",
+              "options": [
+                "Vad kostar det?",
+                "Var är du?",
+                "Hur mår du?",
+                "Vad heter du?"
+              ],
+              "correctIndex": 2,
+              "explanation": "Comment ça va betyder hur mår du/hur är läget?",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p6",
+              "topic": "Se présenter",
+              "answerWord": "Comment ça va ?"
+            },
+            {
+              "question": "Hur säger du ”Det är bra” som svar på hur du mår?",
+              "answer": "Ça va bien",
+              "options": [
+                "Ça va bien",
+                "Je m'appelle",
+                "À demain",
+                "Je ne sais pas"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ça va bien betyder det är bra.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p7",
+              "topic": "Se présenter",
+              "answerWord": "Ça va bien"
+            },
+            {
+              "question": "Vad betyder ”Enchanté” när man träffar någon?",
+              "answer": "Trevligt att träffas",
+              "options": [
+                "God natt",
+                "Varsågod",
+                "Kanske",
+                "Trevligt att träffas"
+              ],
+              "correctIndex": 3,
+              "explanation": "Enchanté används för trevligt att träffas.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p8",
+              "topic": "Se présenter",
+              "answerWord": "Enchanté"
+            },
+            {
+              "question": "Vad betyder ”Et toi ?”?",
+              "answer": "Och du?",
+              "options": [
+                "Och du?",
+                "Varför?",
+                "Hur mycket?",
+                "Vem då?"
+              ],
+              "correctIndex": 0,
+              "explanation": "Et toi betyder och du?",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p9",
+              "topic": "Se présenter",
+              "answerWord": "Et toi ?"
+            },
+            {
+              "question": "Vad betyder ”Je parle un peu français”?",
+              "answer": "Jag talar lite franska",
+              "options": [
+                "Jag läser franska imorgon",
+                "Jag talar lite franska",
+                "Jag bor i Frankrike",
+                "Jag förstår allt"
+              ],
+              "correctIndex": 1,
+              "explanation": "Un peu betyder lite.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-2-p10",
+              "topic": "Se présenter",
+              "answerWord": "Je parle un peu français"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-3",
+          "title": "Nombres – språk och förståelse",
+          "grade": 6,
+          "sequence": 3,
+          "practiceQuestions": [
+            {
+              "question": "Vilket franskt tal betyder ett?",
+              "answer": "Un",
+              "options": [
+                "Deux",
+                "Trois",
+                "Un",
+                "Quatre"
+              ],
+              "correctIndex": 2,
+              "explanation": "Un betyder ett.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p1",
+              "topic": "Nombres",
+              "answerWord": "Un"
+            },
+            {
+              "question": "Vilket tal betyder ”deux”?",
+              "answer": "Två",
+              "options": [
+                "Två",
+                "Tio",
+                "Tolv",
+                "Tre"
+              ],
+              "correctIndex": 0,
+              "explanation": "Deux betyder två.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p2",
+              "topic": "Nombres",
+              "answerWord": "Deux"
+            },
+            {
+              "question": "Vad betyder ”trois”?",
+              "answer": "Tre",
+              "options": [
+                "Fem",
+                "Tre",
+                "Sju",
+                "Fyra"
+              ],
+              "correctIndex": 1,
+              "explanation": "Trois betyder tre.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p3",
+              "topic": "Nombres",
+              "answerWord": "Trois"
+            },
+            {
+              "question": "Vilket franskt ord betyder fyra?",
+              "answer": "Quatre",
+              "options": [
+                "Six",
+                "Huit",
+                "Cinq",
+                "Quatre"
+              ],
+              "correctIndex": 3,
+              "explanation": "Quatre betyder fyra.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p4",
+              "topic": "Nombres",
+              "answerWord": "Quatre"
+            },
+            {
+              "question": "Vad betyder ”cinq”?",
+              "answer": "Fem",
+              "options": [
+                "Fyra",
+                "Sex",
+                "Fem",
+                "Nio"
+              ],
+              "correctIndex": 2,
+              "explanation": "Cinq betyder fem.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p5",
+              "topic": "Nombres",
+              "answerWord": "Cinq"
+            },
+            {
+              "question": "Vilket tal är ”six”?",
+              "answer": "Sex",
+              "options": [
+                "Sex",
+                "Sju",
+                "Åtta",
+                "Fem"
+              ],
+              "correctIndex": 0,
+              "explanation": "Six betyder sex.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p6",
+              "topic": "Nombres",
+              "answerWord": "Six"
+            },
+            {
+              "question": "Vad betyder ”sept”?",
+              "answer": "Sju",
+              "options": [
+                "Tio",
+                "Sju",
+                "Nio",
+                "Sex"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sept betyder sju.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p7",
+              "topic": "Nombres",
+              "answerWord": "Sept"
+            },
+            {
+              "question": "Vilket franskt ord betyder åtta?",
+              "answer": "Huit",
+              "options": [
+                "Cinq",
+                "Dix",
+                "Sept",
+                "Huit"
+              ],
+              "correctIndex": 3,
+              "explanation": "Huit betyder åtta.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p8",
+              "topic": "Nombres",
+              "answerWord": "Huit"
+            },
+            {
+              "question": "Vad betyder ”neuf” som tal?",
+              "answer": "Nio",
+              "options": [
+                "Nio",
+                "Noll",
+                "Tio",
+                "Åtta"
+              ],
+              "correctIndex": 0,
+              "explanation": "Neuf betyder nio.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p9",
+              "topic": "Nombres",
+              "answerWord": "Neuf"
+            },
+            {
+              "question": "Vilket tal betyder ”dix”?",
+              "answer": "Tio",
+              "options": [
+                "Tolv",
+                "Elva",
+                "Tio",
+                "Två"
+              ],
+              "correctIndex": 2,
+              "explanation": "Dix betyder tio.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-3-p10",
+              "topic": "Nombres",
+              "answerWord": "Dix"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-4",
+          "title": "Couleurs – språk och förståelse",
+          "grade": 6,
+          "sequence": 4,
+          "practiceQuestions": [
+            {
+              "question": "Vilken färg betyder ”rouge”?",
+              "answer": "Röd",
+              "options": [
+                "Blå",
+                "Röd",
+                "Grön",
+                "Gul"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rouge betyder röd.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p1",
+              "topic": "Couleurs",
+              "answerWord": "Rouge"
+            },
+            {
+              "question": "Vad betyder ”bleu”?",
+              "answer": "Blå",
+              "options": [
+                "Grön",
+                "Svart",
+                "Blå",
+                "Vit"
+              ],
+              "correctIndex": 2,
+              "explanation": "Bleu betyder blå.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p2",
+              "topic": "Couleurs",
+              "answerWord": "Bleu"
+            },
+            {
+              "question": "Vilken färg är ”vert”?",
+              "answer": "Grön",
+              "options": [
+                "Grön",
+                "Röd",
+                "Rosa",
+                "Lila"
+              ],
+              "correctIndex": 0,
+              "explanation": "Vert betyder grön.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p3",
+              "topic": "Couleurs",
+              "answerWord": "Vert"
+            },
+            {
+              "question": "Vad betyder ”jaune”?",
+              "answer": "Gul",
+              "options": [
+                "Brun",
+                "Blå",
+                "Vit",
+                "Gul"
+              ],
+              "correctIndex": 3,
+              "explanation": "Jaune betyder gul.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p4",
+              "topic": "Couleurs",
+              "answerWord": "Jaune"
+            },
+            {
+              "question": "Vilken färg betyder ”noir”?",
+              "answer": "Svart",
+              "options": [
+                "Vit",
+                "Svart",
+                "Grå",
+                "Orange"
+              ],
+              "correctIndex": 1,
+              "explanation": "Noir betyder svart.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p5",
+              "topic": "Couleurs",
+              "answerWord": "Noir"
+            },
+            {
+              "question": "Vad betyder ”blanc”?",
+              "answer": "Vit",
+              "options": [
+                "Röd",
+                "Grön",
+                "Vit",
+                "Gul"
+              ],
+              "correctIndex": 2,
+              "explanation": "Blanc betyder vit.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p6",
+              "topic": "Couleurs",
+              "answerWord": "Blanc"
+            },
+            {
+              "question": "Vilken färg är ”rose”?",
+              "answer": "Rosa",
+              "options": [
+                "Rosa",
+                "Brun",
+                "Blå",
+                "Svart"
+              ],
+              "correctIndex": 0,
+              "explanation": "Rose betyder rosa.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p7",
+              "topic": "Couleurs",
+              "answerWord": "Rose"
+            },
+            {
+              "question": "Vad betyder ”violet”?",
+              "answer": "Lila",
+              "options": [
+                "Orange",
+                "Grå",
+                "Gul",
+                "Lila"
+              ],
+              "correctIndex": 3,
+              "explanation": "Violet betyder lila.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p8",
+              "topic": "Couleurs",
+              "answerWord": "Violet"
+            },
+            {
+              "question": "Vilken färg heter ”orange” på franska?",
+              "answer": "Orange",
+              "options": [
+                "Brun",
+                "Orange",
+                "Grön",
+                "Vit"
+              ],
+              "correctIndex": 1,
+              "explanation": "Orange är orange på franska.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p9",
+              "topic": "Couleurs",
+              "answerWord": "Orange"
+            },
+            {
+              "question": "Vad betyder ”gris”?",
+              "answer": "Grå",
+              "options": [
+                "Rosa",
+                "Röd",
+                "Grå",
+                "Blå"
+              ],
+              "correctIndex": 2,
+              "explanation": "Gris betyder grå.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-4-p10",
+              "topic": "Couleurs",
+              "answerWord": "Gris"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-5",
+          "title": "Famille – språk och förståelse",
+          "grade": 6,
+          "sequence": 5,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”la mère”?",
+              "answer": "Mamma/mor",
+              "options": [
+                "Mamma/mor",
+                "Pappa/far",
+                "Syster",
+                "Bror"
+              ],
+              "correctIndex": 0,
+              "explanation": "La mère betyder mamma eller mor.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p1",
+              "topic": "Famille",
+              "answerWord": "La mère"
+            },
+            {
+              "question": "Vad betyder ”le père”?",
+              "answer": "Pappa/far",
+              "options": [
+                "Syster",
+                "Pappa/far",
+                "Mormor",
+                "Dotter"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le père betyder pappa eller far.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p2",
+              "topic": "Famille",
+              "answerWord": "Le père"
+            },
+            {
+              "question": "Vem är ”le frère”?",
+              "answer": "Bror",
+              "options": [
+                "Mamma",
+                "Kusin",
+                "Bror",
+                "Morfar"
+              ],
+              "correctIndex": 2,
+              "explanation": "Le frère betyder bror.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p3",
+              "topic": "Famille",
+              "answerWord": "Le frère"
+            },
+            {
+              "question": "Vad betyder ”la sœur”?",
+              "answer": "Syster",
+              "options": [
+                "Faster",
+                "Son",
+                "Far",
+                "Syster"
+              ],
+              "correctIndex": 3,
+              "explanation": "La sœur betyder syster.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p4",
+              "topic": "Famille",
+              "answerWord": "La sœur"
+            },
+            {
+              "question": "Vad betyder ”les parents”?",
+              "answer": "Föräldrarna",
+              "options": [
+                "Föräldrarna",
+                "Barnen",
+                "Vännerna",
+                "Lärarna"
+              ],
+              "correctIndex": 0,
+              "explanation": "Les parents betyder föräldrarna.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p5",
+              "topic": "Famille",
+              "answerWord": "Les parents"
+            },
+            {
+              "question": "Vad betyder ”la grand-mère”?",
+              "answer": "Mormor/farmor",
+              "options": [
+                "Syster",
+                "Mormor/farmor",
+                "Dotter",
+                "Faster"
+              ],
+              "correctIndex": 1,
+              "explanation": "La grand-mère betyder mormor eller farmor.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p6",
+              "topic": "Famille",
+              "answerWord": "La grand-mère"
+            },
+            {
+              "question": "Vad betyder ”le grand-père”?",
+              "answer": "Morfar/farfar",
+              "options": [
+                "Bror",
+                "Far",
+                "Morfar/farfar",
+                "Son"
+              ],
+              "correctIndex": 2,
+              "explanation": "Le grand-père betyder morfar eller farfar.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p7",
+              "topic": "Famille",
+              "answerWord": "Le grand-père"
+            },
+            {
+              "question": "Vad betyder ”la famille”?",
+              "answer": "Familjen",
+              "options": [
+                "Skolan",
+                "Huset",
+                "Vännen",
+                "Familjen"
+              ],
+              "correctIndex": 3,
+              "explanation": "La famille betyder familjen.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p8",
+              "topic": "Famille",
+              "answerWord": "La famille"
+            },
+            {
+              "question": "Vad betyder ”le fils”?",
+              "answer": "Sonen",
+              "options": [
+                "Sonen",
+                "Dottern",
+                "Pappan",
+                "Kusinen"
+              ],
+              "correctIndex": 0,
+              "explanation": "Le fils betyder sonen.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p9",
+              "topic": "Famille",
+              "answerWord": "Le fils"
+            },
+            {
+              "question": "Vad betyder ”la fille”?",
+              "answer": "Dottern/flickan",
+              "options": [
+                "Mamman",
+                "Dottern/flickan",
+                "Brorsan",
+                "Mormor"
+              ],
+              "correctIndex": 1,
+              "explanation": "La fille betyder dottern eller flickan.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-5-p10",
+              "topic": "Famille",
+              "answerWord": "La fille"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-6",
+          "title": "École – språk och förståelse",
+          "grade": 6,
+          "sequence": 6,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”un livre”?",
+              "answer": "En bok",
+              "options": [
+                "En penna",
+                "En skola",
+                "En bok",
+                "En stol"
+              ],
+              "correctIndex": 2,
+              "explanation": "Un livre betyder en bok.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p1",
+              "topic": "École",
+              "answerWord": "Un livre"
+            },
+            {
+              "question": "Vad är ”un stylo”?",
+              "answer": "En penna",
+              "options": [
+                "En penna",
+                "En väska",
+                "En bok",
+                "En dörr"
+              ],
+              "correctIndex": 0,
+              "explanation": "Un stylo betyder en penna.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p2",
+              "topic": "École",
+              "answerWord": "Un stylo"
+            },
+            {
+              "question": "Vad betyder ”une école”?",
+              "answer": "En skola",
+              "options": [
+                "En lektion",
+                "En skola",
+                "En lärare",
+                "En elev"
+              ],
+              "correctIndex": 1,
+              "explanation": "Une école betyder en skola.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p3",
+              "topic": "École",
+              "answerWord": "Une école"
+            },
+            {
+              "question": "Vem är ”un professeur”?",
+              "answer": "En lärare",
+              "options": [
+                "En elev",
+                "En rektor",
+                "En förälder",
+                "En lärare"
+              ],
+              "correctIndex": 3,
+              "explanation": "Un professeur betyder en lärare.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p4",
+              "topic": "École",
+              "answerWord": "Un professeur"
+            },
+            {
+              "question": "Vad betyder ”un élève”?",
+              "answer": "En elev",
+              "options": [
+                "En elev",
+                "En bok",
+                "En penna",
+                "En lektion"
+              ],
+              "correctIndex": 0,
+              "explanation": "Un élève betyder en elev.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p5",
+              "topic": "École",
+              "answerWord": "Un élève"
+            },
+            {
+              "question": "Vad är ”un cahier”?",
+              "answer": "Ett skrivhäfte",
+              "options": [
+                "En tavla",
+                "Ett skrivhäfte",
+                "En linjal",
+                "En skolväska"
+              ],
+              "correctIndex": 1,
+              "explanation": "Un cahier betyder ett skrivhäfte.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p6",
+              "topic": "École",
+              "answerWord": "Un cahier"
+            },
+            {
+              "question": "Vad betyder ”une règle” i skolmiljö?",
+              "answer": "En linjal",
+              "options": [
+                "En bok",
+                "En penna",
+                "En linjal",
+                "En stol"
+              ],
+              "correctIndex": 2,
+              "explanation": "Une règle betyder en linjal.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p7",
+              "topic": "École",
+              "answerWord": "Une règle"
+            },
+            {
+              "question": "Vad betyder ”un sac”?",
+              "answer": "En väska",
+              "options": [
+                "En dörr",
+                "Ett sudd",
+                "En lärare",
+                "En väska"
+              ],
+              "correctIndex": 3,
+              "explanation": "Un sac betyder en väska.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p8",
+              "topic": "École",
+              "answerWord": "Un sac"
+            },
+            {
+              "question": "Vad betyder verbet ”écouter”?",
+              "answer": "Lyssna",
+              "options": [
+                "Lyssna",
+                "Skriva",
+                "Springa",
+                "Äta"
+              ],
+              "correctIndex": 0,
+              "explanation": "Écouter betyder lyssna.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p9",
+              "topic": "École",
+              "answerWord": "Écouter"
+            },
+            {
+              "question": "Vad betyder verbet ”lire”?",
+              "answer": "Läsa",
+              "options": [
+                "Tala",
+                "Läsa",
+                "Rita",
+                "Sova"
+              ],
+              "correctIndex": 1,
+              "explanation": "Lire betyder läsa.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-6-p10",
+              "topic": "École",
+              "answerWord": "Lire"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-7",
+          "title": "Nourriture – språk och förståelse",
+          "grade": 6,
+          "sequence": 7,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”le pain”?",
+              "answer": "Bröd",
+              "options": [
+                "Ost",
+                "Mjölk",
+                "Bröd",
+                "Äpple"
+              ],
+              "correctIndex": 2,
+              "explanation": "Le pain betyder bröd.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p1",
+              "topic": "Nourriture",
+              "answerWord": "Le pain"
+            },
+            {
+              "question": "Vad är ”le fromage”?",
+              "answer": "Ost",
+              "options": [
+                "Ost",
+                "Bröd",
+                "Vatten",
+                "Kött"
+              ],
+              "correctIndex": 0,
+              "explanation": "Le fromage betyder ost.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p2",
+              "topic": "Nourriture",
+              "answerWord": "Le fromage"
+            },
+            {
+              "question": "Vad betyder ”une pomme”?",
+              "answer": "Ett äpple",
+              "options": [
+                "Ett päron",
+                "Ett äpple",
+                "En banan",
+                "En apelsin"
+              ],
+              "correctIndex": 1,
+              "explanation": "Une pomme betyder ett äpple.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p3",
+              "topic": "Nourriture",
+              "answerWord": "Une pomme"
+            },
+            {
+              "question": "Vad betyder ”l'eau”?",
+              "answer": "Vatten",
+              "options": [
+                "Mjölk",
+                "Juice",
+                "Te",
+                "Vatten"
+              ],
+              "correctIndex": 3,
+              "explanation": "L'eau betyder vatten.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p4",
+              "topic": "Nourriture",
+              "answerWord": "L'eau"
+            },
+            {
+              "question": "Vad betyder ”le lait”?",
+              "answer": "Mjölk",
+              "options": [
+                "Mjölk",
+                "Kaffe",
+                "Vatten",
+                "Bröd"
+              ],
+              "correctIndex": 0,
+              "explanation": "Le lait betyder mjölk.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p5",
+              "topic": "Nourriture",
+              "answerWord": "Le lait"
+            },
+            {
+              "question": "Vilken frukt är ”une banane”?",
+              "answer": "Banan",
+              "options": [
+                "Äpple",
+                "Banan",
+                "Päron",
+                "Druva"
+              ],
+              "correctIndex": 1,
+              "explanation": "Une banane betyder en banan.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p6",
+              "topic": "Nourriture",
+              "answerWord": "Une banane"
+            },
+            {
+              "question": "Vad betyder ”J'ai faim”?",
+              "answer": "Jag är hungrig",
+              "options": [
+                "Jag är törstig",
+                "Jag är trött",
+                "Jag är hungrig",
+                "Jag är glad"
+              ],
+              "correctIndex": 2,
+              "explanation": "J'ai faim betyder jag är hungrig.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p7",
+              "topic": "Nourriture",
+              "answerWord": "J'ai faim"
+            },
+            {
+              "question": "Vad betyder ”J'ai soif”?",
+              "answer": "Jag är törstig",
+              "options": [
+                "Jag fryser",
+                "Jag är arg",
+                "Jag är hungrig",
+                "Jag är törstig"
+              ],
+              "correctIndex": 3,
+              "explanation": "J'ai soif betyder jag är törstig.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p8",
+              "topic": "Nourriture",
+              "answerWord": "J'ai soif"
+            },
+            {
+              "question": "Vad betyder ”le petit-déjeuner”?",
+              "answer": "Frukost",
+              "options": [
+                "Frukost",
+                "Lunch",
+                "Middag",
+                "Mellanmål"
+              ],
+              "correctIndex": 0,
+              "explanation": "Le petit-déjeuner betyder frukost.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p9",
+              "topic": "Nourriture",
+              "answerWord": "Le petit-déjeuner"
+            },
+            {
+              "question": "Vad betyder ”le dîner”?",
+              "answer": "Middag",
+              "options": [
+                "Frukost",
+                "Middag",
+                "Lunch",
+                "Fika"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le dîner betyder middag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-7-p10",
+              "topic": "Nourriture",
+              "answerWord": "Le dîner"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-8",
+          "title": "Animaux – språk och förståelse",
+          "grade": 6,
+          "sequence": 8,
+          "practiceQuestions": [
+            {
+              "question": "Vilket djur är ”un chien”?",
+              "answer": "En hund",
+              "options": [
+                "En katt",
+                "En häst",
+                "En hund",
+                "En fågel"
+              ],
+              "correctIndex": 2,
+              "explanation": "Un chien betyder en hund.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p1",
+              "topic": "Animaux",
+              "answerWord": "Un chien"
+            },
+            {
+              "question": "Vad betyder ”un chat”?",
+              "answer": "En katt",
+              "options": [
+                "En katt",
+                "En hund",
+                "En fisk",
+                "En ko"
+              ],
+              "correctIndex": 0,
+              "explanation": "Un chat betyder en katt.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p2",
+              "topic": "Animaux",
+              "answerWord": "Un chat"
+            },
+            {
+              "question": "Vilket djur är ”un cheval”?",
+              "answer": "En häst",
+              "options": [
+                "En kanin",
+                "En häst",
+                "En gris",
+                "Ett får"
+              ],
+              "correctIndex": 1,
+              "explanation": "Un cheval betyder en häst.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p3",
+              "topic": "Animaux",
+              "answerWord": "Un cheval"
+            },
+            {
+              "question": "Vad betyder ”un oiseau”?",
+              "answer": "En fågel",
+              "options": [
+                "En fisk",
+                "En hund",
+                "En katt",
+                "En fågel"
+              ],
+              "correctIndex": 3,
+              "explanation": "Un oiseau betyder en fågel.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p4",
+              "topic": "Animaux",
+              "answerWord": "Un oiseau"
+            },
+            {
+              "question": "Vilket djur är ”un poisson”?",
+              "answer": "En fisk",
+              "options": [
+                "En fisk",
+                "En häst",
+                "En fågel",
+                "En ko"
+              ],
+              "correctIndex": 0,
+              "explanation": "Un poisson betyder en fisk.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p5",
+              "topic": "Animaux",
+              "answerWord": "Un poisson"
+            },
+            {
+              "question": "Vad betyder ”une vache”?",
+              "answer": "En ko",
+              "options": [
+                "En get",
+                "En ko",
+                "En gris",
+                "En anka"
+              ],
+              "correctIndex": 1,
+              "explanation": "Une vache betyder en ko.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p6",
+              "topic": "Animaux",
+              "answerWord": "Une vache"
+            },
+            {
+              "question": "Vilket djur är ”un lapin”?",
+              "answer": "En kanin",
+              "options": [
+                "En mus",
+                "En häst",
+                "En kanin",
+                "En hund"
+              ],
+              "correctIndex": 2,
+              "explanation": "Un lapin betyder en kanin.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p7",
+              "topic": "Animaux",
+              "answerWord": "Un lapin"
+            },
+            {
+              "question": "Vad betyder ”un mouton”?",
+              "answer": "Ett får",
+              "options": [
+                "En ko",
+                "En katt",
+                "En fågel",
+                "Ett får"
+              ],
+              "correctIndex": 3,
+              "explanation": "Un mouton betyder ett får.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p8",
+              "topic": "Animaux",
+              "answerWord": "Un mouton"
+            },
+            {
+              "question": "Vilket djur är ”une souris”?",
+              "answer": "En mus",
+              "options": [
+                "En mus",
+                "En kanin",
+                "En orm",
+                "En fisk"
+              ],
+              "correctIndex": 0,
+              "explanation": "Une souris betyder en mus.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p9",
+              "topic": "Animaux",
+              "answerWord": "Une souris"
+            },
+            {
+              "question": "Vad betyder ”un ours”?",
+              "answer": "En björn",
+              "options": [
+                "En varg",
+                "En björn",
+                "En räv",
+                "En älg"
+              ],
+              "correctIndex": 1,
+              "explanation": "Un ours betyder en björn.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-8-p10",
+              "topic": "Animaux",
+              "answerWord": "Un ours"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-9",
+          "title": "Maison – språk och förståelse",
+          "grade": 6,
+          "sequence": 9,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”une maison”?",
+              "answer": "Ett hus",
+              "options": [
+                "En skola",
+                "En gata",
+                "Ett hus",
+                "En trädgård"
+              ],
+              "correctIndex": 2,
+              "explanation": "Une maison betyder ett hus.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p1",
+              "topic": "Maison",
+              "answerWord": "Une maison"
+            },
+            {
+              "question": "Vad är ”une porte”?",
+              "answer": "En dörr",
+              "options": [
+                "En dörr",
+                "Ett fönster",
+                "Ett bord",
+                "En säng"
+              ],
+              "correctIndex": 0,
+              "explanation": "Une porte betyder en dörr.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p2",
+              "topic": "Maison",
+              "answerWord": "Une porte"
+            },
+            {
+              "question": "Vad betyder ”une fenêtre”?",
+              "answer": "Ett fönster",
+              "options": [
+                "En vägg",
+                "Ett fönster",
+                "En stol",
+                "En lampa"
+              ],
+              "correctIndex": 1,
+              "explanation": "Une fenêtre betyder ett fönster.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p3",
+              "topic": "Maison",
+              "answerWord": "Une fenêtre"
+            },
+            {
+              "question": "Vad är ”une chaise”?",
+              "answer": "En stol",
+              "options": [
+                "En säng",
+                "En dörr",
+                "Ett bord",
+                "En stol"
+              ],
+              "correctIndex": 3,
+              "explanation": "Une chaise betyder en stol.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p4",
+              "topic": "Maison",
+              "answerWord": "Une chaise"
+            },
+            {
+              "question": "Vad betyder ”une table”?",
+              "answer": "Ett bord",
+              "options": [
+                "Ett bord",
+                "En stol",
+                "En lampa",
+                "En säng"
+              ],
+              "correctIndex": 0,
+              "explanation": "Une table betyder ett bord.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p5",
+              "topic": "Maison",
+              "answerWord": "Une table"
+            },
+            {
+              "question": "Vad är ”un lit”?",
+              "answer": "En säng",
+              "options": [
+                "Ett kök",
+                "En säng",
+                "Ett fönster",
+                "En trappa"
+              ],
+              "correctIndex": 1,
+              "explanation": "Un lit betyder en säng.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p6",
+              "topic": "Maison",
+              "answerWord": "Un lit"
+            },
+            {
+              "question": "Vad betyder ”une cuisine”?",
+              "answer": "Ett kök",
+              "options": [
+                "Ett badrum",
+                "Ett sovrum",
+                "Ett kök",
+                "En trädgård"
+              ],
+              "correctIndex": 2,
+              "explanation": "Une cuisine betyder ett kök.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p7",
+              "topic": "Maison",
+              "answerWord": "Une cuisine"
+            },
+            {
+              "question": "Vad betyder ”un jardin”?",
+              "answer": "En trädgård",
+              "options": [
+                "En gata",
+                "Ett rum",
+                "En balkong",
+                "En trädgård"
+              ],
+              "correctIndex": 3,
+              "explanation": "Un jardin betyder en trädgård.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p8",
+              "topic": "Maison",
+              "answerWord": "Un jardin"
+            },
+            {
+              "question": "Vad betyder ”la chambre”?",
+              "answer": "Rummet/sovrummet",
+              "options": [
+                "Rummet/sovrummet",
+                "Köket",
+                "Dörren",
+                "Taket"
+              ],
+              "correctIndex": 0,
+              "explanation": "La chambre betyder rum, ofta sovrum.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p9",
+              "topic": "Maison",
+              "answerWord": "La chambre"
+            },
+            {
+              "question": "Vad betyder ”le toit”?",
+              "answer": "Taket",
+              "options": [
+                "Golvet",
+                "Taket",
+                "Fönstret",
+                "Väggen"
+              ],
+              "correctIndex": 1,
+              "explanation": "Le toit betyder taket.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-9-p10",
+              "topic": "Maison",
+              "answerWord": "Le toit"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-10",
+          "title": "Temps et jours – språk och förståelse",
+          "grade": 6,
+          "sequence": 10,
+          "practiceQuestions": [
+            {
+              "question": "Vilken veckodag betyder ”lundi”?",
+              "answer": "Måndag",
+              "options": [
+                "Tisdag",
+                "Onsdag",
+                "Måndag",
+                "Fredag"
+              ],
+              "correctIndex": 2,
+              "explanation": "Lundi betyder måndag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p1",
+              "topic": "Temps et jours",
+              "answerWord": "Lundi"
+            },
+            {
+              "question": "Vad betyder ”mardi”?",
+              "answer": "Tisdag",
+              "options": [
+                "Tisdag",
+                "Måndag",
+                "Torsdag",
+                "Söndag"
+              ],
+              "correctIndex": 0,
+              "explanation": "Mardi betyder tisdag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p2",
+              "topic": "Temps et jours",
+              "answerWord": "Mardi"
+            },
+            {
+              "question": "Vilken dag är ”mercredi”?",
+              "answer": "Onsdag",
+              "options": [
+                "Fredag",
+                "Onsdag",
+                "Lördag",
+                "Tisdag"
+              ],
+              "correctIndex": 1,
+              "explanation": "Mercredi betyder onsdag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p3",
+              "topic": "Temps et jours",
+              "answerWord": "Mercredi"
+            },
+            {
+              "question": "Vad betyder ”jeudi”?",
+              "answer": "Torsdag",
+              "options": [
+                "Måndag",
+                "Söndag",
+                "Onsdag",
+                "Torsdag"
+              ],
+              "correctIndex": 3,
+              "explanation": "Jeudi betyder torsdag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p4",
+              "topic": "Temps et jours",
+              "answerWord": "Jeudi"
+            },
+            {
+              "question": "Vilken veckodag är ”vendredi”?",
+              "answer": "Fredag",
+              "options": [
+                "Fredag",
+                "Torsdag",
+                "Lördag",
+                "Söndag"
+              ],
+              "correctIndex": 0,
+              "explanation": "Vendredi betyder fredag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p5",
+              "topic": "Temps et jours",
+              "answerWord": "Vendredi"
+            },
+            {
+              "question": "Vad betyder ”samedi”?",
+              "answer": "Lördag",
+              "options": [
+                "Måndag",
+                "Lördag",
+                "Tisdag",
+                "Onsdag"
+              ],
+              "correctIndex": 1,
+              "explanation": "Samedi betyder lördag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p6",
+              "topic": "Temps et jours",
+              "answerWord": "Samedi"
+            },
+            {
+              "question": "Vilken dag betyder ”dimanche”?",
+              "answer": "Söndag",
+              "options": [
+                "Fredag",
+                "Torsdag",
+                "Söndag",
+                "Lördag"
+              ],
+              "correctIndex": 2,
+              "explanation": "Dimanche betyder söndag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p7",
+              "topic": "Temps et jours",
+              "answerWord": "Dimanche"
+            },
+            {
+              "question": "Vad betyder ”aujourd'hui”?",
+              "answer": "Idag",
+              "options": [
+                "Imorgon",
+                "Igår",
+                "Snart",
+                "Idag"
+              ],
+              "correctIndex": 3,
+              "explanation": "Aujourd'hui betyder idag.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p8",
+              "topic": "Temps et jours",
+              "answerWord": "Aujourd'hui"
+            },
+            {
+              "question": "Vad betyder ”demain”?",
+              "answer": "Imorgon",
+              "options": [
+                "Imorgon",
+                "Idag",
+                "Igår",
+                "Nu"
+              ],
+              "correctIndex": 0,
+              "explanation": "Demain betyder imorgon.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p9",
+              "topic": "Temps et jours",
+              "answerWord": "Demain"
+            },
+            {
+              "question": "Vad betyder ”hier”?",
+              "answer": "Igår",
+              "options": [
+                "Snart",
+                "Igår",
+                "Imorgon",
+                "Idag"
+              ],
+              "correctIndex": 1,
+              "explanation": "Hier betyder igår.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-10-p10",
+              "topic": "Temps et jours",
+              "answerWord": "Hier"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-11",
+          "title": "Verbes et phrases – språk och förståelse",
+          "grade": 6,
+          "sequence": 11,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”je suis”?",
+              "answer": "Jag är",
+              "options": [
+                "Jag har",
+                "Jag går",
+                "Jag är",
+                "Jag vill"
+              ],
+              "correctIndex": 2,
+              "explanation": "Je suis betyder jag är.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p1",
+              "topic": "Verbes et phrases",
+              "answerWord": "Je suis"
+            },
+            {
+              "question": "Vad betyder ”j'ai”?",
+              "answer": "Jag har",
+              "options": [
+                "Jag har",
+                "Jag är",
+                "Jag gör",
+                "Jag går"
+              ],
+              "correctIndex": 0,
+              "explanation": "J'ai betyder jag har.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p2",
+              "topic": "Verbes et phrases",
+              "answerWord": "J'ai"
+            },
+            {
+              "question": "Vad betyder ”j'aime”?",
+              "answer": "Jag tycker om/jag älskar",
+              "options": [
+                "Jag behöver",
+                "Jag tycker om/jag älskar",
+                "Jag vet",
+                "Jag bor"
+              ],
+              "correctIndex": 1,
+              "explanation": "J'aime betyder jag tycker om eller jag älskar.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p3",
+              "topic": "Verbes et phrases",
+              "answerWord": "J'aime"
+            },
+            {
+              "question": "Hur börjar du artigt säga ”Jag skulle vilja ha …”?",
+              "answer": "Je voudrais…",
+              "options": [
+                "Je sais…",
+                "Je vais…",
+                "Je suis…",
+                "Je voudrais…"
+              ],
+              "correctIndex": 3,
+              "explanation": "Je voudrais används för jag skulle vilja ha.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p4",
+              "topic": "Verbes et phrases",
+              "answerWord": "Je voudrais…"
+            },
+            {
+              "question": "Vad betyder ”Je ne comprends pas”?",
+              "answer": "Jag förstår inte",
+              "options": [
+                "Jag förstår inte",
+                "Jag förstår",
+                "Jag håller med",
+                "Jag vet"
+              ],
+              "correctIndex": 0,
+              "explanation": "Je ne comprends pas betyder jag förstår inte.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p5",
+              "topic": "Verbes et phrases",
+              "answerWord": "Je ne comprends pas"
+            },
+            {
+              "question": "Vad betyder ”Où est… ?”?",
+              "answer": "Var är …?",
+              "options": [
+                "Hur mycket?",
+                "Var är …?",
+                "Vem är …?",
+                "När då?"
+              ],
+              "correctIndex": 1,
+              "explanation": "Où est betyder var är.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p6",
+              "topic": "Verbes et phrases",
+              "answerWord": "Où est… ?"
+            },
+            {
+              "question": "Vad frågar ”Combien ça coûte ?”?",
+              "answer": "Vad kostar det?",
+              "options": [
+                "Var ligger det?",
+                "Vad heter du?",
+                "Vad kostar det?",
+                "Hur mår du?"
+              ],
+              "correctIndex": 2,
+              "explanation": "Frågan betyder vad kostar det?",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p7",
+              "topic": "Verbes et phrases",
+              "answerWord": "Combien ça coûte ?"
+            },
+            {
+              "question": "Vad betyder ”je peux”?",
+              "answer": "Jag kan/får",
+              "options": [
+                "Jag måste",
+                "Jag vill inte",
+                "Jag vet inte",
+                "Jag kan/får"
+              ],
+              "correctIndex": 3,
+              "explanation": "Je peux betyder jag kan eller jag får.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p8",
+              "topic": "Verbes et phrases",
+              "answerWord": "Je peux…"
+            },
+            {
+              "question": "Vad betyder ”parce que”?",
+              "answer": "Därför att",
+              "options": [
+                "Därför att",
+                "Men",
+                "Eller",
+                "Alltid"
+              ],
+              "correctIndex": 0,
+              "explanation": "Parce que betyder därför att.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p9",
+              "topic": "Verbes et phrases",
+              "answerWord": "Parce que"
+            },
+            {
+              "question": "Vad betyder ”mais”?",
+              "answer": "Men",
+              "options": [
+                "Och",
+                "Men",
+                "För att",
+                "Med"
+              ],
+              "correctIndex": 1,
+              "explanation": "Mais betyder men.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-11-p10",
+              "topic": "Verbes et phrases",
+              "answerWord": "Mais"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "franska-block-12",
+          "title": "Prépositions – språk och förståelse",
+          "grade": 6,
+          "sequence": 12,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder prepositionen ”dans”?",
+              "answer": "I/inuti",
+              "options": [
+                "På",
+                "Under",
+                "I/inuti",
+                "Bredvid"
+              ],
+              "correctIndex": 2,
+              "explanation": "Dans betyder i eller inuti.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p1",
+              "topic": "Prépositions",
+              "answerWord": "Dans"
+            },
+            {
+              "question": "Vad betyder ”sur”?",
+              "answer": "På",
+              "options": [
+                "På",
+                "Bakom",
+                "Mellan",
+                "Under"
+              ],
+              "correctIndex": 0,
+              "explanation": "Sur betyder på.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p2",
+              "topic": "Prépositions",
+              "answerWord": "Sur"
+            },
+            {
+              "question": "Vad betyder ”sous”?",
+              "answer": "Under",
+              "options": [
+                "Över",
+                "Under",
+                "Framför",
+                "Bredvid"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sous betyder under.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p3",
+              "topic": "Prépositions",
+              "answerWord": "Sous"
+            },
+            {
+              "question": "Vad betyder ”devant”?",
+              "answer": "Framför",
+              "options": [
+                "Bakom",
+                "Mellan",
+                "Över",
+                "Framför"
+              ],
+              "correctIndex": 3,
+              "explanation": "Devant betyder framför.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p4",
+              "topic": "Prépositions",
+              "answerWord": "Devant"
+            },
+            {
+              "question": "Vad betyder ”derrière”?",
+              "answer": "Bakom",
+              "options": [
+                "Bakom",
+                "Framför",
+                "Under",
+                "I"
+              ],
+              "correctIndex": 0,
+              "explanation": "Derrière betyder bakom.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p5",
+              "topic": "Prépositions",
+              "answerWord": "Derrière"
+            },
+            {
+              "question": "Vad betyder ”à côté de”?",
+              "answer": "Bredvid",
+              "options": [
+                "Långt från",
+                "Bredvid",
+                "Mellan",
+                "Inuti"
+              ],
+              "correctIndex": 1,
+              "explanation": "À côté de betyder bredvid.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p6",
+              "topic": "Prépositions",
+              "answerWord": "À côté de"
+            },
+            {
+              "question": "Vad betyder ”entre”?",
+              "answer": "Mellan",
+              "options": [
+                "På",
+                "Under",
+                "Mellan",
+                "Bakom"
+              ],
+              "correctIndex": 2,
+              "explanation": "Entre betyder mellan.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p7",
+              "topic": "Prépositions",
+              "answerWord": "Entre"
+            },
+            {
+              "question": "Vad betyder ”près de”?",
+              "answer": "Nära",
+              "options": [
+                "Långt bort från",
+                "Bakom",
+                "Över",
+                "Nära"
+              ],
+              "correctIndex": 3,
+              "explanation": "Près de betyder nära.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p8",
+              "topic": "Prépositions",
+              "answerWord": "Près de"
+            },
+            {
+              "question": "Vad betyder ”loin de”?",
+              "answer": "Långt från",
+              "options": [
+                "Långt från",
+                "Nära",
+                "I",
+                "Bredvid"
+              ],
+              "correctIndex": 0,
+              "explanation": "Loin de betyder långt från.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p9",
+              "topic": "Prépositions",
+              "answerWord": "Loin de"
+            },
+            {
+              "question": "Vad betyder ”à gauche”?",
+              "answer": "Till vänster",
+              "options": [
+                "Till höger",
+                "Till vänster",
+                "Rakt fram",
+                "Bakåt"
+              ],
+              "correctIndex": 1,
+              "explanation": "À gauche betyder till vänster.",
+              "grade": 6,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "fr-12-p10",
+              "topic": "Prépositions",
+              "answerWord": "À gauche"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        }
+      ]
+    },
+    "tyska": {
+      "name": "Tyska",
+      "blocks": [
+        {
+          "id": "tyska-block-1",
+          "title": "Begrüßungen – språk och förståelse",
+          "grade": 5,
+          "sequence": 1,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”Hallo” på tyska?",
+              "answer": "Hej",
+              "options": [
+                "Hej",
+                "Tack",
+                "Hej då",
+                "Förlåt"
+              ],
+              "correctIndex": 0,
+              "explanation": "Hallo betyder hej.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p1",
+              "topic": "Begrüßungen",
+              "answerWord": "Hallo"
+            },
+            {
+              "question": "Vad betyder ”Guten Morgen”?",
+              "answer": "God morgon",
+              "options": [
+                "God kväll",
+                "God morgon",
+                "God natt",
+                "Hej då"
+              ],
+              "correctIndex": 1,
+              "explanation": "Guten Morgen betyder god morgon.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p2",
+              "topic": "Begrüßungen",
+              "answerWord": "Guten Morgen"
+            },
+            {
+              "question": "Vad betyder ”Guten Tag”?",
+              "answer": "God dag",
+              "options": [
+                "God natt",
+                "Tack så mycket",
+                "God dag",
+                "Varsågod"
+              ],
+              "correctIndex": 2,
+              "explanation": "Guten Tag betyder god dag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p3",
+              "topic": "Begrüßungen",
+              "answerWord": "Guten Tag"
+            },
+            {
+              "question": "Hur hälsar man ”god kväll” på tyska?",
+              "answer": "Guten Abend",
+              "options": [
+                "Gute Nacht",
+                "Auf Wiedersehen",
+                "Bitte",
+                "Guten Abend"
+              ],
+              "correctIndex": 3,
+              "explanation": "Guten Abend betyder god kväll.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p4",
+              "topic": "Begrüßungen",
+              "answerWord": "Guten Abend"
+            },
+            {
+              "question": "Vad betyder ”Auf Wiedersehen”?",
+              "answer": "Hej då",
+              "options": [
+                "Hej då",
+                "God morgon",
+                "Välkommen",
+                "Tack"
+              ],
+              "correctIndex": 0,
+              "explanation": "Auf Wiedersehen betyder hej då.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p5",
+              "topic": "Begrüßungen",
+              "answerWord": "Auf Wiedersehen"
+            },
+            {
+              "question": "Vilket ord är ett informellt ”hej då”?",
+              "answer": "Tschüss",
+              "options": [
+                "Bitte",
+                "Tschüss",
+                "Hallo",
+                "Ja"
+              ],
+              "correctIndex": 1,
+              "explanation": "Tschüss är ett informellt hej då.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p6",
+              "topic": "Begrüßungen",
+              "answerWord": "Tschüss"
+            },
+            {
+              "question": "Vad betyder ”Danke”?",
+              "answer": "Tack",
+              "options": [
+                "Snälla",
+                "Förlåt",
+                "Tack",
+                "Nej"
+              ],
+              "correctIndex": 2,
+              "explanation": "Danke betyder tack.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p7",
+              "topic": "Begrüßungen",
+              "answerWord": "Danke"
+            },
+            {
+              "question": "Vad kan ”Bitte” betyda?",
+              "answer": "Varsågod/snälla",
+              "options": [
+                "Aldrig",
+                "Igår",
+                "Kanske",
+                "Varsågod/snälla"
+              ],
+              "correctIndex": 3,
+              "explanation": "Bitte används bland annat för varsågod och snälla.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p8",
+              "topic": "Begrüßungen",
+              "answerWord": "Bitte"
+            },
+            {
+              "question": "Vad betyder ”Entschuldigung”?",
+              "answer": "Ursäkta/förlåt",
+              "options": [
+                "Ursäkta/förlåt",
+                "God morgon",
+                "Hej då",
+                "Tack"
+              ],
+              "correctIndex": 0,
+              "explanation": "Entschuldigung betyder ursäkta eller förlåt.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p9",
+              "topic": "Begrüßungen",
+              "answerWord": "Entschuldigung"
+            },
+            {
+              "question": "Vad betyder ”Wie geht's?”?",
+              "answer": "Hur mår du?",
+              "options": [
+                "Vad heter du?",
+                "Hur mår du?",
+                "Var bor du?",
+                "Hur gammal är du?"
+              ],
+              "correctIndex": 1,
+              "explanation": "Wie geht's betyder hur mår du?",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-1-p10",
+              "topic": "Begrüßungen",
+              "answerWord": "Wie geht's?"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-2",
+          "title": "Sich vorstellen – språk och förståelse",
+          "grade": 5,
+          "sequence": 2,
+          "practiceQuestions": [
+            {
+              "question": "Hur säger du ”Jag heter …” på tyska?",
+              "answer": "Ich heiße…",
+              "options": [
+                "Ich wohne…",
+                "Ich mag…",
+                "Ich heiße…",
+                "Ich bin… Jahre alt"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ich heiße betyder jag heter.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p1",
+              "topic": "Sich vorstellen",
+              "answerWord": "Ich heiße…"
+            },
+            {
+              "question": "Vad betyder ”Wie heißt du?”?",
+              "answer": "Vad heter du?",
+              "options": [
+                "Vad heter du?",
+                "Var bor du?",
+                "Hur mår du?",
+                "Vad gillar du?"
+              ],
+              "correctIndex": 0,
+              "explanation": "Wie heißt du betyder vad heter du?",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p2",
+              "topic": "Sich vorstellen",
+              "answerWord": "Wie heißt du?"
+            },
+            {
+              "question": "Vad betyder meningen?",
+              "answer": "Jag är tolv år",
+              "options": [
+                "Jag har tolv böcker",
+                "Jag är tolv år",
+                "Jag bor på tolv",
+                "Jag heter tolv"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ich bin zwölf Jahre alt betyder jag är tolv år.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p3",
+              "topic": "Sich vorstellen",
+              "answerWord": "Ich bin zwölf Jahre alt"
+            },
+            {
+              "question": "Vad betyder ”Ich wohne in Schweden”?",
+              "answer": "Jag bor i Sverige",
+              "options": [
+                "Jag talar tyska",
+                "Jag kommer från skolan",
+                "Jag gillar Sverige",
+                "Jag bor i Sverige"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ich wohne in Schweden betyder jag bor i Sverige.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p4",
+              "topic": "Sich vorstellen",
+              "answerWord": "Ich wohne in Schweden"
+            },
+            {
+              "question": "Vad betyder meningen?",
+              "answer": "Jag kommer från Sverige",
+              "options": [
+                "Jag kommer från Sverige",
+                "Jag bor i Tyskland",
+                "Jag går till Sverige",
+                "Jag talar svenska"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ich komme aus Schweden betyder jag kommer från Sverige.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p5",
+              "topic": "Sich vorstellen",
+              "answerWord": "Ich komme aus Schweden"
+            },
+            {
+              "question": "Vad frågar ”Wie alt bist du?”?",
+              "answer": "Hur gammal är du?",
+              "options": [
+                "Var bor du?",
+                "Hur gammal är du?",
+                "Vad heter du?",
+                "Hur mår du?"
+              ],
+              "correctIndex": 1,
+              "explanation": "Frågan betyder hur gammal är du?",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p6",
+              "topic": "Sich vorstellen",
+              "answerWord": "Wie alt bist du?"
+            },
+            {
+              "question": "Vad betyder ”Mir geht es gut”?",
+              "answer": "Jag mår bra",
+              "options": [
+                "Jag är hungrig",
+                "Jag är sen",
+                "Jag mår bra",
+                "Jag heter bra"
+              ],
+              "correctIndex": 2,
+              "explanation": "Mir geht es gut betyder jag mår bra.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p7",
+              "topic": "Sich vorstellen",
+              "answerWord": "Mir geht es gut"
+            },
+            {
+              "question": "Vad betyder ”Freut mich” när man träffar någon?",
+              "answer": "Trevligt att träffas",
+              "options": [
+                "Jag vet inte",
+                "Jag är trött",
+                "Vi ses imorgon",
+                "Trevligt att träffas"
+              ],
+              "correctIndex": 3,
+              "explanation": "Freut mich betyder trevligt att träffas.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p8",
+              "topic": "Sich vorstellen",
+              "answerWord": "Freut mich"
+            },
+            {
+              "question": "Vad betyder ”Und du?”?",
+              "answer": "Och du?",
+              "options": [
+                "Och du?",
+                "Varför?",
+                "Hur mycket?",
+                "Vem?"
+              ],
+              "correctIndex": 0,
+              "explanation": "Und du betyder och du.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p9",
+              "topic": "Sich vorstellen",
+              "answerWord": "Und du?"
+            },
+            {
+              "question": "Vad betyder meningen?",
+              "answer": "Jag talar lite tyska",
+              "options": [
+                "Jag förstår allt",
+                "Jag talar lite tyska",
+                "Jag bor i Tyskland",
+                "Jag lär ut tyska"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ein bisschen betyder lite/grann.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-2-p10",
+              "topic": "Sich vorstellen",
+              "answerWord": "Ich spreche ein bisschen Deutsch"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-3",
+          "title": "Zahlen – språk och förståelse",
+          "grade": 5,
+          "sequence": 3,
+          "practiceQuestions": [
+            {
+              "question": "Vilket tal betyder ”eins”?",
+              "answer": "Ett",
+              "options": [
+                "Två",
+                "Tre",
+                "Ett",
+                "Fyra"
+              ],
+              "correctIndex": 2,
+              "explanation": "Eins betyder ett.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p1",
+              "topic": "Zahlen",
+              "answerWord": "Eins"
+            },
+            {
+              "question": "Vad betyder ”zwei”?",
+              "answer": "Två",
+              "options": [
+                "Två",
+                "Tio",
+                "Tolv",
+                "Tre"
+              ],
+              "correctIndex": 0,
+              "explanation": "Zwei betyder två.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p2",
+              "topic": "Zahlen",
+              "answerWord": "Zwei"
+            },
+            {
+              "question": "Vilket tal betyder ”drei”?",
+              "answer": "Tre",
+              "options": [
+                "Fem",
+                "Tre",
+                "Sju",
+                "Fyra"
+              ],
+              "correctIndex": 1,
+              "explanation": "Drei betyder tre.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p3",
+              "topic": "Zahlen",
+              "answerWord": "Drei"
+            },
+            {
+              "question": "Vad betyder ”vier”?",
+              "answer": "Fyra",
+              "options": [
+                "Sex",
+                "Åtta",
+                "Tre",
+                "Fyra"
+              ],
+              "correctIndex": 3,
+              "explanation": "Vier betyder fyra.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p4",
+              "topic": "Zahlen",
+              "answerWord": "Vier"
+            },
+            {
+              "question": "Vilket tal är ”fünf”?",
+              "answer": "Fem",
+              "options": [
+                "Fem",
+                "Fyra",
+                "Sex",
+                "Nio"
+              ],
+              "correctIndex": 0,
+              "explanation": "Fünf betyder fem.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p5",
+              "topic": "Zahlen",
+              "answerWord": "Fünf"
+            },
+            {
+              "question": "Vad betyder ”sechs”?",
+              "answer": "Sex",
+              "options": [
+                "Sju",
+                "Sex",
+                "Åtta",
+                "Fem"
+              ],
+              "correctIndex": 1,
+              "explanation": "Sechs betyder sex.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p6",
+              "topic": "Zahlen",
+              "answerWord": "Sechs"
+            },
+            {
+              "question": "Vilket tal betyder ”sieben”?",
+              "answer": "Sju",
+              "options": [
+                "Tio",
+                "Sex",
+                "Sju",
+                "Nio"
+              ],
+              "correctIndex": 2,
+              "explanation": "Sieben betyder sju.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p7",
+              "topic": "Zahlen",
+              "answerWord": "Sieben"
+            },
+            {
+              "question": "Vad betyder ”acht”?",
+              "answer": "Åtta",
+              "options": [
+                "Fem",
+                "Sex",
+                "Sju",
+                "Åtta"
+              ],
+              "correctIndex": 3,
+              "explanation": "Acht betyder åtta.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p8",
+              "topic": "Zahlen",
+              "answerWord": "Acht"
+            },
+            {
+              "question": "Vilket tal är ”neun”?",
+              "answer": "Nio",
+              "options": [
+                "Nio",
+                "Noll",
+                "Tio",
+                "Åtta"
+              ],
+              "correctIndex": 0,
+              "explanation": "Neun betyder nio.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p9",
+              "topic": "Zahlen",
+              "answerWord": "Neun"
+            },
+            {
+              "question": "Vad betyder ”zehn”?",
+              "answer": "Tio",
+              "options": [
+                "Tolv",
+                "Tio",
+                "Elva",
+                "Två"
+              ],
+              "correctIndex": 1,
+              "explanation": "Zehn betyder tio.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-3-p10",
+              "topic": "Zahlen",
+              "answerWord": "Zehn"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-4",
+          "title": "Farben – språk och förståelse",
+          "grade": 5,
+          "sequence": 4,
+          "practiceQuestions": [
+            {
+              "question": "Vilken färg betyder ”rot”?",
+              "answer": "Röd",
+              "options": [
+                "Blå",
+                "Grön",
+                "Röd",
+                "Gul"
+              ],
+              "correctIndex": 2,
+              "explanation": "Rot betyder röd.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p1",
+              "topic": "Farben",
+              "answerWord": "Rot"
+            },
+            {
+              "question": "Vad betyder ”blau”?",
+              "answer": "Blå",
+              "options": [
+                "Blå",
+                "Röd",
+                "Svart",
+                "Vit"
+              ],
+              "correctIndex": 0,
+              "explanation": "Blau betyder blå.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p2",
+              "topic": "Farben",
+              "answerWord": "Blau"
+            },
+            {
+              "question": "Vilken färg är ”grün”?",
+              "answer": "Grön",
+              "options": [
+                "Rosa",
+                "Grön",
+                "Lila",
+                "Brun"
+              ],
+              "correctIndex": 1,
+              "explanation": "Grün betyder grön.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p3",
+              "topic": "Farben",
+              "answerWord": "Grün"
+            },
+            {
+              "question": "Vad betyder ”gelb”?",
+              "answer": "Gul",
+              "options": [
+                "Blå",
+                "Vit",
+                "Grå",
+                "Gul"
+              ],
+              "correctIndex": 3,
+              "explanation": "Gelb betyder gul.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p4",
+              "topic": "Farben",
+              "answerWord": "Gelb"
+            },
+            {
+              "question": "Vilken färg betyder ”schwarz”?",
+              "answer": "Svart",
+              "options": [
+                "Svart",
+                "Vit",
+                "Grå",
+                "Orange"
+              ],
+              "correctIndex": 0,
+              "explanation": "Schwarz betyder svart.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p5",
+              "topic": "Farben",
+              "answerWord": "Schwarz"
+            },
+            {
+              "question": "Vad betyder ”weiß”?",
+              "answer": "Vit",
+              "options": [
+                "Röd",
+                "Vit",
+                "Grön",
+                "Gul"
+              ],
+              "correctIndex": 1,
+              "explanation": "Weiß betyder vit.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p6",
+              "topic": "Farben",
+              "answerWord": "Weiß"
+            },
+            {
+              "question": "Vilken färg är ”rosa” på tyska?",
+              "answer": "Rosa",
+              "options": [
+                "Brun",
+                "Blå",
+                "Rosa",
+                "Svart"
+              ],
+              "correctIndex": 2,
+              "explanation": "Rosa betyder rosa.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p7",
+              "topic": "Farben",
+              "answerWord": "Rosa"
+            },
+            {
+              "question": "Vad betyder ”lila” på tyska?",
+              "answer": "Lila",
+              "options": [
+                "Grön",
+                "Orange",
+                "Gul",
+                "Lila"
+              ],
+              "correctIndex": 3,
+              "explanation": "Lila betyder lila.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p8",
+              "topic": "Farben",
+              "answerWord": "Lila"
+            },
+            {
+              "question": "Vilken färg heter ”orange” på tyska?",
+              "answer": "Orange",
+              "options": [
+                "Orange",
+                "Röd",
+                "Grön",
+                "Vit"
+              ],
+              "correctIndex": 0,
+              "explanation": "Orange betyder orange.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p9",
+              "topic": "Farben",
+              "answerWord": "Orange"
+            },
+            {
+              "question": "Vad betyder ”grau”?",
+              "answer": "Grå",
+              "options": [
+                "Rosa",
+                "Grå",
+                "Blå",
+                "Gul"
+              ],
+              "correctIndex": 1,
+              "explanation": "Grau betyder grå.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-4-p10",
+              "topic": "Farben",
+              "answerWord": "Grau"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-5",
+          "title": "Familie – språk och förståelse",
+          "grade": 5,
+          "sequence": 5,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”die Mutter”?",
+              "answer": "Mamma",
+              "options": [
+                "Pappa",
+                "Syster",
+                "Mamma",
+                "Bror"
+              ],
+              "correctIndex": 2,
+              "explanation": "Die Mutter betyder mamma.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p1",
+              "topic": "Familie",
+              "answerWord": "Die Mutter"
+            },
+            {
+              "question": "Vad betyder ”der Vater”?",
+              "answer": "Pappa",
+              "options": [
+                "Pappa",
+                "Mamma",
+                "Dotter",
+                "Mormor"
+              ],
+              "correctIndex": 0,
+              "explanation": "Der Vater betyder pappa.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p2",
+              "topic": "Familie",
+              "answerWord": "Der Vater"
+            },
+            {
+              "question": "Vem är ”der Bruder”?",
+              "answer": "Bror",
+              "options": [
+                "Syster",
+                "Bror",
+                "Farfar",
+                "Son"
+              ],
+              "correctIndex": 1,
+              "explanation": "Der Bruder betyder bror.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p3",
+              "topic": "Familie",
+              "answerWord": "Der Bruder"
+            },
+            {
+              "question": "Vad betyder ”die Schwester”?",
+              "answer": "Syster",
+              "options": [
+                "Mamma",
+                "Faster",
+                "Far",
+                "Syster"
+              ],
+              "correctIndex": 3,
+              "explanation": "Die Schwester betyder syster.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p4",
+              "topic": "Familie",
+              "answerWord": "Die Schwester"
+            },
+            {
+              "question": "Vad betyder ”die Eltern”?",
+              "answer": "Föräldrarna",
+              "options": [
+                "Föräldrarna",
+                "Barnen",
+                "Vännerna",
+                "Lärarna"
+              ],
+              "correctIndex": 0,
+              "explanation": "Die Eltern betyder föräldrarna.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p5",
+              "topic": "Familie",
+              "answerWord": "Die Eltern"
+            },
+            {
+              "question": "Vad betyder ”die Großmutter”?",
+              "answer": "Mormor/farmor",
+              "options": [
+                "Dotter",
+                "Mormor/farmor",
+                "Syster",
+                "Faster"
+              ],
+              "correctIndex": 1,
+              "explanation": "Die Großmutter betyder mormor eller farmor.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p6",
+              "topic": "Familie",
+              "answerWord": "Die Großmutter"
+            },
+            {
+              "question": "Vad betyder ”der Großvater”?",
+              "answer": "Morfar/farfar",
+              "options": [
+                "Bror",
+                "Far",
+                "Morfar/farfar",
+                "Son"
+              ],
+              "correctIndex": 2,
+              "explanation": "Der Großvater betyder morfar eller farfar.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p7",
+              "topic": "Familie",
+              "answerWord": "Der Großvater"
+            },
+            {
+              "question": "Vad betyder ”die Familie”?",
+              "answer": "Familjen",
+              "options": [
+                "Skolan",
+                "Huset",
+                "Vännen",
+                "Familjen"
+              ],
+              "correctIndex": 3,
+              "explanation": "Die Familie betyder familjen.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p8",
+              "topic": "Familie",
+              "answerWord": "Die Familie"
+            },
+            {
+              "question": "Vad betyder ”der Sohn”?",
+              "answer": "Sonen",
+              "options": [
+                "Sonen",
+                "Dottern",
+                "Pappan",
+                "Kusinen"
+              ],
+              "correctIndex": 0,
+              "explanation": "Der Sohn betyder sonen.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p9",
+              "topic": "Familie",
+              "answerWord": "Der Sohn"
+            },
+            {
+              "question": "Vad betyder ”die Tochter”?",
+              "answer": "Dottern",
+              "options": [
+                "Mamman",
+                "Dottern",
+                "Brorsan",
+                "Mormor"
+              ],
+              "correctIndex": 1,
+              "explanation": "Die Tochter betyder dottern.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-5-p10",
+              "topic": "Familie",
+              "answerWord": "Die Tochter"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-6",
+          "title": "Schule – språk och förståelse",
+          "grade": 5,
+          "sequence": 6,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”ein Buch”?",
+              "answer": "En bok",
+              "options": [
+                "En penna",
+                "En skola",
+                "En bok",
+                "En stol"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ein Buch betyder en bok.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p1",
+              "topic": "Schule",
+              "answerWord": "Ein Buch"
+            },
+            {
+              "question": "Vad är ”ein Stift”?",
+              "answer": "En penna",
+              "options": [
+                "En penna",
+                "En väska",
+                "En bok",
+                "En dörr"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ein Stift betyder en penna.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p2",
+              "topic": "Schule",
+              "answerWord": "Ein Stift"
+            },
+            {
+              "question": "Vad betyder ”die Schule”?",
+              "answer": "Skolan",
+              "options": [
+                "En lektion",
+                "Skolan",
+                "En lärare",
+                "En elev"
+              ],
+              "correctIndex": 1,
+              "explanation": "Die Schule betyder skolan.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p3",
+              "topic": "Schule",
+              "answerWord": "Die Schule"
+            },
+            {
+              "question": "Vem är ”ein Lehrer”?",
+              "answer": "En lärare",
+              "options": [
+                "En elev",
+                "En rektor",
+                "En förälder",
+                "En lärare"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ein Lehrer betyder en manlig lärare.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p4",
+              "topic": "Schule",
+              "answerWord": "Ein Lehrer"
+            },
+            {
+              "question": "Vad betyder ”ein Schüler”?",
+              "answer": "En elev",
+              "options": [
+                "En elev",
+                "En bok",
+                "En penna",
+                "En lektion"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ein Schüler betyder en pojke/manlig elev.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p5",
+              "topic": "Schule",
+              "answerWord": "Ein Schüler"
+            },
+            {
+              "question": "Vad är ”ein Heft”?",
+              "answer": "Ett häfte",
+              "options": [
+                "En tavla",
+                "Ett häfte",
+                "En linjal",
+                "En väska"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ein Heft betyder ett häfte.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p6",
+              "topic": "Schule",
+              "answerWord": "Ein Heft"
+            },
+            {
+              "question": "Vad betyder ”ein Lineal”?",
+              "answer": "En linjal",
+              "options": [
+                "En bok",
+                "En penna",
+                "En linjal",
+                "En stol"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ein Lineal betyder en linjal.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p7",
+              "topic": "Schule",
+              "answerWord": "Ein Lineal"
+            },
+            {
+              "question": "Vad betyder ”eine Tasche”?",
+              "answer": "En väska",
+              "options": [
+                "En dörr",
+                "Ett sudd",
+                "En lärare",
+                "En väska"
+              ],
+              "correctIndex": 3,
+              "explanation": "Eine Tasche betyder en väska.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p8",
+              "topic": "Schule",
+              "answerWord": "Eine Tasche"
+            },
+            {
+              "question": "Vad betyder verbet ”lesen”?",
+              "answer": "Läsa",
+              "options": [
+                "Läsa",
+                "Skriva",
+                "Springa",
+                "Äta"
+              ],
+              "correctIndex": 0,
+              "explanation": "Lesen betyder läsa.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p9",
+              "topic": "Schule",
+              "answerWord": "Lesen"
+            },
+            {
+              "question": "Vad betyder verbet ”schreiben”?",
+              "answer": "Skriva",
+              "options": [
+                "Tala",
+                "Skriva",
+                "Rita",
+                "Sova"
+              ],
+              "correctIndex": 1,
+              "explanation": "Schreiben betyder skriva.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-6-p10",
+              "topic": "Schule",
+              "answerWord": "Schreiben"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-7",
+          "title": "Essen und Trinken – språk och förståelse",
+          "grade": 5,
+          "sequence": 7,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”das Brot”?",
+              "answer": "Bröd",
+              "options": [
+                "Ost",
+                "Mjölk",
+                "Bröd",
+                "Äpple"
+              ],
+              "correctIndex": 2,
+              "explanation": "Das Brot betyder bröd.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p1",
+              "topic": "Essen und Trinken",
+              "answerWord": "Das Brot"
+            },
+            {
+              "question": "Vad är ”der Käse”?",
+              "answer": "Ost",
+              "options": [
+                "Ost",
+                "Bröd",
+                "Vatten",
+                "Kött"
+              ],
+              "correctIndex": 0,
+              "explanation": "Der Käse betyder ost.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p2",
+              "topic": "Essen und Trinken",
+              "answerWord": "Der Käse"
+            },
+            {
+              "question": "Vad betyder ”ein Apfel”?",
+              "answer": "Ett äpple",
+              "options": [
+                "Ett päron",
+                "Ett äpple",
+                "En banan",
+                "En apelsin"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ein Apfel betyder ett äpple.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p3",
+              "topic": "Essen und Trinken",
+              "answerWord": "Ein Apfel"
+            },
+            {
+              "question": "Vad betyder ”das Wasser”?",
+              "answer": "Vatten",
+              "options": [
+                "Mjölk",
+                "Juice",
+                "Te",
+                "Vatten"
+              ],
+              "correctIndex": 3,
+              "explanation": "Das Wasser betyder vatten.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p4",
+              "topic": "Essen und Trinken",
+              "answerWord": "Das Wasser"
+            },
+            {
+              "question": "Vad betyder ”die Milch”?",
+              "answer": "Mjölk",
+              "options": [
+                "Mjölk",
+                "Kaffe",
+                "Vatten",
+                "Bröd"
+              ],
+              "correctIndex": 0,
+              "explanation": "Die Milch betyder mjölk.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p5",
+              "topic": "Essen und Trinken",
+              "answerWord": "Die Milch"
+            },
+            {
+              "question": "Vilken frukt är ”eine Banane”?",
+              "answer": "Banan",
+              "options": [
+                "Äpple",
+                "Banan",
+                "Päron",
+                "Druva"
+              ],
+              "correctIndex": 1,
+              "explanation": "Eine Banane betyder en banan.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p6",
+              "topic": "Essen und Trinken",
+              "answerWord": "Eine Banane"
+            },
+            {
+              "question": "Vad betyder ”Ich habe Hunger”?",
+              "answer": "Jag är hungrig",
+              "options": [
+                "Jag är törstig",
+                "Jag är trött",
+                "Jag är hungrig",
+                "Jag är glad"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ich habe Hunger betyder jag är hungrig.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p7",
+              "topic": "Essen und Trinken",
+              "answerWord": "Ich habe Hunger"
+            },
+            {
+              "question": "Vad betyder ”Ich habe Durst”?",
+              "answer": "Jag är törstig",
+              "options": [
+                "Jag fryser",
+                "Jag är arg",
+                "Jag är hungrig",
+                "Jag är törstig"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ich habe Durst betyder jag är törstig.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p8",
+              "topic": "Essen und Trinken",
+              "answerWord": "Ich habe Durst"
+            },
+            {
+              "question": "Vad betyder ”das Frühstück”?",
+              "answer": "Frukost",
+              "options": [
+                "Frukost",
+                "Lunch",
+                "Middag",
+                "Mellanmål"
+              ],
+              "correctIndex": 0,
+              "explanation": "Das Frühstück betyder frukost.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p9",
+              "topic": "Essen und Trinken",
+              "answerWord": "Das Frühstück"
+            },
+            {
+              "question": "Vad betyder ”das Abendessen”?",
+              "answer": "Middag",
+              "options": [
+                "Frukost",
+                "Middag",
+                "Lunch",
+                "Fika"
+              ],
+              "correctIndex": 1,
+              "explanation": "Das Abendessen betyder kvällsmat/middag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-7-p10",
+              "topic": "Essen und Trinken",
+              "answerWord": "Das Abendessen"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-8",
+          "title": "Tiere – språk och förståelse",
+          "grade": 5,
+          "sequence": 8,
+          "practiceQuestions": [
+            {
+              "question": "Vilket djur är ”ein Hund”?",
+              "answer": "En hund",
+              "options": [
+                "En katt",
+                "En häst",
+                "En hund",
+                "En fågel"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ein Hund betyder en hund.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p1",
+              "topic": "Tiere",
+              "answerWord": "Ein Hund"
+            },
+            {
+              "question": "Vad betyder ”eine Katze”?",
+              "answer": "En katt",
+              "options": [
+                "En katt",
+                "En hund",
+                "En fisk",
+                "En ko"
+              ],
+              "correctIndex": 0,
+              "explanation": "Eine Katze betyder en katt.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p2",
+              "topic": "Tiere",
+              "answerWord": "Eine Katze"
+            },
+            {
+              "question": "Vilket djur är ”ein Pferd”?",
+              "answer": "En häst",
+              "options": [
+                "En kanin",
+                "En häst",
+                "En gris",
+                "Ett får"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ein Pferd betyder en häst.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p3",
+              "topic": "Tiere",
+              "answerWord": "Ein Pferd"
+            },
+            {
+              "question": "Vad betyder ”ein Vogel”?",
+              "answer": "En fågel",
+              "options": [
+                "En fisk",
+                "En hund",
+                "En katt",
+                "En fågel"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ein Vogel betyder en fågel.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p4",
+              "topic": "Tiere",
+              "answerWord": "Ein Vogel"
+            },
+            {
+              "question": "Vilket djur är ”ein Fisch”?",
+              "answer": "En fisk",
+              "options": [
+                "En fisk",
+                "En häst",
+                "En fågel",
+                "En ko"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ein Fisch betyder en fisk.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p5",
+              "topic": "Tiere",
+              "answerWord": "Ein Fisch"
+            },
+            {
+              "question": "Vad betyder ”eine Kuh”?",
+              "answer": "En ko",
+              "options": [
+                "En get",
+                "En ko",
+                "En gris",
+                "En anka"
+              ],
+              "correctIndex": 1,
+              "explanation": "Eine Kuh betyder en ko.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p6",
+              "topic": "Tiere",
+              "answerWord": "Eine Kuh"
+            },
+            {
+              "question": "Vilket djur är ”ein Kaninchen”?",
+              "answer": "En kanin",
+              "options": [
+                "En mus",
+                "En häst",
+                "En kanin",
+                "En hund"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ein Kaninchen betyder en kanin.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p7",
+              "topic": "Tiere",
+              "answerWord": "Ein Kaninchen"
+            },
+            {
+              "question": "Vad betyder ”ein Schaf”?",
+              "answer": "Ett får",
+              "options": [
+                "En ko",
+                "En katt",
+                "En fågel",
+                "Ett får"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ein Schaf betyder ett får.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p8",
+              "topic": "Tiere",
+              "answerWord": "Ein Schaf"
+            },
+            {
+              "question": "Vilket djur är ”eine Maus”?",
+              "answer": "En mus",
+              "options": [
+                "En mus",
+                "En kanin",
+                "En orm",
+                "En fisk"
+              ],
+              "correctIndex": 0,
+              "explanation": "Eine Maus betyder en mus.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p9",
+              "topic": "Tiere",
+              "answerWord": "Eine Maus"
+            },
+            {
+              "question": "Vad betyder ”ein Bär”?",
+              "answer": "En björn",
+              "options": [
+                "En varg",
+                "En björn",
+                "En räv",
+                "En älg"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ein Bär betyder en björn.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-8-p10",
+              "topic": "Tiere",
+              "answerWord": "Ein Bär"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-9",
+          "title": "Zuhause – språk och förståelse",
+          "grade": 5,
+          "sequence": 9,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”ein Haus”?",
+              "answer": "Ett hus",
+              "options": [
+                "En skola",
+                "En gata",
+                "Ett hus",
+                "En trädgård"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ein Haus betyder ett hus.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p1",
+              "topic": "Zuhause",
+              "answerWord": "Ein Haus"
+            },
+            {
+              "question": "Vad är ”eine Tür”?",
+              "answer": "En dörr",
+              "options": [
+                "En dörr",
+                "Ett fönster",
+                "Ett bord",
+                "En säng"
+              ],
+              "correctIndex": 0,
+              "explanation": "Eine Tür betyder en dörr.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p2",
+              "topic": "Zuhause",
+              "answerWord": "Eine Tür"
+            },
+            {
+              "question": "Vad betyder ”ein Fenster”?",
+              "answer": "Ett fönster",
+              "options": [
+                "En vägg",
+                "Ett fönster",
+                "En stol",
+                "En lampa"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ein Fenster betyder ett fönster.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p3",
+              "topic": "Zuhause",
+              "answerWord": "Ein Fenster"
+            },
+            {
+              "question": "Vad är ”ein Stuhl”?",
+              "answer": "En stol",
+              "options": [
+                "En säng",
+                "En dörr",
+                "Ett bord",
+                "En stol"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ein Stuhl betyder en stol.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p4",
+              "topic": "Zuhause",
+              "answerWord": "Ein Stuhl"
+            },
+            {
+              "question": "Vad betyder ”ein Tisch”?",
+              "answer": "Ett bord",
+              "options": [
+                "Ett bord",
+                "En stol",
+                "En lampa",
+                "En säng"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ein Tisch betyder ett bord.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p5",
+              "topic": "Zuhause",
+              "answerWord": "Ein Tisch"
+            },
+            {
+              "question": "Vad är ”ein Bett”?",
+              "answer": "En säng",
+              "options": [
+                "Ett kök",
+                "En säng",
+                "Ett fönster",
+                "En trappa"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ein Bett betyder en säng.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p6",
+              "topic": "Zuhause",
+              "answerWord": "Ein Bett"
+            },
+            {
+              "question": "Vad betyder ”eine Küche”?",
+              "answer": "Ett kök",
+              "options": [
+                "Ett badrum",
+                "Ett sovrum",
+                "Ett kök",
+                "En trädgård"
+              ],
+              "correctIndex": 2,
+              "explanation": "Eine Küche betyder ett kök.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p7",
+              "topic": "Zuhause",
+              "answerWord": "Eine Küche"
+            },
+            {
+              "question": "Vad betyder ”ein Garten”?",
+              "answer": "En trädgård",
+              "options": [
+                "En gata",
+                "Ett rum",
+                "En balkong",
+                "En trädgård"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ein Garten betyder en trädgård.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p8",
+              "topic": "Zuhause",
+              "answerWord": "Ein Garten"
+            },
+            {
+              "question": "Vad betyder ”ein Zimmer”?",
+              "answer": "Ett rum",
+              "options": [
+                "Ett rum",
+                "Köket",
+                "Dörren",
+                "Taket"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ein Zimmer betyder ett rum.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p9",
+              "topic": "Zuhause",
+              "answerWord": "Ein Zimmer"
+            },
+            {
+              "question": "Vad betyder ”das Dach”?",
+              "answer": "Taket",
+              "options": [
+                "Golvet",
+                "Taket",
+                "Fönstret",
+                "Väggen"
+              ],
+              "correctIndex": 1,
+              "explanation": "Das Dach betyder taket.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-9-p10",
+              "topic": "Zuhause",
+              "answerWord": "Das Dach"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-10",
+          "title": "Tage und Zeit – språk och förståelse",
+          "grade": 5,
+          "sequence": 10,
+          "practiceQuestions": [
+            {
+              "question": "Vilken veckodag betyder ”Montag”?",
+              "answer": "Måndag",
+              "options": [
+                "Tisdag",
+                "Onsdag",
+                "Måndag",
+                "Fredag"
+              ],
+              "correctIndex": 2,
+              "explanation": "Montag betyder måndag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p1",
+              "topic": "Tage und Zeit",
+              "answerWord": "Montag"
+            },
+            {
+              "question": "Vad betyder ”Dienstag”?",
+              "answer": "Tisdag",
+              "options": [
+                "Tisdag",
+                "Måndag",
+                "Torsdag",
+                "Söndag"
+              ],
+              "correctIndex": 0,
+              "explanation": "Dienstag betyder tisdag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p2",
+              "topic": "Tage und Zeit",
+              "answerWord": "Dienstag"
+            },
+            {
+              "question": "Vilken dag är ”Mittwoch”?",
+              "answer": "Onsdag",
+              "options": [
+                "Fredag",
+                "Onsdag",
+                "Lördag",
+                "Tisdag"
+              ],
+              "correctIndex": 1,
+              "explanation": "Mittwoch betyder onsdag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p3",
+              "topic": "Tage und Zeit",
+              "answerWord": "Mittwoch"
+            },
+            {
+              "question": "Vad betyder ”Donnerstag”?",
+              "answer": "Torsdag",
+              "options": [
+                "Måndag",
+                "Söndag",
+                "Onsdag",
+                "Torsdag"
+              ],
+              "correctIndex": 3,
+              "explanation": "Donnerstag betyder torsdag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p4",
+              "topic": "Tage und Zeit",
+              "answerWord": "Donnerstag"
+            },
+            {
+              "question": "Vilken veckodag är ”Freitag”?",
+              "answer": "Fredag",
+              "options": [
+                "Fredag",
+                "Torsdag",
+                "Lördag",
+                "Söndag"
+              ],
+              "correctIndex": 0,
+              "explanation": "Freitag betyder fredag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p5",
+              "topic": "Tage und Zeit",
+              "answerWord": "Freitag"
+            },
+            {
+              "question": "Vad betyder ”Samstag”?",
+              "answer": "Lördag",
+              "options": [
+                "Måndag",
+                "Lördag",
+                "Tisdag",
+                "Onsdag"
+              ],
+              "correctIndex": 1,
+              "explanation": "Samstag betyder lördag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p6",
+              "topic": "Tage und Zeit",
+              "answerWord": "Samstag"
+            },
+            {
+              "question": "Vilken dag betyder ”Sonntag”?",
+              "answer": "Söndag",
+              "options": [
+                "Fredag",
+                "Torsdag",
+                "Söndag",
+                "Lördag"
+              ],
+              "correctIndex": 2,
+              "explanation": "Sonntag betyder söndag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p7",
+              "topic": "Tage und Zeit",
+              "answerWord": "Sonntag"
+            },
+            {
+              "question": "Vad betyder ”heute”?",
+              "answer": "Idag",
+              "options": [
+                "Imorgon",
+                "Igår",
+                "Snart",
+                "Idag"
+              ],
+              "correctIndex": 3,
+              "explanation": "Heute betyder idag.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p8",
+              "topic": "Tage und Zeit",
+              "answerWord": "Heute"
+            },
+            {
+              "question": "Vad betyder ”morgen” i tidsuttryck?",
+              "answer": "Imorgon",
+              "options": [
+                "Imorgon",
+                "Idag",
+                "Igår",
+                "Nu"
+              ],
+              "correctIndex": 0,
+              "explanation": "Morgen betyder imorgon när det används som tidsadverb.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p9",
+              "topic": "Tage und Zeit",
+              "answerWord": "Morgen"
+            },
+            {
+              "question": "Vad betyder ”gestern”?",
+              "answer": "Igår",
+              "options": [
+                "Snart",
+                "Igår",
+                "Imorgon",
+                "Idag"
+              ],
+              "correctIndex": 1,
+              "explanation": "Gestern betyder igår.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-10-p10",
+              "topic": "Tage und Zeit",
+              "answerWord": "Gestern"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-11",
+          "title": "Verben und Sätze – språk och förståelse",
+          "grade": 5,
+          "sequence": 11,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder ”ich bin”?",
+              "answer": "Jag är",
+              "options": [
+                "Jag har",
+                "Jag går",
+                "Jag är",
+                "Jag vill"
+              ],
+              "correctIndex": 2,
+              "explanation": "Ich bin betyder jag är.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p1",
+              "topic": "Verben und Sätze",
+              "answerWord": "Ich bin"
+            },
+            {
+              "question": "Vad betyder ”ich habe”?",
+              "answer": "Jag har",
+              "options": [
+                "Jag har",
+                "Jag är",
+                "Jag gör",
+                "Jag går"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ich habe betyder jag har.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p2",
+              "topic": "Verben und Sätze",
+              "answerWord": "Ich habe"
+            },
+            {
+              "question": "Vad betyder ”ich mag”?",
+              "answer": "Jag tycker om",
+              "options": [
+                "Jag behöver",
+                "Jag tycker om",
+                "Jag vet",
+                "Jag bor"
+              ],
+              "correctIndex": 1,
+              "explanation": "Ich mag betyder jag tycker om.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p3",
+              "topic": "Verben und Sätze",
+              "answerWord": "Ich mag"
+            },
+            {
+              "question": "Hur börjar du artigt säga ”Jag skulle vilja ha …”?",
+              "answer": "Ich möchte…",
+              "options": [
+                "Ich weiß…",
+                "Ich gehe…",
+                "Ich bin…",
+                "Ich möchte…"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ich möchte används för jag skulle vilja ha.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p4",
+              "topic": "Verben und Sätze",
+              "answerWord": "Ich möchte…"
+            },
+            {
+              "question": "Vad betyder meningen?",
+              "answer": "Jag förstår inte",
+              "options": [
+                "Jag förstår inte",
+                "Jag förstår",
+                "Jag håller med",
+                "Jag vet"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ich verstehe nicht betyder jag förstår inte.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p5",
+              "topic": "Verben und Sätze",
+              "answerWord": "Ich verstehe nicht"
+            },
+            {
+              "question": "Vad betyder ”Wo ist…?”?",
+              "answer": "Var är …?",
+              "options": [
+                "Hur mycket?",
+                "Var är …?",
+                "Vem är …?",
+                "När då?"
+              ],
+              "correctIndex": 1,
+              "explanation": "Wo ist betyder var är.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p6",
+              "topic": "Verben und Sätze",
+              "answerWord": "Wo ist…?"
+            },
+            {
+              "question": "Vad frågar ”Wie viel kostet das?”?",
+              "answer": "Vad kostar det?",
+              "options": [
+                "Var ligger det?",
+                "Vad heter du?",
+                "Vad kostar det?",
+                "Hur mår du?"
+              ],
+              "correctIndex": 2,
+              "explanation": "Frågan betyder vad kostar det?",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p7",
+              "topic": "Verben und Sätze",
+              "answerWord": "Wie viel kostet das?"
+            },
+            {
+              "question": "Vad betyder ”ich kann”?",
+              "answer": "Jag kan",
+              "options": [
+                "Jag måste",
+                "Jag vill inte",
+                "Jag vet inte",
+                "Jag kan"
+              ],
+              "correctIndex": 3,
+              "explanation": "Ich kann betyder jag kan.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p8",
+              "topic": "Verben und Sätze",
+              "answerWord": "Ich kann…"
+            },
+            {
+              "question": "Vad betyder ”weil”?",
+              "answer": "Därför att",
+              "options": [
+                "Därför att",
+                "Men",
+                "Eller",
+                "Alltid"
+              ],
+              "correctIndex": 0,
+              "explanation": "Weil betyder därför att.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p9",
+              "topic": "Verben und Sätze",
+              "answerWord": "Weil"
+            },
+            {
+              "question": "Vad betyder ”aber”?",
+              "answer": "Men",
+              "options": [
+                "Och",
+                "Men",
+                "För att",
+                "Med"
+              ],
+              "correctIndex": 1,
+              "explanation": "Aber betyder men.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-11-p10",
+              "topic": "Verben und Sätze",
+              "answerWord": "Aber"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        },
+        {
+          "id": "tyska-block-12",
+          "title": "Präpositionen – språk och förståelse",
+          "grade": 5,
+          "sequence": 12,
+          "practiceQuestions": [
+            {
+              "question": "Vad betyder prepositionen ”in”?",
+              "answer": "I/inuti",
+              "options": [
+                "På",
+                "Under",
+                "I/inuti",
+                "Bredvid"
+              ],
+              "correctIndex": 2,
+              "explanation": "In betyder i eller inuti.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p1",
+              "topic": "Präpositionen",
+              "answerWord": "In"
+            },
+            {
+              "question": "Vad betyder ”auf”?",
+              "answer": "På",
+              "options": [
+                "På",
+                "Bakom",
+                "Mellan",
+                "Under"
+              ],
+              "correctIndex": 0,
+              "explanation": "Auf betyder på.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p2",
+              "topic": "Präpositionen",
+              "answerWord": "Auf"
+            },
+            {
+              "question": "Vad betyder ”unter”?",
+              "answer": "Under",
+              "options": [
+                "Över",
+                "Under",
+                "Framför",
+                "Bredvid"
+              ],
+              "correctIndex": 1,
+              "explanation": "Unter betyder under.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p3",
+              "topic": "Präpositionen",
+              "answerWord": "Unter"
+            },
+            {
+              "question": "Vad betyder ”vor”?",
+              "answer": "Framför",
+              "options": [
+                "Bakom",
+                "Mellan",
+                "Över",
+                "Framför"
+              ],
+              "correctIndex": 3,
+              "explanation": "Vor betyder framför/i förväg beroende på sammanhang.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p4",
+              "topic": "Präpositionen",
+              "answerWord": "Vor"
+            },
+            {
+              "question": "Vad betyder ”hinter”?",
+              "answer": "Bakom",
+              "options": [
+                "Bakom",
+                "Framför",
+                "Under",
+                "I"
+              ],
+              "correctIndex": 0,
+              "explanation": "Hinter betyder bakom.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p5",
+              "topic": "Präpositionen",
+              "answerWord": "Hinter"
+            },
+            {
+              "question": "Vad betyder ”neben”?",
+              "answer": "Bredvid",
+              "options": [
+                "Långt från",
+                "Bredvid",
+                "Mellan",
+                "Inuti"
+              ],
+              "correctIndex": 1,
+              "explanation": "Neben betyder bredvid.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p6",
+              "topic": "Präpositionen",
+              "answerWord": "Neben"
+            },
+            {
+              "question": "Vad betyder ”zwischen”?",
+              "answer": "Mellan",
+              "options": [
+                "På",
+                "Under",
+                "Mellan",
+                "Bakom"
+              ],
+              "correctIndex": 2,
+              "explanation": "Zwischen betyder mellan.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p7",
+              "topic": "Präpositionen",
+              "answerWord": "Zwischen"
+            },
+            {
+              "question": "Vad betyder ”in der Nähe von”?",
+              "answer": "I närheten av",
+              "options": [
+                "Långt bort från",
+                "Bakom",
+                "Över",
+                "I närheten av"
+              ],
+              "correctIndex": 3,
+              "explanation": "In der Nähe von betyder i närheten av.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p8",
+              "topic": "Präpositionen",
+              "answerWord": "In der Nähe von"
+            },
+            {
+              "question": "Vad betyder ”weit weg von”?",
+              "answer": "Långt bort från",
+              "options": [
+                "Långt bort från",
+                "Nära",
+                "I",
+                "Bredvid"
+              ],
+              "correctIndex": 0,
+              "explanation": "Weit weg von betyder långt bort från.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p9",
+              "topic": "Präpositionen",
+              "answerWord": "Weit weg von"
+            },
+            {
+              "question": "Vad betyder ”links”?",
+              "answer": "Till vänster",
+              "options": [
+                "Till höger",
+                "Till vänster",
+                "Rakt fram",
+                "Bakåt"
+              ],
+              "correctIndex": 1,
+              "explanation": "Links betyder till vänster.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "new-authored-language-draft",
+              "id": "de-12-p10",
+              "topic": "Präpositionen",
+              "answerWord": "Links"
+            }
+          ],
+          "diagnostic": {
+            "questions": [],
+            "passPercent": 80,
+            "reviewStatus": "awaiting_teacher_review"
+          },
+          "teacherReview": {
+            "status": "required_before_reward_use",
+            "checkedBy": null,
+            "checkedAt": null,
+            "notes": "Nyskrivet språkutkast. Kontrollera stavning, grammatik, ordval och åldersnivå före belöningsanvändning."
+          }
+        }
+      ]
     }
   },
   "validation": {
