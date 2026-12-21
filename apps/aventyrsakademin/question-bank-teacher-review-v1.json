@@ -15846,16 +15846,16 @@
           "sequence": 1,
           "practiceQuestions": [
             {
-              "question": "Vilket ord är ett verb?",
-              "answer": "springa",
+              "question": "Vilket ord visar vad någon gör?",
+              "answer": "springer",
               "options": [
                 "blå",
                 "stol",
                 "snabb",
-                "springa"
+                "springer"
               ],
               "correctIndex": 3,
-              "explanation": "Verb berättar vad någon gör eller vad som händer.",
+              "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16019,16 +16019,16 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vilket ord är ett verb?",
-                "answer": "springa",
+                "question": "Vilket ord visar vad någon gör?",
+                "answer": "springer",
                 "options": [
-                  "springa",
+                  "springer",
                   "snabb",
                   "stol",
                   "blå"
                 ],
                 "correctIndex": 0,
-                "explanation": "Verb berättar vad någon gör eller vad som händer.",
+                "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -16963,7 +16963,7 @@
               "id": "svenska-5-p2"
             },
             {
-              "question": "Vilket av orden är ett verb?",
+              "question": "Vilket ord visar vad någon gör?",
               "answer": "springer",
               "options": [
                 "lång",
@@ -16972,7 +16972,7 @@
                 "stol"
               ],
               "correctIndex": 2,
-              "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
+              "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -17136,7 +17136,7 @@
                 "id": "svenska-block-5-d2"
               },
               {
-                "question": "Vilket av orden är ett verb?",
+                "question": "Vilket ord visar vad någon gör?",
                 "answer": "springer",
                 "options": [
                   "stol",
@@ -17145,7 +17145,7 @@
                   "lång"
                 ],
                 "correctIndex": 1,
-                "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
+                "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -17839,7 +17839,7 @@
               "id": "svenska-8-p5"
             },
             {
-              "question": "Vilket av orden är ett verb?",
+              "question": "Vilket ord visar vad någon gör?",
               "answer": "springer",
               "options": [
                 "lång",
@@ -17848,7 +17848,7 @@
                 "stol"
               ],
               "correctIndex": 1,
-              "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
+              "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -21088,7 +21088,7 @@
               "id": "svenska-20-p2"
             },
             {
-              "question": "Vilket av orden är ett verb?",
+              "question": "Vilket ord visar vad någon gör?",
               "answer": "springer",
               "options": [
                 "springer",
@@ -21097,7 +21097,7 @@
                 "stol"
               ],
               "correctIndex": 0,
-              "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
+              "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -21261,7 +21261,7 @@
                 "id": "svenska-block-20-d2"
               },
               {
-                "question": "Vilket av orden är ett verb?",
+                "question": "Vilket ord visar vad någon gör?",
                 "answer": "springer",
                 "options": [
                   "stol",
@@ -21270,7 +21270,7 @@
                   "springer"
                 ],
                 "correctIndex": 3,
-                "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
+                "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -22310,7 +22310,7 @@
           "sequence": 25,
           "practiceQuestions": [
             {
-              "question": "Vilket ord är ett verb?",
+              "question": "Vilket ord visar vad någon gör?",
               "answer": "springer",
               "options": [
                 "lång",
@@ -22319,7 +22319,7 @@
                 "bord"
               ],
               "correctIndex": 1,
-              "explanation": "Verb uttrycker bland annat handlingar.",
+              "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -22449,7 +22449,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vilket ord är ett verb?",
+                "question": "Vilket ord visar vad någon gör?",
                 "answer": "springer",
                 "options": [
                   "bord",
@@ -22458,7 +22458,7 @@
                   "lång"
                 ],
                 "correctIndex": 2,
-                "explanation": "Verb uttrycker bland annat handlingar.",
+                "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
                 "grade": 3,
                 "difficulty": 1,
                 "reviewStatus": "awaiting_teacher_review",
@@ -49474,15 +49474,15 @@
             },
             {
               "question": "Vad behöver de flesta gröna växter för att växa?",
-              "answer": "Enbart syre utan ljus",
+              "answer": "Ljus och vatten samt koldioxid och näringsämnen",
               "options": [
                 "Bara mörker",
-                "Enbart syre utan ljus",
+                "Bara mörker",
                 "Bara sand utan vatten",
                 "Ljus och vatten samt koldioxid och näringsämnen"
               ],
-              "correctIndex": 1,
-              "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
+              "correctIndex": 3,
+              "explanation": "De flesta gröna växter behöver ljus, vatten, koldioxid och näringsämnen för att växa.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -49647,15 +49647,15 @@
               },
               {
                 "question": "Vad behöver de flesta gröna växter för att växa?",
-                "answer": "Enbart syre utan ljus",
+                "answer": "Ljus och vatten samt koldioxid och näringsämnen",
                 "options": [
                   "Ljus och vatten samt koldioxid och näringsämnen",
                   "Bara sand utan vatten",
-                  "Enbart syre utan ljus",
+                  "Bara mörker",
                   "Bara mörker"
                 ],
-                "correctIndex": 2,
-                "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
+                "correctIndex": 0,
+                "explanation": "De flesta gröna växter behöver ljus, vatten, koldioxid och näringsämnen för att växa.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -50384,15 +50384,15 @@
             },
             {
               "question": "Vad är en livsmiljö?",
-              "answer": "Platsen där en organism lever",
+              "answer": "Platsen och förhållandena där en organism lever",
               "options": [
-                "Platsen där en organism lever",
+                "Platsen och förhållandena där en organism lever",
                 "Ett djurs skelett",
                 "En sorts näringsämne",
                 "En del av en blomma"
               ],
               "correctIndex": 0,
-              "explanation": "En livsmiljö är den plats och de förhållanden där en organism lever.",
+              "explanation": "En livsmiljö omfattar både platsen där organismen lever och förhållandena där den lever.",
               "grade": 3,
               "difficulty": "grundläggande",
               "reviewStatus": "awaiting_teacher_review",
@@ -50557,15 +50557,15 @@
             },
             {
               "question": "Vilken kroppsdel pumpar runt blodet?",
-              "answer": "Huden",
+              "answer": "Hjärtat",
               "options": [
                 "Hjärtat",
                 "Huden",
                 "Magsäcken",
                 "Lungan"
               ],
-              "correctIndex": 1,
-              "explanation": "Hjärtat pumpar blod genom blodkärlen.",
+              "correctIndex": 0,
+              "explanation": "Hjärtat pumpar blodet runt i kroppen genom blodkärlen.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -50730,15 +50730,15 @@
               },
               {
                 "question": "Vilken kroppsdel pumpar runt blodet?",
-                "answer": "Huden",
+                "answer": "Hjärtat",
                 "options": [
                   "Lungan",
                   "Magsäcken",
                   "Huden",
                   "Hjärtat"
                 ],
-                "correctIndex": 2,
-                "explanation": "Hjärtat pumpar blod genom blodkärlen.",
+                "correctIndex": 3,
+                "explanation": "Hjärtat pumpar blodet runt i kroppen genom blodkärlen.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -52550,15 +52550,15 @@
             },
             {
               "question": "Vilken kroppsdel pumpar runt blodet?",
-              "answer": "Huden",
+              "answer": "Hjärtat",
               "options": [
                 "Magsäcken",
                 "Lungan",
                 "Hjärtat",
                 "Huden"
               ],
-              "correctIndex": 3,
-              "explanation": "Hjärtat pumpar blod genom blodkärlen.",
+              "correctIndex": 2,
+              "explanation": "Hjärtat pumpar blodet runt i kroppen genom blodkärlen.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -52567,15 +52567,15 @@
             },
             {
               "question": "Vad behöver de flesta gröna växter för att växa?",
-              "answer": "Enbart syre utan ljus",
+              "answer": "Ljus och vatten samt koldioxid och näringsämnen",
               "options": [
                 "Bara mörker",
                 "Bara sand utan vatten",
                 "Ljus och vatten samt koldioxid och näringsämnen",
-                "Enbart syre utan ljus"
+                "Bara mörker"
               ],
-              "correctIndex": 3,
-              "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
+              "correctIndex": 2,
+              "explanation": "De flesta gröna växter behöver ljus, vatten, koldioxid och näringsämnen för att växa.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -55567,7 +55567,7 @@
                   "En väderprognos"
                 ],
                 "correctIndex": 2,
-                "explanation": "Livsmiljö omfattar plats och förhållanden.",
+                "explanation": "En livsmiljö omfattar både platsen där organismen lever och förhållandena där den lever.",
                 "grade": 3,
                 "difficulty": 1,
                 "reviewStatus": "awaiting_teacher_review",
@@ -57659,15 +57659,15 @@
             },
             {
               "question": "Vad är en skugga?",
-              "answer": "Värme som rör sig",
+              "answer": "Ett område dit ljus blockeras av ett föremål",
               "options": [
                 "En färg som väger något",
                 "Värme som rör sig",
                 "Ett område dit ljus blockeras av ett föremål",
                 "En sorts ljud"
               ],
-              "correctIndex": 1,
-              "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
+              "correctIndex": 2,
+              "explanation": "En skugga bildas där ett föremål blockerar ljuset.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -59567,15 +59567,15 @@
             },
             {
               "question": "Vad är en skugga?",
-              "answer": "Värme som rör sig",
+              "answer": "Ett område dit ljus blockeras av ett föremål",
               "options": [
                 "Värme som rör sig",
                 "En färg som väger något",
                 "En sorts ljud",
                 "Ett område dit ljus blockeras av ett föremål"
               ],
-              "correctIndex": 0,
-              "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
+              "correctIndex": 3,
+              "explanation": "En skugga bildas där ett föremål blockerar ljuset.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -61322,15 +61322,15 @@
           "practiceQuestions": [
             {
               "question": "Vad är en skugga?",
-              "answer": "Värme som rör sig",
+              "answer": "Ett område dit ljus blockeras av ett föremål",
               "options": [
                 "Ett område dit ljus blockeras av ett föremål",
                 "En sorts ljud",
                 "Värme som rör sig",
                 "En färg som väger något"
               ],
-              "correctIndex": 2,
-              "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
+              "correctIndex": 0,
+              "explanation": "En skugga bildas där ett föremål blockerar ljuset.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -61461,15 +61461,15 @@
             "questions": [
               {
                 "question": "Vad är en skugga?",
-                "answer": "Värme som rör sig",
+                "answer": "Ett område dit ljus blockeras av ett föremål",
                 "options": [
                   "En färg som väger något",
                   "Värme som rör sig",
                   "En sorts ljud",
                   "Ett område dit ljus blockeras av ett föremål"
                 ],
-                "correctIndex": 1,
-                "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
+                "correctIndex": 3,
+                "explanation": "En skugga bildas där ett föremål blockerar ljuset.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -63133,15 +63133,15 @@
             },
             {
               "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
-              "answer": "Saltkristall",
+              "answer": "Syre",
               "options": [
                 "Syre",
                 "Saltkristall",
                 "Is",
                 "Järnspik"
               ],
-              "correctIndex": 1,
-              "explanation": "Syre är en gas vid rumstemperatur.",
+              "correctIndex": 0,
+              "explanation": "Syre är en gas vid vanlig rumstemperatur; salt, is och järn är fasta ämnen.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -63150,15 +63150,15 @@
             },
             {
               "question": "Vilket av dessa är en blandning?",
-              "answer": "En enda sorts atom",
+              "answer": "Luft",
               "options": [
                 "Luft",
                 "Rent guld",
                 "Rent syre",
                 "En enda sorts atom"
               ],
-              "correctIndex": 3,
-              "explanation": "Luft består av flera gaser.",
+              "correctIndex": 0,
+              "explanation": "Luft är en blandning av flera gaser, bland annat kväve och syre.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -63167,15 +63167,15 @@
             },
             {
               "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
-              "answer": "Lukta tätt intill behållaren",
+              "answer": "Följa instruktionerna och aldrig smaka",
               "options": [
                 "Följa instruktionerna och aldrig smaka",
                 "Blanda med allt möjligt",
                 "Lukta tätt intill behållaren",
                 "Smaka lite"
               ],
-              "correctIndex": 2,
-              "explanation": "Okända ämnen hanteras enligt säkerhetsinstruktioner.",
+              "correctIndex": 0,
+              "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt på behållaren.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -63306,15 +63306,15 @@
               },
               {
                 "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
-                "answer": "Saltkristall",
+                "answer": "Syre",
                 "options": [
                   "Järnspik",
                   "Is",
                   "Saltkristall",
                   "Syre"
                 ],
-                "correctIndex": 2,
-                "explanation": "Syre är en gas vid rumstemperatur.",
+                "correctIndex": 3,
+                "explanation": "Syre är en gas vid vanlig rumstemperatur; salt, is och järn är fasta ämnen.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -63323,15 +63323,15 @@
               },
               {
                 "question": "Vilket av dessa är en blandning?",
-                "answer": "En enda sorts atom",
+                "answer": "Luft",
                 "options": [
                   "En enda sorts atom",
                   "Rent syre",
                   "Rent guld",
                   "Luft"
                 ],
-                "correctIndex": 0,
-                "explanation": "Luft består av flera gaser.",
+                "correctIndex": 3,
+                "explanation": "Luft är en blandning av flera gaser, bland annat kväve och syre.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -64508,15 +64508,15 @@
             },
             {
               "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
-              "answer": "Saltkristall",
+              "answer": "Syre",
               "options": [
                 "Syre",
                 "Saltkristall",
                 "Is",
                 "Järnspik"
               ],
-              "correctIndex": 1,
-              "explanation": "Syre är en gas vid rumstemperatur.",
+              "correctIndex": 0,
+              "explanation": "Syre är en gas vid vanlig rumstemperatur; salt, is och järn är fasta ämnen.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -64525,15 +64525,15 @@
             },
             {
               "question": "Vilket av dessa är en blandning?",
-              "answer": "En enda sorts atom",
+              "answer": "Luft",
               "options": [
                 "Luft",
                 "En enda sorts atom",
                 "Rent syre",
                 "Rent guld"
               ],
-              "correctIndex": 1,
-              "explanation": "Luft består av flera gaser.",
+              "correctIndex": 0,
+              "explanation": "Luft är en blandning av flera gaser, bland annat kväve och syre.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -64542,15 +64542,15 @@
             },
             {
               "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
-              "answer": "Lukta tätt intill behållaren",
+              "answer": "Följa instruktionerna och aldrig smaka",
               "options": [
                 "Smaka lite",
                 "Lukta tätt intill behållaren",
                 "Blanda med allt möjligt",
                 "Följa instruktionerna och aldrig smaka"
               ],
-              "correctIndex": 1,
-              "explanation": "Okända ämnen hanteras enligt säkerhetsinstruktioner.",
+              "correctIndex": 3,
+              "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt på behållaren.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -64681,15 +64681,15 @@
               },
               {
                 "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
-                "answer": "Saltkristall",
+                "answer": "Syre",
                 "options": [
                   "Järnspik",
                   "Is",
                   "Saltkristall",
                   "Syre"
                 ],
-                "correctIndex": 2,
-                "explanation": "Syre är en gas vid rumstemperatur.",
+                "correctIndex": 3,
+                "explanation": "Syre är en gas vid vanlig rumstemperatur; salt, is och järn är fasta ämnen.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -64698,15 +64698,15 @@
               },
               {
                 "question": "Vilket av dessa är en blandning?",
-                "answer": "En enda sorts atom",
+                "answer": "Luft",
                 "options": [
                   "Rent guld",
                   "Rent syre",
                   "En enda sorts atom",
                   "Luft"
                 ],
-                "correctIndex": 2,
-                "explanation": "Luft består av flera gaser.",
+                "correctIndex": 3,
+                "explanation": "Luft är en blandning av flera gaser, bland annat kväve och syre.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -65849,15 +65849,15 @@
             },
             {
               "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
-              "answer": "Saltkristall",
+              "answer": "Syre",
               "options": [
                 "Syre",
                 "Järnspik",
                 "Saltkristall",
                 "Is"
               ],
-              "correctIndex": 2,
-              "explanation": "Syre är en gas vid rumstemperatur.",
+              "correctIndex": 0,
+              "explanation": "Syre är en gas vid vanlig rumstemperatur; salt, is och järn är fasta ämnen.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -65866,15 +65866,15 @@
             },
             {
               "question": "Vilket av dessa är en blandning?",
-              "answer": "En enda sorts atom",
+              "answer": "Luft",
               "options": [
                 "Luft",
                 "En enda sorts atom",
                 "Rent syre",
                 "Rent guld"
               ],
-              "correctIndex": 1,
-              "explanation": "Luft består av flera gaser.",
+              "correctIndex": 0,
+              "explanation": "Luft är en blandning av flera gaser, bland annat kväve och syre.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -65883,15 +65883,15 @@
             },
             {
               "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
-              "answer": "Lukta tätt intill behållaren",
+              "answer": "Följa instruktionerna och aldrig smaka",
               "options": [
                 "Följa instruktionerna och aldrig smaka",
                 "Lukta tätt intill behållaren",
                 "Smaka lite",
                 "Blanda med allt möjligt"
               ],
-              "correctIndex": 1,
-              "explanation": "Okända ämnen hanteras enligt säkerhetsinstruktioner.",
+              "correctIndex": 0,
+              "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt på behållaren.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -66022,15 +66022,15 @@
               },
               {
                 "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
-                "answer": "Saltkristall",
+                "answer": "Syre",
                 "options": [
                   "Is",
                   "Saltkristall",
                   "Järnspik",
                   "Syre"
                 ],
-                "correctIndex": 1,
-                "explanation": "Syre är en gas vid rumstemperatur.",
+                "correctIndex": 3,
+                "explanation": "Syre är en gas vid vanlig rumstemperatur; salt, is och järn är fasta ämnen.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -66039,15 +66039,15 @@
               },
               {
                 "question": "Vilket av dessa är en blandning?",
-                "answer": "En enda sorts atom",
+                "answer": "Luft",
                 "options": [
                   "Rent guld",
                   "Rent syre",
                   "En enda sorts atom",
                   "Luft"
                 ],
-                "correctIndex": 2,
-                "explanation": "Luft består av flera gaser.",
+                "correctIndex": 3,
+                "explanation": "Luft är en blandning av flera gaser, bland annat kväve och syre.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -66056,15 +66056,15 @@
               },
               {
                 "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
-                "answer": "Lukta tätt intill behållaren",
+                "answer": "Följa instruktionerna och aldrig smaka",
                 "options": [
                   "Blanda med allt möjligt",
                   "Smaka lite",
                   "Lukta tätt intill behållaren",
                   "Följa instruktionerna och aldrig smaka"
                 ],
-                "correctIndex": 2,
-                "explanation": "Okända ämnen hanteras enligt säkerhetsinstruktioner.",
+                "correctIndex": 3,
+                "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt på behållaren.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
