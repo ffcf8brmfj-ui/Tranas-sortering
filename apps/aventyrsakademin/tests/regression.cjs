@@ -26,13 +26,41 @@ async function boot(file,stored=null){
 (async()=>{
  const t=await boot(path.join(appDir,'index.html')),r=t.run;
  const active=()=>r('data.active'),idx=()=>r('progress().questionIndex'),total=()=>r('player().total'),hidden=()=>t.node('diagnostic').classList.contains('hidden');
+ // Journey model and knowledge map: actual progress only, no storage mutation.
+ const initial=JSON.stringify(t.state());
+ r('renderProgressMap();renderKnowledgeMap()');
+ assert.equal(JSON.stringify(t.state()),initial);
+ assert.match(t.node('mapTrack').innerHTML,/Etapp 1 · nivå 1–5/);
+ assert.match(t.node('mapTrack').innerHTML,/aria-current="step"/);
+ assert.equal((t.node('mapTrack').innerHTML.match(/data-resume="level"/g)||[]).length,1);
+ assert.match(t.node('mapTrack').innerHTML,/Etapp 5 · nivå 21–24/);
+ assert.match(t.node('mapTrack').innerHTML,/id="trail-chapter-0"/);
+ assert.match(t.node('mapTrack').innerHTML,/class="trail-path hidden" id="trail-chapter-5"/);
+ t.click('[data-chapter]');assert.match(t.node('mapTrack').innerHTML,/class="trail-path hidden" id="trail-chapter-0"/);
+ t.click('[data-chapter]');assert.match(t.node('mapTrack').innerHTML,/class="trail-path" id="trail-chapter-0"/);
+ const prior=JSON.stringify(t.state());t.click('[data-resume]');assert.equal(JSON.stringify(t.state()),prior);assert.equal(t.node('blockPanel').scrolled.block,'start');
+ assert.equal(r("trailModel(available(),{blockIndex:0,completed:[]}).chapters.at(-1).steps.at(-1).checkpoint"),true);
+ assert.equal(r("trailModel(available(),{blockIndex:5,completed:[]}).chapters[0].finished"),true);
+ assert.equal(r("trailModel(available(),{blockIndex:5,completed:[]}).chapters[1].active"),true);
+ assert.equal(r("trailModel(available(),{blockIndex:available().length,completed:[]}).current"),-1);
+ assert.equal(r("knowledgeModel('matte',3,[]).every(t=>t.state==='unseen')"),true);
+ assert.equal(r("knowledgeModel('franska',3,[]).length"),0);
+ const synthetic=JSON.parse(r(`JSON.stringify((()=>{const t=available()[0].title,u=available().find(b=>b.title!==t).title,history=[...Array.from({length:4},()=>({sourceTopic:t,ok:false})),...Array.from({length:5},()=>({sourceTopic:u,ok:true}))],m=knowledgeModel('matte',3,history);return {weak:m.find(x=>x.topic===t),stable:m.find(x=>x.topic===u)}})())`));
+ assert.equal(synthetic.weak.state,'review');assert.equal(synthetic.weak.count,4);assert.equal(synthetic.weak.right,0);
+ assert.equal(synthetic.stable.state,'stable');assert.equal(synthetic.stable.count,5);assert.equal(synthetic.stable.right,5);
+ assert.equal(r("knowledgeModel('matte',3,[{sourceTopic:available()[0].title,ok:true}])[0].state"),'learning');
+ assert.equal(r(`(()=>{const topic=available()[0].title,other=available().find(b=>b.title!==topic).title,h=[{sourceTopic:topic,ok:true},...Array.from({length:80},()=>({sourceTopic:other,ok:true}))];const x=knowledgeModel('matte',3,h).find(r=>r.topic===topic);return x.state==='unseen'&&x.older})()`),true);
+ assert.equal(r("knowledgeModel('matte',3,Array.from({length:15},()=>({sourceTopic:available()[0].title,ok:true}))).find(x=>x.state==='stable').count"),8);
+ // Locked languages are not mistaken for completed subjects on profile changes.
+ r("data.subject='franska';renderAll();showQuestion()");assert.equal(t.node('mode').textContent,'LÅST');assert.equal(t.node('knowledgeTopics').innerHTML,'');assert.equal(t.node('mapTrack').innerHTML,'');
+ r("data.subject='matte';renderAll();showQuestion()");
  // Profile and subject scroll, order in HTML, guarded auto/manual advance.
  assert.match(require('fs').readFileSync(path.join(appDir,'index.html'),'utf8'),/id="profiles"[\s\S]*id="subjects"[\s\S]*id="blockPanel"[\s\S]*id="worldPanel"/);
  t.click('[data-profile]');assert.equal(t.node('subjects').scrolled.behavior,'smooth');
  t.click('[data-subject]');assert.equal(t.node('blockPanel').scrolled.behavior,'smooth');
- t.answer();assert.equal([...t.timers.values()][0].delay,3000);t.tick();assert.equal(idx(),1);
+ t.answer();assert.equal([...t.timers.values()][0].delay,3000);t.tick();assert.equal(idx(),1);assert.match(t.node('knowledgeTopics').innerHTML,/1 av 1 senaste svar rätt/);
  t.answer(false);assert.equal([...t.timers.values()][0].delay,6000);const stale=t.node('next').onclick;t.node('next').click();stale();t.tick();assert.equal(idx(),2);assert.equal(total(),2);
- t.answer();const previous=t.node('next').onclick;r("data.active='11';renderAll();showQuestion()");previous();t.tick();assert.equal(idx(),0);assert.equal(total(),0);assert.equal(active(),'11');
+ t.answer();const previous=t.node('next').onclick;r("data.active='11';renderAll();showQuestion()");previous();t.tick();assert.equal(idx(),0);assert.equal(total(),0);assert.equal(active(),'11');assert.doesNotMatch(t.node('knowledgeTopics').innerHTML,/senaste svar rätt/);
  r("data.active='9';renderAll();showQuestion()");assert.equal(idx(),3);assert.equal(total(),3);
  // shared math: exact same question texts for fresh grade-3 and grade-5.
  r("data.active='9';data.subject='matte'");
@@ -50,6 +78,8 @@ async function boot(file,stored=null){
  const adapt=r(`(()=>{data.active='9';data.subject='matte';const blocks=available(),b=blocks.find(b=>b.title.startsWith('Addition')),weak=blocks[0].title,pool=bank.__candidatePools.matte.byGrade.get(3),history=pool.filter(x=>x.block.title===weak).slice(0,4).map(x=>({textKey:questionTextKey(x.q.question),ok:false}));const q=selectQuestionSetForProfile(b,{history});return JSON.stringify({weak,review:q.slice(0,6).filter(x=>x.adaptiveRole==='review').map(x=>x.sourceTopic),diag:q.slice(6).filter(x=>x.adaptiveRole).length,unique:new Set(q.map(x=>questionTextKey(x.question))).size})})()`);
  const ar=JSON.parse(adapt);assert.equal(ar.review.length,2);assert(ar.review.every(x=>x===ar.weak));assert.equal(ar.diag,0);assert.equal(ar.unique,11);
  assert(r(`(()=>{const b=available()[0],pool=bank.__candidatePools.matte.byGrade.get(3),h=pool.filter(x=>x.block.title===b.title).slice(0,5).map(x=>({textKey:questionTextKey(x.q.question),ok:false}));const a=selectQuestionSetForProfile(b,{history:h});const b2=selectQuestionSetForProfile(b,{history:h.map(x=>({...x,ok:true}))});return JSON.stringify(a.slice(6))===JSON.stringify(b2.slice(6))})()`));
+ // Validate chapter/final checkpoint layout and the knowledge topic model across every profile and subject.
+ assert(r(`(()=>{for(const c of children){for(const [sid] of subjectInfo){data.active=c.id;data.subject=sid;const blocks=available(),m=trailModel(blocks,{blockIndex:0,completed:[]}),n=knowledgeModel(sid,c.grade,[]);if(m.count!==blocks.length||m.chapters.flatMap(x=>x.steps).length!==blocks.length||m.chapters.some(x=>x.steps.length>5||!x.steps.at(-1).checkpoint)||n.some(t=>t.state!=='unseen')||(!blocks.length&&n.length))return false;if(blocks.length&&m.chapters.flatMap(x=>x.steps).filter(x=>x.state==='current').length!==1)return false}}return true})()`));
  // Full walk through every available profile/subject level with two simulated learners: weak, strong.
  const report=JSON.parse(r(`JSON.stringify((()=>{
   let levels=0,questions=0,review=0,challenge=0,scenarios=0;const failures=[],roles={};
@@ -67,5 +97,5 @@ async function boot(file,stored=null){
   return {levels,questions,review,challenge,scenarios,failures};
  })())`));
  console.log('Regression:',ar,report);assert.equal(report.failures.length,0);assert(report.review>0);assert(report.challenge>0);
- console.log('PASS profile scroll, subject scroll, auto/manual advance, timer cancellation, separate histories, same math pool, diagnostics pass/fail/resume, adaptive review and challenge, full question pool walk');
+ console.log('PASS journey chapters and checkpoints, locked subjects, knowledge states and profile isolation, profile scroll, subject scroll, auto/manual advance, timer cancellation, separate histories, same math pool, diagnostics pass/fail/resume, adaptive review and challenge, full question pool walk');
 })().catch(e=>{console.error(e);process.exit(1)});
