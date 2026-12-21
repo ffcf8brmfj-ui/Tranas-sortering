@@ -19718,7 +19718,7 @@
                 "id": "supp-fysik-g3-b1-q6"
               },
               {
-                "question": "Vad kallas vibrationer som öronen kan uppfatta?",
+                "question": "Varför kan ljud inte färdas genom ett helt tomt vakuum?",
                 "answer": "Ljud behöver ett material att spridas genom",
                 "options": [
                   "Vakuum förstärker alla ljud",
@@ -19956,7 +19956,7 @@
                 "id": "supp-fysik-g3-b2-q9"
               },
               {
-                "question": "Vad gör att cykelns bromsar kan sakta ner hjulet?",
+                "question": "Vilken kraft uppstår mellan bromsbelägg och hjul och minskar farten?",
                 "answer": "friktion",
                 "options": [
                   "avdunstning",
@@ -20599,7 +20599,7 @@
               "id": "supp-fysik-g5-b1-q3"
             },
             {
-              "question": "Vilken energiform har en boll som rullar?",
+              "question": "Vad kallas energin som en boll har när den rör sig?",
               "answer": "Rörelseenergi",
               "options": [
                 "Enbart kemisk energi",
@@ -20653,7 +20653,7 @@
                 "id": "supp-fysik-g5-b1-q6"
               },
               {
-                "question": "Vad gör tyngdkraften med en boll som släpps?",
+                "question": "Vilken kraft får en tappad boll att falla mot marken?",
                 "answer": "Drar den mot marken",
                 "options": [
                   "Förvandlar den till vatten",
@@ -20670,7 +20670,7 @@
                 "id": "supp-fysik-g5-b1-q7"
               },
               {
-                "question": "Vilket material leder vanligtvis elektricitet bäst?",
+                "question": "Vilket av materialen koppar, plast, gummi och torrt trä leder ström bäst?",
                 "answer": "Koppar",
                 "options": [
                   "Torrt trä",
@@ -20704,7 +20704,7 @@
                 "id": "supp-fysik-g5-b1-q9"
               },
               {
-                "question": "Vad beskriver elektrisk effekt?",
+                "question": "Vilken storhet mäts i watt och visar hur snabbt energi används?",
                 "answer": "Hur snabbt energi används eller omvandlas",
                 "options": [
                   "Hur tungt ett batteri är",
@@ -20735,7 +20735,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Vad händer med trycket om samma kraft fördelas över större yta?",
+              "question": "Varför sjunker trycket när samma tyngd fördelas över en större yta?",
               "answer": "Trycket minskar",
               "options": [
                 "Trycket minskar",
@@ -20752,7 +20752,7 @@
               "id": "supp-fysik-g5-b2-q1"
             },
             {
-              "question": "Vad händer med en metallstav när den värms upp?",
+              "question": "Varför kan en metallbro behöva expansionsutrymme när temperaturen stiger?",
               "answer": "Den utvidgas vanligtvis",
               "options": [
                 "Den slutar bestå av atomer",
@@ -21401,7 +21401,7 @@
                 "id": "supp-fysik-g5-b5-q6"
               },
               {
-                "question": "Vilken kraft gör att en tappad boll faller mot marken?",
+                "question": "Vad drar en boll nedåt när du släpper den?",
                 "answer": "tyngdkraft",
                 "options": [
                   "tyngdkraft",
@@ -21517,7 +21517,7 @@
               "id": "supp-fysik-g6-b1-q2"
             },
             {
-              "question": "Vad beskriver elektrisk effekt?",
+              "question": "Vad visar en apparats effektmärkning i watt?",
               "answer": "Hur snabbt energi används eller omvandlas",
               "options": [
                 "Hur tungt ett batteri är",
@@ -21551,7 +21551,7 @@
               "id": "supp-fysik-g6-b1-q4"
             },
             {
-              "question": "Vad händer med trycket om samma kraft fördelas över större yta?",
+              "question": "Om du använder breda skidor i snö i stället för smala skor, hur påverkas trycket mot snön?",
               "answer": "Trycket minskar",
               "options": [
                 "Trycket minskar",
@@ -21571,7 +21571,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vad gör tyngdkraften med en boll som släpps?",
+                "question": "Varför faller en boll tillbaka till marken efter att du kastat den uppåt?",
                 "answer": "Drar den mot marken",
                 "options": [
                   "Gör den osynlig",
@@ -21588,7 +21588,7 @@
                 "id": "supp-fysik-g6-b1-q6"
               },
               {
-                "question": "Vilket material leder vanligtvis elektricitet bäst?",
+                "question": "Varför används koppar ofta inuti elektriska sladdar?",
                 "answer": "Koppar",
                 "options": [
                   "Plast",
@@ -21605,7 +21605,7 @@
                 "id": "supp-fysik-g6-b1-q7"
               },
               {
-                "question": "Vad är en skugga?",
+                "question": "Vad bildas på marken när ett föremål skymmer solljuset?",
                 "answer": "Ett område dit ljus blockeras av ett föremål",
                 "options": [
                   "Värme som rör sig",
@@ -21639,7 +21639,7 @@
                 "id": "supp-fysik-g6-b1-q9"
               },
               {
-                "question": "Vilken kraft bromsar en cykel när du använder bromsen?",
+                "question": "Vad omvandlar en del av rörelseenergin till värme när du bromsar cykeln?",
                 "answer": "Friktion",
                 "options": [
                   "Friktion",
@@ -21670,7 +21670,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Varför sprids ljud inte genom ett helt tomt vakuum?",
+              "question": "Vilken förutsättning saknas för ljudvågor i ett helt tomt vakuum?",
               "answer": "Ljud behöver ett material att spridas genom",
               "options": [
                 "Ljud är samma sak som ljus",
@@ -21857,7 +21857,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Vilken enhet används för att mäta elektrisk ström?",
+              "question": "Vilken enhet anger en strömmätare när den visar exempelvis 2 A?",
               "answer": "ampere",
               "options": [
                 "watt",
@@ -22132,7 +22132,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vilken sorts energi har en cykel som rullar?",
+                "question": "Vilken energiform beror på att cykeln är i rörelse?",
                 "answer": "rörelseenergi",
                 "options": [
                   "lägesenergi",
@@ -22336,7 +22336,7 @@
                 "id": "supp-fysik-g6-b5-q6"
               },
               {
-                "question": "Vilken enhet används för att mäta spänning i en elektrisk krets?",
+                "question": "Vad mäts i volt när du testar ett batteri?",
                 "answer": "volt",
                 "options": [
                   "volt",
@@ -22353,7 +22353,7 @@
                 "id": "supp-fysik-g6-b5-q7"
               },
               {
-                "question": "Vad mäts i ampere i en elektrisk krets?",
+                "question": "Vilken storhet anger hur mycket laddning som passerar per sekund?",
                 "answer": "ampere",
                 "options": [
                   "watt",
@@ -22370,7 +22370,7 @@
                 "id": "supp-fysik-g6-b5-q8"
               },
               {
-                "question": "Vilken enhet används för elektriskt motstånd?",
+                "question": "Vilken enhet används när man anger en resistors motståndsvärde?",
                 "answer": "ohm",
                 "options": [
                   "ohm",
@@ -22387,7 +22387,7 @@
                 "id": "supp-fysik-g6-b5-q9"
               },
               {
-                "question": "Vilken storhet beskriver hur snabbt energi omvandlas eller används?",
+                "question": "Vad kallas energi som omvandlas per tidsenhet?",
                 "answer": "effekt",
                 "options": [
                   "massa",
