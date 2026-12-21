@@ -16172,16 +16172,16 @@
               "id": "svenska-2-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Den person som berättelsen främst handlar om är … Vilket begrepp menas?",
-              "answer": "huvudpersonen",
+              "question": "I berättelsen följer vi Mira när hon försöker hitta sin borttappade hund. Vem är huvudpersonen?",
+              "answer": "Mira",
               "options": [
-                "berättarrösten",
-                "huvudpersonen",
-                "författaren",
-                "läsaren"
+                "Miras lärare",
+                "Hunden",
+                "Mira",
+                "Berättelsens författare"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: huvudpersonen. Den person som berättelsen främst handlar om är …",
+              "correctIndex": 2,
+              "explanation": "Mira är huvudpersonen eftersom det är henne berättelsen främst följer. Hunden är viktig i handlingen, men det är Mira vi följer.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -16189,16 +16189,16 @@
               "id": "svenska-2-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Den person som berättelsen främst handlar om är …",
-              "answer": "huvudpersonen",
+              "question": "En berättelse handlar om Amir som tränar inför en tävling. Vilken detalj hjälper dig bäst att förstå vem huvudpersonen är?",
+              "answer": "Amir är med i de flesta viktiga händelserna",
               "options": [
-                "läsaren",
-                "berättarrösten",
-                "författaren",
-                "huvudpersonen"
+                "Boken har tio kapitel",
+                "Amir är med i de flesta viktiga händelserna",
+                "Författaren bor i en stad",
+                "Boken har en blå framsida"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: huvudpersonen. Den person som berättelsen främst handlar om är …",
+              "correctIndex": 1,
+              "explanation": "Huvudpersonen är den person som handlingen främst kretsar kring. Omslag och författarens bostadsort avgör inte det.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -16206,16 +16206,16 @@
               "id": "svenska-2-p5"
             },
             {
-              "question": "Välj rätt begrepp. Den person som berättelsen främst handlar om är …",
-              "answer": "huvudpersonen",
+              "question": "I en saga får en flicka ett uppdrag och möter flera hinder. Vilken fråga hjälper dig att hitta huvudpersonen?",
+              "answer": "Vem följer vi genom berättelsens viktigaste händelser?",
               "options": [
-                "läsaren",
-                "huvudpersonen",
-                "berättarrösten",
-                "författaren"
+                "Hur många sidor har sagan?",
+                "Vem följer vi genom berättelsens viktigaste händelser?",
+                "Vilket typsnitt används?",
+                "När trycktes boken?"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: huvudpersonen. Den person som berättelsen främst handlar om är …",
+              "explanation": "Den som läsaren följer genom de viktigaste händelserna är oftast huvudpersonen.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -16223,16 +16223,16 @@
               "id": "svenska-2-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Den person som berättelsen främst handlar om är …",
-              "answer": "huvudpersonen",
+              "question": "I en text berättar Leo om sin första fotbollsmatch och vad han själv tänkte. Vem verkar vara huvudpersonen?",
+              "answer": "Leo",
               "options": [
-                "författaren",
-                "läsaren",
-                "berättarrösten",
-                "huvudpersonen"
+                "Tränaren, oavsett vad texten handlar om",
+                "Den som läste texten högt",
+                "Leo",
+                "Bokens illustratör"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: huvudpersonen. Den person som berättelsen främst handlar om är …",
+              "correctIndex": 2,
+              "explanation": "Texten kretsar kring Leos upplevelse, så Leo är huvudpersonen i berättelsen.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17238,16 +17238,16 @@
               "id": "svenska-6-p2"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Ord för personer, saker och platser kallas ….",
-              "answer": "substantiv",
+              "question": "Vilket av orden är ett substantiv?",
+              "answer": "bibliotek",
               "options": [
-                "adjektiv",
-                "adverb",
-                "substantiv",
-                "verb"
+                "snabbt",
+                "springa",
+                "bibliotek",
+                "glad"
               ],
               "correctIndex": 2,
-              "explanation": "Rätt begrepp: substantiv. Ord för personer, saker och platser kallas …",
+              "explanation": "Bibliotek är namnet på en plats. Substantiv kan beteckna personer, saker, platser och företeelser.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17255,16 +17255,16 @@
               "id": "svenska-6-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ord för personer, saker och platser kallas … Vilket begrepp menas?",
-              "answer": "substantiv",
+              "question": "Vilket substantiv passar i meningen: 'Katten sov på ___.'",
+              "answer": "soffan",
               "options": [
-                "substantiv",
-                "adjektiv",
-                "adverb",
-                "verb"
+                "mjuk",
+                "soffan",
+                "sova",
+                "försiktigt"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: substantiv. Ord för personer, saker och platser kallas …",
+              "correctIndex": 1,
+              "explanation": "Soffan är en sak och därför ett substantiv. Mjuk är ett adjektiv, sova ett verb och försiktigt ett adverb.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17272,16 +17272,16 @@
               "id": "svenska-6-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ord för personer, saker och platser kallas …",
-              "answer": "substantiv",
+              "question": "Vilket ord i meningen är ett substantiv: 'Eleven öppnade dörren försiktigt.'",
+              "answer": "dörren",
               "options": [
-                "verb",
-                "adjektiv",
-                "substantiv",
-                "adverb"
+                "öppnade",
+                "försiktigt",
+                "dörren",
+                "eleven"
               ],
               "correctIndex": 2,
-              "explanation": "Rätt begrepp: substantiv. Ord för personer, saker och platser kallas …",
+              "explanation": "Dörren är ett substantiv. Även eleven är ett substantiv, så frågan behöver ha ett entydigt svar.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17289,16 +17289,16 @@
               "id": "svenska-6-p5"
             },
             {
-              "question": "Välj rätt begrepp. Ord för personer, saker och platser kallas …",
-              "answer": "substantiv",
+              "question": "Vilket ord är ett substantiv i meningen 'Eleven öppnade dörren försiktigt'?",
+              "answer": "eleven",
               "options": [
-                "substantiv",
-                "verb",
-                "adjektiv",
-                "adverb"
+                "öppnade",
+                "försiktigt",
+                "snabbt",
+                "eleven"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: substantiv. Ord för personer, saker och platser kallas …",
+              "correctIndex": 3,
+              "explanation": "Eleven betecknar en person och är ett substantiv. Öppnade är ett verb och försiktigt/snabbt är adverb.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17306,16 +17306,16 @@
               "id": "svenska-6-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ord för personer, saker och platser kallas …",
-              "answer": "substantiv",
+              "question": "Vilket ord är ett substantiv som betecknar en sak?",
+              "answer": "ryggsäck",
               "options": [
-                "adverb",
-                "verb",
-                "substantiv",
-                "adjektiv"
+                "springa",
+                "grön",
+                "ryggsäck",
+                "snabbt"
               ],
               "correctIndex": 2,
-              "explanation": "Rätt begrepp: substantiv. Ord för personer, saker och platser kallas …",
+              "explanation": "Ryggsäck är namnet på en sak och är därför ett substantiv.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17513,16 +17513,16 @@
               "id": "svenska-7-p2"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Tecknet som avslutar en direkt fråga är ett ….",
-              "answer": "frågetecken",
+              "question": "Vilket skiljetecken ska stå sist: 'Var ligger min nyckel___'",
+              "answer": "?",
               "options": [
-                "frågetecken",
-                "utropstecken",
-                "komma",
-                "bindestreck"
+                ".",
+                "!",
+                "?",
+                ":"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: frågetecken. Tecknet som avslutar en direkt fråga är ett …",
+              "correctIndex": 2,
+              "explanation": "Meningen ställer en direkt fråga och ska därför avslutas med frågetecken.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17530,16 +17530,16 @@
               "id": "svenska-7-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Tecknet som avslutar en direkt fråga är ett … Vilket begrepp menas?",
-              "answer": "frågetecken",
+              "question": "Vilket tecken passar bäst sist i meningen 'Vilken fantastisk utsikt___'",
+              "answer": "!",
               "options": [
-                "bindestreck",
-                "utropstecken",
-                "frågetecken",
-                "komma"
+                "?",
+                "!",
+                ",",
+                ";"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: frågetecken. Tecknet som avslutar en direkt fråga är ett …",
+              "correctIndex": 1,
+              "explanation": "Utropstecken kan användas för att visa stark känsla eller betoning, som i den här utropande meningen.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17547,16 +17547,16 @@
               "id": "svenska-7-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Tecknet som avslutar en direkt fråga är ett …",
-              "answer": "frågetecken",
+              "question": "Vilket skiljetecken saknas: 'Jag packade tröja, byxor___ och strumpor.'",
+              "answer": "komma",
               "options": [
                 "frågetecken",
-                "bindestreck",
+                "komma",
                 "utropstecken",
-                "komma"
+                "punkt"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: frågetecken. Tecknet som avslutar en direkt fråga är ett …",
+              "correctIndex": 1,
+              "explanation": "Komma skiljer ofta åt saker i en uppräkning. Här står det före 'och' i den givna meningen, men i normal svensk interpunktion brukar man inte sätta komma före 'och' i en enkel uppräkning.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17564,16 +17564,16 @@
               "id": "svenska-7-p5"
             },
             {
-              "question": "Välj rätt begrepp. Tecknet som avslutar en direkt fråga är ett …",
-              "answer": "frågetecken",
+              "question": "Vilket tecken avslutar normalt en mening som berättar något?",
+              "answer": "punkt",
               "options": [
-                "komma",
-                "bindestreck",
+                "punkt",
                 "frågetecken",
-                "utropstecken"
+                "bindestreck",
+                "kolon"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: frågetecken. Tecknet som avslutar en direkt fråga är ett …",
+              "correctIndex": 0,
+              "explanation": "En vanlig påstående- eller berättarmening avslutas normalt med punkt.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17581,16 +17581,16 @@
               "id": "svenska-7-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Tecknet som avslutar en direkt fråga är ett …",
-              "answer": "frågetecken",
+              "question": "Vilket skiljetecken kan introducera en förklaring eller uppräkning, som i 'Ta med följande___ penna, papper och sudd'?",
+              "answer": "kolon",
               "options": [
-                "frågetecken",
                 "komma",
-                "bindestreck",
-                "utropstecken"
+                "frågetecken",
+                "kolon",
+                "bindestreck"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: frågetecken. Tecknet som avslutar en direkt fråga är ett …",
+              "correctIndex": 2,
+              "explanation": "Kolon kan användas före en förklaring eller uppräkning.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -18029,16 +18029,16 @@
           "sequence": 9,
           "practiceQuestions": [
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ord som hon, vi och de är … Vilket begrepp menas?",
-              "answer": "pronomen",
+              "question": "Vilket pronomen kan ersätta namnet 'Sara' i meningen '___ cyklar till skolan'?",
+              "answer": "Hon",
               "options": [
-                "adjektiv",
-                "prepositioner",
-                "verb",
-                "pronomen"
+                "Snabb",
+                "Hon",
+                "Cyklar",
+                "Skola"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: pronomen. Ord som hon, vi och de är …",
+              "correctIndex": 1,
+              "explanation": "Hon är ett personligt pronomen som kan ersätta namnet Sara.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18046,16 +18046,16 @@
               "id": "svenska-9-p1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ord som hon, vi och de är …",
-              "answer": "pronomen",
+              "question": "Vilket ord är ett pronomen i meningen 'Vi såg dem på torget'?",
+              "answer": "dem",
               "options": [
-                "adjektiv",
-                "pronomen",
-                "prepositioner",
-                "verb"
+                "såg",
+                "torget",
+                "dem",
+                "på"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: pronomen. Ord som hon, vi och de är …",
+              "correctIndex": 2,
+              "explanation": "Dem är ett personligt pronomen. Det syftar på personer som man såg.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18063,16 +18063,16 @@
               "id": "svenska-9-p2"
             },
             {
-              "question": "Välj rätt begrepp. Ord som hon, vi och de är …",
-              "answer": "pronomen",
+              "question": "Vilket pronomen passar: 'Ali och jag går hem. ___ tar samma buss.'",
+              "answer": "Vi",
               "options": [
-                "verb",
-                "adjektiv",
-                "prepositioner",
-                "pronomen"
+                "De",
+                "Vi",
+                "Hon",
+                "Den"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: pronomen. Ord som hon, vi och de är …",
+              "correctIndex": 1,
+              "explanation": "Vi syftar på Ali och jag tillsammans.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18080,16 +18080,16 @@
               "id": "svenska-9-p3"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ord som hon, vi och de är …",
-              "answer": "pronomen",
+              "question": "I meningen 'Boken ligger på bordet. Den är ny' syftar ordet 'den' på vad?",
+              "answer": "boken",
               "options": [
-                "verb",
-                "pronomen",
-                "adjektiv",
-                "prepositioner"
+                "bordet",
+                "den som läser",
+                "boken",
+                "en plats"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: pronomen. Ord som hon, vi och de är …",
+              "correctIndex": 2,
+              "explanation": "Pronomenet den syftar tillbaka på boken i den första meningen.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18097,16 +18097,16 @@
               "id": "svenska-9-p4"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Dåtid och nutid i verb handlar om verbets ….",
-              "answer": "tempus",
+              "question": "Vilket verb står i dåtid: 'I går ___ vi fotboll efter skolan.'",
+              "answer": "spelade",
               "options": [
-                "stavning",
-                "subjekt",
-                "rim",
-                "tempus"
+                "spelar",
+                "spela",
+                "spelade",
+                "spelat"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: tempus. Dåtid och nutid i verb handlar om verbets …",
+              "correctIndex": 2,
+              "explanation": "Spelade är preteritum och används om något som hände i dåtid.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18114,16 +18114,16 @@
               "id": "svenska-9-p5"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Dåtid och nutid i verb handlar om verbets … Vilket begrepp menas?",
-              "answer": "tempus",
+              "question": "Vilken mening står i nutid?",
+              "answer": "Jag läser en bok.",
               "options": [
-                "stavning",
-                "tempus",
-                "subjekt",
-                "rim"
+                "Jag läste en bok.",
+                "Jag ska läsa en bok.",
+                "Jag har läst en bok.",
+                "Jag läser en bok."
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: tempus. Dåtid och nutid i verb handlar om verbets …",
+              "correctIndex": 3,
+              "explanation": "Läser är presens och uttrycker att något sker nu eller brukar ske.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18131,16 +18131,16 @@
               "id": "svenska-9-p6"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Dåtid och nutid i verb handlar om verbets …",
-              "answer": "tempus",
+              "question": "Vilken tidsform har verbet i meningen 'De hade redan gått hem'?",
+              "answer": "pluskvamperfekt",
               "options": [
-                "rim",
-                "stavning",
-                "subjekt",
-                "tempus"
+                "presens",
+                "preteritum",
+                "pluskvamperfekt",
+                "imperativ"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: tempus. Dåtid och nutid i verb handlar om verbets …",
+              "correctIndex": 2,
+              "explanation": "Hade gått är pluskvamperfekt och beskriver något som hade hänt före en annan tidpunkt i det förflutna.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18148,16 +18148,16 @@
               "id": "svenska-9-p7"
             },
             {
-              "question": "Välj rätt begrepp. Dåtid och nutid i verb handlar om verbets …",
-              "answer": "tempus",
+              "question": "Vilken mening använder verbet i framtid med hjälp av 'ska'?",
+              "answer": "Hon ska ringa senare.",
               "options": [
-                "rim",
-                "tempus",
-                "stavning",
-                "subjekt"
+                "Hon ringde nyss.",
+                "Hon ringer ofta.",
+                "Hon ska ringa senare.",
+                "Hon har ringt."
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: tempus. Dåtid och nutid i verb handlar om verbets …",
+              "correctIndex": 2,
+              "explanation": "Ska ringa uttrycker en planerad eller kommande handling.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
@@ -18165,16 +18165,16 @@
               "id": "svenska-9-p8"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Dåtid och nutid i verb handlar om verbets …",
-              "answer": "tempus",
+              "question": "Vilket ord är verbet i meningen 'Barnen lekte på gården'?",
+              "answer": "lekte",
               "options": [
-                "subjekt",
-                "rim",
-                "stavning",
-                "tempus"
+                "barnen",
+                "på",
+                "gården",
+                "lekte"
               ],
               "correctIndex": 3,
-              "explanation": "Rätt begrepp: tempus. Dåtid och nutid i verb handlar om verbets …",
+              "explanation": "Lekte uttrycker vad barnen gjorde och är meningens verb.",
               "grade": 5,
               "difficulty": 2,
               "reviewStatus": "awaiting_teacher_review",
