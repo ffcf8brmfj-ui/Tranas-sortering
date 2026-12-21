@@ -110,6 +110,32 @@ assert.deepEqual([0,1,2,3].map(i=>historyNew.filter(q=>q.correctIndex===i).lengt
 const otherHistoryKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].filter(q=>sid!=='historia'||!q.source?.startsWith('new-authored-draft-2.31')).map(q=>questionKey(q.question)))));
 for(const q of historyNew)assert(!otherHistoryKeys.has(questionKey(q.question)),q.question);
 
+// Religion 2.32: preserve original level order, replace recurring templates and add one level per grade.
+const religionOriginalIds=[["religion-block-1","religion-block-2","religion-block-3","religion-block-4","religion-block-5","religion-block-14","religion-block-15","religion-block-25","religion-block-26","religion-block-27"],["religion-block-6","religion-block-7","religion-block-8","religion-block-13","religion-block-16","religion-block-17","religion-block-18","religion-block-19","religion-block-20"],["religion-block-9","religion-block-10","religion-block-11","religion-block-12","religion-block-21","religion-block-22","religion-block-23","religion-block-24"]];
+const religionExpIds=['religion-block-28','religion-block-29','religion-block-30'];
+const religionBlocks=bank.subjects.religion.blocks;
+const religionQs=religionBlocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+for(const [i,[grade,levels,replaced,added,questions]] of [[3,11,69,26,125],[5,10,52,41,110],[6,9,58,27,99]].entries()){
+ const blocks=religionBlocks.filter(b=>b.grade===grade);
+ assert.deepEqual(blocks.slice(0,religionOriginalIds[i].length).map(b=>b.id),religionOriginalIds[i]);
+ assert.equal(blocks[religionOriginalIds[i].length].id,religionExpIds[i]);
+ assert(blocks.length>=levels);
+ const qs=blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ assert(qs.length>=questions);
+ assert.equal(new Set(qs.map(q=>conceptKey(q.question))).size,qs.length);
+ assert.equal(qs.filter(q=>q.source==='new-authored-draft-2.32').length,replaced);
+ assert.equal(qs.filter(q=>['new-authored-draft-2.32-addition','new-authored-draft-2.32-expansion'].includes(q.source)).length,added);
+ for(const b of blocks){assert(b.practiceQuestions.length+b.diagnostic.questions.length>=11);for(const q of [...b.practiceQuestions,...b.diagnostic.questions]){
+ assert.equal(q.grade,grade);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.trim());}}
+ for(const q of qs.filter(q=>q.source==='new-authored-draft-2.32'))assert(q.id.endsWith('-r32'));
+}
+const religionNew=religionQs.filter(q=>q.source?.startsWith('new-authored-draft-2.32'));
+assert.equal(religionNew.length,273);
+assert.equal(new Set(religionNew.map(q=>questionKey(q.question))).size,273);
+assert.deepEqual([0,1,2,3].map(i=>religionNew.filter(q=>q.correctIndex===i).length),[69,68,68,68]);
+const otherReligionKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].filter(q=>sid!=='religion'||!q.source?.startsWith('new-authored-draft-2.32')).map(q=>questionKey(q.question)))));
+for(const q of religionNew)assert(!otherReligionKeys.has(questionKey(q.question)),q.question);
+
 async function boot(file,stored=null){
  const nodes=new Map(),storage=new Map(stored?[['aventyrsakademin-block-v1',JSON.stringify(stored)]]:[]),timers=new Map();let sequence=0;
  class Node {
@@ -180,6 +206,21 @@ async function boot(file,stored=null){
  assert.equal(histReload.run('player().stars'),9);
  assert.deepEqual(histReload.state().profiles['9'].progress.historia.history,histSnapshot.profiles['9'].progress.historia.history);
  assert.deepEqual(histReload.state().profiles['9'].progress.historia.questionSet,histSnapshot.profiles['9'].progress.historia.questionSet);
+
+ // Legacy religion session survives a refresh, including the removed source question, stars and history.
+ const oldRel=await boot(path.join(appDir,'index.html')),orr=oldRel.run;
+ orr("data.active='9';data.subject='religion';renderAll();showQuestion();progress().questionIndex=1;player().stars=10;player().total=13;player().correct=10");
+ const relSnapshot=oldRel.state();
+ const legacyRel={"question":"Du ska förklara detta för en klasskamrat: En handling som upprepas på ett särskilt sätt i en tradition är en … Vilket begrepp menas?","answer":"ritual","options":["ekvation","kontinent","ritual","val"],"correctIndex":2,"explanation":"Rätt begrepp: ritual. En handling som upprepas på ett särskilt sätt i en tradition är en …","grade":3,"difficulty":1,"reviewStatus":"awaiting_teacher_review","source":"existing-app-bank","id":"religion-3-p2","lgr22Focus":"Religioner och religiösa uttryck","lgr22ReviewStatus":"provisional_teacher_review_required"};
+ relSnapshot.profiles['9'].progress.religion.questionSet.questions[1]=legacyRel;
+ relSnapshot.profiles['9'].progress.religion.history.push({id:legacyRel.id,textKey:questionKey(legacyRel.question),ok:true,answer:legacyRel.answer,sourceTopic:'Religioner och uttryck'});
+ const relReload=await boot(path.join(appDir,'index.html'),relSnapshot);
+ assert.equal(relReload.run('currentQuestion.question'),legacyRel.question);
+ assert.equal(relReload.run('currentQuestion.answer'),legacyRel.answer);
+ assert.equal(relReload.run('progress().questionIndex'),1);
+ assert.equal(relReload.run('player().stars'),10);
+ assert.deepEqual(relReload.state().profiles['9'].progress.religion.history,relSnapshot.profiles['9'].progress.religion.history);
+ assert.deepEqual(relReload.state().profiles['9'].progress.religion.questionSet,relSnapshot.profiles['9'].progress.religion.questionSet);
 
  // Journey model and knowledge map: actual progress only, no storage mutation.
  const initial=JSON.stringify(t.state());
