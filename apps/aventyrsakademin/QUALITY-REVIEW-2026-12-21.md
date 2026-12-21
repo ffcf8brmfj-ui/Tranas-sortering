@@ -42,10 +42,15 @@
 - Replaced 20 repetitive supplemental biology questions in one grade-3 block and one grade-5 block with varied questions about ecosystems, animal groups, the lungs and skeleton, blood cells, vaccines, enzymes, tissues, joints, and kidneys.
 - The edited questions pass structural validation. This is a partial cleanup: repeated concepts remain in other grade-3 and grade-5 biology blocks and should be addressed before biology is marked complete.
 
+## Main-bank history follow-up (latest)
+- Rewrote 47 practice questions in history blocks 1–10 in the previous pass, then replaced 92 template/repetition-heavy practice questions in blocks 11–22 with subject-specific questions on sources, archaeology, farming, trade, causes and consequences, revolution, reformation, social structure, historical interpretation, and societal change.
+- Full main-bank structural check after the latest edits: 4,054 questions; zero missing explanations; zero invalid answer keys/options; no exact duplicate practice-question stems within any history block.
+- This is a question-quality pass, not a complete expert fact-check. Diagnostic questions and blocks 23–24 still need further review, along with historical accuracy and Lgr22 alignment.
+
 ## Remaining blockers
-1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1')` and merged into each matching subject. Confirm the deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
+1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1`) and merged into each matching subject. Confirm deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
 2. Automated structure checks do not prove every historical fact, distractor, or explanation is accurate. Human subject review is still required.
-3. The older main teacher-review bank still contains many near-duplicate/template-style history questions. Eleven wrong-answer instances across two repeated question stems (coins and the period before writing) were corrected across practice and diagnostic questions. Twelve missing history explanations were filled. The supplemental history bank's 60 context-only repeats were replaced with distinct questions. The main history bank still contains near-duplicate template variants, although the app's question selector attempts to avoid repeating the same concept within each half of a block.
+3. Continue reviewing history diagnostic questions and blocks 23–24, then move to geography. Review the main bank for conceptual near-duplicates across blocks, not just exact repeated wording.
 4. No real iPhone/Safari end-to-end test has been completed in this review.
 
 ## Recommendation
