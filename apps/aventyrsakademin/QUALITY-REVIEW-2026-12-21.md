@@ -31,6 +31,8 @@
 - Automated validation found zero invalid answer indexes, repeated options, or missing explanations in the supplemental religion set.
 
 ## Additional fixes from the 2026-12-21 review
+- Corrected mirrored answer-key errors in biology (plant needs, heart, habitat), physics (shadow), and chemistry (gas at room temperature, mixtures, and safe handling of unknown substances). Standardized an ambiguous Swedish verb question so it tests a present-tense action.
+
 - Corrected obvious answer-key errors in Swedish and English, including the adjective example, the definition of a story's main character, digital source evaluation, summarizing a text, English present/past tense, present perfect, and opinion versus fact.
 - Replaced non-text explanation values and missing explanations in both banks. All 4,054 main-bank questions and all 1,500 supplemental questions now have text explanations.
 - Structural validation after these edits found no missing explanations; a follow-up check is being used to confirm all four-option answer keys remain valid after the corrections.
