@@ -35,7 +35,7 @@
 
 - Corrected obvious answer-key errors in Swedish and English, including the adjective example, the definition of a story's main character, digital source evaluation, summarizing a text, English present/past tense, present perfect, and opinion versus fact.
 - Replaced non-text explanation values and missing explanations in both banks. All 4,054 main-bank questions and all 1,500 supplemental questions now have text explanations.
-- Structural validation after these edits found no missing explanations; a follow-up check is being used to confirm all four-option answer keys remain valid after the corrections.
+- Final structural validation after these edits found no missing explanations or invalid answer keys. All questions have four distinct options, and each correctIndex points to the stated answer.
 
 ## Remaining blockers
 1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1')` and merged into each matching subject. Confirm the deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
