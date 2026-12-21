@@ -68,3 +68,9 @@ Continue by reviewing the remaining history content in the main bank, then check
 - Mathematics mirror requirement remains in force: do not remove intended grade-3/grade-5 shared questions. This pass did not alter diagnostic mirrors.
 - Remaining work: near-duplicate/template-pattern cleanup in mathematics and the other subjects, then a separate semantic overlap review between subjects (especially biology/religion), plus factual/Lgr22 checks and deployment/browser verification. Do not mark the full audit complete yet.
 
+## Swedish and English template cleanup (2026-12-21)
+- Replaced 23 repetitive Swedish practice items across reading comprehension, nouns, punctuation and pronouns/verb tenses with context-based questions.
+- Replaced 22 repetitive English practice items across vocabulary, prepositions, colours, days/time expressions and polite requests with contextual vocabulary and sentence-use questions.
+- Full main-bank structural validation after these changes: no missing question/answer/explanation text, no malformed four-option sets, and no correctIndex/answer mismatches.
+- These are targeted cleanups, not a full semantic or subject-expert review. Continue the same focused pass through SO/NO subjects, then re-scan near-duplicates and validate the deployed app.
+
