@@ -20,13 +20,14 @@
 
 ## Changes committed
 - `f2a851c`: normalized supplemental mathematics question text across grades.
-- `fc79e38`: corrected three wrong answer keys for the question about the period before writing in the main teacher-review bank.
+- `fc79e38`: corrected the three practice-question answer keys for the period before writing.
+- `c55652d`: corrected remaining diagnostic answer keys for the coin and prehistory questions and filled seven missing explanations.
 - `d6f6dd2`: replaced 60 repetitive history question variants in the supplemental bank with distinct questions.
 
 ## Remaining blockers
 1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1')` and merged into each matching subject. Confirm the deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
 2. Automated structure checks do not prove every historical fact, distractor, or explanation is accurate. Human subject review is still required.
-3. The older main teacher-review bank still contains many near-duplicate/template-style history questions. Three repeated wrong answer keys were corrected, but that larger history section has not been fully rewritten or fact-checked.
+3. The older main teacher-review bank still contains many near-duplicate/template-style history questions. Eleven wrong-answer instances across two repeated question stems (coins and the period before writing) were corrected across practice and diagnostic questions. Twelve missing history explanations were filled. The supplemental history bank's 60 context-only repeats were replaced with distinct questions. The main history bank still contains near-duplicate template variants, although the app's question selector attempts to avoid repeating the same concept within each half of a block.
 4. No real iPhone/Safari end-to-end test has been completed in this review.
 
 ## Recommendation
