@@ -16991,7 +16991,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "En växt står i solljus och bildar socker. Vilken process pågår?",
+              "question": "I klassens odling jämför ni växter i fönstret. En växt står i solljus och bildar socker. Vilken process pågår?",
               "answer": "fotosyntes",
               "options": [
                 "förbränning",
@@ -17079,7 +17079,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Ett bi flyttar pollen från en blomma till en annan. Vad kallas processen?",
+                "question": "I en trädgård besöker humlor flera blommor. Ett bi flyttar pollen från en blomma till en annan. Vad kallas processen?",
                 "answer": "pollinering",
                 "options": [
                   "groning",
@@ -17178,7 +17178,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "En räv jagar en hare för att äta den. Vad kallas räven i relationen?",
+              "question": "I skogen ser du en uggla fånga en mus. En räv jagar en hare för att äta den. Vad kallas räven i relationen?",
               "answer": "rovdjur",
               "options": [
                 "producent",
@@ -17266,7 +17266,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "En älg äter blad och gräs. Vilken typ av djur är älgen?",
+                "question": "På en äng betar en ko av gräset. En älg äter blad och gräs. Vilken typ av djur är älgen?",
                 "answer": "växtätare",
                 "options": [
                   "växtätare",
@@ -17365,7 +17365,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "En grupp organismer har gemensamma kännetecken och kan fortplanta sig med varandra. Vad kallas gruppen?",
+              "question": "Biologer jämför organismer med liknande egenskaper. En grupp organismer har gemensamma kännetecken och kan fortplanta sig med varandra. Vad kallas gruppen?",
               "answer": "art",
               "options": [
                 "cell",
@@ -17382,7 +17382,7 @@
               "id": "supp-biologi-g3-b4-q1"
             },
             {
-              "question": "Vilken process använder växter för att bilda socker med hjälp av ljus?",
+              "question": "I klassens odling jämför ni växter i fönstret. Vilken process använder växter för att bilda socker med hjälp av ljus?",
               "answer": "fotosyntes",
               "options": [
                 "fotosyntes",
@@ -17399,7 +17399,7 @@
               "id": "supp-biologi-g3-b4-q2"
             },
             {
-              "question": "Vilken process hjälper en blomma när pollen förs till pistillens märke?",
+              "question": "I en trädgård besöker humlor flera blommor. Vilken process hjälper en blomma när pollen förs till pistillens märke?",
               "answer": "pollinering",
               "options": [
                 "groning",
@@ -17416,7 +17416,7 @@
               "id": "supp-biologi-g3-b4-q3"
             },
             {
-              "question": "Vilket ord passar ett djur som fångar och äter andra djur?",
+              "question": "I skogen ser du en uggla fånga en mus. Vilket ord passar ett djur som fångar och äter andra djur?",
               "answer": "rovdjur",
               "options": [
                 "nedbrytare",
@@ -17433,7 +17433,7 @@
               "id": "supp-biologi-g3-b4-q4"
             },
             {
-              "question": "Vilket ord beskriver ett djur som främst äter växter?",
+              "question": "På en äng betar en ko av gräset. Vilket ord beskriver ett djur som främst äter växter?",
               "answer": "växtätare",
               "options": [
                 "växtätare",
@@ -17453,7 +17453,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vad kallas en biologisk grupp som exempelvis rävar tillhör?",
+                "question": "Biologer jämför organismer med liknande egenskaper. Vad kallas en biologisk grupp som exempelvis rävar tillhör?",
                 "answer": "art",
                 "options": [
                   "årstid",
@@ -17960,7 +17960,7 @@
               "id": "supp-biologi-g5-b2-q2"
             },
             {
-              "question": "Vilken är den minsta levande byggstenen i människokroppen?",
+              "question": "Om du tittar på kroppen med ett mikroskop: Vilken är den minsta levande byggstenen i människokroppen?",
               "answer": "cell",
               "options": [
                 "organ",
@@ -18048,7 +18048,7 @@
                 "id": "supp-biologi-g5-b2-q7"
               },
               {
-                "question": "Hjärtat har en särskild uppgift i kroppen. Vilken biologisk typ av kroppsdel är hjärtat?",
+                "question": "När man beskriver hur människokroppen är uppbyggd: Hjärtat har en särskild uppgift i kroppen. Vilken biologisk typ av kroppsdel är hjärtat?",
                 "answer": "organ",
                 "options": [
                   "cell",
@@ -18147,7 +18147,7 @@
               "id": "supp-biologi-g5-b3-q2"
             },
             {
-              "question": "Svampar bryter ner döda löv på marken. Vilken roll har de?",
+              "question": "På skogsmarken ligger gamla löv och grenar. Svampar bryter ner döda löv på marken. Vilken roll har de?",
               "answer": "nedbrytare",
               "options": [
                 "pollinatörer",
@@ -18235,7 +18235,7 @@
                 "id": "supp-biologi-g5-b3-q7"
               },
               {
-                "question": "En isbjörns tjocka päls hjälper den att hålla värmen. Vad kan en sådan egenskap kallas?",
+                "question": "Hos djur kan kroppsform och färg ha betydelse. En isbjörns tjocka päls hjälper den att hålla värmen. Vad kan en sådan egenskap kallas?",
                 "answer": "anpassning",
                 "options": [
                   "cellkärna",
@@ -18334,7 +18334,7 @@
               "id": "supp-biologi-g5-b4-q2"
             },
             {
-              "question": "Vad kallas processen där maten bryts ner så kroppen kan ta upp näring?",
+              "question": "Efter att du ätit en smörgås: Vad kallas processen där maten bryts ner så kroppen kan ta upp näring?",
               "answer": "matsmältning",
               "options": [
                 "andning endast",
@@ -18422,7 +18422,7 @@
                 "id": "supp-biologi-g5-b4-q7"
               },
               {
-                "question": "Vilket system transporterar blod genom kroppen?",
+                "question": "När du springer och hjärtat slår snabbare: Vilket system transporterar blod genom kroppen?",
                 "answer": "blodomloppet",
                 "options": [
                   "skelettet",
@@ -18521,7 +18521,7 @@
               "id": "supp-biologi-g5-b5-q2"
             },
             {
-              "question": "Vilket system förmedlar signaler mellan hjärnan och resten av kroppen?",
+              "question": "När du känner något varmt och reagerar snabbt: Vilket system förmedlar signaler mellan hjärnan och resten av kroppen?",
               "answer": "nervsystemet",
               "options": [
                 "hudlagret",
@@ -18538,7 +18538,7 @@
               "id": "supp-biologi-g5-b5-q3"
             },
             {
-              "question": "Vad kallas den grundläggande levande byggstenen i växter och djur?",
+              "question": "Om du tittar på kroppen med ett mikroskop: Vad kallas den grundläggande levande byggstenen i växter och djur?",
               "answer": "cell",
               "options": [
                 "art",
@@ -18555,7 +18555,7 @@
               "id": "supp-biologi-g5-b5-q4"
             },
             {
-              "question": "Vad kallas en kroppsdel med en bestämd uppgift, exempelvis hjärtat?",
+              "question": "När man beskriver hur människokroppen är uppbyggd: Vad kallas en kroppsdel med en bestämd uppgift, exempelvis hjärtat?",
               "answer": "organ",
               "options": [
                 "cell",
@@ -18575,7 +18575,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vilka organismer hjälper till att bryta ner dött material i naturen?",
+                "question": "På skogsmarken ligger gamla löv och grenar. Vilka organismer hjälper till att bryta ner dött material i naturen?",
                 "answer": "nedbrytare",
                 "options": [
                   "pollinatörer",
@@ -18592,7 +18592,7 @@
                 "id": "supp-biologi-g5-b5-q6"
               },
               {
-                "question": "Vilket begrepp beskriver en egenskap som kan hjälpa en organism i dess miljö?",
+                "question": "Hos djur kan kroppsform och färg ha betydelse. Vilket begrepp beskriver en egenskap som kan hjälpa en organism i dess miljö?",
                 "answer": "anpassning",
                 "options": [
                   "cellkärna",
@@ -18609,7 +18609,7 @@
                 "id": "supp-biologi-g5-b5-q7"
               },
               {
-                "question": "När maten bearbetas i mage och tarm sker vilken process?",
+                "question": "Efter att du ätit en smörgås: När maten bearbetas i mage och tarm sker vilken process?",
                 "answer": "matsmältning",
                 "options": [
                   "fotosyntes",
@@ -18626,7 +18626,7 @@
                 "id": "supp-biologi-g5-b5-q8"
               },
               {
-                "question": "Hjärtat och blodkärlen samarbetar för att flytta blod. Vad kallas systemet?",
+                "question": "När du springer och hjärtat slår snabbare: Hjärtat och blodkärlen samarbetar för att flytta blod. Vad kallas systemet?",
                 "answer": "blodomloppet",
                 "options": [
                   "matspjälkningen",
@@ -18643,7 +18643,7 @@
                 "id": "supp-biologi-g5-b5-q9"
               },
               {
-                "question": "Du känner värme och drar undan handen. Vilket system hjälper till att skicka signaler?",
+                "question": "När du känner något varmt och reagerar snabbt: Du känner värme och drar undan handen. Vilket system hjälper till att skicka signaler?",
                 "answer": "nervsystemet",
                 "options": [
                   "skelettet",
