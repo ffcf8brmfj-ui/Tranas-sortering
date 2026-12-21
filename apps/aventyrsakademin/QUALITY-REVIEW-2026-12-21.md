@@ -22,7 +22,13 @@
 - `f2a851c`: normalized supplemental mathematics question text across grades.
 - `fc79e38`: corrected the three practice-question answer keys for the period before writing.
 - `c55652d`: corrected remaining diagnostic answer keys for the coin and prehistory questions and filled seven missing explanations.
+- `26dbdc8`: diversified 60 supplemental religion questions across grades 3, 5 and 6.
 - `d6f6dd2`: replaced 60 repetitive history question variants in the supplemental bank with distinct questions.
+
+## Religion follow-up
+- Replaced 60 repetitive supplemental religion questions across grades 3, 5 and 6 with questions about places of worship, sacred texts, holidays, religious practices, traditions, religious diversity, and comparative religion.
+- The supplemental religion set now has 50 unique question texts per grade and 30 distinct answer/options/explanation groups per grade (the 10 foundational concepts are intentionally revisited across the first three blocks).
+- Automated validation found zero invalid answer indexes, repeated options, or missing explanations in the supplemental religion set.
 
 ## Remaining blockers
 1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1')` and merged into each matching subject. Confirm the deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
