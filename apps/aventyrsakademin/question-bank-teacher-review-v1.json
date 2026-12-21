@@ -11,7 +11,8 @@
     "diagnosticPassPercent": 80,
     "unlockRule": "Genomför blockets 10 frågor och klara diagnosen med minst 80 % för att låsa upp nästa block.",
     "rewardRule": "Stjärnor kan bytas mot belöning först efter godkänd diagnos. Familjen/läraren bestämmer belöningsgränsen.",
-    "reviewPolicy": "Inget block ska användas för belöningar innan lärare har granskat fakta, facit, distraktorer, nivå och Lgr22-koppling."
+    "reviewPolicy": "No block should be used for rewards before a teacher has reviewed facts, answer key, distractors, age level and Lgr22 alignment. The runtime generates diagnostics from unique selected questions.",
+    "runtimeDiagnosticGeneration": "The app selects 10 distinct questions from the de-duplicated candidate pool for each child and block. The first 5 are practice and the next 5 form the diagnostic. Source diagnostic.questions entries are optional additional candidates, not the sole diagnostic set."
   },
   "subjects": {
     "matte": {
@@ -59311,7 +59312,7 @@
     "records": 3098,
     "subjects": 12,
     "blocks": 307,
-    "practiceRecords": 2820,
+    "practiceRecords": 2919,
     "diagnosticRecords": 179,
     "correctIndexAnswerMismatchCount": 0,
     "duplicateOptionsCount": 0,
