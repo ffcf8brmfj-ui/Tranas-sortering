@@ -16697,7 +16697,7 @@
                 "snabbt"
               ],
               "correctIndex": 0,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”hund” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16714,7 +16714,7 @@
                 "ser"
               ],
               "correctIndex": 0,
-              "explanation": 2,
+              "explanation": "Substantiv är namn på personer, platser, saker eller företeelser.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16731,7 +16731,7 @@
                 "en"
               ],
               "correctIndex": 0,
-              "explanation": 2,
+              "explanation": "Substantiv är namn på personer, platser, saker eller företeelser.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16748,7 +16748,7 @@
                 "snabbt"
               ],
               "correctIndex": 0,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”bok” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16765,7 +16765,7 @@
                 "snabbt"
               ],
               "correctIndex": 0,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”katt” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16782,7 +16782,7 @@
                 "ser"
               ],
               "correctIndex": 0,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”stol” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16799,7 +16799,7 @@
                 "en"
               ],
               "correctIndex": 0,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”båt” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16816,7 +16816,7 @@
                 "en"
               ],
               "correctIndex": 1,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”lampa” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16870,7 +16870,7 @@
                   "hund"
                 ],
                 "correctIndex": 3,
-                "explanation": 2,
+                "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”hund” substantivet.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -16887,7 +16887,7 @@
                   "bil"
                 ],
                 "correctIndex": 3,
-                "explanation": 2,
+                "explanation": "Substantiv är namn på personer, platser, saker eller företeelser.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -16904,7 +16904,7 @@
                   "boll"
                 ],
                 "correctIndex": 3,
-                "explanation": 2,
+                "explanation": "Substantiv är namn på personer, platser, saker eller företeelser.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -16938,7 +16938,7 @@
                 "fågel"
               ],
               "correctIndex": 3,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”fågel” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16955,7 +16955,7 @@
                 "blomma"
               ],
               "correctIndex": 3,
-              "explanation": 2,
+              "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”blomma” substantivet.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16972,7 +16972,7 @@
                 "stol"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -16980,16 +16980,16 @@
               "id": "svenska-5-p3"
             },
             {
-              "question": "Vilket ord beskriver substantivet i meningen: ”Den {x} hunden skällde”?",
-              "answer": "begreppet",
+              "question": "Vilket ord beskriver substantivet i meningen: ”Den snälla hunden skällde”?",
+              "answer": "snälla",
               "options": [
                 "hund",
                 "skällde",
-                "begreppet",
+                "snälla",
                 "den"
               ],
               "correctIndex": 2,
-              "explanation": 3,
+              "explanation": "”Snälla” beskriver hur hunden är. Ord som beskriver substantiv kallas adjektiv.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -17111,7 +17111,7 @@
                   "en"
                 ],
                 "correctIndex": 0,
-                "explanation": 2,
+                "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”fågel” substantivet.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -17128,7 +17128,7 @@
                   "en"
                 ],
                 "correctIndex": 0,
-                "explanation": 2,
+                "explanation": "Ett substantiv är ett ord för en person, ett djur, en sak eller ett begrepp. Här är ”blomma” substantivet.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -17145,7 +17145,7 @@
                   "lång"
                 ],
                 "correctIndex": 1,
-                "explanation": 1,
+                "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -17153,16 +17153,16 @@
                 "id": "svenska-block-5-d3"
               },
               {
-                "question": "Vilket ord beskriver substantivet i meningen: ”Den {x} hunden skällde”?",
-                "answer": "begreppet",
+                "question": "Vilket ord beskriver substantivet i meningen: ”Den snälla hunden skällde”?",
+                "answer": "snälla",
                 "options": [
                   "den",
-                  "begreppet",
+                  "snälla",
                   "skällde",
                   "hund"
                 ],
                 "correctIndex": 1,
-                "explanation": 3,
+                "explanation": "”Snälla” beskriver hur hunden är. Ord som beskriver substantiv kallas adjektiv.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -18330,7 +18330,7 @@
                 "lycklig"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym har ungefär samma betydelse.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18347,7 +18347,7 @@
                 "rask"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”rask” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18364,7 +18364,7 @@
                 "ilsken"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”ilsken” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18381,7 +18381,7 @@
                 "väldig"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”väldig” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18398,7 +18398,7 @@
                 "starta"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”starta” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18415,7 +18415,7 @@
                 "avsluta"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”avsluta” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18432,7 +18432,7 @@
                 "ljudlös"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”ljudlös” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18449,7 +18449,7 @@
                 "fin"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”fin” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18466,7 +18466,7 @@
                 "motsats"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”skrämd” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18503,7 +18503,7 @@
                   "motsats"
                 ],
                 "correctIndex": 0,
-                "explanation": 1,
+                "explanation": "En synonym har ungefär samma betydelse.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -18520,7 +18520,7 @@
                   "motsats"
                 ],
                 "correctIndex": 0,
-                "explanation": 1,
+                "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”rask” passar därför till ordet i frågan.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -18537,7 +18537,7 @@
                   "ett skiljetecken"
                 ],
                 "correctIndex": 0,
-                "explanation": 1,
+                "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”ilsken” passar därför till ordet i frågan.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -18554,7 +18554,7 @@
                   "ett tal"
                 ],
                 "correctIndex": 0,
-                "explanation": 1,
+                "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”väldig” passar därför till ordet i frågan.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -18588,7 +18588,7 @@
                 "motsats"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”vis” passar därför till ordet i frågan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -18761,7 +18761,7 @@
                   "ett skiljetecken"
                 ],
                 "correctIndex": 1,
-                "explanation": 1,
+                "explanation": "En synonym är ett ord som betyder ungefär samma sak som ett annat ord. ”vis” passar därför till ordet i frågan.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -18889,15 +18889,15 @@
             },
             {
               "question": "Vad innebär att sammanfatta en text?",
-              "answer": "Återge det viktigaste kortfattat",
+              "answer": "Återge huvudpunkterna kort med egna ord",
               "options": [
                 "Bara skriva rubriken",
                 "Skriva av varje mening",
                 "Återge det viktigaste kortfattat",
                 "Lägga till påhitt"
               ],
-              "correctIndex": 2,
-              "explanation": "En sammanfattning lyfter fram huvudidéer med egna ord.",
+              "correctIndex": -1,
+              "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -18923,15 +18923,15 @@
             },
             {
               "question": "Vad kallas en berättelses person som läsaren främst följer?",
-              "answer": "rubrik",
+              "answer": "huvudperson",
               "options": [
                 "miljö",
                 "huvudperson",
                 "budskap",
-                "rubrik"
+                "berättare"
               ],
-              "correctIndex": 3,
-              "explanation": 2,
+              "correctIndex": 1,
+              "explanation": "Huvudpersonen är den person som läsaren främst följer i berättelsen.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -19062,15 +19062,15 @@
               },
               {
                 "question": "Vad innebär att sammanfatta en text?",
-                "answer": "Återge det viktigaste kortfattat",
+                "answer": "Återge huvudpunkterna kort med egna ord",
                 "options": [
                   "Lägga till påhitt",
                   "Återge det viktigaste kortfattat",
                   "Skriva av varje mening",
                   "Bara skriva rubriken"
                 ],
-                "correctIndex": 1,
-                "explanation": "En sammanfattning lyfter fram huvudidéer med egna ord.",
+                "correctIndex": -1,
+                "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "awaiting_teacher_review",
@@ -19096,15 +19096,15 @@
               },
               {
                 "question": "Vad kallas en berättelses person som läsaren främst följer?",
-                "answer": "rubrik",
+                "answer": "huvudperson",
                 "options": [
-                  "rubrik",
+                  "berättare",
                   "budskap",
                   "huvudperson",
                   "miljö"
                 ],
-                "correctIndex": 0,
-                "explanation": 2,
+                "correctIndex": 2,
+                "explanation": "Huvudpersonen är den person som läsaren främst följer i berättelsen.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -19705,7 +19705,7 @@
                 "Ett ord som alltid rimmar"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Argument används för att motivera en åsikt eller slutsats.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -19878,7 +19878,7 @@
                   "En slumpmässig siffra"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Argument används för att motivera en åsikt eller slutsats.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -20040,15 +20040,15 @@
             },
             {
               "question": "Vad bör du kontrollera först när du bedömer en digital faktakälla?",
-              "answer": "Bara färgerna på sidan",
+              "answer": "Avsändare, belägg och datum",
               "options": [
                 "Antalet emojis",
                 "Om rubriken är lång",
                 "Bara färgerna på sidan",
                 "Avsändare, belägg och datum"
               ],
-              "correctIndex": 2,
-              "explanation": 1,
+              "correctIndex": 3,
+              "explanation": "Kontrollera vem som står bakom informationen, vilka belägg som finns och när den publicerades.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -20057,15 +20057,15 @@
             },
             {
               "question": "Vad innebär att sammanfatta en text?",
-              "answer": "Kopiera allt ordagrant",
+              "answer": "Återge huvudpunkterna kort med egna ord",
               "options": [
                 "Lägga till egna påhitt",
                 "Kopiera allt ordagrant",
                 "Återge huvudpunkterna kort med egna ord",
                 "Bara skriva sista meningen"
               ],
-              "correctIndex": 1,
-              "explanation": 1,
+              "correctIndex": 2,
+              "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22823,7 +22823,7 @@
                 "stol"
               ],
               "correctIndex": 0,
-              "explanation": 1,
+              "explanation": "“apple” betyder “äpple” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22840,7 +22840,7 @@
                 "bok"
               ],
               "correctIndex": 0,
-              "explanation": 1,
+              "explanation": "Match the English word with its Swedish meaning.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22857,7 +22857,7 @@
                 "gul"
               ],
               "correctIndex": 0,
-              "explanation": 1,
+              "explanation": "Match the English word with its Swedish meaning.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22874,7 +22874,7 @@
                 "springa"
               ],
               "correctIndex": 0,
-              "explanation": 1,
+              "explanation": "“water” betyder “vatten” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22891,7 +22891,7 @@
                 "mjölk"
               ],
               "correctIndex": 0,
-              "explanation": 1,
+              "explanation": "“school” betyder “skola” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22908,7 +22908,7 @@
                 "lång"
               ],
               "correctIndex": 0,
-              "explanation": 1,
+              "explanation": "“friend” betyder “vän” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22925,7 +22925,7 @@
                 "springa"
               ],
               "correctIndex": 1,
-              "explanation": 1,
+              "explanation": "“small” betyder “liten” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -22996,7 +22996,7 @@
                   "äpple"
                 ],
                 "correctIndex": 3,
-                "explanation": 1,
+                "explanation": "“apple” betyder “äpple” på svenska.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23013,7 +23013,7 @@
                   "grön"
                 ],
                 "correctIndex": 3,
-                "explanation": 1,
+                "explanation": "Match the English word with its Swedish meaning.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23047,7 +23047,7 @@
                 "glad"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "“happy” betyder “glad” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23064,7 +23064,7 @@
                 "fönster"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "“window” betyder “fönster” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23081,7 +23081,7 @@
                 "hoppa"
               ],
               "correctIndex": 3,
-              "explanation": 1,
+              "explanation": "“jump” betyder “hoppa” på svenska.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23098,7 +23098,7 @@
                 "the cat"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "Most English nouns form the plural by adding -s: cat → cats.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23115,7 +23115,7 @@
                 "the dog"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "Plural nouns usually name more than one.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23132,7 +23132,7 @@
                 "bookes"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "Plural nouns usually name more than one.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23149,7 +23149,7 @@
                 "caring"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "Plural betyder fler än en. Pluralformen av “car” är “cars”.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23166,7 +23166,7 @@
                 "the tree"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "Plural betyder fler än en. Pluralformen av “tree” är “trees”.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23183,7 +23183,7 @@
                 "the house"
               ],
               "correctIndex": 2,
-              "explanation": 1,
+              "explanation": "Plural betyder fler än en. Pluralformen av “house” är “houses”.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23200,7 +23200,7 @@
                 "friending"
               ],
               "correctIndex": 1,
-              "explanation": 1,
+              "explanation": "Plural betyder fler än en. Pluralformen av “friend” är “friends”.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23220,7 +23220,7 @@
                   "kall"
                 ],
                 "correctIndex": 0,
-                "explanation": 1,
+                "explanation": "“happy” betyder “glad” på svenska.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23237,7 +23237,7 @@
                   "blå"
                 ],
                 "correctIndex": 0,
-                "explanation": 1,
+                "explanation": "“window” betyder “fönster” på svenska.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23254,7 +23254,7 @@
                   "springa"
                 ],
                 "correctIndex": 0,
-                "explanation": 1,
+                "explanation": "“jump” betyder “hoppa” på svenska.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23271,7 +23271,7 @@
                   "cating"
                 ],
                 "correctIndex": 1,
-                "explanation": 1,
+                "explanation": "Most English nouns form the plural by adding -s: cat → cats.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23288,7 +23288,7 @@
                   "doges"
                 ],
                 "correctIndex": 1,
-                "explanation": 1,
+                "explanation": "Plural nouns usually name more than one.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23322,7 +23322,7 @@
                 "the apple"
               ],
               "correctIndex": 1,
-              "explanation": 1,
+              "explanation": "Plural betyder fler än en. Pluralformen av “apple” är “apples”.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23339,7 +23339,7 @@
                 "schooling"
               ],
               "correctIndex": 1,
-              "explanation": 1,
+              "explanation": "Plural betyder fler än en. Pluralformen av “school” är “schools”.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23356,7 +23356,7 @@
                 "birdes"
               ],
               "correctIndex": 1,
-              "explanation": 1,
+              "explanation": "Plural betyder fler än en. Pluralformen av “bird” är “birds”.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23365,15 +23365,15 @@
             },
             {
               "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
-              "answer": "go",
+              "answer": "went",
               "options": [
                 "going",
                 "go",
                 "went",
                 "goes"
               ],
-              "correctIndex": 1,
-              "explanation": "The past tense of go is went.",
+              "correctIndex": 2,
+              "explanation": "“Yesterday” signals the past. The past tense of “go” is “went.”",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23416,15 +23416,15 @@
             },
             {
               "question": "Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She finishing.",
                 "She finish yesterday.",
                 "She has finished.",
                 "She have finished."
               ],
-              "correctIndex": 3,
-              "explanation": "Use has with she in the present perfect.",
+              "correctIndex": 2,
+              "explanation": "With “she” in the present perfect, use “has” plus the past participle: “She has finished.”",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23433,15 +23433,15 @@
             },
             {
               "question": "Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "The bus leaves at noon.",
                 "The shop opens at nine.",
                 "This is the most exciting book ever.",
                 "Water contains hydrogen and oxygen."
               ],
-              "correctIndex": 1,
-              "explanation": "A judgement such as most exciting is an opinion.",
+              "correctIndex": 2,
+              "explanation": "Calling a book “the most exciting” expresses a personal judgment, not a fact that can be checked objectively.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -23495,7 +23495,7 @@
                   "applees"
                 ],
                 "correctIndex": 2,
-                "explanation": 1,
+                "explanation": "Plural betyder fler än en. Pluralformen av “apple” är “apples”.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23512,7 +23512,7 @@
                   "schooles"
                 ],
                 "correctIndex": 2,
-                "explanation": 1,
+                "explanation": "Plural betyder fler än en. Pluralformen av “school” är “schools”.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23529,7 +23529,7 @@
                   "birding"
                 ],
                 "correctIndex": 2,
-                "explanation": 1,
+                "explanation": "Plural betyder fler än en. Pluralformen av “bird” är “birds”.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -23538,15 +23538,15 @@
               },
               {
                 "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
-                "answer": "go",
+                "answer": "went",
                 "options": [
                   "goes",
                   "went",
                   "go",
                   "going"
                 ],
-                "correctIndex": 2,
-                "explanation": "The past tense of go is went.",
+                "correctIndex": 1,
+                "explanation": "“Yesterday” signals the past. The past tense of “go” is “went.”",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -24173,15 +24173,15 @@
             },
             {
               "question": "Choose the correct word: “I ___ happy.”",
-              "answer": "be",
+              "answer": "am",
               "options": [
                 "am",
                 "is",
                 "be",
                 "are"
               ],
-              "correctIndex": 2,
-              "explanation": 2,
+              "correctIndex": 0,
+              "explanation": "With the subject “I”, the correct present-tense form of “be” is “am”: “I am happy.”",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -25324,15 +25324,15 @@
             },
             {
               "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
-              "answer": "go",
+              "answer": "went",
               "options": [
                 "went",
                 "going",
                 "go",
                 "goes"
               ],
-              "correctIndex": 2,
-              "explanation": 2,
+              "correctIndex": 0,
+              "explanation": "“Yesterday” signals the past. The past tense of “go” is “went.”",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -25349,7 +25349,7 @@
                 "A place"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Although introduces a contrast.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -25480,15 +25480,15 @@
             },
             {
               "question": "Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She has finished.",
                 "She finish yesterday.",
                 "She have finished.",
                 "She finishing."
               ],
-              "correctIndex": 2,
-              "explanation": "Use has with she in the present perfect.",
+              "correctIndex": 0,
+              "explanation": "With “she” in the present perfect, use “has” plus the past participle: “She has finished.”",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -25497,15 +25497,15 @@
             },
             {
               "question": "Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "This is the most exciting book ever.",
                 "The shop opens at nine.",
                 "Water contains hydrogen and oxygen.",
                 "The bus leaves at noon."
               ],
-              "correctIndex": 1,
-              "explanation": "A judgement such as most exciting is an opinion.",
+              "correctIndex": 0,
+              "explanation": "Calling a book “the most exciting” expresses a personal judgment, not a fact that can be checked objectively.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -25653,15 +25653,15 @@
               },
               {
                 "question": "Choose the grammatically correct sentence.",
-                "answer": "She have finished.",
+                "answer": "She has finished.",
                 "options": [
                   "She finishing.",
                   "She have finished.",
                   "She finish yesterday.",
                   "She has finished."
                 ],
-                "correctIndex": 1,
-                "explanation": "Use has with she in the present perfect.",
+                "correctIndex": 3,
+                "explanation": "With “she” in the present perfect, use “has” plus the past participle: “She has finished.”",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -25670,15 +25670,15 @@
               },
               {
                 "question": "Which is an opinion rather than a checkable fact?",
-                "answer": "The shop opens at nine.",
+                "answer": "This is the most exciting book ever.",
                 "options": [
                   "The bus leaves at noon.",
                   "Water contains hydrogen and oxygen.",
                   "The shop opens at nine.",
                   "This is the most exciting book ever."
                 ],
-                "correctIndex": 2,
-                "explanation": "A judgement such as most exciting is an opinion.",
+                "correctIndex": 3,
+                "explanation": "Calling a book “the most exciting” expresses a personal judgment, not a fact that can be checked objectively.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -26588,7 +26588,7 @@
                 "because of"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "So introduces a result.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -26727,7 +26727,7 @@
                   "although"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "So introduces a result.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -26872,15 +26872,15 @@
             },
             {
               "question": "Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She have finished.",
                 "She has finished.",
                 "She finishing.",
                 "She finish yesterday."
               ],
-              "correctIndex": 0,
-              "explanation": 1,
+              "correctIndex": 1,
+              "explanation": "With “she” in the present perfect, use “has” plus the past participle: “She has finished.”",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -26889,15 +26889,15 @@
             },
             {
               "question": "Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "Water contains hydrogen and oxygen.",
                 "This is the most exciting book ever.",
                 "The bus leaves at noon.",
                 "The shop opens at nine."
               ],
-              "correctIndex": 3,
-              "explanation": 2,
+              "correctIndex": 1,
+              "explanation": "Calling a book “the most exciting” expresses a personal judgment, not a fact that can be checked objectively.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -26923,15 +26923,15 @@
             },
             {
               "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
-              "answer": "go",
+              "answer": "went",
               "options": [
                 "going",
                 "go",
                 "went",
                 "goes"
               ],
-              "correctIndex": 1,
-              "explanation": "The past tense of go is went.",
+              "correctIndex": 2,
+              "explanation": "“Yesterday” signals the past. The past tense of “go” is “went.”",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -27045,15 +27045,15 @@
               },
               {
                 "question": "Choose the grammatically correct sentence.",
-                "answer": "She have finished.",
+                "answer": "She has finished.",
                 "options": [
                   "She finish yesterday.",
                   "She finishing.",
                   "She has finished.",
                   "She have finished."
                 ],
-                "correctIndex": 3,
-                "explanation": 1,
+                "correctIndex": 2,
+                "explanation": "With “she” in the present perfect, use “has” plus the past participle: “She has finished.”",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -27955,15 +27955,15 @@
             },
             {
               "question": "Choose the correct word: “I ___ happy.”",
-              "answer": "be",
+              "answer": "am",
               "options": [
                 "am",
                 "be",
                 "are",
                 "is"
               ],
-              "correctIndex": 1,
-              "explanation": "With I, use am.",
+              "correctIndex": 0,
+              "explanation": "With the subject “I”, the correct present-tense form of “be” is “am”: “I am happy.”",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -28128,15 +28128,15 @@
               },
               {
                 "question": "Choose the correct word: “I ___ happy.”",
-                "answer": "be",
+                "answer": "am",
                 "options": [
                   "is",
                   "are",
                   "be",
                   "am"
                 ],
-                "correctIndex": 2,
-                "explanation": "With I, use am.",
+                "correctIndex": 3,
+                "explanation": "With the subject “I”, the correct present-tense form of “be” is “am”: “I am happy.”",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -28953,15 +28953,15 @@
           "practiceQuestions": [
             {
               "question": "Choose the correct word: “I ___ happy.”",
-              "answer": "be",
+              "answer": "am",
               "options": [
                 "be",
                 "am",
                 "is",
                 "are"
               ],
-              "correctIndex": 0,
-              "explanation": "With I, use am.",
+              "correctIndex": 1,
+              "explanation": "With the subject “I”, the correct present-tense form of “be” is “am”: “I am happy.”",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -29126,15 +29126,15 @@
             "questions": [
               {
                 "question": "Choose the correct word: “I ___ happy.”",
-                "answer": "be",
+                "answer": "am",
                 "options": [
                   "are",
                   "is",
                   "am",
                   "be"
                 ],
-                "correctIndex": 3,
-                "explanation": "With I, use am.",
+                "correctIndex": 2,
+                "explanation": "With the subject “I”, the correct present-tense form of “be” is “am”: “I am happy.”",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -30307,7 +30307,7 @@
                 "Världskarta"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "En stadskarta visar gator och platser i detalj.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -31872,7 +31872,7 @@
                 "Att möta dagens behov utan att försämra framtida generationers möjligheter"
               ],
               "correctIndex": 3,
-              "explanation": "",
+              "explanation": "Hållbar utveckling tar hänsyn till miljö, samhälle och ekonomi.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -32028,7 +32028,7 @@
                   "Att använda alla resurser snabbt"
                 ],
                 "correctIndex": 0,
-                "explanation": "",
+                "explanation": "Hållbar utveckling tar hänsyn till miljö, samhälle och ekonomi.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -32714,7 +32714,7 @@
                 "Havet jämnar ut temperaturer över tid"
               ],
               "correctIndex": 3,
-              "explanation": "",
+              "explanation": "Vatten värms upp och kyls ned långsammare än land.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -32887,7 +32887,7 @@
                   "Kusten har aldrig vind"
                 ],
                 "correctIndex": 0,
-                "explanation": "",
+                "explanation": "Vatten värms upp och kyls ned långsammare än land.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -34160,7 +34160,7 @@
                 "Där kan inget jordbruk finnas"
               ],
               "correctIndex": 0,
-              "explanation": "",
+              "explanation": "Vattenvägar har länge underlättat handel och transporter.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -34333,7 +34333,7 @@
                   "Transport, handel och vatten"
                 ],
                 "correctIndex": 3,
-                "explanation": "",
+                "explanation": "Vattenvägar har länge underlättat handel och transporter.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -34710,7 +34710,7 @@
                 "Alla tänkbara detaljer samtidigt"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Tematiska kartor visar geografisk information om ett utvalt ämne.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -34883,7 +34883,7 @@
                   "Bara vägar"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "Tematiska kartor visar geografisk information om ett utvalt ämne.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -44022,7 +44022,7 @@
                 "Enbart en lag"
               ],
               "correctIndex": 0,
-              "explanation": "",
+              "explanation": "Symboler kan bära olika betydelser i olika sammanhang.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -44195,7 +44195,7 @@
                   "En idé, berättelse eller gemenskap"
                 ],
                 "correctIndex": 3,
-                "explanation": "",
+                "explanation": "Symboler kan bära olika betydelser i olika sammanhang.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -45020,7 +45020,7 @@
                 "Beskriva likheter och skillnader utan stereotyper"
               ],
               "correctIndex": 3,
-              "explanation": "",
+              "explanation": "Sakliga jämförelser tar hänsyn till variation inom traditioner.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -45037,7 +45037,7 @@
                 "Alla måste tänka exakt lika"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Det finns variation mellan och inom religiösa grupper.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -45054,7 +45054,7 @@
                 "En karta över heliga platser"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Människor kan skapa mening och etik utan religiös tro.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -45193,7 +45193,7 @@
                   "Rangordna människors värde"
                 ],
                 "correctIndex": 0,
-                "explanation": "",
+                "explanation": "Sakliga jämförelser tar hänsyn till variation inom traditioner.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -45210,7 +45210,7 @@
                   "Religion saknar historia"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "Det finns variation mellan och inom religiösa grupper.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -45227,7 +45227,7 @@
                   "Ett naturvetenskapligt instrument"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Människor kan skapa mening och etik utan religiös tro.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -49482,7 +49482,7 @@
                 "Ljus och vatten samt koldioxid och näringsämnen"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -49655,7 +49655,7 @@
                   "Bara mörker"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -50565,7 +50565,7 @@
                 "Lungan"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Hjärtat pumpar blod genom blodkärlen.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -50738,7 +50738,7 @@
                   "Hjärtat"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Hjärtat pumpar blod genom blodkärlen.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -52541,7 +52541,7 @@
                 "Hare → sol → gräs"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Energi förs vidare när en organism äts av nästa.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -52714,7 +52714,7 @@
                   "Sten → räv → ljus"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Energi förs vidare när en organism äts av nästa.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -54037,7 +54037,7 @@
                 "Äter bara sten"
               ],
               "correctIndex": 0,
-              "explanation": "",
+              "explanation": "Svampar och bakterier återför näringsämnen till kretsloppet.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -54054,7 +54054,7 @@
                 "Andra arter kan påverkas"
               ],
               "correctIndex": 3,
-              "explanation": "",
+              "explanation": "Arter påverkar varandra genom näringskedjor och andra samband.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -54210,7 +54210,7 @@
                   "Bryter ner dött material och återför ämnen"
                 ],
                 "correctIndex": 3,
-                "explanation": "",
+                "explanation": "Svampar och bakterier återför näringsämnen till kretsloppet.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -54227,7 +54227,7 @@
                   "Ingenting kan någonsin ändras"
                 ],
                 "correctIndex": 0,
-                "explanation": "",
+                "explanation": "Arter påverkar varandra genom näringskedjor och andra samband.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -57616,7 +57616,7 @@
                 "Vakuum förstärker alla ljud"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Ljudvågor behöver partiklar att spridas mellan.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -59524,7 +59524,7 @@
                 "Trycket påverkas inte"
               ],
               "correctIndex": 0,
-              "explanation": "",
+              "explanation": "Tryck är kraft delat med area.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -59697,7 +59697,7 @@
                   "Trycket minskar"
                 ],
                 "correctIndex": 3,
-                "explanation": "",
+                "explanation": "Tryck är kraft delat med area.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -61072,7 +61072,7 @@
                 "Båda måste slockna"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Parallellkoppling ger lamporna varsin strömväg.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -61089,7 +61089,7 @@
                 "Den slutar bestå av atomer"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Många material utvidgas när temperaturen ökar.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -61245,7 +61245,7 @@
                   "Batteriet blir en magnet"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "Parallellkoppling ger lamporna varsin strömväg.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -61262,7 +61262,7 @@
                   "Den blir alltid flytande direkt"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Många material utvidgas när temperaturen ökar.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -61330,7 +61330,7 @@
                 "En färg som väger något"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -61469,7 +61469,7 @@
                   "Ett område dit ljus blockeras av ett föremål"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -62109,7 +62109,7 @@
                 "Lägga till vatten för alltid"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "När vattnet avdunstar kan saltet bli kvar.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -62282,7 +62282,7 @@
                   "Använda en magnet på allt salt"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "När vattnet avdunstar kan saltet bli kvar.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -64516,7 +64516,7 @@
                 "Järnspik"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Syre är en gas vid rumstemperatur.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -64533,7 +64533,7 @@
                 "Rent guld"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Luft består av flera gaser.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -64550,7 +64550,7 @@
                 "Följa instruktionerna och aldrig smaka"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "Okända ämnen hanteras enligt säkerhetsinstruktioner.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -64689,7 +64689,7 @@
                   "Syre"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Syre är en gas vid rumstemperatur.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -64706,7 +64706,7 @@
                   "Luft"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "Luft består av flera gaser.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -67439,7 +67439,7 @@
                 "Filtrering"
               ],
               "correctIndex": 3,
-              "explanation": "",
+              "explanation": "Sand fastnar i filtret medan vattnet passerar.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -67578,7 +67578,7 @@
                   "Smältning av sand i handen"
                 ],
                 "correctIndex": 0,
-                "explanation": "",
+                "explanation": "Sand fastnar i filtret medan vattnet passerar.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -69814,7 +69814,7 @@
                 "Ingen, kommuner saknar styre"
               ],
               "correctIndex": 3,
-              "explanation": "",
+              "explanation": "Kommunfullmäktige fattar många viktiga kommunala beslut.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -69997,7 +69997,7 @@
                   "En enda privatperson alltid"
                 ],
                 "correctIndex": 0,
-                "explanation": "",
+                "explanation": "Kommunfullmäktige fattar många viktiga kommunala beslut.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -70648,7 +70648,7 @@
                 "Vägra lyssna"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Ansvar innebär att bidra och ta hänsyn till gruppen.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -70831,7 +70831,7 @@
                   "Låta andra göra allt"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "Ansvar innebär att bidra och ta hänsyn till gruppen.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -71826,7 +71826,7 @@
                 "En privat present"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Skatter finansierar exempelvis skola, vård och infrastruktur.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -72009,7 +72009,7 @@
                   "En sorts domstol"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "Skatter finansierar exempelvis skola, vård och infrastruktur.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -72370,7 +72370,7 @@
                 "För att förbjuda åsikter"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Fakta kan kontrolleras; åsikter uttrycker värderingar eller bedömningar.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -72553,7 +72553,7 @@
                   "För att fakta är hemliga"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "Fakta kan kontrolleras; åsikter uttrycker värderingar eller bedömningar.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -73040,7 +73040,7 @@
                 "Snabb spridning garanterar inte sanning"
               ],
               "correctIndex": 3,
-              "explanation": "",
+              "explanation": "Kontrollera avsändare, belägg, datum och oberoende källor.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -73058,7 +73058,7 @@
                 "När alla vill exakt samma sak"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Intressekonflikter kan kräva kompromisser och demokratiska beslut.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
