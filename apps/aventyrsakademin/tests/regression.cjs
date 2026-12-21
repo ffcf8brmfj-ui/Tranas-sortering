@@ -408,8 +408,8 @@ async function boot(file,stored=null){
  assert.deepEqual(physicsReload.state().profiles['9'].progress.fysik.questionSet,physicsProgress.questionSet);
 
  // Legacy chemistry session: a replaced question snapshot, history and stars survive.
- const oldChem=await boot(path.join(appDir,'index.html')),ocr=oldChem.run;
- ocr("data.active='9';data.subject='kemi';renderAll();showQuestion();progress().questionIndex=1;player().stars=17;player().total=22;player().correct=17");
+ const oldChem=await boot(path.join(appDir,'index.html')),chemLegacyRun=oldChem.run;
+ chemLegacyRun("data.active='9';data.subject='kemi';renderAll();showQuestion();progress().questionIndex=1;player().stars=17;player().total=22;player().correct=17");
  const chemSnapshot=oldChem.state();
  const legacyChem={"question":"Vad händer oftast med en vattenpöl en solig dag?","answer":"Vattnet avdunstar snabbare","options":["Vattnet blir syre direkt","Vattnet avdunstar snabbare","Vattnet blir till sten","Vattnet försvinner utan förändring"],"correctIndex":1,"explanation":"Värme kan öka avdunstningen, då vatten övergår till vattenånga.","grade":3,"difficulty":2,"reviewStatus":"awaiting_teacher_review","source":"existing-app-bank","id":"kemi-2-p1","lgr22Focus":"Kemin i naturen, i samhället och i människokroppen","lgr22ReviewStatus":"provisional_teacher_review_required"};
  const chemProgress=chemSnapshot.profiles['9'].progress.kemi;
