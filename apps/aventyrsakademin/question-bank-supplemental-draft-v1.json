@@ -8438,7 +8438,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g3-b1-q1",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder kartskala i vardagen?",
+              "question": "På en karta står det hur många meter i verkligheten motsvarar en centimeter på kartan. Vad visar kartskalan?",
               "answer": "skalan visar hur kartavstånd motsvarar verkligt avstånd",
               "options": [
                 "skalan visar hur kartavstånd motsvarar verkligt avstånd",
@@ -8449,13 +8449,13 @@
               "correctIndex": 0,
               "explanation": "Skalan visar hur kartavstånd motsvarar verkligt avstånd.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b1-q2",
-              "question": "På en utflykt behöver du ta reda på detta: När du undersöker naturen, vilken beskrivning passar för höjdkurvor i vardagen?",
+              "question": "Vad visar höjdkurvor på en karta?",
               "answer": "de visar markens höjd och form",
               "options": [
                 "vägarnas hastighetsgräns",
@@ -8466,13 +8466,13 @@
               "correctIndex": 3,
               "explanation": "de visar markens höjd och form. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 2,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b1-q3",
-              "question": "Du undersöker naturen omkring dig. I geografi använder man ordet erosion i vardagen?",
+              "question": "Vad kallas det när vatten, vind eller is nöter bort jord och sten?",
               "answer": "vatten, vind eller is nöter bort och flyttar material",
               "options": [
                 "berg växer på en dag",
@@ -8483,13 +8483,13 @@
               "correctIndex": 2,
               "explanation": "vatten, vind eller is nöter bort och flyttar material. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 2,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b1-q4",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder vittring i vardagen?",
+              "question": "Vad betyder vittring?",
               "answer": "berg bryts ner på plats",
               "options": [
                 "material flyttas långt bort",
@@ -8500,13 +8500,13 @@
               "correctIndex": 1,
               "explanation": "Berg bryts ner på plats.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b1-q5",
-              "question": "På en utflykt behöver du ta reda på detta: När du undersöker naturen, vilken beskrivning passar för delta i vardagen?",
+              "question": "Vad kan bildas där en flod lämnar material vid sitt utlopp?",
               "answer": "material samlas där en flod mynnar ut",
               "options": [
                 "material samlas där en flod mynnar ut",
@@ -8517,16 +8517,16 @@
               "correctIndex": 0,
               "explanation": "material samlas där en flod mynnar ut. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 2,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g3-b1-q6",
-                "question": "Du undersöker naturen omkring dig. I geografi använder man ordet grundvatten i vardagen?",
+                "question": "Var finns grundvatten?",
                 "answer": "vatten i markens och berggrundens hålrum",
                 "options": [
                   "vatten bara i moln",
@@ -8537,13 +8537,13 @@
                 "correctIndex": 3,
                 "explanation": "vatten i markens och berggrundens hålrum. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 2,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b1-q7",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder vattnets kretslopp i vardagen?",
+                "question": "Hur rör sig vatten mellan mark, sjöar, hav och luft i vattnets kretslopp?",
                 "answer": "vatten avdunstar, bildar moln och faller som nederbörd",
                 "options": [
                   "vatten försvinner permanent",
@@ -8554,13 +8554,13 @@
                 "correctIndex": 2,
                 "explanation": "Vatten avdunstar, bildar moln och faller som nederbörd.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b1-q8",
-                "question": "På en utflykt behöver du ta reda på detta: När du undersöker naturen, vilken beskrivning passar för klimatpåverkan i vardagen?",
+                "question": "Vad kan påverka hur varmt eller kallt ett område är?",
                 "answer": "breddgrad, höjd, hav och vindar påverkar klimatet",
                 "options": [
                   "bara huvudstadens namn",
@@ -8571,13 +8571,13 @@
                 "correctIndex": 1,
                 "explanation": "breddgrad, höjd, hav och vindar påverkar klimatet. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 2,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b1-q9",
-                "question": "Du undersöker naturen omkring dig. I geografi använder man ordet klimatzon i vardagen?",
+                "question": "Vad är en klimatzon?",
                 "answer": "ett område med liknande långsiktigt klimat",
                 "options": [
                   "ett område med liknande långsiktigt klimat",
@@ -8588,13 +8588,13 @@
                 "correctIndex": 0,
                 "explanation": "ett område med liknande långsiktigt klimat. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 2,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b1-q10",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder biologisk mångfald i vardagen?",
+                "question": "Vad menas med biologisk mångfald?",
                 "answer": "variation av arter, gener och ekosystem",
                 "options": [
                   "antalet vägar",
@@ -8605,9 +8605,9 @@
                 "correctIndex": 3,
                 "explanation": "Variation av arter, gener och ekosystem.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -8621,7 +8621,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g3-b2-q1",
-              "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för våtmarker i vardagen?",
+              "question": "Varför är våtmarker viktiga för naturen?",
               "answer": "de kan lagra vatten och ge livsmiljöer åt arter",
               "options": [
                 "de saknar djurliv",
@@ -8632,13 +8632,13 @@
               "correctIndex": 3,
               "explanation": "de kan lagra vatten och ge livsmiljöer åt arter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 2,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b2-q2",
-              "question": "På en utflykt behöver du ta reda på detta: I geografi använder man ordet fossila bränslen i vardagen?",
+              "question": "Vad är fossila bränslen, till exempel kol och olja?",
               "answer": "de bildas av organiskt material under mycket lång tid",
               "options": [
                 "de skapas på en dag",
@@ -8649,13 +8649,13 @@
               "correctIndex": 2,
               "explanation": "de bildas av organiskt material under mycket lång tid. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 2,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b2-q3",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder förnybar energi i vardagen?",
+              "question": "Vilken energikälla räknas som förnybar?",
               "answer": "en källa som återbildas naturligt relativt snabbt",
               "options": [
                 "kol som tar miljoner år att bilda",
@@ -8666,13 +8666,13 @@
               "correctIndex": 1,
               "explanation": "En källa som återbildas naturligt relativt snabbt.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b2-q4",
-              "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för global uppvärmning i vardagen?",
+              "question": "Vad menas med global uppvärmning?",
               "answer": "den kan bidra till stigande havsnivå och förändrad nederbörd",
               "options": [
                 "den kan bidra till stigande havsnivå och förändrad nederbörd",
@@ -8683,13 +8683,13 @@
               "correctIndex": 0,
               "explanation": "den kan bidra till stigande havsnivå och förändrad nederbörd. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 2,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b2-q5",
-              "question": "På en utflykt behöver du ta reda på detta: I geografi använder man ordet befolkningstäthet i vardagen?",
+              "question": "Vad visar befolkningstäthet?",
               "answer": "antal människor per ytenhet",
               "options": [
                 "antal födslar varje år",
@@ -8700,16 +8700,16 @@
               "correctIndex": 3,
               "explanation": "antal människor per ytenhet. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 2,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g3-b2-q6",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder urbanisering i vardagen?",
+                "question": "Vad betyder urbanisering?",
                 "answer": "en större andel av befolkningen bor i städer",
                 "options": [
                   "städer försvinner",
@@ -8720,13 +8720,13 @@
                 "correctIndex": 2,
                 "explanation": "En större andel av befolkningen bor i städer.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b2-q7",
-                "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för migration i vardagen?",
+                "question": "Vad kallas det när människor flyttar från en plats till en annan?",
                 "answer": "människor flyttar mellan platser eller länder",
                 "options": [
                   "vatten avdunstar",
@@ -8737,13 +8737,13 @@
                 "correctIndex": 1,
                 "explanation": "människor flyttar mellan platser eller länder. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 2,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b2-q8",
-                "question": "På en utflykt behöver du ta reda på detta: I geografi använder man ordet import i vardagen?",
+                "question": "Vad betyder import?",
                 "answer": "att köpa varor eller tjänster från ett annat land",
                 "options": [
                   "att köpa varor eller tjänster från ett annat land",
@@ -8754,13 +8754,13 @@
                 "correctIndex": 0,
                 "explanation": "att köpa varor eller tjänster från ett annat land. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 2,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b2-q9",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder export i vardagen?",
+                "question": "Vad betyder export?",
                 "answer": "att sälja varor eller tjänster till andra länder",
                 "options": [
                   "att köpa allt från utlandet",
@@ -8771,13 +8771,13 @@
                 "correctIndex": 3,
                 "explanation": "Att sälja varor eller tjänster till andra länder.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b2-q10",
-                "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för leveranskedja i vardagen?",
+                "question": "Vad är en leveranskedja för en vara?",
                 "answer": "steg och transporter från råvara till färdig vara och kund",
                 "options": [
                   "en enda butik",
@@ -8788,9 +8788,9 @@
                 "correctIndex": 2,
                 "explanation": "steg och transporter från råvara till färdig vara och kund. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 2,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -8804,7 +8804,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g3-b3-q1",
-              "question": "Du tittar på en karta och vill förstå platsen. I geografi använder man ordet vattenbrist i vardagen?",
+              "question": "Vad menas med vattenbrist?",
               "answer": "tillgången till användbart vatten räcker inte för behoven",
               "options": [
                 "det regnar varje dag",
@@ -8815,13 +8815,13 @@
               "correctIndex": 2,
               "explanation": "tillgången till användbart vatten räcker inte för behoven. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b3-q2",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder monsun i vardagen?",
+              "question": "Vad är typiskt för en monsun?",
               "answer": "ett säsongsbundet vindmönster med tydliga regnperioder",
               "options": [
                 "en svensk bergstopp",
@@ -8832,13 +8832,13 @@
               "correctIndex": 1,
               "explanation": "Ett säsongsbundet vindmönster med tydliga regnperioder.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b3-q3",
-              "question": "Du undersöker naturen omkring dig. När du undersöker naturen, vilken beskrivning passar för tropisk cyklon i vardagen?",
+              "question": "Vad är en tropisk cyklon?",
               "answer": "ett kraftigt roterande lågtryck över varmt tropiskt hav",
               "options": [
                 "ett kraftigt roterande lågtryck över varmt tropiskt hav",
@@ -8849,13 +8849,13 @@
               "correctIndex": 0,
               "explanation": "ett kraftigt roterande lågtryck över varmt tropiskt hav. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b3-q4",
-              "question": "Du tittar på en karta och vill förstå platsen. I geografi använder man ordet jordbävning i vardagen?",
+              "question": "Vad kan orsaka en jordbävning?",
               "answer": "spänningar släpper längs sprickor i jordskorpan",
               "options": [
                 "moln kolliderar",
@@ -8866,13 +8866,13 @@
               "correctIndex": 3,
               "explanation": "spänningar släpper längs sprickor i jordskorpan. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b3-q5",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder plattektonik i vardagen?",
+              "question": "Vad beskriver plattektonik?",
               "answer": "jordens litosfär består av plattor som rör sig",
               "options": [
                 "en metod att bygga vägar",
@@ -8883,16 +8883,16 @@
               "correctIndex": 2,
               "explanation": "Jordens litosfär består av plattor som rör sig.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g3-b3-q6",
-                "question": "Du undersöker naturen omkring dig. När du undersöker naturen, vilken beskrivning passar för subduktion i vardagen?",
+                "question": "Vad händer vid subduktion?",
                 "answer": "en platta pressas ner under en annan",
                 "options": [
                   "en flod delar sig",
@@ -8903,13 +8903,13 @@
                 "correctIndex": 1,
                 "explanation": "en platta pressas ner under en annan. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b3-q7",
-                "question": "Du tittar på en karta och vill förstå platsen. I geografi använder man ordet regnskugga i vardagen?",
+                "question": "Vad är en regnskugga?",
                 "answer": "ett område med mindre nederbörd på läsidan av ett berg",
                 "options": [
                   "ett område med mindre nederbörd på läsidan av ett berg",
@@ -8920,13 +8920,13 @@
                 "correctIndex": 0,
                 "explanation": "ett område med mindre nederbörd på läsidan av ett berg. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b3-q8",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder växthuseffekt i vardagen?",
+                "question": "Vad gör växthuseffekten?",
                 "answer": "en naturlig process där atmosfären håller kvar värme",
                 "options": [
                   "en process som bara sker i växthus",
@@ -8937,13 +8937,13 @@
                 "correctIndex": 3,
                 "explanation": "En naturlig process där atmosfären håller kvar värme.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b3-q9",
-                "question": "Du undersöker naturen omkring dig. När du undersöker naturen, vilken beskrivning passar för kolcykeln i vardagen?",
+                "question": "Vad beskriver kolcykeln?",
                 "answer": "kol utbyts mellan atmosfär, organismer, hav och mark",
                 "options": [
                   "vattnets rörelse genom moln",
@@ -8954,13 +8954,13 @@
                 "correctIndex": 2,
                 "explanation": "kol utbyts mellan atmosfär, organismer, hav och mark. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b3-q10",
-                "question": "Du tittar på en karta och vill förstå platsen. I geografi använder man ordet klimatanpassning i vardagen?",
+                "question": "Vad betyder klimatanpassning?",
                 "answer": "att förbereda samhällen för klimatets effekter",
                 "options": [
                   "att göra prognoser identiska",
@@ -8971,9 +8971,9 @@
                 "correctIndex": 1,
                 "explanation": "att förbereda samhällen för klimatets effekter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -8987,7 +8987,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g3-b4-q1",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder resiliens i vardagen?",
+              "question": "Vad menas med resiliens, alltså att kunna återhämta sig efter en störning?",
               "answer": "förmåga att klara störningar och återhämta sig",
               "options": [
                 "antal motorvägar",
@@ -8998,13 +8998,13 @@
               "correctIndex": 1,
               "explanation": "Förmåga att klara störningar och återhämta sig.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b4-q2",
-              "question": "På en utflykt behöver du ta reda på detta: När du undersöker naturen, vilken beskrivning passar för GIS i vardagen?",
+              "question": "Vad används GIS till?",
               "answer": "ett system för att samla, analysera och visa geografiska data",
               "options": [
                 "ett system för att samla, analysera och visa geografiska data",
@@ -9015,13 +9015,13 @@
               "correctIndex": 0,
               "explanation": "ett system för att samla, analysera och visa geografiska data. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b4-q3",
-              "question": "Du undersöker naturen omkring dig. I geografi använder man ordet tematisk karta i vardagen?",
+              "question": "Vad visar en tematisk karta?",
               "answer": "en karta som visar ett tema som nederbörd eller befolkning",
               "options": [
                 "en karta utan information",
@@ -9032,13 +9032,13 @@
               "correctIndex": 3,
               "explanation": "en karta som visar ett tema som nederbörd eller befolkning. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b4-q4",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder avrinningsområde i vardagen?",
+              "question": "Vad är ett avrinningsområde?",
               "answer": "land där vatten rinner mot samma sjö, flod eller utlopp",
               "options": [
                 "ett område som aldrig får regn",
@@ -9049,13 +9049,13 @@
               "correctIndex": 2,
               "explanation": "Land där vatten rinner mot samma sjö, flod eller utlopp.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b4-q5",
-              "question": "På en utflykt behöver du ta reda på detta: När du undersöker naturen, vilken beskrivning passar för ekologisk korridor i vardagen?",
+              "question": "Vad kan en ekologisk korridor hjälpa djur att göra?",
               "answer": "ett område som hjälper arter att röra sig mellan livsmiljöer",
               "options": [
                 "en motorväg utan avfarter",
@@ -9066,16 +9066,16 @@
               "correctIndex": 1,
               "explanation": "ett område som hjälper arter att röra sig mellan livsmiljöer. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g3-b4-q6",
-                "question": "Du undersöker naturen omkring dig. I geografi använder man ordet fragmentering i vardagen?",
+                "question": "Vad händer när en stor naturområde delas upp i små isolerade delar?",
                 "answer": "att sammanhängande natur delas upp i mindre isolerade områden",
                 "options": [
                   "att sammanhängande natur delas upp i mindre isolerade områden",
@@ -9086,13 +9086,13 @@
                 "correctIndex": 0,
                 "explanation": "att sammanhängande natur delas upp i mindre isolerade områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b4-q7",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder urban värmeö i vardagen?",
+                "question": "Varför kan det vara varmare i en stad än på landsbygden?",
                 "answer": "att bebyggda delar av en stad är varmare än omgivningen",
                 "options": [
                   "en kall ö i en sjö",
@@ -9103,13 +9103,13 @@
                 "correctIndex": 3,
                 "explanation": "Att bebyggda delar av en stad är varmare än omgivningen.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b4-q8",
-                "question": "På en utflykt behöver du ta reda på detta: När du undersöker naturen, vilken beskrivning passar för förtätning i vardagen?",
+                "question": "Vad betyder förtätning i en stad?",
                 "answer": "att bygga tätare inom redan bebyggda områden",
                 "options": [
                   "att staden breder ut sig över mer mark",
@@ -9120,13 +9120,13 @@
                 "correctIndex": 2,
                 "explanation": "att bygga tätare inom redan bebyggda områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b4-q9",
-                "question": "Du undersöker naturen omkring dig. I geografi använder man ordet segregation i vardagen?",
+                "question": "Vad menas med segregation i ett samhälle?",
                 "answer": "att grupper bor åtskilda och har olika tillgång till möjligheter",
                 "options": [
                   "att alla områden är likadana",
@@ -9137,13 +9137,13 @@
                 "correctIndex": 1,
                 "explanation": "att grupper bor åtskilda och har olika tillgång till möjligheter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b4-q10",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder klimaträttvisa i vardagen?",
+                "question": "Vad handlar klimaträttvisa om?",
                 "answer": "att klimatpåverkan, ansvar och anpassningsmöjligheter är ojämnt fördelade",
                 "options": [
                   "att klimatpåverkan, ansvar och anpassningsmöjligheter är ojämnt fördelade",
@@ -9154,9 +9154,9 @@
                 "correctIndex": 0,
                 "explanation": "Att klimatpåverkan, ansvar och anpassningsmöjligheter är ojämnt fördelade.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -9170,7 +9170,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g3-b5-q1",
-              "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för naturresurskonflikt i vardagen?",
+              "question": "Vad är en naturresurskonflikt?",
               "answer": "att grupper konkurrerar om en begränsad resurs",
               "options": [
                 "att grupper konkurrerar om en begränsad resurs",
@@ -9181,13 +9181,13 @@
               "correctIndex": 0,
               "explanation": "att grupper konkurrerar om en begränsad resurs. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b5-q2",
-              "question": "På en utflykt behöver du ta reda på detta: I geografi använder man ordet livscykelperspektiv i vardagen?",
+              "question": "Vad undersöker man med ett livscykelperspektiv på en produkt?",
               "answer": "att granska råvaror, tillverkning, transport, användning och avfall",
               "options": [
                 "att bara bedöma färgen",
@@ -9198,13 +9198,13 @@
               "correctIndex": 3,
               "explanation": "att granska råvaror, tillverkning, transport, användning och avfall. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b5-q3",
-              "question": "Du tittar på en karta eller ett landskap. Vad betyder vattenfotavtryck i vardagen?",
+              "question": "Vad menas med en varas vattenfotavtryck?",
               "answer": "vatten som används direkt och indirekt för varor och tjänster",
               "options": [
                 "bara vattnet i en flaska",
@@ -9215,13 +9215,13 @@
               "correctIndex": 2,
               "explanation": "Vatten som används direkt och indirekt för varor och tjänster.",
               "grade": 3,
-              "difficulty": 1,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b5-q4",
-              "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för ekologiskt fotavtryck i vardagen?",
+              "question": "Vad försöker ett ekologiskt fotavtryck mäta?",
               "answer": "ett mått på resursanvändning och miljöbelastning",
               "options": [
                 "storleken på en sko",
@@ -9232,13 +9232,13 @@
               "correctIndex": 1,
               "explanation": "ett mått på resursanvändning och miljöbelastning. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g3-b5-q5",
-              "question": "På en utflykt behöver du ta reda på detta: I geografi använder man ordet centrum–periferi i vardagen?",
+              "question": "Vad betyder centrum och periferi när man jämför områden?",
               "answer": "skillnader i makt, resurser och aktivitet mellan centrala och avlägsna områden",
               "options": [
                 "skillnader i makt, resurser och aktivitet mellan centrala och avlägsna områden",
@@ -9249,16 +9249,16 @@
               "correctIndex": 0,
               "explanation": "skillnader i makt, resurser och aktivitet mellan centrala och avlägsna områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g3-b5-q6",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder urban sprawl i vardagen?",
+                "question": "Vad menas med att en stad breder ut sig över stora ytor?",
                 "answer": "när stadsbebyggelse breder ut sig över stora ytor",
                 "options": [
                   "när en stad blir tätare utan att växa utåt",
@@ -9269,13 +9269,13 @@
                 "correctIndex": 3,
                 "explanation": "När stadsbebyggelse breder ut sig över stora ytor.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b5-q7",
-                "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för havsströmmar i vardagen?",
+                "question": "Hur kan havsströmmar påverka klimatet?",
                 "answer": "de flyttar värme och påverkar klimatet längs kuster",
                 "options": [
                   "de styr bara jordbävningar",
@@ -9286,13 +9286,13 @@
                 "correctIndex": 2,
                 "explanation": "de flyttar värme och påverkar klimatet längs kuster. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b5-q8",
-                "question": "På en utflykt behöver du ta reda på detta: I geografi använder man ordet markanvändning i vardagen?",
+                "question": "Vad betyder markanvändning?",
                 "answer": "hur mark används för exempelvis bostäder, jordbruk, skog eller industri",
                 "options": [
                   "hur fort en flod rinner",
@@ -9303,13 +9303,13 @@
                 "correctIndex": 1,
                 "explanation": "hur mark används för exempelvis bostäder, jordbruk, skog eller industri. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b5-q9",
-                "question": "Du tittar på en karta eller ett landskap. Vad betyder naturgeografisk risk i vardagen?",
+                "question": "Vad är en naturgeografisk risk?",
                 "answer": "en naturprocess som kan skada människor eller egendom",
                 "options": [
                   "en naturprocess som kan skada människor eller egendom",
@@ -9320,13 +9320,13 @@
                 "correctIndex": 0,
                 "explanation": "En naturprocess som kan skada människor eller egendom.",
                 "grade": 3,
-                "difficulty": 1,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g3-b5-q10",
-                "question": "Du tittar på en karta och vill förstå platsen. När du undersöker naturen, vilken beskrivning passar för regional ojämlikhet i vardagen?",
+                "question": "Vad menas med regional ojämlikhet?",
                 "answer": "att tillgång till arbete, inkomster eller service skiljer sig mellan områden",
                 "options": [
                   "att alla platser har samma villkor",
@@ -9337,9 +9337,9 @@
                 "correctIndex": 3,
                 "explanation": "att tillgång till arbete, inkomster eller service skiljer sig mellan områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 3,
-                "difficulty": 1,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -9353,7 +9353,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g5-b1-q1",
-              "question": "När du jämför olika platser, vad menas med kartskala när man jämför platser?",
+              "question": "En karta visar att 1 cm motsvarar 5 km i verkligheten. Vilken information ger kartskalan?",
               "answer": "skalan visar hur kartavstånd motsvarar verkligt avstånd",
               "options": [
                 "kartans färger",
@@ -9364,13 +9364,13 @@
               "correctIndex": 2,
               "explanation": "Skalan visar hur kartavstånd motsvarar verkligt avstånd.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b1-q2",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar höjdkurvor när man jämför platser?",
+              "question": "Hur kan höjdkurvor hjälpa dig att förstå om ett landskap är brant eller flackt?",
               "answer": "de visar markens höjd och form",
               "options": [
                 "vägarnas hastighetsgräns",
@@ -9381,13 +9381,13 @@
               "correctIndex": 1,
               "explanation": "De visar markens höjd och form.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b1-q3",
-              "question": "Du använder kartor och fakta för att förklara detta: För att förstå landskap och samhällen behöver du veta vad erosion när man jämför platser?",
+              "question": "En flod för bort jord från en strandkant. Vilken process är det?",
               "answer": "vatten, vind eller is nöter bort och flyttar material",
               "options": [
                 "vatten, vind eller is nöter bort och flyttar material",
@@ -9398,13 +9398,13 @@
               "correctIndex": 0,
               "explanation": "vatten, vind eller is nöter bort och flyttar material. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b1-q4",
-              "question": "När du jämför olika platser, vad menas med vittring när man jämför platser?",
+              "question": "Sten spricker sönder på samma plats på grund av frost. Vilken process beskriver det?",
               "answer": "berg bryts ner på plats",
               "options": [
                 "material flyttas långt bort",
@@ -9415,13 +9415,13 @@
               "correctIndex": 3,
               "explanation": "Berg bryts ner på plats.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b1-q5",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar delta när man jämför platser?",
+              "question": "Varför kan ett delta växa fram vid en flodmynning?",
               "answer": "material samlas där en flod mynnar ut",
               "options": [
                 "en bergstopp",
@@ -9432,16 +9432,16 @@
               "correctIndex": 2,
               "explanation": "Material samlas där en flod mynnar ut.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g5-b1-q6",
-                "question": "Du använder kartor och fakta för att förklara detta: För att förstå landskap och samhällen behöver du veta vad grundvatten när man jämför platser?",
+                "question": "Varför kan grundvatten vara viktigt för hushåll och jordbruk?",
                 "answer": "vatten i markens och berggrundens hålrum",
                 "options": [
                   "vatten bara i moln",
@@ -9452,13 +9452,13 @@
                 "correctIndex": 1,
                 "explanation": "vatten i markens och berggrundens hålrum. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b1-q7",
-                "question": "När du jämför olika platser, vad menas med vattnets kretslopp när man jämför platser?",
+                "question": "Beskriv hur avdunstning och nederbörd ingår i vattnets kretslopp.",
                 "answer": "vatten avdunstar, bildar moln och faller som nederbörd",
                 "options": [
                   "vatten avdunstar, bildar moln och faller som nederbörd",
@@ -9469,13 +9469,13 @@
                 "correctIndex": 0,
                 "explanation": "Vatten avdunstar, bildar moln och faller som nederbörd.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b1-q8",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar klimatpåverkan när man jämför platser?",
+                "question": "Varför kan ett område nära havet ha ett annat klimat än ett område långt inåt landet?",
                 "answer": "breddgrad, höjd, hav och vindar påverkar klimatet",
                 "options": [
                   "bara huvudstadens namn",
@@ -9486,13 +9486,13 @@
                 "correctIndex": 3,
                 "explanation": "Breddgrad, höjd, hav och vindar påverkar klimatet.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b1-q9",
-                "question": "Du använder kartor och fakta för att förklara detta: För att förstå landskap och samhällen behöver du veta vad klimatzon när man jämför platser?",
+                "question": "Hur skiljer sig klimatzoner åt?",
                 "answer": "ett område med liknande långsiktigt klimat",
                 "options": [
                   "ett område med samma språk",
@@ -9503,13 +9503,13 @@
                 "correctIndex": 2,
                 "explanation": "ett område med liknande långsiktigt klimat. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b1-q10",
-                "question": "När du jämför olika platser, vad menas med biologisk mångfald när man jämför platser?",
+                "question": "Varför är biologisk mångfald viktig för ekosystem?",
                 "answer": "variation av arter, gener och ekosystem",
                 "options": [
                   "antalet vägar",
@@ -9520,9 +9520,9 @@
                 "correctIndex": 1,
                 "explanation": "Variation av arter, gener och ekosystem.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -9536,7 +9536,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g5-b2-q1",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar våtmarker när man jämför platser?",
+              "question": "Hur kan våtmarker minska översvämningsrisk och gynna arter?",
               "answer": "de kan lagra vatten och ge livsmiljöer åt arter",
               "options": [
                 "de saknar djurliv",
@@ -9547,13 +9547,13 @@
               "correctIndex": 1,
               "explanation": "De kan lagra vatten och ge livsmiljöer åt arter.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b2-q2",
-              "question": "En geograf undersöker landskap och samhällen. För att förstå landskap och samhällen behöver du veta vad fossila bränslen när man jämför platser?",
+              "question": "Varför räknas kol och olja som fossila bränslen?",
               "answer": "de bildas av organiskt material under mycket lång tid",
               "options": [
                 "de bildas av organiskt material under mycket lång tid",
@@ -9564,13 +9564,13 @@
               "correctIndex": 0,
               "explanation": "de bildas av organiskt material under mycket lång tid. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b2-q3",
-              "question": "När du jämför olika platser, vad menas med förnybar energi när man jämför platser?",
+              "question": "Vad skiljer förnybar energi från energi som bygger på fossila bränslen?",
               "answer": "en källa som återbildas naturligt relativt snabbt",
               "options": [
                 "kol som tar miljoner år att bilda",
@@ -9581,13 +9581,13 @@
               "correctIndex": 3,
               "explanation": "En källa som återbildas naturligt relativt snabbt.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b2-q4",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar global uppvärmning när man jämför platser?",
+              "question": "Ge ett exempel på hur global uppvärmning kan påverka människor.",
               "answer": "den kan bidra till stigande havsnivå och förändrad nederbörd",
               "options": [
                 "alla stormar upphör",
@@ -9598,13 +9598,13 @@
               "correctIndex": 2,
               "explanation": "Den kan bidra till stigande havsnivå och förändrad nederbörd.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b2-q5",
-              "question": "En geograf undersöker landskap och samhällen. För att förstå landskap och samhällen behöver du veta vad befolkningstäthet när man jämför platser?",
+              "question": "Hur räknar man ut befolkningstäthet?",
               "answer": "antal människor per ytenhet",
               "options": [
                 "antal födslar varje år",
@@ -9615,16 +9615,16 @@
               "correctIndex": 1,
               "explanation": "antal människor per ytenhet. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 3,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g5-b2-q6",
-                "question": "När du jämför olika platser, vad menas med urbanisering när man jämför platser?",
+                "question": "Varför flyttar människor ofta till städer när urbanisering sker?",
                 "answer": "en större andel av befolkningen bor i städer",
                 "options": [
                   "en större andel av befolkningen bor i städer",
@@ -9635,13 +9635,13 @@
                 "correctIndex": 0,
                 "explanation": "En större andel av befolkningen bor i städer.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b2-q7",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar migration när man jämför platser?",
+                "question": "Vilka faktorer kan påverka människors beslut att migrera?",
                 "answer": "människor flyttar mellan platser eller länder",
                 "options": [
                   "vatten avdunstar",
@@ -9652,13 +9652,13 @@
                 "correctIndex": 3,
                 "explanation": "Människor flyttar mellan platser eller länder.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b2-q8",
-                "question": "En geograf undersöker landskap och samhällen. För att förstå landskap och samhällen behöver du veta vad import när man jämför platser?",
+                "question": "Om Sverige köper kaffe från Brasilien, vad kallas handeln ur Sveriges perspektiv?",
                 "answer": "att köpa varor eller tjänster från ett annat land",
                 "options": [
                   "att sälja varor till utlandet",
@@ -9669,13 +9669,13 @@
                 "correctIndex": 2,
                 "explanation": "att köpa varor eller tjänster från ett annat land. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 3,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b2-q9",
-                "question": "När du jämför olika platser, vad menas med export när man jämför platser?",
+                "question": "Om Sverige säljer trävaror till ett annat land, vad kallas det?",
                 "answer": "att sälja varor eller tjänster till andra länder",
                 "options": [
                   "att köpa allt från utlandet",
@@ -9686,13 +9686,13 @@
                 "correctIndex": 1,
                 "explanation": "Att sälja varor eller tjänster till andra länder.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b2-q10",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar leveranskedja när man jämför platser?",
+                "question": "Vilka steg kan ingå i en leveranskedja för en tröja?",
                 "answer": "steg och transporter från råvara till färdig vara och kund",
                 "options": [
                   "steg och transporter från råvara till färdig vara och kund",
@@ -9703,9 +9703,9 @@
                 "correctIndex": 0,
                 "explanation": "Steg och transporter från råvara till färdig vara och kund.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -9719,7 +9719,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g5-b3-q1",
-              "question": "När du jämför olika platser behöver du förstå detta: För att förstå landskap och samhällen behöver du veta vad vattenbrist när man jämför platser?",
+              "question": "Vilka problem kan vattenbrist skapa för människor och jordbruk?",
               "answer": "tillgången till användbart vatten räcker inte för behoven",
               "options": [
                 "tillgången till användbart vatten räcker inte för behoven",
@@ -9730,13 +9730,13 @@
               "correctIndex": 0,
               "explanation": "tillgången till användbart vatten räcker inte för behoven. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b3-q2",
-              "question": "När du jämför olika platser, vad menas med monsun när man jämför platser?",
+              "question": "Varför får vissa regioner kraftiga regn under monsunperioder?",
               "answer": "ett säsongsbundet vindmönster med tydliga regnperioder",
               "options": [
                 "en svensk bergstopp",
@@ -9747,13 +9747,13 @@
               "correctIndex": 3,
               "explanation": "Ett säsongsbundet vindmönster med tydliga regnperioder.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b3-q3",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar tropisk cyklon när man jämför platser?",
+              "question": "Varför kan tropiska cykloner vara farliga för kustsamhällen?",
               "answer": "ett kraftigt roterande lågtryck över varmt tropiskt hav",
               "options": [
                 "en jordbävning",
@@ -9764,13 +9764,13 @@
               "correctIndex": 2,
               "explanation": "Ett kraftigt roterande lågtryck över varmt tropiskt hav.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b3-q4",
-              "question": "När du jämför olika platser behöver du förstå detta: För att förstå landskap och samhällen behöver du veta vad jordbävning när man jämför platser?",
+              "question": "Varför inträffar många jordbävningar nära gränser mellan jordplattor?",
               "answer": "spänningar släpper längs sprickor i jordskorpan",
               "options": [
                 "moln kolliderar",
@@ -9781,13 +9781,13 @@
               "correctIndex": 1,
               "explanation": "spänningar släpper längs sprickor i jordskorpan. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b3-q5",
-              "question": "När du jämför olika platser, vad menas med plattektonik när man jämför platser?",
+              "question": "Vad förklarar teorin om plattektonik?",
               "answer": "jordens litosfär består av plattor som rör sig",
               "options": [
                 "jordens litosfär består av plattor som rör sig",
@@ -9798,16 +9798,16 @@
               "correctIndex": 0,
               "explanation": "Jordens litosfär består av plattor som rör sig.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g5-b3-q6",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar subduktion när man jämför platser?",
+                "question": "Vad händer när en oceanisk platta pressas ner under en annan platta?",
                 "answer": "en platta pressas ner under en annan",
                 "options": [
                   "en flod delar sig",
@@ -9818,13 +9818,13 @@
                 "correctIndex": 3,
                 "explanation": "En platta pressas ner under en annan.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b3-q7",
-                "question": "När du jämför olika platser behöver du förstå detta: För att förstå landskap och samhällen behöver du veta vad regnskugga när man jämför platser?",
+                "question": "Varför kan ena sidan av ett berg få mindre nederbörd än den andra?",
                 "answer": "ett område med mindre nederbörd på läsidan av ett berg",
                 "options": [
                   "en skugga från ett moln",
@@ -9835,13 +9835,13 @@
                 "correctIndex": 2,
                 "explanation": "ett område med mindre nederbörd på läsidan av ett berg. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b3-q8",
-                "question": "När du jämför olika platser, vad menas med växthuseffekt när man jämför platser?",
+                "question": "Vad är skillnaden mellan den naturliga växthuseffekten och förstärkt växthuseffekt?",
                 "answer": "en naturlig process där atmosfären håller kvar värme",
                 "options": [
                   "en process som bara sker i växthus",
@@ -9852,13 +9852,13 @@
                 "correctIndex": 1,
                 "explanation": "En naturlig process där atmosfären håller kvar värme.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b3-q9",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar kolcykeln när man jämför platser?",
+                "question": "Hur rör sig kol mellan atmosfären, växter, djur, hav och mark?",
                 "answer": "kol utbyts mellan atmosfär, organismer, hav och mark",
                 "options": [
                   "kol utbyts mellan atmosfär, organismer, hav och mark",
@@ -9869,13 +9869,13 @@
                 "correctIndex": 0,
                 "explanation": "Kol utbyts mellan atmosfär, organismer, hav och mark.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b3-q10",
-                "question": "När du jämför olika platser behöver du förstå detta: För att förstå landskap och samhällen behöver du veta vad klimatanpassning när man jämför platser?",
+                "question": "Vilka åtgärder kan hjälpa samhällen att anpassa sig till klimatförändringar?",
                 "answer": "att förbereda samhällen för klimatets effekter",
                 "options": [
                   "att göra prognoser identiska",
@@ -9886,9 +9886,9 @@
                 "correctIndex": 3,
                 "explanation": "att förbereda samhällen för klimatets effekter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -9902,7 +9902,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g5-b4-q1",
-              "question": "När du jämför olika platser, vad menas med resiliens när man jämför platser?",
+              "question": "Vad innebär det att ett samhälle har resiliens vid en kris?",
               "answer": "förmåga att klara störningar och återhämta sig",
               "options": [
                 "antal motorvägar",
@@ -9913,13 +9913,13 @@
               "correctIndex": 3,
               "explanation": "Förmåga att klara störningar och återhämta sig.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b4-q2",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar GIS när man jämför platser?",
+              "question": "Vad kan geografiska informationssystem (GIS) hjälpa planerare att undersöka?",
               "answer": "ett system för att samla, analysera och visa geografiska data",
               "options": [
                 "enbart en papperskarta",
@@ -9930,13 +9930,13 @@
               "correctIndex": 2,
               "explanation": "Ett system för att samla, analysera och visa geografiska data.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b4-q3",
-              "question": "Du använder kartor och fakta för att förklara detta: För att förstå landskap och samhällen behöver du veta vad tematisk karta när man jämför platser?",
+              "question": "Varför kan en tematisk karta vara användbar när man jämför länder?",
               "answer": "en karta som visar ett tema som nederbörd eller befolkning",
               "options": [
                 "en karta utan information",
@@ -9947,13 +9947,13 @@
               "correctIndex": 1,
               "explanation": "en karta som visar ett tema som nederbörd eller befolkning. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b4-q4",
-              "question": "När du jämför olika platser, vad menas med avrinningsområde när man jämför platser?",
+              "question": "Varför påverkar gränserna för ett avrinningsområde hur vatten rinner?",
               "answer": "land där vatten rinner mot samma sjö, flod eller utlopp",
               "options": [
                 "land där vatten rinner mot samma sjö, flod eller utlopp",
@@ -9964,13 +9964,13 @@
               "correctIndex": 0,
               "explanation": "Land där vatten rinner mot samma sjö, flod eller utlopp.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b4-q5",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar ekologisk korridor när man jämför platser?",
+              "question": "Hur kan en ekologisk korridor hjälpa arter i ett landskap som byggts ut?",
               "answer": "ett område som hjälper arter att röra sig mellan livsmiljöer",
               "options": [
                 "en motorväg utan avfarter",
@@ -9981,16 +9981,16 @@
               "correctIndex": 3,
               "explanation": "Ett område som hjälper arter att röra sig mellan livsmiljöer.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g5-b4-q6",
-                "question": "Du använder kartor och fakta för att förklara detta: För att förstå landskap och samhällen behöver du veta vad fragmentering när man jämför platser?",
+                "question": "Varför kan vägar och bebyggelse som delar upp naturen skada vissa arter?",
                 "answer": "att sammanhängande natur delas upp i mindre isolerade områden",
                 "options": [
                   "att alla arter får större områden",
@@ -10001,13 +10001,13 @@
                 "correctIndex": 2,
                 "explanation": "att sammanhängande natur delas upp i mindre isolerade områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b4-q7",
-                "question": "När du jämför olika platser, vad menas med urban värmeö när man jämför platser?",
+                "question": "Varför kan tätbebyggda stadskärnor bli varmare än omgivningen?",
                 "answer": "att bebyggda delar av en stad är varmare än omgivningen",
                 "options": [
                   "en kall ö i en sjö",
@@ -10018,13 +10018,13 @@
                 "correctIndex": 1,
                 "explanation": "Att bebyggda delar av en stad är varmare än omgivningen.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b4-q8",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar förtätning när man jämför platser?",
+                "question": "Vilken fördel kan förtätning ge jämfört med att bygga långt utanför staden?",
                 "answer": "att bygga tätare inom redan bebyggda områden",
                 "options": [
                   "att bygga tätare inom redan bebyggda områden",
@@ -10035,13 +10035,13 @@
                 "correctIndex": 0,
                 "explanation": "Att bygga tätare inom redan bebyggda områden.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b4-q9",
-                "question": "Du använder kartor och fakta för att förklara detta: För att förstå landskap och samhällen behöver du veta vad segregation när man jämför platser?",
+                "question": "Hur kan segregation påverka människors tillgång till skola, arbete och service?",
                 "answer": "att grupper bor åtskilda och har olika tillgång till möjligheter",
                 "options": [
                   "att alla områden är likadana",
@@ -10052,13 +10052,13 @@
                 "correctIndex": 3,
                 "explanation": "att grupper bor åtskilda och har olika tillgång till möjligheter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b4-q10",
-                "question": "När du jämför olika platser, vad menas med klimaträttvisa när man jämför platser?",
+                "question": "Varför kan länder ha olika stort ansvar och olika möjligheter att hantera klimatförändringar?",
                 "answer": "att klimatpåverkan, ansvar och anpassningsmöjligheter är ojämnt fördelade",
                 "options": [
                   "att alla länder släpper ut exakt lika mycket",
@@ -10069,9 +10069,9 @@
                 "correctIndex": 2,
                 "explanation": "Att klimatpåverkan, ansvar och anpassningsmöjligheter är ojämnt fördelade.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -10085,7 +10085,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g5-b5-q1",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar naturresurskonflikt när man jämför platser?",
+              "question": "Varför kan en gruva leda till konflikt mellan företag, lokalbefolkning och naturvård?",
               "answer": "att grupper konkurrerar om en begränsad resurs",
               "options": [
                 "att två kartor har olika färger",
@@ -10096,13 +10096,13 @@
               "correctIndex": 2,
               "explanation": "Att grupper konkurrerar om en begränsad resurs.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b5-q2",
-              "question": "En geograf undersöker landskap och samhällen. För att förstå landskap och samhällen behöver du veta vad livscykelperspektiv när man jämför platser?",
+              "question": "Varför bör man granska både råvaror, tillverkning, transporter och avfall när man bedömer en produkt?",
               "answer": "att granska råvaror, tillverkning, transport, användning och avfall",
               "options": [
                 "att bara bedöma färgen",
@@ -10113,13 +10113,13 @@
               "correctIndex": 1,
               "explanation": "att granska råvaror, tillverkning, transport, användning och avfall. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b5-q3",
-              "question": "När du jämför olika platser, vad menas med vattenfotavtryck när man jämför platser?",
+              "question": "Varför kan en vara ha ett stort vattenfotavtryck även om den används utan vatten?",
               "answer": "vatten som används direkt och indirekt för varor och tjänster",
               "options": [
                 "vatten som används direkt och indirekt för varor och tjänster",
@@ -10130,13 +10130,13 @@
               "correctIndex": 0,
               "explanation": "Vatten som används direkt och indirekt för varor och tjänster.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b5-q4",
-              "question": "En geograf undersöker regioner. Vilket alternativ förklarar ekologiskt fotavtryck när man jämför platser?",
+              "question": "Vad kan ett ekologiskt fotavtryck säga om människors resursanvändning?",
               "answer": "ett mått på resursanvändning och miljöbelastning",
               "options": [
                 "storleken på en sko",
@@ -10147,13 +10147,13 @@
               "correctIndex": 3,
               "explanation": "Ett mått på resursanvändning och miljöbelastning.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g5-b5-q5",
-              "question": "En geograf undersöker landskap och samhällen. För att förstå landskap och samhällen behöver du veta vad centrum–periferi när man jämför platser?",
+              "question": "Vad menas med att ekonomisk aktivitet kan koncentreras till centrum medan perifera områden får färre möjligheter?",
               "answer": "skillnader i makt, resurser och aktivitet mellan centrala och avlägsna områden",
               "options": [
                 "en jämförelse av väderstreck",
@@ -10164,16 +10164,16 @@
               "correctIndex": 2,
               "explanation": "skillnader i makt, resurser och aktivitet mellan centrala och avlägsna områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g5-b5-q6",
-                "question": "När du jämför olika platser, vad menas med urban sprawl när man jämför platser?",
+                "question": "Vilka problem kan uppstå när en stad breder ut sig över jordbruksmark?",
                 "answer": "när stadsbebyggelse breder ut sig över stora ytor",
                 "options": [
                   "när en stad blir tätare utan att växa utåt",
@@ -10184,13 +10184,13 @@
                 "correctIndex": 1,
                 "explanation": "När stadsbebyggelse breder ut sig över stora ytor.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b5-q7",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar havsströmmar när man jämför platser?",
+                "question": "Hur kan havsströmmar flytta värme från en del av världen till en annan?",
                 "answer": "de flyttar värme och påverkar klimatet längs kuster",
                 "options": [
                   "de flyttar värme och påverkar klimatet längs kuster",
@@ -10201,13 +10201,13 @@
                 "correctIndex": 0,
                 "explanation": "De flyttar värme och påverkar klimatet längs kuster.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b5-q8",
-                "question": "En geograf undersöker landskap och samhällen. För att förstå landskap och samhällen behöver du veta vad markanvändning när man jämför platser?",
+                "question": "Varför kan samma mark användas till bostäder, jordbruk eller industri, men inte alltid samtidigt?",
                 "answer": "hur mark används för exempelvis bostäder, jordbruk, skog eller industri",
                 "options": [
                   "hur fort en flod rinner",
@@ -10218,13 +10218,13 @@
                 "correctIndex": 3,
                 "explanation": "hur mark används för exempelvis bostäder, jordbruk, skog eller industri. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b5-q9",
-                "question": "När du jämför olika platser, vad menas med naturgeografisk risk när man jämför platser?",
+                "question": "Vilka risker kan uppstå om människor bygger bostäder nära en aktiv vulkan eller i ett översvämningsområde?",
                 "answer": "en naturprocess som kan skada människor eller egendom",
                 "options": [
                   "en kartnyckel",
@@ -10235,13 +10235,13 @@
                 "correctIndex": 2,
                 "explanation": "En naturprocess som kan skada människor eller egendom.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g5-b5-q10",
-                "question": "En geograf undersöker regioner. Vilket alternativ förklarar regional ojämlikhet när man jämför platser?",
+                "question": "Ge ett exempel på hur tillgång till arbete eller sjukvård kan skilja sig mellan regioner.",
                 "answer": "att tillgång till arbete, inkomster eller service skiljer sig mellan områden",
                 "options": [
                   "att alla platser har samma villkor",
@@ -10252,9 +10252,9 @@
                 "correctIndex": 1,
                 "explanation": "Att tillgång till arbete, inkomster eller service skiljer sig mellan områden.",
                 "grade": 5,
-                "difficulty": 2,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -10268,7 +10268,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g6-b1-q1",
-              "question": "I en geografisk analys, vilken förklaring beskriver kartskala i en geografisk analys?",
+              "question": "En karta har skalan 1:50 000. Hur använder du skalan för att uppskatta verkliga avstånd?",
               "answer": "skalan visar hur kartavstånd motsvarar verkligt avstånd",
               "options": [
                 "kartans färger",
@@ -10279,13 +10279,13 @@
               "correctIndex": 3,
               "explanation": "Skalan visar hur kartavstånd motsvarar verkligt avstånd.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b1-q2",
-              "question": "När du analyserar samband mellan natur och samhälle: När man analyserar samband mellan natur och samhälle, vad innebär höjdkurvor i en geografisk analys?",
+              "question": "Vad kan höjdkurvornas täthet avslöja om ett områdes lutning?",
               "answer": "de visar markens höjd och form",
               "options": [
                 "vägarnas hastighetsgräns",
@@ -10296,13 +10296,13 @@
               "correctIndex": 2,
               "explanation": "de visar markens höjd och form. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b1-q3",
-              "question": "En geograf jämför data från olika områden. Vilket geografiskt begrepp förklarar erosion i en geografisk analys?",
+              "question": "Hur påverkar erosion landskap över lång tid, och vilka faktorer kan påskynda den?",
               "answer": "vatten, vind eller is nöter bort och flyttar material",
               "options": [
                 "berg växer på en dag",
@@ -10313,13 +10313,13 @@
               "correctIndex": 1,
               "explanation": "vatten, vind eller is nöter bort och flyttar material. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b1-q4",
-              "question": "I en geografisk analys, vilken förklaring beskriver vittring i en geografisk analys?",
+              "question": "Varför är vittring och erosion två olika processer?",
               "answer": "berg bryts ner på plats",
               "options": [
                 "berg bryts ner på plats",
@@ -10330,13 +10330,13 @@
               "correctIndex": 0,
               "explanation": "Berg bryts ner på plats.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b1-q5",
-              "question": "När du analyserar samband mellan natur och samhälle: När man analyserar samband mellan natur och samhälle, vad innebär delta i en geografisk analys?",
+              "question": "Vilka förhållanden gör att sediment kan samlas och bygga upp ett floddelta?",
               "answer": "material samlas där en flod mynnar ut",
               "options": [
                 "en bergstopp",
@@ -10347,16 +10347,16 @@
               "correctIndex": 3,
               "explanation": "material samlas där en flod mynnar ut. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g6-b1-q6",
-                "question": "En geograf jämför data från olika områden. Vilket geografiskt begrepp förklarar grundvatten i en geografisk analys?",
+                "question": "Hur kan överuttag av grundvatten påverka människor och ekosystem?",
                 "answer": "vatten i markens och berggrundens hålrum",
                 "options": [
                   "vatten bara i moln",
@@ -10367,13 +10367,13 @@
                 "correctIndex": 2,
                 "explanation": "vatten i markens och berggrundens hålrum. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b1-q7",
-                "question": "I en geografisk analys, vilken förklaring beskriver vattnets kretslopp i en geografisk analys?",
+                "question": "Förklara hur energi från solen driver vattnets kretslopp.",
                 "answer": "vatten avdunstar, bildar moln och faller som nederbörd",
                 "options": [
                   "vatten försvinner permanent",
@@ -10384,13 +10384,13 @@
                 "correctIndex": 1,
                 "explanation": "Vatten avdunstar, bildar moln och faller som nederbörd.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b1-q8",
-                "question": "När du analyserar samband mellan natur och samhälle: När man analyserar samband mellan natur och samhälle, vad innebär klimatpåverkan i en geografisk analys?",
+                "question": "Hur samverkar breddgrad, höjd över havet och avstånd till havet för att påverka klimat?",
                 "answer": "breddgrad, höjd, hav och vindar påverkar klimatet",
                 "options": [
                   "breddgrad, höjd, hav och vindar påverkar klimatet",
@@ -10401,13 +10401,13 @@
                 "correctIndex": 0,
                 "explanation": "breddgrad, höjd, hav och vindar påverkar klimatet. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b1-q9",
-                "question": "En geograf jämför data från olika områden. Vilket geografiskt begrepp förklarar klimatzon i en geografisk analys?",
+                "question": "Varför är klimatzoner användbara när man jämför natur och levnadsvillkor?",
                 "answer": "ett område med liknande långsiktigt klimat",
                 "options": [
                   "ett område med samma språk",
@@ -10418,13 +10418,13 @@
                 "correctIndex": 3,
                 "explanation": "ett område med liknande långsiktigt klimat. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b1-q10",
-                "question": "I en geografisk analys, vilken förklaring beskriver biologisk mångfald i en geografisk analys?",
+                "question": "Hur kan förlust av biologisk mångfald påverka ekosystemens stabilitet?",
                 "answer": "variation av arter, gener och ekosystem",
                 "options": [
                   "antalet vägar",
@@ -10435,9 +10435,9 @@
                 "correctIndex": 2,
                 "explanation": "Variation av arter, gener och ekosystem.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -10451,7 +10451,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g6-b2-q1",
-              "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär våtmarker i en geografisk analys?",
+              "question": "På vilka sätt kan våtmarker både lagra vatten och binda kol?",
               "answer": "de kan lagra vatten och ge livsmiljöer åt arter",
               "options": [
                 "de saknar djurliv",
@@ -10462,13 +10462,13 @@
               "correctIndex": 2,
               "explanation": "de kan lagra vatten och ge livsmiljöer åt arter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b2-q2",
-              "question": "När du analyserar samband mellan natur och samhälle: Vilket geografiskt begrepp förklarar fossila bränslen i en geografisk analys?",
+              "question": "Varför påverkar förbränning av fossila bränslen mängden koldioxid i atmosfären?",
               "answer": "de bildas av organiskt material under mycket lång tid",
               "options": [
                 "de skapas på en dag",
@@ -10479,13 +10479,13 @@
               "correctIndex": 1,
               "explanation": "de bildas av organiskt material under mycket lång tid. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b2-q3",
-              "question": "I en geografisk analys, vilken förklaring beskriver förnybar energi i en geografisk analys?",
+              "question": "Vilka fördelar och begränsningar har olika förnybara energikällor?",
               "answer": "en källa som återbildas naturligt relativt snabbt",
               "options": [
                 "en källa som återbildas naturligt relativt snabbt",
@@ -10496,13 +10496,13 @@
               "correctIndex": 0,
               "explanation": "En källa som återbildas naturligt relativt snabbt.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b2-q4",
-              "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär global uppvärmning i en geografisk analys?",
+              "question": "Vilka samband finns mellan global uppvärmning, havsnivå och extrema väderhändelser?",
               "answer": "den kan bidra till stigande havsnivå och förändrad nederbörd",
               "options": [
                 "alla stormar upphör",
@@ -10513,13 +10513,13 @@
               "correctIndex": 3,
               "explanation": "den kan bidra till stigande havsnivå och förändrad nederbörd. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b2-q5",
-              "question": "När du analyserar samband mellan natur och samhälle: Vilket geografiskt begrepp förklarar befolkningstäthet i en geografisk analys?",
+              "question": "Varför kan befolkningstäthet behöva jämföras med tillgång till vatten, bostäder och service?",
               "answer": "antal människor per ytenhet",
               "options": [
                 "antal födslar varje år",
@@ -10530,16 +10530,16 @@
               "correctIndex": 2,
               "explanation": "antal människor per ytenhet. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g6-b2-q6",
-                "question": "I en geografisk analys, vilken förklaring beskriver urbanisering i en geografisk analys?",
+                "question": "Vilka möjligheter och utmaningar kan urbanisering skapa?",
                 "answer": "en större andel av befolkningen bor i städer",
                 "options": [
                   "städer försvinner",
@@ -10550,13 +10550,13 @@
                 "correctIndex": 1,
                 "explanation": "En större andel av befolkningen bor i städer.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b2-q7",
-                "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär migration i en geografisk analys?",
+                "question": "Hur samverkar ekonomiska, politiska och miljömässiga faktorer vid migration?",
                 "answer": "människor flyttar mellan platser eller länder",
                 "options": [
                   "människor flyttar mellan platser eller länder",
@@ -10567,13 +10567,13 @@
                 "correctIndex": 0,
                 "explanation": "människor flyttar mellan platser eller länder. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b2-q8",
-                "question": "När du analyserar samband mellan natur och samhälle: Vilket geografiskt begrepp förklarar import i en geografisk analys?",
+                "question": "Vilka effekter kan ett lands importberoende få vid störningar i världshandeln?",
                 "answer": "att köpa varor eller tjänster från ett annat land",
                 "options": [
                   "att sälja varor till utlandet",
@@ -10584,13 +10584,13 @@
                 "correctIndex": 3,
                 "explanation": "att köpa varor eller tjänster från ett annat land. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b2-q9",
-                "question": "I en geografisk analys, vilken förklaring beskriver export i en geografisk analys?",
+                "question": "Hur påverkas ett land av att exportera främst ett fåtal råvaror?",
                 "answer": "att sälja varor eller tjänster till andra länder",
                 "options": [
                   "att köpa allt från utlandet",
@@ -10601,13 +10601,13 @@
                 "correctIndex": 2,
                 "explanation": "Att sälja varor eller tjänster till andra länder.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b2-q10",
-                "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär leveranskedja i en geografisk analys?",
+                "question": "Varför kan en global leveranskedja vara sårbar för krig, naturkatastrofer eller transportstopp?",
                 "answer": "steg och transporter från råvara till färdig vara och kund",
                 "options": [
                   "en enda butik",
@@ -10618,9 +10618,9 @@
                 "correctIndex": 1,
                 "explanation": "steg och transporter från råvara till färdig vara och kund. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -10634,7 +10634,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g6-b3-q1",
-              "question": "I en geografisk undersökning ska du förklara detta: Vilket geografiskt begrepp förklarar vattenbrist i en geografisk analys?",
+              "question": "Varför kan vattenbrist uppstå även i områden där det regnar ibland?",
               "answer": "tillgången till användbart vatten räcker inte för behoven",
               "options": [
                 "det regnar varje dag",
@@ -10645,13 +10645,13 @@
               "correctIndex": 1,
               "explanation": "tillgången till användbart vatten räcker inte för behoven. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b3-q2",
-              "question": "I en geografisk analys, vilken förklaring beskriver monsun i en geografisk analys?",
+              "question": "Hur kan monsunens variation påverka livsmedelsproduktion och försörjning?",
               "answer": "ett säsongsbundet vindmönster med tydliga regnperioder",
               "options": [
                 "ett säsongsbundet vindmönster med tydliga regnperioder",
@@ -10662,13 +10662,13 @@
               "correctIndex": 0,
               "explanation": "Ett säsongsbundet vindmönster med tydliga regnperioder.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b3-q3",
-              "question": "En geograf jämför data från olika områden. När man analyserar samband mellan natur och samhälle, vad innebär tropisk cyklon i en geografisk analys?",
+              "question": "Varför är befolkningstäthet och beredskap viktiga när man bedömer en tropisk cyklons konsekvenser?",
               "answer": "ett kraftigt roterande lågtryck över varmt tropiskt hav",
               "options": [
                 "en jordbävning",
@@ -10679,13 +10679,13 @@
               "correctIndex": 3,
               "explanation": "ett kraftigt roterande lågtryck över varmt tropiskt hav. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b3-q4",
-              "question": "I en geografisk undersökning ska du förklara detta: Vilket geografiskt begrepp förklarar jordbävning i en geografisk analys?",
+              "question": "Hur kan rörelser i jordplattor orsaka jordbävningar?",
               "answer": "spänningar släpper längs sprickor i jordskorpan",
               "options": [
                 "moln kolliderar",
@@ -10696,13 +10696,13 @@
               "correctIndex": 2,
               "explanation": "spänningar släpper längs sprickor i jordskorpan. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b3-q5",
-              "question": "I en geografisk analys, vilken förklaring beskriver plattektonik i en geografisk analys?",
+              "question": "Vilka typer av landskap och geologiska händelser förklaras av plattektonik?",
               "answer": "jordens litosfär består av plattor som rör sig",
               "options": [
                 "en metod att bygga vägar",
@@ -10713,16 +10713,16 @@
               "correctIndex": 1,
               "explanation": "Jordens litosfär består av plattor som rör sig.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g6-b3-q6",
-                "question": "En geograf jämför data från olika områden. När man analyserar samband mellan natur och samhälle, vad innebär subduktion i en geografisk analys?",
+                "question": "Varför förekommer vulkanism och jordbävningar ofta i subduktionszoner?",
                 "answer": "en platta pressas ner under en annan",
                 "options": [
                   "en platta pressas ner under en annan",
@@ -10733,13 +10733,13 @@
                 "correctIndex": 0,
                 "explanation": "en platta pressas ner under en annan. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b3-q7",
-                "question": "I en geografisk undersökning ska du förklara detta: Vilket geografiskt begrepp förklarar regnskugga i en geografisk analys?",
+                "question": "Hur kan bergskedjor skapa regnskugga och påverka jordbruk?",
                 "answer": "ett område med mindre nederbörd på läsidan av ett berg",
                 "options": [
                   "en skugga från ett moln",
@@ -10750,13 +10750,13 @@
                 "correctIndex": 3,
                 "explanation": "ett område med mindre nederbörd på läsidan av ett berg. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b3-q8",
-                "question": "I en geografisk analys, vilken förklaring beskriver växthuseffekt i en geografisk analys?",
+                "question": "Varför är den naturliga växthuseffekten nödvändig, medan en förstärkt effekt skapar problem?",
                 "answer": "en naturlig process där atmosfären håller kvar värme",
                 "options": [
                   "en process som bara sker i växthus",
@@ -10767,13 +10767,13 @@
                 "correctIndex": 2,
                 "explanation": "En naturlig process där atmosfären håller kvar värme.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b3-q9",
-                "question": "En geograf jämför data från olika områden. När man analyserar samband mellan natur och samhälle, vad innebär kolcykeln i en geografisk analys?",
+                "question": "Vilken roll spelar fotosyntes, nedbrytning och förbränning i kolcykeln?",
                 "answer": "kol utbyts mellan atmosfär, organismer, hav och mark",
                 "options": [
                   "vattnets rörelse genom moln",
@@ -10784,13 +10784,13 @@
                 "correctIndex": 1,
                 "explanation": "kol utbyts mellan atmosfär, organismer, hav och mark. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b3-q10",
-                "question": "I en geografisk undersökning ska du förklara detta: Vilket geografiskt begrepp förklarar klimatanpassning i en geografisk analys?",
+                "question": "Hur kan klimatanpassning minska sårbarheten i kuststäder?",
                 "answer": "att förbereda samhällen för klimatets effekter",
                 "options": [
                   "att förbereda samhällen för klimatets effekter",
@@ -10801,9 +10801,9 @@
                 "correctIndex": 0,
                 "explanation": "att förbereda samhällen för klimatets effekter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -10817,7 +10817,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g6-b4-q1",
-              "question": "I en geografisk analys, vilken förklaring beskriver resiliens i en geografisk analys?",
+              "question": "Vilka egenskaper gör att ett samhälle kan återhämta sig efter en översvämning eller ett strömavbrott?",
               "answer": "förmåga att klara störningar och återhämta sig",
               "options": [
                 "förmåga att klara störningar och återhämta sig",
@@ -10828,13 +10828,13 @@
               "correctIndex": 0,
               "explanation": "Förmåga att klara störningar och återhämta sig.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b4-q2",
-              "question": "När du analyserar samband mellan natur och samhälle: När man analyserar samband mellan natur och samhälle, vad innebär GIS i en geografisk analys?",
+              "question": "Hur kan GIS användas för att identifiera områden med hög översvämningsrisk?",
               "answer": "ett system för att samla, analysera och visa geografiska data",
               "options": [
                 "enbart en papperskarta",
@@ -10845,13 +10845,13 @@
               "correctIndex": 3,
               "explanation": "ett system för att samla, analysera och visa geografiska data. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b4-q3",
-              "question": "En geograf jämför data från olika områden. Vilket geografiskt begrepp förklarar tematisk karta i en geografisk analys?",
+              "question": "Vad behöver man tänka på när man tolkar en tematisk karta med statistik?",
               "answer": "en karta som visar ett tema som nederbörd eller befolkning",
               "options": [
                 "en karta utan information",
@@ -10862,13 +10862,13 @@
               "correctIndex": 2,
               "explanation": "en karta som visar ett tema som nederbörd eller befolkning. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b4-q4",
-              "question": "I en geografisk analys, vilken förklaring beskriver avrinningsområde i en geografisk analys?",
+              "question": "Hur kan markanvändning uppströms påverka översvämningsrisk nedströms i samma avrinningsområde?",
               "answer": "land där vatten rinner mot samma sjö, flod eller utlopp",
               "options": [
                 "ett område som aldrig får regn",
@@ -10879,13 +10879,13 @@
               "correctIndex": 1,
               "explanation": "Land där vatten rinner mot samma sjö, flod eller utlopp.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b4-q5",
-              "question": "När du analyserar samband mellan natur och samhälle: När man analyserar samband mellan natur och samhälle, vad innebär ekologisk korridor i en geografisk analys?",
+              "question": "Varför är ekologiska korridorer viktiga när livsmiljöer blir isolerade?",
               "answer": "ett område som hjälper arter att röra sig mellan livsmiljöer",
               "options": [
                 "ett område som hjälper arter att röra sig mellan livsmiljöer",
@@ -10896,16 +10896,16 @@
               "correctIndex": 0,
               "explanation": "ett område som hjälper arter att röra sig mellan livsmiljöer. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g6-b4-q6",
-                "question": "En geograf jämför data från olika områden. Vilket geografiskt begrepp förklarar fragmentering i en geografisk analys?",
+                "question": "Vilka ekologiska följder kan uppstå när vägar delar upp ett sammanhängande naturområde?",
                 "answer": "att sammanhängande natur delas upp i mindre isolerade områden",
                 "options": [
                   "att alla arter får större områden",
@@ -10916,13 +10916,13 @@
                 "correctIndex": 3,
                 "explanation": "att sammanhängande natur delas upp i mindre isolerade områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b4-q7",
-                "question": "I en geografisk analys, vilken förklaring beskriver urban värmeö i en geografisk analys?",
+                "question": "Vilka faktorer bidrar till en urban värmeö och hur kan stadsplanering minska den?",
                 "answer": "att bebyggda delar av en stad är varmare än omgivningen",
                 "options": [
                   "en kall ö i en sjö",
@@ -10933,13 +10933,13 @@
                 "correctIndex": 2,
                 "explanation": "Att bebyggda delar av en stad är varmare än omgivningen.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b4-q8",
-                "question": "När du analyserar samband mellan natur och samhälle: När man analyserar samband mellan natur och samhälle, vad innebär förtätning i en geografisk analys?",
+                "question": "Vilka avvägningar behöver göras när en stad förtätas?",
                 "answer": "att bygga tätare inom redan bebyggda områden",
                 "options": [
                   "att staden breder ut sig över mer mark",
@@ -10950,13 +10950,13 @@
                 "correctIndex": 1,
                 "explanation": "att bygga tätare inom redan bebyggda områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b4-q9",
-                "question": "En geograf jämför data från olika områden. Vilket geografiskt begrepp förklarar segregation i en geografisk analys?",
+                "question": "Hur kan bostadssegregation förstärka skillnader i hälsa, utbildning och arbetsmöjligheter?",
                 "answer": "att grupper bor åtskilda och har olika tillgång till möjligheter",
                 "options": [
                   "att grupper bor åtskilda och har olika tillgång till möjligheter",
@@ -10967,13 +10967,13 @@
                 "correctIndex": 0,
                 "explanation": "att grupper bor åtskilda och har olika tillgång till möjligheter. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b4-q10",
-                "question": "I en geografisk analys, vilken förklaring beskriver klimaträttvisa i en geografisk analys?",
+                "question": "Vad innebär klimaträttvisa när man jämför utsläpp, ansvar och sårbarhet mellan länder?",
                 "answer": "att klimatpåverkan, ansvar och anpassningsmöjligheter är ojämnt fördelade",
                 "options": [
                   "att alla länder släpper ut exakt lika mycket",
@@ -10984,9 +10984,9 @@
                 "correctIndex": 3,
                 "explanation": "Att klimatpåverkan, ansvar och anpassningsmöjligheter är ojämnt fördelade.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
@@ -11000,7 +11000,7 @@
           "practiceQuestions": [
             {
               "id": "geo-reviewed-g6-b5-q1",
-              "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär naturresurskonflikt i en geografisk analys?",
+              "question": "Varför uppstår naturresurskonflikter när flera grupper är beroende av samma vatten, mark eller mineral?",
               "answer": "att grupper konkurrerar om en begränsad resurs",
               "options": [
                 "att två kartor har olika färger",
@@ -11011,13 +11011,13 @@
               "correctIndex": 3,
               "explanation": "att grupper konkurrerar om en begränsad resurs. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b5-q2",
-              "question": "När du analyserar samband mellan natur och samhälle: Vilket geografiskt begrepp förklarar livscykelperspektiv i en geografisk analys?",
+              "question": "Hur kan ett livscykelperspektiv förändra bedömningen av en produkts miljöpåverkan?",
               "answer": "att granska råvaror, tillverkning, transport, användning och avfall",
               "options": [
                 "att bara bedöma färgen",
@@ -11028,13 +11028,13 @@
               "correctIndex": 2,
               "explanation": "att granska råvaror, tillverkning, transport, användning och avfall. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b5-q3",
-              "question": "I en geografisk analys, vilken förklaring beskriver vattenfotavtryck i en geografisk analys?",
+              "question": "Varför bör vattenfotavtryck räknas både för direkt vattenanvändning och vatten i produktionen?",
               "answer": "vatten som används direkt och indirekt för varor och tjänster",
               "options": [
                 "bara vattnet i en flaska",
@@ -11045,13 +11045,13 @@
               "correctIndex": 1,
               "explanation": "Vatten som används direkt och indirekt för varor och tjänster.",
               "grade": 6,
-              "difficulty": 3,
+              "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
-              "source": "geography-authored-review"
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b5-q4",
-              "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär ekologiskt fotavtryck i en geografisk analys?",
+              "question": "Vad visar ett ekologiskt fotavtryck, och vad visar det inte på egen hand?",
               "answer": "ett mått på resursanvändning och miljöbelastning",
               "options": [
                 "ett mått på resursanvändning och miljöbelastning",
@@ -11062,13 +11062,13 @@
               "correctIndex": 0,
               "explanation": "ett mått på resursanvändning och miljöbelastning. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             },
             {
               "id": "geo-reviewed-g6-b5-q5",
-              "question": "När du analyserar samband mellan natur och samhälle: Vilket geografiskt begrepp förklarar centrum–periferi i en geografisk analys?",
+              "question": "Hur kan relationen mellan centrum och periferi påverka investeringar och service?",
               "answer": "skillnader i makt, resurser och aktivitet mellan centrala och avlägsna områden",
               "options": [
                 "en jämförelse av väderstreck",
@@ -11079,16 +11079,16 @@
               "correctIndex": 3,
               "explanation": "skillnader i makt, resurser och aktivitet mellan centrala och avlägsna områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
               "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_wording",
-              "source": "geography-authored-review"
+              "difficulty": 4,
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "geography-subject-audit-2026-12"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "geo-reviewed-g6-b5-q6",
-                "question": "I en geografisk analys, vilken förklaring beskriver urban sprawl i en geografisk analys?",
+                "question": "Vilka miljömässiga och sociala konsekvenser kan följa av urban utbredning?",
                 "answer": "när stadsbebyggelse breder ut sig över stora ytor",
                 "options": [
                   "när en stad blir tätare utan att växa utåt",
@@ -11099,13 +11099,13 @@
                 "correctIndex": 2,
                 "explanation": "När stadsbebyggelse breder ut sig över stora ytor.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b5-q7",
-                "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär havsströmmar i en geografisk analys?",
+                "question": "Hur påverkar havsströmmar kustklimat och spridning av värme?",
                 "answer": "de flyttar värme och påverkar klimatet längs kuster",
                 "options": [
                   "de styr bara jordbävningar",
@@ -11116,13 +11116,13 @@
                 "correctIndex": 1,
                 "explanation": "de flyttar värme och påverkar klimatet längs kuster. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b5-q8",
-                "question": "När du analyserar samband mellan natur och samhälle: Vilket geografiskt begrepp förklarar markanvändning i en geografisk analys?",
+                "question": "Varför kan beslut om markanvändning skapa målkonflikter mellan bostäder, natur och livsmedelsproduktion?",
                 "answer": "hur mark används för exempelvis bostäder, jordbruk, skog eller industri",
                 "options": [
                   "hur mark används för exempelvis bostäder, jordbruk, skog eller industri",
@@ -11133,13 +11133,13 @@
                 "correctIndex": 0,
                 "explanation": "hur mark används för exempelvis bostäder, jordbruk, skog eller industri. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b5-q9",
-                "question": "I en geografisk analys, vilken förklaring beskriver naturgeografisk risk i en geografisk analys?",
+                "question": "Hur kan en naturgeografisk fara bli en katastrof när människor och infrastruktur är sårbara?",
                 "answer": "en naturprocess som kan skada människor eller egendom",
                 "options": [
                   "en kartnyckel",
@@ -11150,13 +11150,13 @@
                 "correctIndex": 3,
                 "explanation": "En naturprocess som kan skada människor eller egendom.",
                 "grade": 6,
-                "difficulty": 3,
+                "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
-                "source": "geography-authored-review"
+                "source": "geography-subject-audit-2026-12"
               },
               {
                 "id": "geo-reviewed-g6-b5-q10",
-                "question": "I en geografisk undersökning ska du förklara detta: När man analyserar samband mellan natur och samhälle, vad innebär regional ojämlikhet i en geografisk analys?",
+                "question": "Vilka geografiska faktorer kan bidra till regional ojämlikhet i inkomster och service?",
                 "answer": "att tillgång till arbete, inkomster eller service skiljer sig mellan områden",
                 "options": [
                   "att alla platser har samma villkor",
@@ -11167,9 +11167,9 @@
                 "correctIndex": 2,
                 "explanation": "att tillgång till arbete, inkomster eller service skiljer sig mellan områden. Tänk på hur geografiska begrepp används för att beskriva och förklara platser, landskap och samhällen.",
                 "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_wording",
-                "source": "geography-authored-review"
+                "difficulty": 4,
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "geography-subject-audit-2026-12"
               }
             ],
             "passPercent": 80
