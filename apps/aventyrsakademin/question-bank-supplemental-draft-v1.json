@@ -11187,16 +11187,16 @@
           "practiceQuestions": [
             {
               "id": "history-audit-g3-q1",
-              "question": "En arkeolog hittar en kruka i marken. Vad kan den hjälpa oss att undersöka?",
-              "answer": "Hur människor levde förr",
+              "question": "Vad kan en arkeolog lära sig av gamla ben som hittas i marken?",
+              "answer": "Vilka djur människor hade och åt",
               "options": [
-                "Vad alla människor tänker idag",
-                "Hur människor levde förr",
-                "Vad som händer i morgon",
-                "Hur vädret blir nästa vecka"
+                "Vilka böcker som lästes i dag",
+                "Vilka djur människor hade och åt",
+                "Hur vädret blir nästa år",
+                "Vad alla människor tänkte"
               ],
               "correctIndex": 1,
-              "explanation": "Föremål kan ge ledtrådar om människors vardag.",
+              "explanation": "Ben kan visa vilka djur som fanns och ibland vad människor åt.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
@@ -11204,67 +11204,16 @@
             },
             {
               "id": "history-audit-g3-q2",
-              "question": "Varför är en gammal dagbok en historisk källa?",
-              "answer": "Den berättar något om livet när den skrevs",
+              "question": "Varför byggde människor förr hus nära en sjö eller flod?",
+              "answer": "Där fanns ofta vatten och möjlighet att fiska",
               "options": [
-                "Den berättar säkert om framtiden",
-                "Den är alltid skriven av en kung",
-                "Den berättar något om livet när den skrevs",
-                "Den visar alltid hela sanningen"
+                "Där fanns alltid moderna vägar",
+                "Där kunde de slippa all matlagning",
+                "Där fanns ofta vatten och möjlighet att fiska",
+                "Där behövde de aldrig arbeta"
               ],
               "correctIndex": 2,
-              "explanation": "Dagboken visar en persons upplevelser och behöver tolkas.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q3",
-              "question": "Du ska visa att en by växte från liten till stor. Vilket hjälpmedel kan ordna viktiga händelser efter när de skedde?",
-              "answer": "En tidslinje",
-              "options": [
-                "En tidslinje",
-                "En vädertabell",
-                "En inköpslista",
-                "En ordlista"
-              ],
-              "correctIndex": 0,
-              "explanation": "En tidslinje ordnar händelser i tidsföljd.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q4",
-              "question": "Varför började många människor odla mark och hålla djur?",
-              "answer": "För att få mat och kunna bo mer permanent",
-              "options": [
-                "För att få mat och kunna bo mer permanent",
-                "För att slippa äta",
-                "För att inga verktyg behövdes",
-                "För att människor slutade samarbeta"
-              ],
-              "correctIndex": 0,
-              "explanation": "Jordbruk gjorde det möjligt för fler att stanna på samma plats.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q5",
-              "question": "Vad kan ett fotografi från förr berätta?",
-              "answer": "Hur en plats eller människors kläder såg ut då",
-              "options": [
-                "Hur platsen kommer se ut om hundra år",
-                "Hur en plats eller människors kläder såg ut då",
-                "Allt som hände på hela dagen",
-                "Vad fotografen tänkte på varje minut"
-              ],
-              "correctIndex": 1,
-              "explanation": "Ett foto visar en viss stund och ett begränsat utsnitt.",
+              "explanation": "Vatten var viktigt för hushåll, odling och transporter.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
@@ -11274,85 +11223,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g3-q6",
-                "question": "En gammal sko hittas vid en utgrävning. Varför kan den vara viktig för historiker?",
-                "answer": "Den kan ge ledtrådar om människors liv förr",
+                "id": "history-audit-g3-q3",
+                "question": "Vad kan ett gammalt mynt berätta?",
+                "answer": "Något om handel eller vem som hade makt",
                 "options": [
-                  "Den kan ge ledtrådar om människors liv förr",
-                  "Den berättar säkert vad som händer i morgon",
-                  "Den visar hur alla människor tänkte",
-                  "Den bevisar att alla hade likadana skor"
-                ],
-                "correctIndex": 0,
-                "explanation": "Föremål från förr kan ge ledtrådar, men de behöver tolkas.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q7",
-                "question": "Varför kan människor ha olika minnen av samma händelse?",
-                "answer": "De upplevde olika saker och minns olika detaljer",
-                "options": [
-                  "Minnen är alltid exakt likadana",
-                  "Bara den äldsta personen kan minnas",
-                  "Händelsen måste vara påhittad",
-                  "De upplevde olika saker och minns olika detaljer"
+                  "Exakt vad alla människor kände",
+                  "Hur nästa år blir",
+                  "Vilka lag som spelar i dag",
+                  "Något om handel eller vem som hade makt"
                 ],
                 "correctIndex": 3,
-                "explanation": "Människor ser och minns händelser ur olika perspektiv.",
+                "explanation": "Mynt kan ge ledtrådar om handel, härskare och symboler.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g3-q8",
-                "question": "Vad kan gamla verktyg berätta för historiker?",
-                "answer": "Vilka arbeten människor gjorde och hur de arbetade",
+                "id": "history-audit-g3-q4",
+                "question": "Varför skrev människor förr ibland brev?",
+                "answer": "För att skicka meddelanden till någon på annan plats",
                 "options": [
-                  "Vilka arbeten människor gjorde och hur de arbetade",
-                  "Vilket lag som vinner nästa match",
-                  "Exakt vad alla i byn kände",
-                  "Vad som händer i framtiden"
+                  "För att skicka meddelanden till någon på annan plats",
+                  "För att spela in film",
+                  "För att kunna ringa videosamtal",
+                  "För att skriva ut fotografier"
                 ],
                 "correctIndex": 0,
-                "explanation": "Verktyg ger ledtrådar om arbete och teknik.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q9",
-                "question": "Varför jämför man två berättelser om samma händelse?",
-                "answer": "För att se vad som stämmer och vad som skiljer sig",
-                "options": [
-                  "För att båda måste vara falska",
-                  "För att se vad som stämmer och vad som skiljer sig",
-                  "För att välja den längsta berättelsen",
-                  "För att slippa undersöka händelsen"
-                ],
-                "correctIndex": 1,
-                "explanation": "Jämförelser kan visa likheter, skillnader och olika perspektiv.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q10",
-                "question": "Vad betyder att något hände för länge sedan?",
-                "answer": "Det tillhör det förflutna",
-                "options": [
-                  "Det händer just nu",
-                  "Det är omöjligt att undersöka",
-                  "Det tillhör det förflutna",
-                  "Det är säkert en framtidsplan"
-                ],
-                "correctIndex": 2,
-                "explanation": "Historia handlar om människors liv och händelser i det förflutna.",
+                "explanation": "Brev visar hur människor kommunicerade före moderna medier.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
@@ -11363,7 +11261,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -11373,85 +11271,34 @@
           "sequence": 331,
           "practiceQuestions": [
             {
-              "id": "history-audit-g3-q11",
-              "question": "I ett historiearbete: en arkeolog hittar en kruka i marken. Vad kan den hjälpa oss att undersöka?",
-              "answer": "Hur människor levde förr",
+              "id": "history-audit-g3-q5",
+              "question": "Vad kan ett gammalt hus berätta om?",
+              "answer": "Hur människor byggde och bodde under en viss tid",
               "options": [
-                "Vad som händer i morgon",
-                "Hur vädret blir nästa vecka",
-                "Vad alla människor tänker idag",
-                "Hur människor levde förr"
-              ],
-              "correctIndex": 3,
-              "explanation": "Föremål kan ge ledtrådar om människors vardag.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q12",
-              "question": "I ett historiearbete: varför är en gammal dagbok en historisk källa?",
-              "answer": "Den berättar något om livet när den skrevs",
-              "options": [
-                "Den berättar något om livet när den skrevs",
-                "Den visar alltid hela sanningen",
-                "Den berättar säkert om framtiden",
-                "Den är alltid skriven av en kung"
-              ],
-              "correctIndex": 0,
-              "explanation": "Dagboken visar en persons upplevelser och behöver tolkas.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q13",
-              "question": "I ett historiearbete: vad visar en tidslinje?",
-              "answer": "Händelser i den ordning de inträffade",
-              "options": [
-                "Vilka personer som lever längst",
-                "Händelser i den ordning de inträffade",
-                "Platser sorterade efter storlek",
-                "Hur varmt det var varje dag"
+                "Exakt vad som åts varje dag",
+                "Hur människor byggde och bodde under en viss tid",
+                "Vad som händer i framtiden",
+                "Allas tankar och känslor"
               ],
               "correctIndex": 1,
-              "explanation": "En tidslinje hjälper oss att se vad som hände först och sedan.",
+              "explanation": "Byggnader visar material, teknik och ibland levnadsvillkor.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g3-q14",
-              "question": "I ett historiearbete: varför började många människor odla mark och hålla djur?",
-              "answer": "För att få mat och kunna bo mer permanent",
+              "id": "history-audit-g3-q6",
+              "question": "Varför är det bra att veta ungefär när en källa skapades?",
+              "answer": "Då kan vi förstå vilket sammanhang den hör till",
               "options": [
-                "För att inga verktyg behövdes",
-                "För att människor slutade samarbeta",
-                "För att få mat och kunna bo mer permanent",
-                "För att slippa äta"
+                "Då vet vi att allt i den är sant",
+                "Då kan vi veta vad som händer i morgon",
+                "Då kan vi förstå vilket sammanhang den hör till",
+                "Då behöver vi inte läsa den"
               ],
               "correctIndex": 2,
-              "explanation": "Jordbruk gjorde det möjligt för fler att stanna på samma plats.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q15",
-              "question": "I ett historiearbete: vad kan ett fotografi från förr berätta?",
-              "answer": "Hur en plats eller människors kläder såg ut då",
-              "options": [
-                "Allt som hände på hela dagen",
-                "Vad fotografen tänkte på varje minut",
-                "Hur platsen kommer se ut om hundra år",
-                "Hur en plats eller människors kläder såg ut då"
-              ],
-              "correctIndex": 3,
-              "explanation": "Ett foto visar en viss stund och ett begränsat utsnitt.",
+              "explanation": "Tid och sammanhang hjälper oss tolka källor.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
@@ -11461,85 +11308,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g3-q16",
-                "question": "I ett historiearbete: vad är en historisk källa?",
-                "answer": "Något som kan ge information om det förflutna",
+                "id": "history-audit-g3-q7",
+                "question": "Vad betyder att människor levde som jägare och samlare?",
+                "answer": "De jagade djur och samlade växter för att få mat",
                 "options": [
-                  "Något som kan ge information om det förflutna",
-                  "Bara en saga om framtiden",
-                  "Endast en nyhetsprognos",
-                  "Enbart något som står i en lärobok"
-                ],
-                "correctIndex": 0,
-                "explanation": "Källor kan vara föremål, bilder, brev, byggnader och berättelser.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q17",
-                "question": "I ett historiearbete: varför kan människor ha olika minnen av samma händelse?",
-                "answer": "De upplevde olika saker och minns olika detaljer",
-                "options": [
-                  "Händelsen måste vara påhittad",
-                  "De upplevde olika saker och minns olika detaljer",
-                  "Minnen är alltid exakt likadana",
-                  "Bara den äldsta personen kan minnas"
-                ],
-                "correctIndex": 1,
-                "explanation": "Människor ser och minns händelser ur olika perspektiv.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q18",
-                "question": "I ett historiearbete: vad kan gamla verktyg berätta för historiker?",
-                "answer": "Vilka arbeten människor gjorde och hur de arbetade",
-                "options": [
-                  "Exakt vad alla i byn kände",
-                  "Vad som händer i framtiden",
-                  "Vilka arbeten människor gjorde och hur de arbetade",
-                  "Vilket lag som vinner nästa match"
-                ],
-                "correctIndex": 2,
-                "explanation": "Verktyg ger ledtrådar om arbete och teknik.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q19",
-                "question": "I ett historiearbete: varför jämför man två berättelser om samma händelse?",
-                "answer": "För att se vad som stämmer och vad som skiljer sig",
-                "options": [
-                  "För att välja den längsta berättelsen",
-                  "För att slippa undersöka händelsen",
-                  "För att båda måste vara falska",
-                  "För att se vad som stämmer och vad som skiljer sig"
+                  "De arbetade bara i fabriker",
+                  "De köpte all mat i affärer",
+                  "De odlade alltid stora åkrar",
+                  "De jagade djur och samlade växter för att få mat"
                 ],
                 "correctIndex": 3,
-                "explanation": "Jämförelser kan visa likheter, skillnader och olika perspektiv.",
+                "explanation": "Jakt och insamling var viktiga sätt att skaffa mat före jordbrukets spridning.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g3-q20",
-                "question": "I ett historiearbete: vad betyder att något hände för länge sedan?",
-                "answer": "Det tillhör det förflutna",
+                "id": "history-audit-g3-q8",
+                "question": "Varför kunde jordbruk göra att byar växte fram?",
+                "answer": "Människor kunde bo kvar nära odlingar och djur",
                 "options": [
-                  "Det tillhör det förflutna",
-                  "Det är säkert en framtidsplan",
-                  "Det händer just nu",
-                  "Det är omöjligt att undersöka"
+                  "Människor kunde bo kvar nära odlingar och djur",
+                  "Alla människor flyttade till havs",
+                  "Ingen behövde samarbeta längre",
+                  "Det blev omöjligt att lagra mat"
                 ],
                 "correctIndex": 0,
-                "explanation": "Historia handlar om människors liv och händelser i det förflutna.",
+                "explanation": "Bofasthet bidrog till att samhällen växte.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
@@ -11550,7 +11346,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -11560,85 +11356,34 @@
           "sequence": 332,
           "practiceQuestions": [
             {
-              "id": "history-audit-g3-q21",
-              "question": "Tillämpa dina historiekunskaper: En arkeolog hittar en kruka i marken. Vad kan den hjälpa oss att undersöka?",
-              "answer": "Hur människor levde förr",
+              "id": "history-audit-g3-q9",
+              "question": "Vad är en skillnad mellan dåtid och nutid?",
+              "answer": "Dåtid är det som redan har hänt; nutid är nu",
               "options": [
-                "Vad alla människor tänker idag",
-                "Hur människor levde förr",
-                "Vad som händer i morgon",
-                "Hur vädret blir nästa vecka"
+                "Orden betyder alltid samma sak",
+                "Dåtid är det som redan har hänt; nutid är nu",
+                "Dåtid betyder i morgon",
+                "Nutid betyder för tusen år sedan"
               ],
               "correctIndex": 1,
-              "explanation": "Föremål kan ge ledtrådar om människors vardag.",
+              "explanation": "Tidsbegrepp hjälper oss placera händelser.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g3-q22",
-              "question": "Tillämpa dina historiekunskaper: Varför är en gammal dagbok en historisk källa?",
-              "answer": "Den berättar något om livet när den skrevs",
+              "id": "history-audit-g3-q10",
+              "question": "Varför kan en gammal bild inte visa allt som hände den dagen?",
+              "answer": "Bilden visar bara en viss stund och det som kom med i bilden",
               "options": [
-                "Den berättar säkert om framtiden",
-                "Den är alltid skriven av en kung",
-                "Den berättar något om livet när den skrevs",
-                "Den visar alltid hela sanningen"
+                "Alla bilder är påhittade",
+                "Bilden visar alltid framtiden",
+                "Bilden visar bara en viss stund och det som kom med i bilden",
+                "Bilder kan aldrig ge historisk information"
               ],
               "correctIndex": 2,
-              "explanation": "Dagboken visar en persons upplevelser och behöver tolkas.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q23",
-              "question": "Tillämpa dina historiekunskaper: Vad visar en tidslinje?",
-              "answer": "Händelser i den ordning de inträffade",
-              "options": [
-                "Platser sorterade efter storlek",
-                "Hur varmt det var varje dag",
-                "Vilka personer som lever längst",
-                "Händelser i den ordning de inträffade"
-              ],
-              "correctIndex": 3,
-              "explanation": "En tidslinje hjälper oss att se vad som hände först och sedan.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q24",
-              "question": "Tillämpa dina historiekunskaper: Varför började många människor odla mark och hålla djur?",
-              "answer": "För att få mat och kunna bo mer permanent",
-              "options": [
-                "För att få mat och kunna bo mer permanent",
-                "För att slippa äta",
-                "För att inga verktyg behövdes",
-                "För att människor slutade samarbeta"
-              ],
-              "correctIndex": 0,
-              "explanation": "Jordbruk gjorde det möjligt för fler att stanna på samma plats.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q25",
-              "question": "Tillämpa dina historiekunskaper: Vad kan ett fotografi från förr berätta?",
-              "answer": "Hur en plats eller människors kläder såg ut då",
-              "options": [
-                "Hur platsen kommer se ut om hundra år",
-                "Hur en plats eller människors kläder såg ut då",
-                "Allt som hände på hela dagen",
-                "Vad fotografen tänkte på varje minut"
-              ],
-              "correctIndex": 1,
-              "explanation": "Ett foto visar en viss stund och ett begränsat utsnitt.",
+              "explanation": "Bilder är användbara men visar bara ett utsnitt.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
@@ -11648,85 +11393,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g3-q26",
-                "question": "Tillämpa dina historiekunskaper: Vad är en historisk källa?",
-                "answer": "Något som kan ge information om det förflutna",
+                "id": "history-audit-g3-q11",
+                "question": "Vad kan en gammal leksak berätta?",
+                "answer": "Vilka saker barn kunde leka med förr",
                 "options": [
-                  "Endast en nyhetsprognos",
-                  "Enbart något som står i en lärobok",
-                  "Något som kan ge information om det förflutna",
-                  "Bara en saga om framtiden"
-                ],
-                "correctIndex": 2,
-                "explanation": "Källor kan vara föremål, bilder, brev, byggnader och berättelser.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q27",
-                "question": "Tillämpa dina historiekunskaper: Varför kan människor ha olika minnen av samma händelse?",
-                "answer": "De upplevde olika saker och minns olika detaljer",
-                "options": [
-                  "Minnen är alltid exakt likadana",
-                  "Bara den äldsta personen kan minnas",
-                  "Händelsen måste vara påhittad",
-                  "De upplevde olika saker och minns olika detaljer"
+                  "Vad alla barn tänkte",
+                  "Hur alla barn i världen levde",
+                  "Vad barn kommer leka med om hundra år",
+                  "Vilka saker barn kunde leka med förr"
                 ],
                 "correctIndex": 3,
-                "explanation": "Människor ser och minns händelser ur olika perspektiv.",
+                "explanation": "Föremål kan ge ledtrådar om vardagsliv.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g3-q28",
-                "question": "Tillämpa dina historiekunskaper: Vad kan gamla verktyg berätta för historiker?",
-                "answer": "Vilka arbeten människor gjorde och hur de arbetade",
+                "id": "history-audit-g3-q12",
+                "question": "Varför bevarar museer gamla föremål?",
+                "answer": "För att människor ska kunna undersöka och lära av dem",
                 "options": [
-                  "Vilka arbeten människor gjorde och hur de arbetade",
-                  "Vilket lag som vinner nästa match",
-                  "Exakt vad alla i byn kände",
-                  "Vad som händer i framtiden"
+                  "För att människor ska kunna undersöka och lära av dem",
+                  "För att föremålen ska bli nya",
+                  "För att ingen ska få veta något om förr",
+                  "För att de alltid är värdelösa"
                 ],
                 "correctIndex": 0,
-                "explanation": "Verktyg ger ledtrådar om arbete och teknik.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q29",
-                "question": "Tillämpa dina historiekunskaper: Varför jämför man två berättelser om samma händelse?",
-                "answer": "För att se vad som stämmer och vad som skiljer sig",
-                "options": [
-                  "För att båda måste vara falska",
-                  "För att se vad som stämmer och vad som skiljer sig",
-                  "För att välja den längsta berättelsen",
-                  "För att slippa undersöka händelsen"
-                ],
-                "correctIndex": 1,
-                "explanation": "Jämförelser kan visa likheter, skillnader och olika perspektiv.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q30",
-                "question": "Tillämpa dina historiekunskaper: Vad betyder att något hände för länge sedan?",
-                "answer": "Det tillhör det förflutna",
-                "options": [
-                  "Det händer just nu",
-                  "Det är omöjligt att undersöka",
-                  "Det tillhör det förflutna",
-                  "Det är säkert en framtidsplan"
-                ],
-                "correctIndex": 2,
-                "explanation": "Historia handlar om människors liv och händelser i det förflutna.",
+                "explanation": "Museer bevarar föremål och berättelser för framtida studier.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
@@ -11737,7 +11431,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -11747,85 +11441,34 @@
           "sequence": 333,
           "practiceQuestions": [
             {
-              "id": "history-audit-g3-q31",
-              "question": "När du granskar det förflutna: En arkeolog hittar en kruka i marken. Vad kan den hjälpa oss att undersöka?",
-              "answer": "Hur människor levde förr",
+              "id": "history-audit-g3-q13",
+              "question": "Vad är en muntlig berättelse?",
+              "answer": "En berättelse som någon berättar med ord",
               "options": [
-                "Vad som händer i morgon",
-                "Hur vädret blir nästa vecka",
-                "Vad alla människor tänker idag",
-                "Hur människor levde förr"
-              ],
-              "correctIndex": 3,
-              "explanation": "Föremål kan ge ledtrådar om människors vardag.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q32",
-              "question": "När du granskar det förflutna: Varför är en gammal dagbok en historisk källa?",
-              "answer": "Den berättar något om livet när den skrevs",
-              "options": [
-                "Den berättar något om livet när den skrevs",
-                "Den visar alltid hela sanningen",
-                "Den berättar säkert om framtiden",
-                "Den är alltid skriven av en kung"
-              ],
-              "correctIndex": 0,
-              "explanation": "Dagboken visar en persons upplevelser och behöver tolkas.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q33",
-              "question": "När du granskar det förflutna: Vad visar en tidslinje?",
-              "answer": "Händelser i den ordning de inträffade",
-              "options": [
-                "Vilka personer som lever längst",
-                "Händelser i den ordning de inträffade",
-                "Platser sorterade efter storlek",
-                "Hur varmt det var varje dag"
+                "Ett mynt från en affär",
+                "En berättelse som någon berättar med ord",
+                "En karta över ett land",
+                "En maskin som mäter tid"
               ],
               "correctIndex": 1,
-              "explanation": "En tidslinje hjälper oss att se vad som hände först och sedan.",
+              "explanation": "Muntliga berättelser kan föra vidare minnen och traditioner.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g3-q34",
-              "question": "När du granskar det förflutna: Varför började många människor odla mark och hålla djur?",
-              "answer": "För att få mat och kunna bo mer permanent",
+              "id": "history-audit-g3-q14",
+              "question": "Varför kan två gamla bilder av samma plats se olika ut?",
+              "answer": "Platsen kan ha förändrats eller bilderna tagits från olika håll",
               "options": [
-                "För att inga verktyg behövdes",
-                "För att människor slutade samarbeta",
-                "För att få mat och kunna bo mer permanent",
-                "För att slippa äta"
+                "Bilder visar alltid samma sak",
+                "Platsen kan aldrig förändras",
+                "Platsen kan ha förändrats eller bilderna tagits från olika håll",
+                "En av bilderna måste vara falsk"
               ],
               "correctIndex": 2,
-              "explanation": "Jordbruk gjorde det möjligt för fler att stanna på samma plats.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q35",
-              "question": "När du granskar det förflutna: Vad kan ett fotografi från förr berätta?",
-              "answer": "Hur en plats eller människors kläder såg ut då",
-              "options": [
-                "Allt som hände på hela dagen",
-                "Vad fotografen tänkte på varje minut",
-                "Hur platsen kommer se ut om hundra år",
-                "Hur en plats eller människors kläder såg ut då"
-              ],
-              "correctIndex": 3,
-              "explanation": "Ett foto visar en viss stund och ett begränsat utsnitt.",
+              "explanation": "Olika tidpunkter och perspektiv påverkar vad bilder visar.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
@@ -11835,85 +11478,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g3-q36",
-                "question": "När du granskar det förflutna: Vad är en historisk källa?",
-                "answer": "Något som kan ge information om det förflutna",
+                "id": "history-audit-g3-q15",
+                "question": "Vad kan gamla kläder berätta?",
+                "answer": "Om material, mode och hur människor klädde sig",
                 "options": [
-                  "Något som kan ge information om det förflutna",
-                  "Bara en saga om framtiden",
-                  "Endast en nyhetsprognos",
-                  "Enbart något som står i en lärobok"
-                ],
-                "correctIndex": 0,
-                "explanation": "Källor kan vara föremål, bilder, brev, byggnader och berättelser.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q37",
-                "question": "När du granskar det förflutna: Varför kan människor ha olika minnen av samma händelse?",
-                "answer": "De upplevde olika saker och minns olika detaljer",
-                "options": [
-                  "Händelsen måste vara påhittad",
-                  "De upplevde olika saker och minns olika detaljer",
-                  "Minnen är alltid exakt likadana",
-                  "Bara den äldsta personen kan minnas"
-                ],
-                "correctIndex": 1,
-                "explanation": "Människor ser och minns händelser ur olika perspektiv.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q38",
-                "question": "När du granskar det förflutna: Vad kan gamla verktyg berätta för historiker?",
-                "answer": "Vilka arbeten människor gjorde och hur de arbetade",
-                "options": [
-                  "Exakt vad alla i byn kände",
-                  "Vad som händer i framtiden",
-                  "Vilka arbeten människor gjorde och hur de arbetade",
-                  "Vilket lag som vinner nästa match"
-                ],
-                "correctIndex": 2,
-                "explanation": "Verktyg ger ledtrådar om arbete och teknik.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q39",
-                "question": "När du granskar det förflutna: Varför jämför man två berättelser om samma händelse?",
-                "answer": "För att se vad som stämmer och vad som skiljer sig",
-                "options": [
-                  "För att välja den längsta berättelsen",
-                  "För att slippa undersöka händelsen",
-                  "För att båda måste vara falska",
-                  "För att se vad som stämmer och vad som skiljer sig"
+                  "Exakt vad alla människor åt",
+                  "Hur nästa år blir",
+                  "Vilka människor som var bäst i skolan",
+                  "Om material, mode och hur människor klädde sig"
                 ],
                 "correctIndex": 3,
-                "explanation": "Jämförelser kan visa likheter, skillnader och olika perspektiv.",
+                "explanation": "Kläder ger ledtrådar om resurser, arbete och ideal.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g3-q40",
-                "question": "När du granskar det förflutna: Vad betyder att något hände för länge sedan?",
-                "answer": "Det tillhör det förflutna",
+                "id": "history-audit-g3-q16",
+                "question": "Varför jämför historiker livet förr med livet i dag?",
+                "answer": "För att upptäcka förändringar och sådant som är likt",
                 "options": [
-                  "Det tillhör det förflutna",
-                  "Det är säkert en framtidsplan",
-                  "Det händer just nu",
-                  "Det är omöjligt att undersöka"
+                  "För att upptäcka förändringar och sådant som är likt",
+                  "För att visa att allt alltid varit likadant",
+                  "För att slippa undersöka källor",
+                  "För att kunna förutsäga allt som händer"
                 ],
                 "correctIndex": 0,
-                "explanation": "Historia handlar om människors liv och händelser i det förflutna.",
+                "explanation": "Jämförelser visar både förändring och kontinuitet.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
@@ -11924,7 +11516,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -11934,85 +11526,34 @@
           "sequence": 334,
           "practiceQuestions": [
             {
-              "id": "history-audit-g3-q41",
-              "question": "Fundera på detta historiska exempel: En arkeolog hittar en kruka i marken. Vad kan den hjälpa oss att undersöka?",
-              "answer": "Hur människor levde förr",
+              "id": "history-audit-g3-q17",
+              "question": "Vad är en historisk händelse?",
+              "answer": "Något som har hänt och som vi kan undersöka",
               "options": [
-                "Vad alla människor tänker idag",
-                "Hur människor levde förr",
-                "Vad som händer i morgon",
-                "Hur vädret blir nästa vecka"
+                "En sak som aldrig har hänt",
+                "Något som har hänt och som vi kan undersöka",
+                "Något som säkert händer i morgon",
+                "En påhittad framtidsplan"
               ],
               "correctIndex": 1,
-              "explanation": "Föremål kan ge ledtrådar om människors vardag.",
+              "explanation": "Historia undersöker händelser och människors liv i det förflutna.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g3-q42",
-              "question": "Fundera på detta historiska exempel: Varför är en gammal dagbok en historisk källa?",
-              "answer": "Den berättar något om livet när den skrevs",
+              "id": "history-audit-g3-q18",
+              "question": "Varför kan ett gammalt recept vara en historisk källa?",
+              "answer": "Det kan visa vilka råvaror och maträtter människor använde",
               "options": [
-                "Den berättar säkert om framtiden",
-                "Den är alltid skriven av en kung",
-                "Den berättar något om livet när den skrevs",
-                "Den visar alltid hela sanningen"
+                "Det berättar hur framtidens mat smakar",
+                "Det säger inget om vardagsliv",
+                "Det kan visa vilka råvaror och maträtter människor använde",
+                "Det visar exakt vad alla åt varje dag"
               ],
               "correctIndex": 2,
-              "explanation": "Dagboken visar en persons upplevelser och behöver tolkas.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q43",
-              "question": "Fundera på detta historiska exempel: Vad visar en tidslinje?",
-              "answer": "Händelser i den ordning de inträffade",
-              "options": [
-                "Platser sorterade efter storlek",
-                "Hur varmt det var varje dag",
-                "Vilka personer som lever längst",
-                "Händelser i den ordning de inträffade"
-              ],
-              "correctIndex": 3,
-              "explanation": "En tidslinje hjälper oss att se vad som hände först och sedan.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q44",
-              "question": "Fundera på detta historiska exempel: Varför började många människor odla mark och hålla djur?",
-              "answer": "För att få mat och kunna bo mer permanent",
-              "options": [
-                "För att få mat och kunna bo mer permanent",
-                "För att slippa äta",
-                "För att inga verktyg behövdes",
-                "För att människor slutade samarbeta"
-              ],
-              "correctIndex": 0,
-              "explanation": "Jordbruk gjorde det möjligt för fler att stanna på samma plats.",
-              "grade": 3,
-              "difficulty": 2,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g3-q45",
-              "question": "Fundera på detta historiska exempel: Vad kan ett fotografi från förr berätta?",
-              "answer": "Hur en plats eller människors kläder såg ut då",
-              "options": [
-                "Hur platsen kommer se ut om hundra år",
-                "Hur en plats eller människors kläder såg ut då",
-                "Allt som hände på hela dagen",
-                "Vad fotografen tänkte på varje minut"
-              ],
-              "correctIndex": 1,
-              "explanation": "Ett foto visar en viss stund och ett begränsat utsnitt.",
+              "explanation": "Recept kan ge information om matvanor och tillgång till råvaror.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
@@ -12022,85 +11563,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g3-q46",
-                "question": "Fundera på detta historiska exempel: Vad är en historisk källa?",
-                "answer": "Något som kan ge information om det förflutna",
+                "id": "history-audit-g3-q19",
+                "question": "Vad kan en gammal karta hjälpa oss att förstå?",
+                "answer": "Hur människor ritade och beskrev platser då",
                 "options": [
-                  "Endast en nyhetsprognos",
-                  "Enbart något som står i en lärobok",
-                  "Något som kan ge information om det förflutna",
-                  "Bara en saga om framtiden"
-                ],
-                "correctIndex": 2,
-                "explanation": "Källor kan vara föremål, bilder, brev, byggnader och berättelser.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q47",
-                "question": "Fundera på detta historiska exempel: Varför kan människor ha olika minnen av samma händelse?",
-                "answer": "De upplevde olika saker och minns olika detaljer",
-                "options": [
-                  "Minnen är alltid exakt likadana",
-                  "Bara den äldsta personen kan minnas",
-                  "Händelsen måste vara påhittad",
-                  "De upplevde olika saker och minns olika detaljer"
+                  "Vad alla människor tänkte",
+                  "Hur framtidens vägar kommer se ut",
+                  "Exakt hur varje hus såg ut inuti",
+                  "Hur människor ritade och beskrev platser då"
                 ],
                 "correctIndex": 3,
-                "explanation": "Människor ser och minns händelser ur olika perspektiv.",
+                "explanation": "Kartor visar geografisk kunskap och hur platser framställdes.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g3-q48",
-                "question": "Fundera på detta historiska exempel: Vad kan gamla verktyg berätta för historiker?",
-                "answer": "Vilka arbeten människor gjorde och hur de arbetade",
+                "id": "history-audit-g3-q20",
+                "question": "Varför kan en historisk berättelse behöva kontrolleras mot andra källor?",
+                "answer": "För att en berättelse kan missa detaljer eller visa ett perspektiv",
                 "options": [
-                  "Vilka arbeten människor gjorde och hur de arbetade",
-                  "Vilket lag som vinner nästa match",
-                  "Exakt vad alla i byn kände",
-                  "Vad som händer i framtiden"
+                  "För att en berättelse kan missa detaljer eller visa ett perspektiv",
+                  "För att alla berättelser alltid är falska",
+                  "För att bara böcker kan vara källor",
+                  "För att kontroll gör historien omöjlig"
                 ],
                 "correctIndex": 0,
-                "explanation": "Verktyg ger ledtrådar om arbete och teknik.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q49",
-                "question": "Fundera på detta historiska exempel: Varför jämför man två berättelser om samma händelse?",
-                "answer": "För att se vad som stämmer och vad som skiljer sig",
-                "options": [
-                  "För att båda måste vara falska",
-                  "För att se vad som stämmer och vad som skiljer sig",
-                  "För att välja den längsta berättelsen",
-                  "För att slippa undersöka händelsen"
-                ],
-                "correctIndex": 1,
-                "explanation": "Jämförelser kan visa likheter, skillnader och olika perspektiv.",
-                "grade": 3,
-                "difficulty": 2,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g3-q50",
-                "question": "Fundera på detta historiska exempel: Vad betyder att något hände för länge sedan?",
-                "answer": "Det tillhör det förflutna",
-                "options": [
-                  "Det händer just nu",
-                  "Det är omöjligt att undersöka",
-                  "Det tillhör det förflutna",
-                  "Det är säkert en framtidsplan"
-                ],
-                "correctIndex": 2,
-                "explanation": "Historia handlar om människors liv och händelser i det förflutna.",
+                "explanation": "Jämförelser kan ge en mer välgrundad bild.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
@@ -12111,7 +11601,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -12122,16 +11612,16 @@
           "practiceQuestions": [
             {
               "id": "history-audit-g5-q1",
-              "question": "En historiker hittar ett brev från 1800-talet. Vad bör hen göra för att bedöma uppgifterna?",
-              "answer": "Jämföra brevet med andra källor",
+              "question": "Varför är det viktigt att undersöka vem som skrev ett brev från förr?",
+              "answer": "Avsändarens roll och syfte kan påverka vad som står",
               "options": [
-                "Utgå från att varje mening är helt objektiv",
-                "Ignorera vem som skrev brevet",
-                "Dra slutsatser om alla människor från en enda person",
-                "Jämföra brevet med andra källor"
+                "Brev är alltid opålitliga",
+                "Bara kungar kunde skriva brev",
+                "Avsändaren påverkar aldrig innehållet",
+                "Avsändarens roll och syfte kan påverka vad som står"
               ],
               "correctIndex": 3,
-              "explanation": "Avsändare, syfte och jämförelser hjälper till att bedöma en källa.",
+              "explanation": "Avsändare, syfte och situation är delar av källkritik.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
@@ -12139,67 +11629,16 @@
             },
             {
               "id": "history-audit-g5-q2",
-              "question": "Varför förändrades människors liv när jordbruket spreds?",
-              "answer": "Fler kunde bo bofast och producera mat på samma plats",
+              "question": "Vad kan ett kyrkobokregister från 1800-talet hjälpa en historiker att undersöka?",
+              "answer": "Födelse, död och familjeförhållanden i ett område",
               "options": [
-                "Fler kunde bo bofast och producera mat på samma plats",
-                "Människor slutade använda redskap",
-                "Alla flyttade till stora städer direkt",
-                "Handel blev omöjlig"
+                "Födelse, död och familjeförhållanden i ett område",
+                "Alla invånares hemliga tankar",
+                "Exakt hur vädret var varje dag",
+                "Vilka filmer som visades"
               ],
               "correctIndex": 0,
-              "explanation": "Jordbruk bidrog till bofasta samhällen, men förändringen skedde gradvis.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q3",
-              "question": "Vad är skillnaden mellan en primärkälla och en sekundärkälla?",
-              "answer": "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-              "options": [
-                "Det finns ingen skillnad",
-                "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-                "Primärkällor är alltid sanna och sekundärkällor alltid falska",
-                "Sekundärkällor är alltid äldre"
-              ],
-              "correctIndex": 1,
-              "explanation": "En källa måste granskas oavsett vilken typ den är.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q4",
-              "question": "Varför flyttade många människor från landsbygd till stad under industrialiseringen?",
-              "answer": "Fabriker och andra arbeten lockade människor till städerna",
-              "options": [
-                "Städerna hade inga arbetsplatser",
-                "Människor slutade behöva bostäder",
-                "Fabriker och andra arbeten lockade människor till städerna",
-                "Alla jordbruk förbjöds samtidigt"
-              ],
-              "correctIndex": 2,
-              "explanation": "Industrialiseringen skapade nya arbeten och bidrog till urbanisering.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q5",
-              "question": "Vad kan en historiker lära av en karta från en viss tidsperiod?",
-              "answer": "Hur människor kände till, delade in eller använde ett område",
-              "options": [
-                "Exakt hur alla människor tänkte",
-                "Alla händelser som skedde där",
-                "Vad kartan kommer visa i framtiden",
-                "Hur människor kände till, delade in eller använde ett område"
-              ],
-              "correctIndex": 3,
-              "explanation": "Kartor speglar kunskap och syften vid den tid då de skapades.",
+              "explanation": "Register kan ge systematiska uppgifter, men de täcker inte allt.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
@@ -12209,85 +11648,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g5-q6",
-                "question": "Varför är det viktigt att fråga vem som skapade en historisk källa?",
-                "answer": "Skaparens perspektiv och syfte kan påverka innehållet",
+                "id": "history-audit-g5-q3",
+                "question": "Varför var jordbrukets utveckling viktig för samhällen?",
+                "answer": "Matproduktionen och bofastheten kunde öka",
                 "options": [
-                  "Skaparens perspektiv och syfte kan påverka innehållet",
-                  "För att bara kända personer kan skapa källor",
-                  "För att källor utan namn alltid är falska",
-                  "För att innehållet då inte behöver granskas"
-                ],
-                "correctIndex": 0,
-                "explanation": "Avsändare och syfte är centrala delar av källkritik.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q7",
-                "question": "Vad menas med en historisk orsak?",
-                "answer": "Något som bidrog till att en händelse inträffade",
-                "options": [
-                  "En lista över personer",
-                  "Något som bidrog till att en händelse inträffade",
-                  "Något som alltid händer efteråt",
-                  "En plats på en karta"
+                  "Alla samhällen blev genast lika",
+                  "Matproduktionen och bofastheten kunde öka",
+                  "Människor slutade använda redskap",
+                  "Handel försvann överallt"
                 ],
                 "correctIndex": 1,
-                "explanation": "Orsaker hjälper oss förstå varför något hände.",
+                "explanation": "Jordbruk förändrade bosättning, arbete och samhällsorganisation över tid.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g5-q8",
-                "question": "Vad menas med en konsekvens av en historisk händelse?",
-                "answer": "Något som blev en följd av händelsen",
+                "id": "history-audit-g5-q4",
+                "question": "Vad är en möjlig följd av att en stad får många fabriker?",
+                "answer": "Fler arbetare kan flytta dit och staden växa",
                 "options": [
-                  "En källa utan information",
-                  "En gissning som inte kan undersökas",
-                  "Något som blev en följd av händelsen",
-                  "Något som alltid inträffade före den"
+                  "Alla arbeten på landsbygden upphör direkt",
+                  "Transporter blir överflödiga",
+                  "Fler arbetare kan flytta dit och staden växa",
+                  "Staden förlorar alltid alla invånare"
                 ],
                 "correctIndex": 2,
-                "explanation": "Konsekvenser är förändringar eller följder efter en händelse.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q9",
-                "question": "Varför är gamla lagar användbara historiska källor?",
-                "answer": "De kan visa vilka regler och värderingar som gällde",
-                "options": [
-                  "De visar hur alla människor faktiskt levde varje dag",
-                  "De beskriver bara vädret",
-                  "De kan inte säga något om samhället",
-                  "De kan visa vilka regler och värderingar som gällde"
-                ],
-                "correctIndex": 3,
-                "explanation": "Lagar visar formella regler, men inte alltid hur de följdes.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q10",
-                "question": "Vad innebär att jämföra människors levnadsvillkor förr och nu?",
-                "answer": "Att undersöka både skillnader och likheter i vardagen",
-                "options": [
-                  "Att undersöka både skillnader och likheter i vardagen",
-                  "Att säga att alla förr levde likadant",
-                  "Att bara jämföra kläder",
-                  "Att anta att utvecklingen alltid gick åt samma håll"
-                ],
-                "correctIndex": 0,
-                "explanation": "Jämförelser behöver ta hänsyn till tid, plats och olika grupper.",
+                "explanation": "Industrialisering bidrog ofta till urbanisering, men utvecklingen varierade.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
@@ -12298,7 +11686,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -12308,85 +11696,34 @@
           "sequence": 351,
           "practiceQuestions": [
             {
-              "id": "history-audit-g5-q11",
-              "question": "I ett historiearbete: en historiker hittar ett brev från 1800-talet. Vad bör hen göra för att bedöma uppgifterna?",
-              "answer": "Jämföra brevet med andra källor",
+              "id": "history-audit-g5-q5",
+              "question": "Varför ska man vara försiktig med att dra slutsatser från en enda dagbok?",
+              "answer": "Den visar främst en persons erfarenheter",
               "options": [
-                "Dra slutsatser om alla människor från en enda person",
-                "Jämföra brevet med andra källor",
-                "Utgå från att varje mening är helt objektiv",
-                "Ignorera vem som skrev brevet"
-              ],
-              "correctIndex": 1,
-              "explanation": "Avsändare, syfte och jämförelser hjälper till att bedöma en källa.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q12",
-              "question": "I ett historiearbete: varför förändrades människors liv när jordbruket spreds?",
-              "answer": "Fler kunde bo bofast och producera mat på samma plats",
-              "options": [
-                "Alla flyttade till stora städer direkt",
-                "Handel blev omöjlig",
-                "Fler kunde bo bofast och producera mat på samma plats",
-                "Människor slutade använda redskap"
-              ],
-              "correctIndex": 2,
-              "explanation": "Jordbruk bidrog till bofasta samhällen, men förändringen skedde gradvis.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q13",
-              "question": "I ett historiearbete: vad är skillnaden mellan en primärkälla och en sekundärkälla?",
-              "answer": "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-              "options": [
-                "Primärkällor är alltid sanna och sekundärkällor alltid falska",
-                "Sekundärkällor är alltid äldre",
-                "Det finns ingen skillnad",
-                "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare"
+                "Dagböcker innehåller aldrig information",
+                "En dagbok beskriver alltid hela landet",
+                "En person kan inte ha levt under historisk tid",
+                "Den visar främst en persons erfarenheter"
               ],
               "correctIndex": 3,
-              "explanation": "En källa måste granskas oavsett vilken typ den är.",
+              "explanation": "En källa kan vara värdefull men ger inte hela bilden ensam.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g5-q14",
-              "question": "I ett historiearbete: varför flyttade många människor från landsbygd till stad under industrialiseringen?",
-              "answer": "Fabriker och andra arbeten lockade människor till städerna",
+              "id": "history-audit-g5-q6",
+              "question": "Hur kan en gammal lagtext skilja sig från hur människor faktiskt levde?",
+              "answer": "Lagen visar regler, men inte säkert hur de följdes",
               "options": [
-                "Fabriker och andra arbeten lockade människor till städerna",
-                "Alla jordbruk förbjöds samtidigt",
-                "Städerna hade inga arbetsplatser",
-                "Människor slutade behöva bostäder"
+                "Lagen visar regler, men inte säkert hur de följdes",
+                "Lagar kan aldrig säga något om samhället",
+                "Alla människor följde alltid alla lagar",
+                "Lagar handlar bara om framtiden"
               ],
               "correctIndex": 0,
-              "explanation": "Industrialiseringen skapade nya arbeten och bidrog till urbanisering.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q15",
-              "question": "I ett historiearbete: vad kan en historiker lära av en karta från en viss tidsperiod?",
-              "answer": "Hur människor kände till, delade in eller använde ett område",
-              "options": [
-                "Vad kartan kommer visa i framtiden",
-                "Hur människor kände till, delade in eller använde ett område",
-                "Exakt hur alla människor tänkte",
-                "Alla händelser som skedde där"
-              ],
-              "correctIndex": 1,
-              "explanation": "Kartor speglar kunskap och syften vid den tid då de skapades.",
+              "explanation": "Normer och verkligt beteende kan skilja sig åt.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
@@ -12396,85 +11733,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g5-q16",
-                "question": "I ett historiearbete: varför är det viktigt att fråga vem som skapade en historisk källa?",
-                "answer": "Skaparens perspektiv och syfte kan påverka innehållet",
+                "id": "history-audit-g5-q7",
+                "question": "Vad menas med att en historisk förändring har både orsaker och konsekvenser?",
+                "answer": "Något bidrar till förändringen och något blir följden",
                 "options": [
-                  "För att källor utan namn alltid är falska",
-                  "För att innehållet då inte behöver granskas",
-                  "Skaparens perspektiv och syfte kan påverka innehållet",
-                  "För att bara kända personer kan skapa källor"
-                ],
-                "correctIndex": 2,
-                "explanation": "Avsändare och syfte är centrala delar av källkritik.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q17",
-                "question": "I ett historiearbete: vad menas med en historisk orsak?",
-                "answer": "Något som bidrog till att en händelse inträffade",
-                "options": [
-                  "Något som alltid händer efteråt",
-                  "En plats på en karta",
-                  "En lista över personer",
-                  "Något som bidrog till att en händelse inträffade"
-                ],
-                "correctIndex": 3,
-                "explanation": "Orsaker hjälper oss förstå varför något hände.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q18",
-                "question": "I ett historiearbete: vad menas med en konsekvens av en historisk händelse?",
-                "answer": "Något som blev en följd av händelsen",
-                "options": [
-                  "Något som blev en följd av händelsen",
-                  "Något som alltid inträffade före den",
-                  "En källa utan information",
-                  "En gissning som inte kan undersökas"
-                ],
-                "correctIndex": 0,
-                "explanation": "Konsekvenser är förändringar eller följder efter en händelse.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q19",
-                "question": "I ett historiearbete: varför är gamla lagar användbara historiska källor?",
-                "answer": "De kan visa vilka regler och värderingar som gällde",
-                "options": [
-                  "De kan inte säga något om samhället",
-                  "De kan visa vilka regler och värderingar som gällde",
-                  "De visar hur alla människor faktiskt levde varje dag",
-                  "De beskriver bara vädret"
+                  "Orsaker och följder betyder samma sak",
+                  "Något bidrar till förändringen och något blir följden",
+                  "Allt händer utan sammanhang",
+                  "Konsekvenser kommer alltid före orsaker"
                 ],
                 "correctIndex": 1,
-                "explanation": "Lagar visar formella regler, men inte alltid hur de följdes.",
+                "explanation": "Orsaker och konsekvenser hjälper oss förklara historiska processer.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g5-q20",
-                "question": "I ett historiearbete: vad innebär att jämföra människors levnadsvillkor förr och nu?",
-                "answer": "Att undersöka både skillnader och likheter i vardagen",
+                "id": "history-audit-g5-q8",
+                "question": "Varför var järnverktyg betydelsefulla när de blev vanligare?",
+                "answer": "De kunde förändra hur människor arbetade och brukade jorden",
                 "options": [
-                  "Att bara jämföra kläder",
-                  "Att anta att utvecklingen alltid gick åt samma håll",
-                  "Att undersöka både skillnader och likheter i vardagen",
-                  "Att säga att alla förr levde likadant"
+                  "De ersatte alla former av handel",
+                  "De gjorde att inga samhällen behövdes",
+                  "De kunde förändra hur människor arbetade och brukade jorden",
+                  "De gjorde att människor inte behövde mat"
                 ],
                 "correctIndex": 2,
-                "explanation": "Jämförelser behöver ta hänsyn till tid, plats och olika grupper.",
+                "explanation": "Ny teknik kan påverka produktion och vardagsliv.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
@@ -12485,7 +11771,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -12495,85 +11781,34 @@
           "sequence": 352,
           "practiceQuestions": [
             {
-              "id": "history-audit-g5-q21",
-              "question": "Tillämpa dina historiekunskaper: En historiker hittar ett brev från 1800-talet. Vad bör hen göra för att bedöma uppgifterna?",
-              "answer": "Jämföra brevet med andra källor",
+              "id": "history-audit-g5-q9",
+              "question": "Vad kan en skattelängd från förr berätta?",
+              "answer": "Vilka som beskattades och ibland deras ekonomiska villkor",
               "options": [
-                "Utgå från att varje mening är helt objektiv",
-                "Ignorera vem som skrev brevet",
-                "Dra slutsatser om alla människor från en enda person",
-                "Jämföra brevet med andra källor"
+                "Exakt vad varje person tänkte",
+                "Hur framtida skatter blir",
+                "Vilka personer som var lyckligast",
+                "Vilka som beskattades och ibland deras ekonomiska villkor"
               ],
               "correctIndex": 3,
-              "explanation": "Avsändare, syfte och jämförelser hjälper till att bedöma en källa.",
+              "explanation": "Skattelängder visar uppgifter som myndigheter samlade in, med begränsningar.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g5-q22",
-              "question": "Tillämpa dina historiekunskaper: Varför förändrades människors liv när jordbruket spreds?",
-              "answer": "Fler kunde bo bofast och producera mat på samma plats",
+              "id": "history-audit-g5-q10",
+              "question": "Varför kan historiska kartor ha olika gränser för samma område?",
+              "answer": "Gränser och politisk kontroll kan ha förändrats",
               "options": [
-                "Fler kunde bo bofast och producera mat på samma plats",
-                "Människor slutade använda redskap",
-                "Alla flyttade till stora städer direkt",
-                "Handel blev omöjlig"
+                "Gränser och politisk kontroll kan ha förändrats",
+                "Kartor kan inte visa gränser",
+                "Alla gränser har alltid varit oförändrade",
+                "En karta är alltid en bild av framtiden"
               ],
               "correctIndex": 0,
-              "explanation": "Jordbruk bidrog till bofasta samhällen, men förändringen skedde gradvis.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q23",
-              "question": "Tillämpa dina historiekunskaper: Vad är skillnaden mellan en primärkälla och en sekundärkälla?",
-              "answer": "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-              "options": [
-                "Det finns ingen skillnad",
-                "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-                "Primärkällor är alltid sanna och sekundärkällor alltid falska",
-                "Sekundärkällor är alltid äldre"
-              ],
-              "correctIndex": 1,
-              "explanation": "En källa måste granskas oavsett vilken typ den är.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q24",
-              "question": "Tillämpa dina historiekunskaper: Varför flyttade många människor från landsbygd till stad under industrialiseringen?",
-              "answer": "Fabriker och andra arbeten lockade människor till städerna",
-              "options": [
-                "Städerna hade inga arbetsplatser",
-                "Människor slutade behöva bostäder",
-                "Fabriker och andra arbeten lockade människor till städerna",
-                "Alla jordbruk förbjöds samtidigt"
-              ],
-              "correctIndex": 2,
-              "explanation": "Industrialiseringen skapade nya arbeten och bidrog till urbanisering.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q25",
-              "question": "Tillämpa dina historiekunskaper: Vad kan en historiker lära av en karta från en viss tidsperiod?",
-              "answer": "Hur människor kände till, delade in eller använde ett område",
-              "options": [
-                "Exakt hur alla människor tänkte",
-                "Alla händelser som skedde där",
-                "Vad kartan kommer visa i framtiden",
-                "Hur människor kände till, delade in eller använde ett område"
-              ],
-              "correctIndex": 3,
-              "explanation": "Kartor speglar kunskap och syften vid den tid då de skapades.",
+              "explanation": "Kartor måste förstås utifrån tiden då de skapades.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
@@ -12583,85 +11818,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g5-q26",
-                "question": "Tillämpa dina historiekunskaper: Varför är det viktigt att fråga vem som skapade en historisk källa?",
-                "answer": "Skaparens perspektiv och syfte kan påverka innehållet",
+                "id": "history-audit-g5-q11",
+                "question": "Vad kan en arbetsdagbok från en fabrik ge kunskap om?",
+                "answer": "Arbetstider, arbetsuppgifter och arbetsvillkor",
                 "options": [
-                  "Skaparens perspektiv och syfte kan påverka innehållet",
-                  "För att bara kända personer kan skapa källor",
-                  "För att källor utan namn alltid är falska",
-                  "För att innehållet då inte behöver granskas"
-                ],
-                "correctIndex": 0,
-                "explanation": "Avsändare och syfte är centrala delar av källkritik.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q27",
-                "question": "Tillämpa dina historiekunskaper: Vad menas med en historisk orsak?",
-                "answer": "Något som bidrog till att en händelse inträffade",
-                "options": [
-                  "En lista över personer",
-                  "Något som bidrog till att en händelse inträffade",
-                  "Något som alltid händer efteråt",
-                  "En plats på en karta"
+                  "Vad som hände i alla fabriker i världen",
+                  "Arbetstider, arbetsuppgifter och arbetsvillkor",
+                  "Alla arbetares åsikter i varje fråga",
+                  "Hur fabriken ser ut i dag"
                 ],
                 "correctIndex": 1,
-                "explanation": "Orsaker hjälper oss förstå varför något hände.",
+                "explanation": "Arbetsdokument kan belysa vissa delar av arbetslivet.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g5-q28",
-                "question": "Tillämpa dina historiekunskaper: Vad menas med en konsekvens av en historisk händelse?",
-                "answer": "Något som blev en följd av händelsen",
+                "id": "history-audit-g5-q12",
+                "question": "Varför är muntliga vittnesmål användbara men behöver granskas?",
+                "answer": "Minnet kan förändras och personen minns från sitt perspektiv",
                 "options": [
-                  "En källa utan information",
-                  "En gissning som inte kan undersökas",
-                  "Något som blev en följd av händelsen",
-                  "Något som alltid inträffade före den"
+                  "De är alltid mer korrekta än dokument",
+                  "De kan inte berätta om det förflutna",
+                  "Minnet kan förändras och personen minns från sitt perspektiv",
+                  "De är alltid falska"
                 ],
                 "correctIndex": 2,
-                "explanation": "Konsekvenser är förändringar eller följder efter en händelse.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q29",
-                "question": "Tillämpa dina historiekunskaper: Varför är gamla lagar användbara historiska källor?",
-                "answer": "De kan visa vilka regler och värderingar som gällde",
-                "options": [
-                  "De visar hur alla människor faktiskt levde varje dag",
-                  "De beskriver bara vädret",
-                  "De kan inte säga något om samhället",
-                  "De kan visa vilka regler och värderingar som gällde"
-                ],
-                "correctIndex": 3,
-                "explanation": "Lagar visar formella regler, men inte alltid hur de följdes.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q30",
-                "question": "Tillämpa dina historiekunskaper: Vad innebär att jämföra människors levnadsvillkor förr och nu?",
-                "answer": "Att undersöka både skillnader och likheter i vardagen",
-                "options": [
-                  "Att undersöka både skillnader och likheter i vardagen",
-                  "Att säga att alla förr levde likadant",
-                  "Att bara jämföra kläder",
-                  "Att anta att utvecklingen alltid gick åt samma håll"
-                ],
-                "correctIndex": 0,
-                "explanation": "Jämförelser behöver ta hänsyn till tid, plats och olika grupper.",
+                "explanation": "Minnesberättelser kan vara värdefulla, men tid och perspektiv spelar roll.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
@@ -12672,7 +11856,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -12682,85 +11866,34 @@
           "sequence": 353,
           "practiceQuestions": [
             {
-              "id": "history-audit-g5-q31",
-              "question": "När du granskar det förflutna: En historiker hittar ett brev från 1800-talet. Vad bör hen göra för att bedöma uppgifterna?",
-              "answer": "Jämföra brevet med andra källor",
+              "id": "history-audit-g5-q13",
+              "question": "Vad kan en befolkningsökning i städer under 1800-talet tyda på?",
+              "answer": "Urbanisering och förändringar i arbete och boende",
               "options": [
-                "Dra slutsatser om alla människor från en enda person",
-                "Jämföra brevet med andra källor",
-                "Utgå från att varje mening är helt objektiv",
-                "Ignorera vem som skrev brevet"
-              ],
-              "correctIndex": 1,
-              "explanation": "Avsändare, syfte och jämförelser hjälper till att bedöma en källa.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q32",
-              "question": "När du granskar det förflutna: Varför förändrades människors liv när jordbruket spreds?",
-              "answer": "Fler kunde bo bofast och producera mat på samma plats",
-              "options": [
-                "Alla flyttade till stora städer direkt",
-                "Handel blev omöjlig",
-                "Fler kunde bo bofast och producera mat på samma plats",
-                "Människor slutade använda redskap"
-              ],
-              "correctIndex": 2,
-              "explanation": "Jordbruk bidrog till bofasta samhällen, men förändringen skedde gradvis.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q33",
-              "question": "När du granskar det förflutna: Vad är skillnaden mellan en primärkälla och en sekundärkälla?",
-              "answer": "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-              "options": [
-                "Primärkällor är alltid sanna och sekundärkällor alltid falska",
-                "Sekundärkällor är alltid äldre",
-                "Det finns ingen skillnad",
-                "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare"
+                "Att alla flyttade ut från städerna",
+                "Att jordbruk försvann helt",
+                "Att inga fabriker fanns",
+                "Urbanisering och förändringar i arbete och boende"
               ],
               "correctIndex": 3,
-              "explanation": "En källa måste granskas oavsett vilken typ den är.",
+              "explanation": "Städernas tillväxt hängde ofta samman med industrialisering och migration.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g5-q34",
-              "question": "När du granskar det förflutna: Varför flyttade många människor från landsbygd till stad under industrialiseringen?",
-              "answer": "Fabriker och andra arbeten lockade människor till städerna",
+              "id": "history-audit-g5-q14",
+              "question": "Vad betyder migration i ett historiskt sammanhang?",
+              "answer": "Att människor flyttar från en plats till en annan",
               "options": [
-                "Fabriker och andra arbeten lockade människor till städerna",
-                "Alla jordbruk förbjöds samtidigt",
-                "Städerna hade inga arbetsplatser",
-                "Människor slutade behöva bostäder"
+                "Att människor flyttar från en plats till en annan",
+                "Att varor alltid blir billigare",
+                "Att en kung byter krona",
+                "Att en karta blir äldre"
               ],
               "correctIndex": 0,
-              "explanation": "Industrialiseringen skapade nya arbeten och bidrog till urbanisering.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q35",
-              "question": "När du granskar det förflutna: Vad kan en historiker lära av en karta från en viss tidsperiod?",
-              "answer": "Hur människor kände till, delade in eller använde ett område",
-              "options": [
-                "Vad kartan kommer visa i framtiden",
-                "Hur människor kände till, delade in eller använde ett område",
-                "Exakt hur alla människor tänkte",
-                "Alla händelser som skedde där"
-              ],
-              "correctIndex": 1,
-              "explanation": "Kartor speglar kunskap och syften vid den tid då de skapades.",
+              "explanation": "Migration kan ske inom ett land eller mellan länder.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
@@ -12770,85 +11903,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g5-q36",
-                "question": "När du granskar det förflutna: Varför är det viktigt att fråga vem som skapade en historisk källa?",
-                "answer": "Skaparens perspektiv och syfte kan påverka innehållet",
+                "id": "history-audit-g5-q15",
+                "question": "Varför kan en historiebok vara en sekundärkälla?",
+                "answer": "Den sammanställer och tolkar information från andra källor",
                 "options": [
-                  "För att källor utan namn alltid är falska",
-                  "För att innehållet då inte behöver granskas",
-                  "Skaparens perspektiv och syfte kan påverka innehållet",
-                  "För att bara kända personer kan skapa källor"
-                ],
-                "correctIndex": 2,
-                "explanation": "Avsändare och syfte är centrala delar av källkritik.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q37",
-                "question": "När du granskar det förflutna: Vad menas med en historisk orsak?",
-                "answer": "Något som bidrog till att en händelse inträffade",
-                "options": [
-                  "Något som alltid händer efteråt",
-                  "En plats på en karta",
-                  "En lista över personer",
-                  "Något som bidrog till att en händelse inträffade"
-                ],
-                "correctIndex": 3,
-                "explanation": "Orsaker hjälper oss förstå varför något hände.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q38",
-                "question": "När du granskar det förflutna: Vad menas med en konsekvens av en historisk händelse?",
-                "answer": "Något som blev en följd av händelsen",
-                "options": [
-                  "Något som blev en följd av händelsen",
-                  "Något som alltid inträffade före den",
-                  "En källa utan information",
-                  "En gissning som inte kan undersökas"
-                ],
-                "correctIndex": 0,
-                "explanation": "Konsekvenser är förändringar eller följder efter en händelse.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q39",
-                "question": "När du granskar det förflutna: Varför är gamla lagar användbara historiska källor?",
-                "answer": "De kan visa vilka regler och värderingar som gällde",
-                "options": [
-                  "De kan inte säga något om samhället",
-                  "De kan visa vilka regler och värderingar som gällde",
-                  "De visar hur alla människor faktiskt levde varje dag",
-                  "De beskriver bara vädret"
+                  "Den är samma sak som ett föremål från tiden",
+                  "Den sammanställer och tolkar information från andra källor",
+                  "Den är alltid skriven under själva händelsen",
+                  "Den innehåller inga tolkningar"
                 ],
                 "correctIndex": 1,
-                "explanation": "Lagar visar formella regler, men inte alltid hur de följdes.",
+                "explanation": "Sekundärkällor bygger ofta på analys av andra källor.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g5-q40",
-                "question": "När du granskar det förflutna: Vad innebär att jämföra människors levnadsvillkor förr och nu?",
-                "answer": "Att undersöka både skillnader och likheter i vardagen",
+                "id": "history-audit-g5-q16",
+                "question": "Vad innebär att en källa är samtida med händelsen?",
+                "answer": "Den skapades ungefär när händelsen pågick",
                 "options": [
-                  "Att bara jämföra kläder",
-                  "Att anta att utvecklingen alltid gick åt samma håll",
-                  "Att undersöka både skillnader och likheter i vardagen",
-                  "Att säga att alla förr levde likadant"
+                  "Den handlar om framtiden",
+                  "Den kan inte granskas",
+                  "Den skapades ungefär när händelsen pågick",
+                  "Den skapades alltid hundra år senare"
                 ],
                 "correctIndex": 2,
-                "explanation": "Jämförelser behöver ta hänsyn till tid, plats och olika grupper.",
+                "explanation": "Samtidighet kan ge närhet till händelsen men garanterar inte korrekthet.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
@@ -12859,7 +11941,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -12869,85 +11951,34 @@
           "sequence": 354,
           "practiceQuestions": [
             {
-              "id": "history-audit-g5-q41",
-              "question": "Fundera på detta historiska exempel: En historiker hittar ett brev från 1800-talet. Vad bör hen göra för att bedöma uppgifterna?",
-              "answer": "Jämföra brevet med andra källor",
+              "id": "history-audit-g5-q17",
+              "question": "Varför kan industrialiseringen ha påverkat barns liv?",
+              "answer": "Barn kunde arbeta i fabriker och familjers vardag förändrades",
               "options": [
-                "Utgå från att varje mening är helt objektiv",
-                "Ignorera vem som skrev brevet",
-                "Dra slutsatser om alla människor från en enda person",
-                "Jämföra brevet med andra källor"
+                "Barn behövde aldrig längre gå i skolan",
+                "Alla barn fick samma liv",
+                "Barn slutade hjälpa sina familjer",
+                "Barn kunde arbeta i fabriker och familjers vardag förändrades"
               ],
               "correctIndex": 3,
-              "explanation": "Avsändare, syfte och jämförelser hjälper till att bedöma en källa.",
+              "explanation": "Barns villkor varierade och förändrades med arbetsliv och lagstiftning.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g5-q42",
-              "question": "Fundera på detta historiska exempel: Varför förändrades människors liv när jordbruket spreds?",
-              "answer": "Fler kunde bo bofast och producera mat på samma plats",
+              "id": "history-audit-g5-q18",
+              "question": "Hur kan järnvägar förändra ett samhälle?",
+              "answer": "De kan göra resor och transporter snabbare",
               "options": [
-                "Fler kunde bo bofast och producera mat på samma plats",
-                "Människor slutade använda redskap",
-                "Alla flyttade till stora städer direkt",
-                "Handel blev omöjlig"
+                "De kan göra resor och transporter snabbare",
+                "De gör handel omöjlig",
+                "De hindrar människor från att flytta",
+                "De gör avstånd större"
               ],
               "correctIndex": 0,
-              "explanation": "Jordbruk bidrog till bofasta samhällen, men förändringen skedde gradvis.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q43",
-              "question": "Fundera på detta historiska exempel: Vad är skillnaden mellan en primärkälla och en sekundärkälla?",
-              "answer": "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-              "options": [
-                "Det finns ingen skillnad",
-                "Primärkällan kommer från tiden som undersöks; sekundärkällan tolkar ofta senare",
-                "Primärkällor är alltid sanna och sekundärkällor alltid falska",
-                "Sekundärkällor är alltid äldre"
-              ],
-              "correctIndex": 1,
-              "explanation": "En källa måste granskas oavsett vilken typ den är.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q44",
-              "question": "Fundera på detta historiska exempel: Varför flyttade många människor från landsbygd till stad under industrialiseringen?",
-              "answer": "Fabriker och andra arbeten lockade människor till städerna",
-              "options": [
-                "Städerna hade inga arbetsplatser",
-                "Människor slutade behöva bostäder",
-                "Fabriker och andra arbeten lockade människor till städerna",
-                "Alla jordbruk förbjöds samtidigt"
-              ],
-              "correctIndex": 2,
-              "explanation": "Industrialiseringen skapade nya arbeten och bidrog till urbanisering.",
-              "grade": 5,
-              "difficulty": 3,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g5-q45",
-              "question": "Fundera på detta historiska exempel: Vad kan en historiker lära av en karta från en viss tidsperiod?",
-              "answer": "Hur människor kände till, delade in eller använde ett område",
-              "options": [
-                "Exakt hur alla människor tänkte",
-                "Alla händelser som skedde där",
-                "Vad kartan kommer visa i framtiden",
-                "Hur människor kände till, delade in eller använde ett område"
-              ],
-              "correctIndex": 3,
-              "explanation": "Kartor speglar kunskap och syften vid den tid då de skapades.",
+              "explanation": "Järnvägar förändrade transport, handel och rörlighet.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "reviewed_subject_specific",
@@ -12957,85 +11988,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g5-q46",
-                "question": "Fundera på detta historiska exempel: Varför är det viktigt att fråga vem som skapade en historisk källa?",
-                "answer": "Skaparens perspektiv och syfte kan påverka innehållet",
+                "id": "history-audit-g5-q19",
+                "question": "Vad är skillnaden mellan en historisk källa och en historisk tolkning?",
+                "answer": "Källan är materialet; tolkningen är slutsatsen man drar av det",
                 "options": [
-                  "Skaparens perspektiv och syfte kan påverka innehållet",
-                  "För att bara kända personer kan skapa källor",
-                  "För att källor utan namn alltid är falska",
-                  "För att innehållet då inte behöver granskas"
-                ],
-                "correctIndex": 0,
-                "explanation": "Avsändare och syfte är centrala delar av källkritik.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q47",
-                "question": "Fundera på detta historiska exempel: Vad menas med en historisk orsak?",
-                "answer": "Något som bidrog till att en händelse inträffade",
-                "options": [
-                  "En lista över personer",
-                  "Något som bidrog till att en händelse inträffade",
-                  "Något som alltid händer efteråt",
-                  "En plats på en karta"
+                  "Källor kan inte granskas",
+                  "Källan är materialet; tolkningen är slutsatsen man drar av det",
+                  "De är alltid samma sak",
+                  "Tolkningar bygger aldrig på belägg"
                 ],
                 "correctIndex": 1,
-                "explanation": "Orsaker hjälper oss förstå varför något hände.",
+                "explanation": "Historiker använder källor för att argumentera för tolkningar.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g5-q48",
-                "question": "Fundera på detta historiska exempel: Vad menas med en konsekvens av en historisk händelse?",
-                "answer": "Något som blev en följd av händelsen",
+                "id": "history-audit-g5-q20",
+                "question": "Varför behöver man ta hänsyn till olika samhällsgrupper när man studerar historia?",
+                "answer": "Deras erfarenheter och möjligheter kunde skilja sig åt",
                 "options": [
-                  "En källa utan information",
-                  "En gissning som inte kan undersökas",
-                  "Något som blev en följd av händelsen",
-                  "Något som alltid inträffade före den"
+                  "Bara kungars liv räknas som historia",
+                  "Källor berättar alltid lika mycket om alla",
+                  "Deras erfarenheter och möjligheter kunde skilja sig åt",
+                  "Alla grupper levde alltid likadant"
                 ],
                 "correctIndex": 2,
-                "explanation": "Konsekvenser är förändringar eller följder efter en händelse.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q49",
-                "question": "Fundera på detta historiska exempel: Varför är gamla lagar användbara historiska källor?",
-                "answer": "De kan visa vilka regler och värderingar som gällde",
-                "options": [
-                  "De visar hur alla människor faktiskt levde varje dag",
-                  "De beskriver bara vädret",
-                  "De kan inte säga något om samhället",
-                  "De kan visa vilka regler och värderingar som gällde"
-                ],
-                "correctIndex": 3,
-                "explanation": "Lagar visar formella regler, men inte alltid hur de följdes.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g5-q50",
-                "question": "Fundera på detta historiska exempel: Vad innebär att jämföra människors levnadsvillkor förr och nu?",
-                "answer": "Att undersöka både skillnader och likheter i vardagen",
-                "options": [
-                  "Att undersöka både skillnader och likheter i vardagen",
-                  "Att säga att alla förr levde likadant",
-                  "Att bara jämföra kläder",
-                  "Att anta att utvecklingen alltid gick åt samma håll"
-                ],
-                "correctIndex": 0,
-                "explanation": "Jämförelser behöver ta hänsyn till tid, plats och olika grupper.",
+                "explanation": "Historiska förhållanden påverkade grupper olika.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "reviewed_subject_specific",
@@ -13046,7 +12026,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -13057,16 +12037,16 @@
           "practiceQuestions": [
             {
               "id": "history-audit-g6-q1",
-              "question": "Två tidningsartiklar beskriver samma protest men betonar olika saker. Vad är en rimlig slutsats?",
-              "answer": "Urval och perspektiv kan påverka hur händelsen framställs",
+              "question": "En myndighetsrapport beskriver en strejk som ett ordningsproblem. Vad bör historikern även undersöka?",
+              "answer": "Arbetarnas egna källor och vilka frågor strejken gällde",
               "options": [
-                "Tidningar kan aldrig användas som källor",
-                "Den längsta artikeln är automatiskt mest tillförlitlig",
-                "Urval och perspektiv kan påverka hur händelsen framställs",
-                "Den ena måste vara helt påhittad"
+                "Endast hur lång rapporten är",
+                "Inga andra källor behövs",
+                "Arbetarnas egna källor och vilka frågor strejken gällde",
+                "Bara rapportens rubrik"
               ],
               "correctIndex": 2,
-              "explanation": "Källor kan vara användbara även när de har tydliga perspektiv.",
+              "explanation": "Olika källor kan synliggöra skilda intressen och erfarenheter.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
@@ -13074,67 +12054,16 @@
             },
             {
               "id": "history-audit-g6-q2",
-              "question": "En källa skrevs långt efter händelsen och bygger på intervjuer. Vad bör undersökaren tänka på?",
-              "answer": "Minnesfel och urval kan påverka återberättelsen",
+              "question": "Varför kan statistik från förr ge en ofullständig bild av befolkningen?",
+              "answer": "Vissa grupper kan ha saknats eller registrerats på annat sätt",
               "options": [
-                "Att senare källor aldrig är användbara",
-                "Att intervjuer alltid är ordagranna",
-                "Att tiden mellan händelse och källa saknar betydelse",
-                "Minnesfel och urval kan påverka återberättelsen"
+                "Statistik är alltid helt värdelös",
+                "Alla historiska register innehåller alla människor",
+                "Siffror kan aldrig jämföras",
+                "Vissa grupper kan ha saknats eller registrerats på annat sätt"
               ],
               "correctIndex": 3,
-              "explanation": "Avstånd i tid kan påverka vad som minns och dokumenteras.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q3",
-              "question": "Varför bör en historisk förklaring ofta innehålla flera orsaker?",
-              "answer": "Stora förändringar brukar påverkas av flera samverkande faktorer",
-              "options": [
-                "Stora förändringar brukar påverkas av flera samverkande faktorer",
-                "För att en enda orsak aldrig kan spela roll",
-                "För att alla orsaker väger lika tungt",
-                "För att följder inte behöver förklaras"
-              ],
-              "correctIndex": 0,
-              "explanation": "Historiska processer är ofta komplexa och orsaker kan samverka.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q4",
-              "question": "Hur hänger industrialisering och urbanisering ofta ihop?",
-              "answer": "Fabriksarbete drog människor till städer, som växte",
-              "options": [
-                "Industrialisering innebar att alla flyttade från städerna",
-                "Fabriksarbete drog människor till städer, som växte",
-                "Urbanisering gjorde att fabriker försvann överallt",
-                "De betyder exakt samma sak"
-              ],
-              "correctIndex": 1,
-              "explanation": "Industrialisering och urbanisering är olika processer som ofta hänger samman.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q5",
-              "question": "En kunglig krönika berättar om ett krig men nämner inte civilbefolkningen. Vad är en viktig källkritisk fråga?",
-              "answer": "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-              "options": [
-                "Är kungen den enda personen som kan ha en åsikt?",
-                "Kan källan ersätta alla andra källor?",
-                "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-                "Är texten tillräckligt gammal för att vara sann?"
-              ],
-              "correctIndex": 2,
-              "explanation": "En källa kan visa makthavarens perspektiv men utelämna andra gruppers erfarenheter.",
+              "explanation": "Man behöver granska hur uppgifterna samlades in och vilka som räknades.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
@@ -13144,85 +12073,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g6-q6",
-                "question": "Vad är skillnaden mellan att beskriva en händelse och att förklara den?",
-                "answer": "En förklaring undersöker orsaker och samband, inte bara vad som hände",
+                "id": "history-audit-g6-q3",
+                "question": "Hur kan en historiker bedöma om en källa är relevant för en fråga?",
+                "answer": "Undersöka om innehållet faktiskt kan belysa frågan",
                 "options": [
-                  "En beskrivning måste alltid innehålla fler orsaker",
-                  "En förklaring behöver inga belägg",
-                  "Det är samma sak i alla sammanhang",
-                  "En förklaring undersöker orsaker och samband, inte bara vad som hände"
-                ],
-                "correctIndex": 3,
-                "explanation": "Historisk analys kopplar händelser till orsaker, sammanhang och följder.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q7",
-                "question": "Varför kan en historisk karta inte alltid tas som en neutral bild av verkligheten?",
-                "answer": "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                "options": [
-                  "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                  "Kartor innehåller aldrig geografisk information",
-                  "Alla kartor är medvetet falska",
-                  "Kartor kan bara visa nutiden"
+                  "Undersöka om innehållet faktiskt kan belysa frågan",
+                  "Välja den äldsta källan oavsett innehåll",
+                  "Välja den längsta texten",
+                  "Använda bara källor som håller med"
                 ],
                 "correctIndex": 0,
-                "explanation": "Kartor är källor som skapats i ett visst sammanhang.",
+                "explanation": "Relevans beror på undersökningsfrågan och källans innehåll.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g6-q8",
-                "question": "Hur kan arkeologiska fynd komplettera skriftliga källor?",
-                "answer": "De kan visa vardagsliv som texter inte beskriver",
+                "id": "history-audit-g6-q4",
+                "question": "Varför räcker det inte att en källa är gammal för att den ska vara tillförlitlig?",
+                "answer": "Ålder säger inte i sig om uppgifterna stämmer",
                 "options": [
-                  "De kan bara berätta om kungar",
-                  "De kan visa vardagsliv som texter inte beskriver",
-                  "De avslöjar alltid exakt vad människor tänkte",
-                  "De gör skriftliga källor onödiga"
+                  "Tillförlitlighet går inte att undersöka",
+                  "Ålder säger inte i sig om uppgifterna stämmer",
+                  "Gamla källor är alltid falska",
+                  "Nya källor kan aldrig användas"
                 ],
                 "correctIndex": 1,
-                "explanation": "Materiella lämningar kan ge andra perspektiv än bevarade texter.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q9",
-                "question": "Varför behöver historiker skilja mellan samtidens värderingar och dagens värderingar?",
-                "answer": "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                "options": [
-                  "För att värderingar aldrig förändras",
-                  "För att dåtidens samhällen var likadana som dagens",
-                  "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                  "För att historiska handlingar aldrig får bedömas"
-                ],
-                "correctIndex": 2,
-                "explanation": "Kontext hjälper oss förstå normer och villkor, samtidigt som de kan granskas.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q10",
-                "question": "En forskare hittar två källor som säger emot varandra. Vad är bäst att göra?",
-                "answer": "Granska deras ursprung, syfte och stöd i andra belägg",
-                "options": [
-                  "Välja den källa som låter mest dramatisk",
-                  "Kasta bort båda direkt",
-                  "Räkna med att båda är helt sanna",
-                  "Granska deras ursprung, syfte och stöd i andra belägg"
-                ],
-                "correctIndex": 3,
-                "explanation": "Motstridiga källor behöver undersökas och jämföras.",
+                "explanation": "Ursprung, syfte, beroende och stöd i andra källor behöver granskas.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
@@ -13233,7 +12111,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -13243,85 +12121,34 @@
           "sequence": 361,
           "practiceQuestions": [
             {
-              "id": "history-audit-g6-q11",
-              "question": "I ett historiearbete: två tidningsartiklar beskriver samma protest men betonar olika saker. Vad är en rimlig slutsats?",
-              "answer": "Urval och perspektiv kan påverka hur händelsen framställs",
+              "id": "history-audit-g6-q5",
+              "question": "En fabriksägare och en arbetare beskriver samma arbetsplats olika. Hur bör skillnaden undersökas?",
+              "answer": "Jämföra deras roller, syften och andra belägg",
               "options": [
-                "Urval och perspektiv kan påverka hur händelsen framställs",
-                "Den ena måste vara helt påhittad",
-                "Tidningar kan aldrig användas som källor",
-                "Den längsta artikeln är automatiskt mest tillförlitlig"
-              ],
-              "correctIndex": 0,
-              "explanation": "Källor kan vara användbara även när de har tydliga perspektiv.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q12",
-              "question": "I ett historiearbete: en källa skrevs långt efter händelsen och bygger på intervjuer. Vad bör undersökaren tänka på?",
-              "answer": "Minnesfel och urval kan påverka återberättelsen",
-              "options": [
-                "Att tiden mellan händelse och källa saknar betydelse",
-                "Minnesfel och urval kan påverka återberättelsen",
-                "Att senare källor aldrig är användbara",
-                "Att intervjuer alltid är ordagranna"
-              ],
-              "correctIndex": 1,
-              "explanation": "Avstånd i tid kan påverka vad som minns och dokumenteras.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q13",
-              "question": "I ett historiearbete: varför bör en historisk förklaring ofta innehålla flera orsaker?",
-              "answer": "Stora förändringar brukar påverkas av flera samverkande faktorer",
-              "options": [
-                "För att alla orsaker väger lika tungt",
-                "För att följder inte behöver förklaras",
-                "Stora förändringar brukar påverkas av flera samverkande faktorer",
-                "För att en enda orsak aldrig kan spela roll"
+                "Anta att arbetaren alltid har rätt",
+                "Välja den text som är kortast",
+                "Jämföra deras roller, syften och andra belägg",
+                "Anta att fabriksägaren alltid har rätt"
               ],
               "correctIndex": 2,
-              "explanation": "Historiska processer är ofta komplexa och orsaker kan samverka.",
+              "explanation": "Olika positioner kan påverka beskrivningar; jämförelse behövs.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g6-q14",
-              "question": "I ett historiearbete: hur hänger industrialisering och urbanisering ofta ihop?",
-              "answer": "Fabriksarbete drog människor till städer, som växte",
+              "id": "history-audit-g6-q6",
+              "question": "Vad innebär kontinuitet i historia?",
+              "answer": "Att något består eller förändras långsamt över tid",
               "options": [
-                "Urbanisering gjorde att fabriker försvann överallt",
-                "De betyder exakt samma sak",
-                "Industrialisering innebar att alla flyttade från städerna",
-                "Fabriksarbete drog människor till städer, som växte"
+                "Att allt förändras på en gång",
+                "Att en händelse saknar orsak",
+                "Att framtiden upprepas exakt",
+                "Att något består eller förändras långsamt över tid"
               ],
               "correctIndex": 3,
-              "explanation": "Industrialisering och urbanisering är olika processer som ofta hänger samman.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q15",
-              "question": "I ett historiearbete: en kunglig krönika berättar om ett krig men nämner inte civilbefolkningen. Vad är en viktig källkritisk fråga?",
-              "answer": "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-              "options": [
-                "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-                "Är texten tillräckligt gammal för att vara sann?",
-                "Är kungen den enda personen som kan ha en åsikt?",
-                "Kan källan ersätta alla andra källor?"
-              ],
-              "correctIndex": 0,
-              "explanation": "En källa kan visa makthavarens perspektiv men utelämna andra gruppers erfarenheter.",
+              "explanation": "Historisk analys undersöker både förändring och sådant som består.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
@@ -13331,85 +12158,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g6-q16",
-                "question": "I ett historiearbete: vad är skillnaden mellan att beskriva en händelse och att förklara den?",
-                "answer": "En förklaring undersöker orsaker och samband, inte bara vad som hände",
+                "id": "history-audit-g6-q7",
+                "question": "Varför kan en historisk händelse få olika betydelse för olika grupper?",
+                "answer": "Grupper kan påverkas olika och tolka händelsen utifrån olika erfarenheter",
                 "options": [
-                  "Det är samma sak i alla sammanhang",
-                  "En förklaring undersöker orsaker och samband, inte bara vad som hände",
-                  "En beskrivning måste alltid innehålla fler orsaker",
-                  "En förklaring behöver inga belägg"
-                ],
-                "correctIndex": 1,
-                "explanation": "Historisk analys kopplar händelser till orsaker, sammanhang och följder.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q17",
-                "question": "I ett historiearbete: varför kan en historisk karta inte alltid tas som en neutral bild av verkligheten?",
-                "answer": "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                "options": [
-                  "Alla kartor är medvetet falska",
-                  "Kartor kan bara visa nutiden",
-                  "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                  "Kartor innehåller aldrig geografisk information"
-                ],
-                "correctIndex": 2,
-                "explanation": "Kartor är källor som skapats i ett visst sammanhang.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q18",
-                "question": "I ett historiearbete: hur kan arkeologiska fynd komplettera skriftliga källor?",
-                "answer": "De kan visa vardagsliv som texter inte beskriver",
-                "options": [
-                  "De avslöjar alltid exakt vad människor tänkte",
-                  "De gör skriftliga källor onödiga",
-                  "De kan bara berätta om kungar",
-                  "De kan visa vardagsliv som texter inte beskriver"
-                ],
-                "correctIndex": 3,
-                "explanation": "Materiella lämningar kan ge andra perspektiv än bevarade texter.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q19",
-                "question": "I ett historiearbete: varför behöver historiker skilja mellan samtidens värderingar och dagens värderingar?",
-                "answer": "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                "options": [
-                  "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                  "För att historiska handlingar aldrig får bedömas",
-                  "För att värderingar aldrig förändras",
-                  "För att dåtidens samhällen var likadana som dagens"
+                  "Grupper kan påverkas olika och tolka händelsen utifrån olika erfarenheter",
+                  "Alla grupper har alltid samma intressen",
+                  "Betydelsen bestäms bara av årtalet",
+                  "Källor kan inte visa perspektiv"
                 ],
                 "correctIndex": 0,
-                "explanation": "Kontext hjälper oss förstå normer och villkor, samtidigt som de kan granskas.",
+                "explanation": "Historiska erfarenheter och intressen kan skilja sig mellan grupper.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g6-q20",
-                "question": "I ett historiearbete: en forskare hittar två källor som säger emot varandra. Vad är bäst att göra?",
-                "answer": "Granska deras ursprung, syfte och stöd i andra belägg",
+                "id": "history-audit-g6-q8",
+                "question": "Hur kan nya uppfinningar påverka samhällsförändring utan att ensamma förklara den?",
+                "answer": "De samspelar med ekonomi, arbetskraft, politik och andra villkor",
                 "options": [
-                  "Räkna med att båda är helt sanna",
-                  "Granska deras ursprung, syfte och stöd i andra belägg",
-                  "Välja den källa som låter mest dramatisk",
-                  "Kasta bort båda direkt"
+                  "Alla samhällen förändras på samma sätt",
+                  "De samspelar med ekonomi, arbetskraft, politik och andra villkor",
+                  "Uppfinningar förändrar alltid allt direkt",
+                  "Teknik saknar betydelse för samhället"
                 ],
                 "correctIndex": 1,
-                "explanation": "Motstridiga källor behöver undersökas och jämföras.",
+                "explanation": "Teknikens följder beror på hur människor och samhällen använder den.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
@@ -13420,7 +12196,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -13430,85 +12206,34 @@
           "sequence": 362,
           "practiceQuestions": [
             {
-              "id": "history-audit-g6-q21",
-              "question": "Tillämpa dina historiekunskaper: Två tidningsartiklar beskriver samma protest men betonar olika saker. Vad är en rimlig slutsats?",
-              "answer": "Urval och perspektiv kan påverka hur händelsen framställs",
+              "id": "history-audit-g6-q9",
+              "question": "Varför är det viktigt att skilja mellan en historisk förklaring och en efterhandsbedömning?",
+              "answer": "Förklaringen undersöker samband; bedömningen värderar utifrån vissa normer",
               "options": [
-                "Tidningar kan aldrig användas som källor",
-                "Den längsta artikeln är automatiskt mest tillförlitlig",
-                "Urval och perspektiv kan påverka hur händelsen framställs",
-                "Den ena måste vara helt påhittad"
+                "Förklaringar behöver inga belägg",
+                "Värderingar kan aldrig diskuteras",
+                "Förklaringen undersöker samband; bedömningen värderar utifrån vissa normer",
+                "De betyder alltid exakt samma sak"
               ],
               "correctIndex": 2,
-              "explanation": "Källor kan vara användbara även när de har tydliga perspektiv.",
+              "explanation": "Analys av sammanhang och värdering är relaterade men skilda uppgifter.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g6-q22",
-              "question": "Tillämpa dina historiekunskaper: En källa skrevs långt efter händelsen och bygger på intervjuer. Vad bör undersökaren tänka på?",
-              "answer": "Minnesfel och urval kan påverka återberättelsen",
+              "id": "history-audit-g6-q10",
+              "question": "En källa beskriver bara framgångarna hos en härskare. Vad är en relevant fråga?",
+              "answer": "Vilka misslyckanden eller andra perspektiv kan ha utelämnats?",
               "options": [
-                "Att senare källor aldrig är användbara",
-                "Att intervjuer alltid är ordagranna",
-                "Att tiden mellan händelse och källa saknar betydelse",
-                "Minnesfel och urval kan påverka återberättelsen"
+                "Är härskaren automatiskt opålitlig?",
+                "Är källan skriven med bläck?",
+                "Kan källan ersätta all forskning?",
+                "Vilka misslyckanden eller andra perspektiv kan ha utelämnats?"
               ],
               "correctIndex": 3,
-              "explanation": "Avstånd i tid kan påverka vad som minns och dokumenteras.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q23",
-              "question": "Tillämpa dina historiekunskaper: Varför bör en historisk förklaring ofta innehålla flera orsaker?",
-              "answer": "Stora förändringar brukar påverkas av flera samverkande faktorer",
-              "options": [
-                "Stora förändringar brukar påverkas av flera samverkande faktorer",
-                "För att en enda orsak aldrig kan spela roll",
-                "För att alla orsaker väger lika tungt",
-                "För att följder inte behöver förklaras"
-              ],
-              "correctIndex": 0,
-              "explanation": "Historiska processer är ofta komplexa och orsaker kan samverka.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q24",
-              "question": "Tillämpa dina historiekunskaper: Hur hänger industrialisering och urbanisering ofta ihop?",
-              "answer": "Fabriksarbete drog människor till städer, som växte",
-              "options": [
-                "Industrialisering innebar att alla flyttade från städerna",
-                "Fabriksarbete drog människor till städer, som växte",
-                "Urbanisering gjorde att fabriker försvann överallt",
-                "De betyder exakt samma sak"
-              ],
-              "correctIndex": 1,
-              "explanation": "Industrialisering och urbanisering är olika processer som ofta hänger samman.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q25",
-              "question": "Tillämpa dina historiekunskaper: En kunglig krönika berättar om ett krig men nämner inte civilbefolkningen. Vad är en viktig källkritisk fråga?",
-              "answer": "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-              "options": [
-                "Är kungen den enda personen som kan ha en åsikt?",
-                "Kan källan ersätta alla andra källor?",
-                "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-                "Är texten tillräckligt gammal för att vara sann?"
-              ],
-              "correctIndex": 2,
-              "explanation": "En källa kan visa makthavarens perspektiv men utelämna andra gruppers erfarenheter.",
+              "explanation": "Urval och syfte kan påverka vad en källa tar med.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
@@ -13518,85 +12243,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g6-q26",
-                "question": "Tillämpa dina historiekunskaper: Vad är skillnaden mellan att beskriva en händelse och att förklara den?",
-                "answer": "En förklaring undersöker orsaker och samband, inte bara vad som hände",
+                "id": "history-audit-g6-q11",
+                "question": "Hur kan arkeologiska fynd utmana en äldre historisk tolkning?",
+                "answer": "De kan ge belägg som inte stämmer med den tidigare förklaringen",
                 "options": [
-                  "En beskrivning måste alltid innehålla fler orsaker",
-                  "En förklaring behöver inga belägg",
-                  "Det är samma sak i alla sammanhang",
-                  "En förklaring undersöker orsaker och samband, inte bara vad som hände"
-                ],
-                "correctIndex": 3,
-                "explanation": "Historisk analys kopplar händelser till orsaker, sammanhang och följder.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q27",
-                "question": "Tillämpa dina historiekunskaper: Varför kan en historisk karta inte alltid tas som en neutral bild av verkligheten?",
-                "answer": "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                "options": [
-                  "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                  "Kartor innehåller aldrig geografisk information",
-                  "Alla kartor är medvetet falska",
-                  "Kartor kan bara visa nutiden"
+                  "De kan ge belägg som inte stämmer med den tidigare förklaringen",
+                  "De måste alltid bevisa att alla texter är falska",
+                  "De visar alltid exakta tankar",
+                  "De kan inte förändra kunskap"
                 ],
                 "correctIndex": 0,
-                "explanation": "Kartor är källor som skapats i ett visst sammanhang.",
+                "explanation": "Nya belägg kan leda till att historiska tolkningar omprövas.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g6-q28",
-                "question": "Tillämpa dina historiekunskaper: Hur kan arkeologiska fynd komplettera skriftliga källor?",
-                "answer": "De kan visa vardagsliv som texter inte beskriver",
+                "id": "history-audit-g6-q12",
+                "question": "Vad är en fördel med att kombinera skriftliga källor och materiella fynd?",
+                "answer": "De kan belysa olika delar av samma historiska fråga",
                 "options": [
-                  "De kan bara berätta om kungar",
-                  "De kan visa vardagsliv som texter inte beskriver",
-                  "De avslöjar alltid exakt vad människor tänkte",
-                  "De gör skriftliga källor onödiga"
+                  "Fynd går inte att tolka",
+                  "De kan belysa olika delar av samma historiska fråga",
+                  "De måste alltid säga exakt samma sak",
+                  "Ett slags källa blir då onödigt"
                 ],
                 "correctIndex": 1,
-                "explanation": "Materiella lämningar kan ge andra perspektiv än bevarade texter.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q29",
-                "question": "Tillämpa dina historiekunskaper: Varför behöver historiker skilja mellan samtidens värderingar och dagens värderingar?",
-                "answer": "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                "options": [
-                  "För att värderingar aldrig förändras",
-                  "För att dåtidens samhällen var likadana som dagens",
-                  "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                  "För att historiska handlingar aldrig får bedömas"
-                ],
-                "correctIndex": 2,
-                "explanation": "Kontext hjälper oss förstå normer och villkor, samtidigt som de kan granskas.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q30",
-                "question": "Tillämpa dina historiekunskaper: En forskare hittar två källor som säger emot varandra. Vad är bäst att göra?",
-                "answer": "Granska deras ursprung, syfte och stöd i andra belägg",
-                "options": [
-                  "Välja den källa som låter mest dramatisk",
-                  "Kasta bort båda direkt",
-                  "Räkna med att båda är helt sanna",
-                  "Granska deras ursprung, syfte och stöd i andra belägg"
-                ],
-                "correctIndex": 3,
-                "explanation": "Motstridiga källor behöver undersökas och jämföras.",
+                "explanation": "Olika källtyper kan komplettera varandra.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
@@ -13607,7 +12281,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -13617,85 +12291,34 @@
           "sequence": 363,
           "practiceQuestions": [
             {
-              "id": "history-audit-g6-q31",
-              "question": "När du granskar det förflutna: Två tidningsartiklar beskriver samma protest men betonar olika saker. Vad är en rimlig slutsats?",
-              "answer": "Urval och perspektiv kan påverka hur händelsen framställs",
+              "id": "history-audit-g6-q13",
+              "question": "Varför behöver historiker beskriva osäkerhet i sina slutsatser?",
+              "answer": "Källmaterialet kan vara ofullständigt eller motsägelsefullt",
               "options": [
-                "Urval och perspektiv kan påverka hur händelsen framställs",
-                "Den ena måste vara helt påhittad",
-                "Tidningar kan aldrig användas som källor",
-                "Den längsta artikeln är automatiskt mest tillförlitlig"
-              ],
-              "correctIndex": 0,
-              "explanation": "Källor kan vara användbara även när de har tydliga perspektiv.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q32",
-              "question": "När du granskar det förflutna: En källa skrevs långt efter händelsen och bygger på intervjuer. Vad bör undersökaren tänka på?",
-              "answer": "Minnesfel och urval kan påverka återberättelsen",
-              "options": [
-                "Att tiden mellan händelse och källa saknar betydelse",
-                "Minnesfel och urval kan påverka återberättelsen",
-                "Att senare källor aldrig är användbara",
-                "Att intervjuer alltid är ordagranna"
-              ],
-              "correctIndex": 1,
-              "explanation": "Avstånd i tid kan påverka vad som minns och dokumenteras.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q33",
-              "question": "När du granskar det förflutna: Varför bör en historisk förklaring ofta innehålla flera orsaker?",
-              "answer": "Stora förändringar brukar påverkas av flera samverkande faktorer",
-              "options": [
-                "För att alla orsaker väger lika tungt",
-                "För att följder inte behöver förklaras",
-                "Stora förändringar brukar påverkas av flera samverkande faktorer",
-                "För att en enda orsak aldrig kan spela roll"
+                "För att inga fakta finns",
+                "För att alla tolkningar är lika välgrundade",
+                "Källmaterialet kan vara ofullständigt eller motsägelsefullt",
+                "För att historia bara är gissningar"
               ],
               "correctIndex": 2,
-              "explanation": "Historiska processer är ofta komplexa och orsaker kan samverka.",
+              "explanation": "Slutsatser bör vara proportionerliga till beläggen.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g6-q34",
-              "question": "När du granskar det förflutna: Hur hänger industrialisering och urbanisering ofta ihop?",
-              "answer": "Fabriksarbete drog människor till städer, som växte",
+              "id": "history-audit-g6-q14",
+              "question": "Vad kan förändrade lagar om arbete visa över tid?",
+              "answer": "Att synen på rättigheter och arbetsvillkor har förändrats",
               "options": [
-                "Urbanisering gjorde att fabriker försvann överallt",
-                "De betyder exakt samma sak",
-                "Industrialisering innebar att alla flyttade från städerna",
-                "Fabriksarbete drog människor till städer, som växte"
+                "Att alla människor fick samma villkor direkt",
+                "Att arbetslivet inte förändrades",
+                "Att lagar alltid följdes perfekt",
+                "Att synen på rättigheter och arbetsvillkor har förändrats"
               ],
               "correctIndex": 3,
-              "explanation": "Industrialisering och urbanisering är olika processer som ofta hänger samman.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q35",
-              "question": "När du granskar det förflutna: En kunglig krönika berättar om ett krig men nämner inte civilbefolkningen. Vad är en viktig källkritisk fråga?",
-              "answer": "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-              "options": [
-                "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-                "Är texten tillräckligt gammal för att vara sann?",
-                "Är kungen den enda personen som kan ha en åsikt?",
-                "Kan källan ersätta alla andra källor?"
-              ],
-              "correctIndex": 0,
-              "explanation": "En källa kan visa makthavarens perspektiv men utelämna andra gruppers erfarenheter.",
+              "explanation": "Lagstiftning är en indikator på politiska och sociala förändringar.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
@@ -13705,85 +12328,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g6-q36",
-                "question": "När du granskar det förflutna: Vad är skillnaden mellan att beskriva en händelse och att förklara den?",
-                "answer": "En förklaring undersöker orsaker och samband, inte bara vad som hände",
+                "id": "history-audit-g6-q15",
+                "question": "Hur kan industrialisering påverka miljön och människors hälsa?",
+                "answer": "Fabriker och tätare städer kan skapa nya utsläpp och hälsorisker",
                 "options": [
-                  "Det är samma sak i alla sammanhang",
-                  "En förklaring undersöker orsaker och samband, inte bara vad som hände",
-                  "En beskrivning måste alltid innehålla fler orsaker",
-                  "En förklaring behöver inga belägg"
-                ],
-                "correctIndex": 1,
-                "explanation": "Historisk analys kopplar händelser till orsaker, sammanhang och följder.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q37",
-                "question": "När du granskar det förflutna: Varför kan en historisk karta inte alltid tas som en neutral bild av verkligheten?",
-                "answer": "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                "options": [
-                  "Alla kartor är medvetet falska",
-                  "Kartor kan bara visa nutiden",
-                  "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                  "Kartor innehåller aldrig geografisk information"
-                ],
-                "correctIndex": 2,
-                "explanation": "Kartor är källor som skapats i ett visst sammanhang.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q38",
-                "question": "När du granskar det förflutna: Hur kan arkeologiska fynd komplettera skriftliga källor?",
-                "answer": "De kan visa vardagsliv som texter inte beskriver",
-                "options": [
-                  "De avslöjar alltid exakt vad människor tänkte",
-                  "De gör skriftliga källor onödiga",
-                  "De kan bara berätta om kungar",
-                  "De kan visa vardagsliv som texter inte beskriver"
-                ],
-                "correctIndex": 3,
-                "explanation": "Materiella lämningar kan ge andra perspektiv än bevarade texter.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q39",
-                "question": "När du granskar det förflutna: Varför behöver historiker skilja mellan samtidens värderingar och dagens värderingar?",
-                "answer": "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                "options": [
-                  "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                  "För att historiska handlingar aldrig får bedömas",
-                  "För att värderingar aldrig förändras",
-                  "För att dåtidens samhällen var likadana som dagens"
+                  "Fabriker och tätare städer kan skapa nya utsläpp och hälsorisker",
+                  "Den har bara positiva följder",
+                  "Den påverkar aldrig människors vardag",
+                  "Den gör all förorening omöjlig"
                 ],
                 "correctIndex": 0,
-                "explanation": "Kontext hjälper oss förstå normer och villkor, samtidigt som de kan granskas.",
+                "explanation": "Teknisk och ekonomisk förändring kan ha både fördelar och kostnader.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g6-q40",
-                "question": "När du granskar det förflutna: En forskare hittar två källor som säger emot varandra. Vad är bäst att göra?",
-                "answer": "Granska deras ursprung, syfte och stöd i andra belägg",
+                "id": "history-audit-g6-q16",
+                "question": "Varför är det missvisande att beskriva industrialiseringen som en likadan process överallt?",
+                "answer": "Tidpunkt, teknik, resurser och samhällsförhållanden varierade",
                 "options": [
-                  "Räkna med att båda är helt sanna",
-                  "Granska deras ursprung, syfte och stöd i andra belägg",
-                  "Välja den källa som låter mest dramatisk",
-                  "Kasta bort båda direkt"
+                  "Historiska förändringar saknar lokala skillnader",
+                  "Tidpunkt, teknik, resurser och samhällsförhållanden varierade",
+                  "Alla länder industrialiserades samtidigt",
+                  "Industrialisering betyder samma sak som jordbruk"
                 ],
                 "correctIndex": 1,
-                "explanation": "Motstridiga källor behöver undersökas och jämföras.",
+                "explanation": "Historiska processer får olika uttryck beroende på plats och tid.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
@@ -13794,7 +12366,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         },
         {
@@ -13804,85 +12376,34 @@
           "sequence": 364,
           "practiceQuestions": [
             {
-              "id": "history-audit-g6-q41",
-              "question": "Fundera på detta historiska exempel: Två tidningsartiklar beskriver samma protest men betonar olika saker. Vad är en rimlig slutsats?",
-              "answer": "Urval och perspektiv kan påverka hur händelsen framställs",
+              "id": "history-audit-g6-q17",
+              "question": "Vad innebär källberoende?",
+              "answer": "Att en källa bygger på en annan källa",
               "options": [
-                "Tidningar kan aldrig användas som källor",
-                "Den längsta artikeln är automatiskt mest tillförlitlig",
-                "Urval och perspektiv kan påverka hur händelsen framställs",
-                "Den ena måste vara helt påhittad"
+                "Att en källa alltid är sann",
+                "Att en källa handlar om pengar",
+                "Att en källa bygger på en annan källa",
+                "Att en källa saknar datum"
               ],
               "correctIndex": 2,
-              "explanation": "Källor kan vara användbara även när de har tydliga perspektiv.",
+              "explanation": "Två källor som återger samma ursprungliga uppgift är inte alltid oberoende stöd.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
               "source": "history-subject-audit-2026-12"
             },
             {
-              "id": "history-audit-g6-q42",
-              "question": "Fundera på detta historiska exempel: En källa skrevs långt efter händelsen och bygger på intervjuer. Vad bör undersökaren tänka på?",
-              "answer": "Minnesfel och urval kan påverka återberättelsen",
+              "id": "history-audit-g6-q18",
+              "question": "Varför är oberoende källor värdefulla när uppgifter jämförs?",
+              "answer": "De kan ge stöd som inte bara kopierar samma ursprung",
               "options": [
-                "Att senare källor aldrig är användbara",
-                "Att intervjuer alltid är ordagranna",
-                "Att tiden mellan händelse och källa saknar betydelse",
-                "Minnesfel och urval kan påverka återberättelsen"
+                "De garanterar att allt är sant",
+                "De behöver aldrig granskas",
+                "De måste vara skrivna samma dag",
+                "De kan ge stöd som inte bara kopierar samma ursprung"
               ],
               "correctIndex": 3,
-              "explanation": "Avstånd i tid kan påverka vad som minns och dokumenteras.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q43",
-              "question": "Fundera på detta historiska exempel: Varför bör en historisk förklaring ofta innehålla flera orsaker?",
-              "answer": "Stora förändringar brukar påverkas av flera samverkande faktorer",
-              "options": [
-                "Stora förändringar brukar påverkas av flera samverkande faktorer",
-                "För att en enda orsak aldrig kan spela roll",
-                "För att alla orsaker väger lika tungt",
-                "För att följder inte behöver förklaras"
-              ],
-              "correctIndex": 0,
-              "explanation": "Historiska processer är ofta komplexa och orsaker kan samverka.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q44",
-              "question": "Fundera på detta historiska exempel: Hur hänger industrialisering och urbanisering ofta ihop?",
-              "answer": "Fabriksarbete drog människor till städer, som växte",
-              "options": [
-                "Industrialisering innebar att alla flyttade från städerna",
-                "Fabriksarbete drog människor till städer, som växte",
-                "Urbanisering gjorde att fabriker försvann överallt",
-                "De betyder exakt samma sak"
-              ],
-              "correctIndex": 1,
-              "explanation": "Industrialisering och urbanisering är olika processer som ofta hänger samman.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "reviewed_subject_specific",
-              "source": "history-subject-audit-2026-12"
-            },
-            {
-              "id": "history-audit-g6-q45",
-              "question": "Fundera på detta historiska exempel: En kunglig krönika berättar om ett krig men nämner inte civilbefolkningen. Vad är en viktig källkritisk fråga?",
-              "answer": "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-              "options": [
-                "Är kungen den enda personen som kan ha en åsikt?",
-                "Kan källan ersätta alla andra källor?",
-                "Vilka perspektiv och erfarenheter saknas i berättelsen?",
-                "Är texten tillräckligt gammal för att vara sann?"
-              ],
-              "correctIndex": 2,
-              "explanation": "En källa kan visa makthavarens perspektiv men utelämna andra gruppers erfarenheter.",
+              "explanation": "Oberoende belägg kan stärka en slutsats.",
               "grade": 6,
               "difficulty": 4,
               "reviewStatus": "reviewed_subject_specific",
@@ -13892,85 +12413,34 @@
           "diagnostic": {
             "questions": [
               {
-                "id": "history-audit-g6-q46",
-                "question": "Fundera på detta historiska exempel: Vad är skillnaden mellan att beskriva en händelse och att förklara den?",
-                "answer": "En förklaring undersöker orsaker och samband, inte bara vad som hände",
+                "id": "history-audit-g6-q19",
+                "question": "Hur kan historiska monument påverka hur människor minns det förflutna?",
+                "answer": "De lyfter fram vissa personer eller händelser och kan forma minnet",
                 "options": [
-                  "En beskrivning måste alltid innehålla fler orsaker",
-                  "En förklaring behöver inga belägg",
-                  "Det är samma sak i alla sammanhang",
-                  "En förklaring undersöker orsaker och samband, inte bara vad som hände"
-                ],
-                "correctIndex": 3,
-                "explanation": "Historisk analys kopplar händelser till orsaker, sammanhang och följder.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q47",
-                "question": "Fundera på detta historiska exempel: Varför kan en historisk karta inte alltid tas som en neutral bild av verkligheten?",
-                "answer": "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                "options": [
-                  "Den kan spegla kartskaparens kunskap, intressen och gränsdragningar",
-                  "Kartor innehåller aldrig geografisk information",
-                  "Alla kartor är medvetet falska",
-                  "Kartor kan bara visa nutiden"
+                  "De lyfter fram vissa personer eller händelser och kan forma minnet",
+                  "De berättar alltid hela historien",
+                  "De har ingen betydelse för minnet",
+                  "De gör forskning överflödig"
                 ],
                 "correctIndex": 0,
-                "explanation": "Kartor är källor som skapats i ett visst sammanhang.",
+                "explanation": "Minneskultur väljer ofta vilka delar av historien som betonas.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
                 "source": "history-subject-audit-2026-12"
               },
               {
-                "id": "history-audit-g6-q48",
-                "question": "Fundera på detta historiska exempel: Hur kan arkeologiska fynd komplettera skriftliga källor?",
-                "answer": "De kan visa vardagsliv som texter inte beskriver",
+                "id": "history-audit-g6-q20",
+                "question": "Vad gör en historisk argumentation starkare?",
+                "answer": "Tydliga påståenden som stöds av relevanta källor och resonemang",
                 "options": [
-                  "De kan bara berätta om kungar",
-                  "De kan visa vardagsliv som texter inte beskriver",
-                  "De avslöjar alltid exakt vad människor tänkte",
-                  "De gör skriftliga källor onödiga"
+                  "Att undvika att nämna osäkerhet",
+                  "Tydliga påståenden som stöds av relevanta källor och resonemang",
+                  "Många starka ord utan belägg",
+                  "Att bara använda en källa som håller med"
                 ],
                 "correctIndex": 1,
-                "explanation": "Materiella lämningar kan ge andra perspektiv än bevarade texter.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q49",
-                "question": "Fundera på detta historiska exempel: Varför behöver historiker skilja mellan samtidens värderingar och dagens värderingar?",
-                "answer": "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                "options": [
-                  "För att värderingar aldrig förändras",
-                  "För att dåtidens samhällen var likadana som dagens",
-                  "För att förstå handlingar i deras historiska sammanhang utan att blanda ihop tiderna",
-                  "För att historiska handlingar aldrig får bedömas"
-                ],
-                "correctIndex": 2,
-                "explanation": "Kontext hjälper oss förstå normer och villkor, samtidigt som de kan granskas.",
-                "grade": 6,
-                "difficulty": 4,
-                "reviewStatus": "reviewed_subject_specific",
-                "source": "history-subject-audit-2026-12"
-              },
-              {
-                "id": "history-audit-g6-q50",
-                "question": "Fundera på detta historiska exempel: En forskare hittar två källor som säger emot varandra. Vad är bäst att göra?",
-                "answer": "Granska deras ursprung, syfte och stöd i andra belägg",
-                "options": [
-                  "Välja den källa som låter mest dramatisk",
-                  "Kasta bort båda direkt",
-                  "Räkna med att båda är helt sanna",
-                  "Granska deras ursprung, syfte och stöd i andra belägg"
-                ],
-                "correctIndex": 3,
-                "explanation": "Motstridiga källor behöver undersökas och jämföras.",
+                "explanation": "Historiska slutsatser behöver stöd och logiska samband.",
                 "grade": 6,
                 "difficulty": 4,
                 "reviewStatus": "reviewed_subject_specific",
@@ -13981,7 +12451,7 @@
           },
           "teacherReview": {
             "status": "reviewed_subject_specific",
-            "notes": "Ämnesspecifikt utkast med graderade frågor; kontrollera lokalt kursupplägg före publicering."
+            "notes": "Ämnesspecifika frågor granskade avseende svarsalternativ och facit; pedagogisk slutgranskning krävs."
           }
         }
       ]
