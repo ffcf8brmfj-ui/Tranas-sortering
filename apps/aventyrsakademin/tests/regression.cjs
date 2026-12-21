@@ -4,6 +4,23 @@ const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/st
 const path=require('node:path');
 const appDir=path.resolve(__dirname,'..');
 const bank=JSON.parse(fs.readFileSync(path.join(appDir,'question-bank-teacher-review-v1.json'),'utf8'));
+
+// New Swedish levels: source records are unique even across the prior bank.
+// Preserve punctuation/case in answer options because spelling exercises test them.
+const newSwedishIds=['svenska-block-27','svenska-block-28','svenska-block-29','svenska-block-30'];
+const newSwedish=bank.subjects.svenska.blocks.filter(b=>newSwedishIds.includes(b.id));
+assert.deepEqual(newSwedish.map(b=>b.grade),[3,3,5,6]);
+assert(newSwedish.every(b=>b.practiceQuestions.length===11 && b.diagnostic.questions.length===0));
+const questionKey=s=>String(s).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const oldKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.filter(b=>sid!=='svenska'||!newSwedishIds.includes(b.id)).flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].map(q=>questionKey(q.question)))));
+const newKeys=new Set();
+for(const b of newSwedish)for(const q of b.practiceQuestions){
+ const key=questionKey(q.question);assert(!oldKeys.has(key)&&!newKeys.has(key),q.question);newKeys.add(key);
+ assert.equal(q.grade,b.grade);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.answer,q.options[q.correctIndex]);assert(q.explanation.trim());assert.equal(q.lgr22ReviewStatus,'provisional_teacher_review_required');
+}
+assert.equal(newKeys.size,44);
+assert.deepEqual([0,1,2,3].map(i=>newSwedish.flatMap(b=>b.practiceQuestions).filter(q=>q.correctIndex===i).length),[11,11,11,11]);
+
 async function boot(file,stored=null){
  const nodes=new Map(),storage=new Map(stored?[['aventyrsakademin-block-v1',JSON.stringify(stored)]]:[]),timers=new Map();let sequence=0;
  class Node {
@@ -85,6 +102,7 @@ async function boot(file,stored=null){
  r("data.active='11'");
  const c5=r('JSON.stringify(selectQuestionSetForProfile(available()[0],{history:[]}).map(q=>q.question))');
  assert.equal(c3,c5);
+ assert.equal(r('bank.__candidatePools.matte.byGrade.get(3)===bank.__candidatePools.matte.byGrade.get(5)'),true);
  // Correct diagnostic UI + resume across reload + result threshold.
  r("data.active='9';data.subject='matte';progress().blockIndex=4;progress().questionIndex=5;progress().questionSet=null;renderAll();showQuestion()");t.answer();assert(hidden());t.tick();assert(!hidden());t.node('diagnostic').click();assert(hidden());t.answer();assert(hidden());t.tick();assert.equal(r('diagIndex'),1);t.answer(false);assert(hidden());
  const stored=t.state(),reloaded=await boot(path.join(appDir,'index.html'),stored);assert.equal(reloaded.run('diagIndex'),2);assert.equal(reloaded.run('diagCorrect'),1);assert.equal(reloaded.run('diagMode'),true);
