@@ -42845,16 +42845,16 @@
           "sequence": 2,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: En tradition med tro, berättelser och ritualer kan kallas en ….",
-              "answer": "religion",
+              "question": "Vilket påstående beskriver bäst vad en religion kan innehålla?",
+              "answer": "Tro, berättelser och ritualer",
               "options": [
-                "naturkraft",
-                "religion",
-                "kontinent",
-                "myndighet"
+                "Bara lagar från staten",
+                "Tro, berättelser och ritualer",
+                "Enbart väderprognoser",
+                "Endast kartor över länder"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: religion. En tradition med tro, berättelser och ritualer kan kallas en …",
+              "explanation": "Religioner kan innehålla tro, heliga berättelser, ritualer, traditioner och gemenskaper. Alla religioner ser inte likadana ut.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42862,16 +42862,16 @@
               "id": "religion-2-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En tradition med tro, berättelser och ritualer kan kallas en … Vilket begrepp menas?",
-              "answer": "religion",
+              "question": "En familj samlas för att be och läsa en helig berättelse. Vilket ämnesområde kan dessa handlingar höra till?",
+              "answer": "Religion",
               "options": [
-                "myndighet",
-                "naturkraft",
-                "kontinent",
-                "religion"
+                "Geologi",
+                "Religion",
+                "Geometri",
+                "Meteorologi"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: religion. En tradition med tro, berättelser och ritualer kan kallas en …",
+              "correctIndex": 1,
+              "explanation": "Bön och heliga berättelser kan vara delar av religiös praktik. Människor utövar dock religion på olika sätt.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42879,16 +42879,16 @@
               "id": "religion-2-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? En tradition med tro, berättelser och ritualer kan kallas en …",
-              "answer": "religion",
+              "question": "Vad kan en religions berättelser hjälpa troende att fundera över?",
+              "answer": "Frågor om livet, världen och hur man bör leva",
               "options": [
-                "myndighet",
-                "religion",
-                "naturkraft",
-                "kontinent"
+                "Hur man mäter en triangel",
+                "Frågor om livet, världen och hur man bör leva",
+                "Vilken temperatur det blir i morgon",
+                "Hur man stavar alla ord"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: religion. En tradition med tro, berättelser och ritualer kan kallas en …",
+              "explanation": "Religiösa berättelser kan förmedla värderingar och ge perspektiv på livet, världen och människors ansvar.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42896,16 +42896,16 @@
               "id": "religion-2-p3"
             },
             {
-              "question": "Välj rätt begrepp. En tradition med tro, berättelser och ritualer kan kallas en …",
-              "answer": "religion",
+              "question": "Vad är ett exempel på en religiös ritual?",
+              "answer": "En återkommande handling med religiös betydelse",
               "options": [
-                "kontinent",
-                "myndighet",
-                "naturkraft",
-                "religion"
+                "Att läsa en busstidtabell",
+                "En återkommande handling med religiös betydelse",
+                "Att mäta en fotbollsplan",
+                "Att sortera alfabetiskt"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: religion. En tradition med tro, berättelser och ritualer kan kallas en …",
+              "correctIndex": 1,
+              "explanation": "En ritual är en handling som utförs på ett särskilt sätt och kan ha religiös eller symbolisk betydelse.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42913,16 +42913,16 @@
               "id": "religion-2-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? En tradition med tro, berättelser och ritualer kan kallas en …",
-              "answer": "religion",
+              "question": "Varför är det viktigt att inte anta att alla människor i en religion tror eller lever på exakt samma sätt?",
+              "answer": "Människor tolkar och utövar religion på olika sätt",
               "options": [
-                "kontinent",
-                "religion",
-                "myndighet",
-                "naturkraft"
+                "Alla religioner är identiska",
+                "Människor tolkar och utövar religion på olika sätt",
+                "Ingen får ha egna tankar",
+                "Religion handlar bara om geografi"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: religion. En tradition med tro, berättelser och ritualer kan kallas en …",
+              "explanation": "Det finns variation både mellan och inom religioner. Människors tro, traditioner och sätt att praktisera kan skilja sig åt.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42930,16 +42930,16 @@
               "id": "religion-2-p5"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: En särskild dag som firas inom en religion är en ….",
-              "answer": "högtid",
+              "question": "En grupp samlas varje år för att minnas en viktig händelse i sin tradition. Vad kan en sådan särskild dag kallas?",
+              "answer": "Högtid",
               "options": [
-                "väderlek",
-                "lag",
-                "karta",
-                "högtid"
+                "Väderstreck",
+                "Högtid",
+                "Myndighet",
+                "Kontinent"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: högtid. En särskild dag som firas inom en religion är en …",
+              "correctIndex": 1,
+              "explanation": "En högtid är en särskild dag eller period som uppmärksammas och kan ha religiös eller kulturell betydelse.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42947,16 +42947,16 @@
               "id": "religion-2-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En särskild dag som firas inom en religion är en … Vilket begrepp menas?",
-              "answer": "högtid",
+              "question": "Vilket är ett skäl till att människor firar religiösa högtider?",
+              "answer": "För att minnas händelser och dela traditioner",
               "options": [
-                "väderlek",
-                "högtid",
-                "lag",
-                "karta"
+                "För att alla måste fira på samma sätt",
+                "För att minnas händelser och dela traditioner",
+                "För att ändra alla lagar",
+                "För att mäta avstånd"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: högtid. En särskild dag som firas inom en religion är en …",
+              "explanation": "Högtider kan hjälpa människor att minnas berättelser eller händelser, uttrycka tro och samlas i gemenskap.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42964,16 +42964,16 @@
               "id": "religion-2-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? En särskild dag som firas inom en religion är en …",
-              "answer": "högtid",
+              "question": "Vad kan en högtid innebära för människor som firar den?",
+              "answer": "Gemenskap och möjlighet att föra traditioner vidare",
               "options": [
-                "karta",
-                "väderlek",
-                "lag",
-                "högtid"
+                "Gemenskap och möjlighet att föra traditioner vidare",
+                "Att alla måste ha samma tro",
+                "Att historien aldrig får diskuteras",
+                "Att andra traditioner förbjuds"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: högtid. En särskild dag som firas inom en religion är en …",
+              "correctIndex": 0,
+              "explanation": "Högtider kan skapa gemenskap och hjälpa människor att föra traditioner vidare, men människor kan också fira på olika sätt.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42981,16 +42981,16 @@
               "id": "religion-2-p8"
             },
             {
-              "question": "Välj rätt begrepp. En särskild dag som firas inom en religion är en …",
-              "answer": "högtid",
+              "question": "Vilket påstående om religiösa högtider är mest korrekt?",
+              "answer": "Olika religioner och grupper kan ha olika högtider",
               "options": [
-                "karta",
-                "högtid",
-                "väderlek",
-                "lag"
+                "Alla firar exakt samma högtider",
+                "Olika religioner och grupper kan ha olika högtider",
+                "Högtider firas aldrig i familjer",
+                "En högtid måste alltid vara en ledig dag"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: högtid. En särskild dag som firas inom en religion är en …",
+              "explanation": "Högtider varierar mellan religioner och grupper. Alla högtider är inte heller officiella lediga dagar.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -42998,16 +42998,16 @@
               "id": "religion-2-p9"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? En särskild dag som firas inom en religion är en …",
-              "answer": "högtid",
+              "question": "En elev berättar om en högtid som är viktig i elevens familj. Vad är ett respektfullt sätt att reagera?",
+              "answer": "Lyssna nyfiket och ställa respektfulla frågor",
               "options": [
-                "högtid",
-                "lag",
-                "karta",
-                "väderlek"
+                "Säga att alla måste fira likadant",
+                "Lyssna nyfiket och ställa respektfulla frågor",
+                "Göra narr av traditionen",
+                "Anta att alla i landet firar den"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: högtid. En särskild dag som firas inom en religion är en …",
+              "correctIndex": 1,
+              "explanation": "Att lyssna och fråga respektfullt hjälper oss förstå andras traditioner utan att generalisera eller värdera dem nedlåtande.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
