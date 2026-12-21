@@ -2819,16 +2819,16 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Svenska, del 1, fråga 1: Vilket ord är ett verb?",
-              "answer": "springa",
+              "question": "Vilket ord visar vad någon gör?",
+              "answer": "springer",
               "options": [
                 "blå",
                 "stol",
                 "snabb",
-                "springa"
+                "springer"
               ],
               "correctIndex": 3,
-              "explanation": "Verb berättar vad någon gör eller vad som händer.",
+              "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -3584,7 +3584,7 @@
               "id": "supp-svenska-g3-b5-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Svenska, del 5, fråga 2: Vilket av orden är ett verb?",
+              "question": "Vilket ord visar vad någon gör?",
               "answer": "springer",
               "options": [
                 "lång",
@@ -3593,7 +3593,7 @@
                 "stol"
               ],
               "correctIndex": 2,
-              "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
+              "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -3842,7 +3842,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Svenska, del 1, fråga 6: Vilket av orden är ett verb?",
+                "question": "Vilket ord visar vad någon gör?",
                 "answer": "springer",
                 "options": [
                   "lång",
@@ -3851,7 +3851,7 @@
                   "stol"
                 ],
                 "correctIndex": 1,
-                "explanation": "Verb beskriver bland annat handlingar och tillstånd.",
+                "explanation": "”Springer” är ett verb i presens och berättar vad någon gör.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
@@ -16876,12 +16876,12 @@
               "answer": "Ljus och vatten samt koldioxid och näringsämnen",
               "options": [
                 "Bara mörker",
-                "Ljus, vatten och koldioxid samt näringsämnen",
+                "Ljus och vatten samt koldioxid och näringsämnen",
                 "Bara sand utan vatten",
-                "Ljus och vatten samt koldioxid och näringsämnen"
+                "Bara gödsel utan vatten"
               ],
-              "correctIndex": 3,
-              "explanation": "Gröna växter behöver ljus, vatten och koldioxid för fotosyntesen samt mineralämnen för tillväxt.",
+              "correctIndex": 1,
+              "explanation": "De flesta gröna växter behöver ljus, vatten, koldioxid och näringsämnen för att växa.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -17522,15 +17522,15 @@
               },
               {
                 "question": "Extraövning åk 3, ämne Biologi, del 4, fråga 10: Vad är en livsmiljö?",
-                "answer": "Platsen där en organism lever",
+                "answer": "Platsen och förhållandena där en organism lever",
                 "options": [
-                  "Platsen där en organism lever",
+                  "Platsen och förhållandena där en organism lever",
                   "Ett djurs skelett",
                   "En sorts näringsämne",
                   "En del av en blomma"
                 ],
                 "correctIndex": 0,
-                "explanation": "En livsmiljö är den plats och de förhållanden där en organism lever.",
+                "explanation": "En livsmiljö omfattar både platsen där organismen lever och förhållandena där den lever.",
                 "grade": 3,
                 "difficulty": "grundläggande",
                 "reviewStatus": "pending_teacher_review",
@@ -17612,7 +17612,7 @@
                 "Lungan"
               ],
               "correctIndex": 0,
-              "explanation": "Hjärtat pumpar blod genom blodkärlen.",
+              "explanation": "Hjärtat pumpar blodet runt i kroppen genom blodkärlen.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -17836,7 +17836,7 @@
                   "Huden"
                 ],
                 "correctIndex": 2,
-                "explanation": "Hjärtat pumpar blod genom blodkärlen.",
+                "explanation": "Hjärtat pumpar blodet runt i kroppen genom blodkärlen.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
@@ -17850,10 +17850,10 @@
                   "Bara mörker",
                   "Bara sand utan vatten",
                   "Ljus och vatten samt koldioxid och näringsämnen",
-                  "Ljus, vatten och koldioxid samt näringsämnen"
+                  "Bara gödsel utan vatten"
                 ],
                 "correctIndex": 2,
-                "explanation": "Gröna växter behöver ljus, vatten och koldioxid för fotosyntesen samt mineralämnen för tillväxt.",
+                "explanation": "De flesta gröna växter behöver ljus, vatten, koldioxid och näringsämnen för att växa.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
@@ -20696,7 +20696,7 @@
                   "En sorts ljud"
                 ],
                 "correctIndex": 2,
-                "explanation": "En skugga bildas där ett föremål hindrar ljuset från att nå fram.",
+                "explanation": "En skugga bildas där ett föremål blockerar ljuset.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "reviewed_subject_specific",
@@ -22961,7 +22961,7 @@
                   "Järnspik"
                 ],
                 "correctIndex": 0,
-                "explanation": "Syre är en gas vid vanlig rumstemperatur; salt och järn är fasta ämnen.",
+                "explanation": "Syre är en gas vid vanlig rumstemperatur; salt, is och järn är fasta ämnen.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "reviewed_subject_specific",
@@ -22992,7 +22992,7 @@
                 "Rent guld"
               ],
               "correctIndex": 0,
-              "explanation": "Luft är en blandning av flera gaser, främst kväve och syre.",
+              "explanation": "Luft är en blandning av flera gaser, bland annat kväve och syre.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "reviewed_subject_specific",
@@ -23009,7 +23009,7 @@
                 "Följa instruktionerna och aldrig smaka"
               ],
               "correctIndex": 3,
-              "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt ur behållaren.",
+              "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt på behållaren.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "reviewed_subject_specific",
