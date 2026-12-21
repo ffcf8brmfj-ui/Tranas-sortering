@@ -11221,16 +11221,16 @@
             },
             {
               "id": "history-audit-g3-q3",
-              "question": "Vad visar en tidslinje?",
-              "answer": "Händelser i den ordning de inträffade",
+              "question": "Du ska visa att en by växte från liten till stor. Vilket hjälpmedel kan ordna viktiga händelser efter när de skedde?",
+              "answer": "En tidslinje",
               "options": [
-                "Platser sorterade efter storlek",
-                "Hur varmt det var varje dag",
-                "Vilka personer som lever längst",
-                "Händelser i den ordning de inträffade"
+                "En tidslinje",
+                "En vädertabell",
+                "En inköpslista",
+                "En ordlista"
               ],
-              "correctIndex": 3,
-              "explanation": "En tidslinje hjälper oss att se vad som hände först och sedan.",
+              "correctIndex": 0,
+              "explanation": "En tidslinje ordnar händelser i tidsföljd.",
               "grade": 3,
               "difficulty": 2,
               "reviewStatus": "reviewed_subject_specific",
@@ -11275,16 +11275,16 @@
             "questions": [
               {
                 "id": "history-audit-g3-q6",
-                "question": "Vad är en historisk källa?",
-                "answer": "Något som kan ge information om det förflutna",
+                "question": "En gammal sko hittas vid en utgrävning. Varför kan den vara viktig för historiker?",
+                "answer": "Den kan ge ledtrådar om människors liv förr",
                 "options": [
-                  "Endast en nyhetsprognos",
-                  "Enbart något som står i en lärobok",
-                  "Något som kan ge information om det förflutna",
-                  "Bara en saga om framtiden"
+                  "Den kan ge ledtrådar om människors liv förr",
+                  "Den berättar säkert vad som händer i morgon",
+                  "Den visar hur alla människor tänkte",
+                  "Den bevisar att alla hade likadana skor"
                 ],
-                "correctIndex": 2,
-                "explanation": "Källor kan vara föremål, bilder, brev, byggnader och berättelser.",
+                "correctIndex": 0,
+                "explanation": "Föremål från förr kan ge ledtrådar, men de behöver tolkas.",
                 "grade": 3,
                 "difficulty": 2,
                 "reviewStatus": "reviewed_subject_specific",
