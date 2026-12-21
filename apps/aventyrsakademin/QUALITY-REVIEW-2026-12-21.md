@@ -23,6 +23,7 @@
 - `fc79e38`: corrected the three practice-question answer keys for the period before writing.
 - `c55652d`: corrected remaining diagnostic answer keys for the coin and prehistory questions and filled seven missing explanations.
 - `26dbdc8`: diversified 60 supplemental religion questions across grades 3, 5 and 6.
+- `e57f5be`: replaced 20 repeated supplemental biology questions in two blocks.
 - `d6f6dd2`: replaced 60 repetitive history question variants in the supplemental bank with distinct questions.
 
 ## Religion follow-up
@@ -36,6 +37,10 @@
 - Corrected obvious answer-key errors in Swedish and English, including the adjective example, the definition of a story's main character, digital source evaluation, summarizing a text, English present/past tense, present perfect, and opinion versus fact.
 - Replaced non-text explanation values and missing explanations in both banks. All 4,054 main-bank questions and all 1,500 supplemental questions now have text explanations.
 - Final structural validation after these edits found no missing explanations or invalid answer keys. All questions have four distinct options, and each correctIndex points to the stated answer.
+
+## Biology follow-up
+- Replaced 20 repetitive supplemental biology questions in one grade-3 block and one grade-5 block with varied questions about ecosystems, animal groups, the lungs and skeleton, blood cells, vaccines, enzymes, tissues, joints, and kidneys.
+- The edited questions pass structural validation. This is a partial cleanup: repeated concepts remain in other grade-3 and grade-5 biology blocks and should be addressed before biology is marked complete.
 
 ## Remaining blockers
 1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1')` and merged into each matching subject. Confirm the deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
