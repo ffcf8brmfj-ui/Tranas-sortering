@@ -60,3 +60,11 @@
 
 ## Recommendation
 Continue by reviewing the remaining history content in the main bank, then check the next subject in sequence. Do not mark the app or the whole bank as fully ready for classroom assessment until the bank is integrated, fact-reviewed, and tested in the actual app.
+
+## Cross-subject duplicate audit (2026-12-21 follow-up)
+- A broader scan confirmed that the audit is not complete. Exact repeated practice-question wording exists across blocks in multiple subjects; additionally, some questions are near-duplicates created by changing only the prompt wrapper while keeping the same definition, answer and explanation.
+- First targeted cleanup committed to the main bank: replaced 17 template-like mathematics practice items in blocks 18, 19, 20 and 22 with varied proportional-reasoning, prime-number, equation-solving and mean-value questions.
+- Revalidated the entire main bank after those edits: all questions still have question/answer/explanation text, four distinct options, and a correctIndex that points to the stated answer. No structural errors were found.
+- Mathematics mirror requirement remains in force: do not remove intended grade-3/grade-5 shared questions. This pass did not alter diagnostic mirrors.
+- Remaining work: near-duplicate/template-pattern cleanup in mathematics and the other subjects, then a separate semantic overlap review between subjects (especially biology/religion), plus factual/Lgr22 checks and deployment/browser verification. Do not mark the full audit complete yet.
+
