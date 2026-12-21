@@ -22561,7 +22561,7 @@
                 "id": "supp-kemi-g3-b1-q8"
               },
               {
-                "question": "När is blir flytande vatten börjar den att …",
+                "question": "Vad kallas övergången från is till flytande vatten?",
                 "answer": "smälta",
                 "options": [
                   "koka bort direkt",
@@ -22643,7 +22643,7 @@
               "id": "supp-kemi-g3-b2-q2"
             },
             {
-              "question": "När flytande vatten blir is börjar det att …",
+              "question": "Vad kallas övergången från flytande vatten till is?",
               "answer": "frysa",
               "options": [
                 "smälta",
@@ -22714,7 +22714,7 @@
                 "id": "supp-kemi-g3-b2-q6"
               },
               {
-                "question": "När socker fördelas i vatten så att det inte syns kallas det att …",
+                "question": "Vad kallas det när sockerkristaller blandas jämnt med vatten och inte längre syns?",
                 "answer": "lösa upp",
                 "options": [
                   "lösa upp",
@@ -22731,7 +22731,7 @@
                 "id": "supp-kemi-g3-b2-q7"
               },
               {
-                "question": "När is blir flytande vatten börjar den att …",
+                "question": "Vad händer med is när den får värme och blir vatten?",
                 "answer": "smälta",
                 "options": [
                   "frysa",
@@ -22748,7 +22748,7 @@
                 "id": "supp-kemi-g3-b2-q8"
               },
               {
-                "question": "När flytande vatten blir is börjar det att …",
+                "question": "Vad händer med vatten när det kyls tillräckligt mycket?",
                 "answer": "frysa",
                 "options": [
                   "brinna",
@@ -22765,7 +22765,7 @@
                 "id": "supp-kemi-g3-b2-q9"
               },
               {
-                "question": "När socker fördelas i vatten så att det inte syns kallas det att …",
+                "question": "Vilken process sker när socker blandas i vatten och sprids i vätskan?",
                 "answer": "lösa upp",
                 "options": [
                   "lösa upp",
@@ -22864,7 +22864,7 @@
               "id": "supp-kemi-g3-b3-q4"
             },
             {
-              "question": "Vatten i ett glas har …",
+              "question": "Vilket aggregationstillstånd har vatten i ett glas vid rumstemperatur?",
               "answer": "flytande form",
               "options": [
                 "gasform",
@@ -22884,7 +22884,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vatten i ett glas har …",
+                "question": "Vilken form har vatten som hälls i ett dricksglas?",
                 "answer": "flytande form",
                 "options": [
                   "flytande form",
@@ -23122,7 +23122,7 @@
                 "id": "supp-kemi-g3-b4-q8"
               },
               {
-                "question": "Is har en …",
+                "question": "Vilket aggregationstillstånd har is?",
                 "answer": "fast form",
                 "options": [
                   "plasmaform",
@@ -23139,7 +23139,7 @@
                 "id": "supp-kemi-g3-b4-q9"
               },
               {
-                "question": "Is har en …",
+                "question": "Hur beskriver du vattnets tillstånd när det är fruset?",
                 "answer": "fast form",
                 "options": [
                   "flytande form",
@@ -23170,7 +23170,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Vatten i ett glas har …",
+              "question": "Vilket tillstånd har vatten som kan rinna och ta glasets form?",
               "answer": "flytande form",
               "options": [
                 "ingen form alls",
@@ -23238,7 +23238,7 @@
               "id": "supp-kemi-g3-b5-q4"
             },
             {
-              "question": "Vattenånga är vatten i …",
+              "question": "Vilket aggregationstillstånd har vattenånga?",
               "answer": "gasform",
               "options": [
                 "metallform",
@@ -23258,7 +23258,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vattenånga är vatten i …",
+                "question": "Vad kallas vattnets form när det finns som gas i luften?",
                 "answer": "gasform",
                 "options": [
                   "metallform",
@@ -23275,7 +23275,7 @@
                 "id": "supp-kemi-g3-b5-q6"
               },
               {
-                "question": "När is blir flytande vatten börjar den att …",
+                "question": "Vilken förändring sker när en isbit smälter?",
                 "answer": "smälta",
                 "options": [
                   "frysa",
@@ -23292,7 +23292,7 @@
                 "id": "supp-kemi-g3-b5-q7"
               },
               {
-                "question": "När flytande vatten blir is börjar det att …",
+                "question": "Vilken förändring sker när vatten blir fast?",
                 "answer": "frysa",
                 "options": [
                   "frysa",
@@ -23408,7 +23408,7 @@
               "id": "supp-kemi-g5-b1-q3"
             },
             {
-              "question": "Hur kan du få tillbaka salt ur saltvatten?",
+              "question": "Hur kan avdunstning användas för att få fram salt ur saltvatten?",
               "answer": "Låta vattnet avdunsta",
               "options": [
                 "Använda en magnet på allt salt",
@@ -23425,7 +23425,7 @@
               "id": "supp-kemi-g5-b1-q4"
             },
             {
-              "question": "Varför ska man inte blanda rengöringsmedel på måfå?",
+              "question": "Vilken risk finns om man blandar olika rengöringsmedel utan instruktioner?",
               "answer": "Farliga ämnen eller reaktioner kan uppstå",
               "options": [
                 "Etiketter är bara dekoration",
@@ -23445,7 +23445,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vilken metod skiljer ofta sand från vatten?",
+                "question": "Hur kan du skilja sand från vatten med hjälp av ett filter?",
                 "answer": "Filtrering",
                 "options": [
                   "Smältning av sand i handen",
@@ -23513,7 +23513,7 @@
                 "id": "supp-kemi-g5-b1-q9"
               },
               {
-                "question": "Metod som kan skilja sand från vatten är …",
+                "question": "Vilken separationsmetod fångar upp sand medan vattnet passerar igenom?",
                 "answer": "filtrering",
                 "options": [
                   "frysning",
@@ -23578,7 +23578,7 @@
               "id": "supp-kemi-g5-b2-q2"
             },
             {
-              "question": "Vad händer när salt löses i vatten?",
+              "question": "Vad bildas när saltpartiklar sprids jämnt i vatten?",
               "answer": "Saltpartiklarna sprids i vattnet och bildar en lösning",
               "options": [
                 "Vattnet blir ett grundämne",
@@ -23595,7 +23595,7 @@
               "id": "supp-kemi-g5-b2-q3"
             },
             {
-              "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
+              "question": "Vilket av alternativen finns normalt som gas i ett rum?",
               "answer": "Syre",
               "options": [
                 "Syre",
@@ -23612,7 +23612,7 @@
               "id": "supp-kemi-g5-b2-q4"
             },
             {
-              "question": "Vilket av dessa är en blandning?",
+              "question": "Vilket alternativ innehåller flera ämnen tillsammans och är därför en blandning?",
               "answer": "Luft",
               "options": [
                 "Luft",
@@ -23632,7 +23632,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
+                "question": "Vilken regel ska du följa när du inte vet vad ett ämne är?",
                 "answer": "Följa instruktionerna och aldrig smaka",
                 "options": [
                   "Följa instruktionerna och aldrig smaka",
@@ -23649,7 +23649,7 @@
                 "id": "supp-kemi-g5-b2-q6"
               },
               {
-                "question": "Vad visar pH-värdet i en vattenlösning?",
+                "question": "Vad kan pH-skalan berätta om en lösning?",
                 "answer": "Hur sur eller basisk lösningen är",
                 "options": [
                   "Behållarens vikt",
@@ -23731,7 +23731,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Ett ämne med bestämd form och volym är i …",
+              "question": "Vilket aggregationstillstånd har både bestämd form och bestämd volym?",
               "answer": "fast form",
               "options": [
                 "lösning",
@@ -23748,7 +23748,7 @@
               "id": "supp-kemi-g5-b3-q1"
             },
             {
-              "question": "Ett ämne med bestämd form och volym är i …",
+              "question": "Vilket tillstånd behåller sin egen form utan att ta kärlets form?",
               "answer": "fast form",
               "options": [
                 "flytande form",
@@ -23819,7 +23819,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "När vätska övergår till gas från ytan sker …",
+                "question": "Vad kallas det när partiklar lämnar en vätskas yta och blir gas?",
                 "answer": "avdunstning",
                 "options": [
                   "kondensation",
@@ -23836,7 +23836,7 @@
                 "id": "supp-kemi-g5-b3-q6"
               },
               {
-                "question": "När vätska övergår till gas från ytan sker …",
+                "question": "Vilken process gör att en vattenpöl långsamt torkar upp?",
                 "answer": "avdunstning",
                 "options": [
                   "kondensation",
@@ -23918,7 +23918,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "När gas blir vätska sker …",
+              "question": "Vad kallas det när vattenånga kyls och blir till vattendroppar?",
               "answer": "kondensation",
               "options": [
                 "kondensation",
@@ -23935,7 +23935,7 @@
               "id": "supp-kemi-g5-b4-q1"
             },
             {
-              "question": "När gas blir vätska sker …",
+              "question": "Vilken process gör att imma kan bildas på en kall ruta?",
               "answer": "kondensation",
               "options": [
                 "förbränning",
@@ -24006,7 +24006,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "När ett ämne lösts jämnt i en vätska bildas en …",
+                "question": "Vad kallas en blandning där ett ämne är jämnt fördelat i en vätska?",
                 "answer": "lösning",
                 "options": [
                   "cell",
@@ -24023,7 +24023,7 @@
                 "id": "supp-kemi-g5-b4-q6"
               },
               {
-                "question": "När ett ämne lösts jämnt i en vätska bildas en …",
+                "question": "Vad bildas när exempelvis salt sprids jämnt i vatten?",
                 "answer": "lösning",
                 "options": [
                   "lösning",
@@ -24040,7 +24040,7 @@
                 "id": "supp-kemi-g5-b4-q7"
               },
               {
-                "question": "Metod som kan skilja sand från vatten är …",
+                "question": "Vad kan du använda för att skilja fasta sandkorn från vatten?",
                 "answer": "filtrering",
                 "options": [
                   "filtrering",
@@ -24139,7 +24139,7 @@
               "id": "supp-kemi-g5-b5-q2"
             },
             {
-              "question": "Ett ämne som består av en enda sorts atomer är ett …",
+              "question": "Vad kallas ett ämne som bara innehåller en sorts atomer?",
               "answer": "grundämne",
               "options": [
                 "blandning",
@@ -24156,7 +24156,7 @@
               "id": "supp-kemi-g5-b5-q3"
             },
             {
-              "question": "Ett ämne som består av en enda sorts atomer är ett …",
+              "question": "Vilket kemibegrepp beskriver exempelvis rent järn eller rent syre?",
               "answer": "grundämne",
               "options": [
                 "blandning",
@@ -24227,7 +24227,7 @@
                 "id": "supp-kemi-g5-b5-q7"
               },
               {
-                "question": "Att material tas till vara för att användas igen kallas …",
+                "question": "Vad kallas det när papper, glas eller metall samlas in och bearbetas för ny användning?",
                 "answer": "återvinning",
                 "options": [
                   "korrosion",
@@ -24244,7 +24244,7 @@
                 "id": "supp-kemi-g5-b5-q8"
               },
               {
-                "question": "Att material tas till vara för att användas igen kallas …",
+                "question": "Vilket begrepp beskriver att material blir råvara till nya produkter?",
                 "answer": "återvinning",
                 "options": [
                   "förbränning alltid",
@@ -24292,7 +24292,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Vad visar pH-värdet i en vattenlösning?",
+              "question": "Vilken egenskap hos en lösning beskriver pH-talet?",
               "answer": "Hur sur eller basisk lösningen är",
               "options": [
                 "Hur fort ljud går",
@@ -24326,7 +24326,7 @@
               "id": "supp-kemi-g6-b1-q2"
             },
             {
-              "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
+              "question": "Vilket ämne i listan har gasform vid rumstemperatur?",
               "answer": "Syre",
               "options": [
                 "Syre",
@@ -24343,7 +24343,7 @@
               "id": "supp-kemi-g6-b1-q3"
             },
             {
-              "question": "Vilket av dessa är en blandning?",
+              "question": "Vilket av alternativen består av flera olika gaser och ämnen blandade?",
               "answer": "Luft",
               "options": [
                 "Luft",
@@ -24360,7 +24360,7 @@
               "id": "supp-kemi-g6-b1-q4"
             },
             {
-              "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
+              "question": "Hur ska du hantera ett ämne som du inte känner till under en laboration?",
               "answer": "Följa instruktionerna och aldrig smaka",
               "options": [
                 "Följa instruktionerna och aldrig smaka",
@@ -24380,7 +24380,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Vad händer när salt löses i vatten?",
+                "question": "Var finns saltet efter att det har lösts i ett glas vatten?",
                 "answer": "Saltpartiklar sprids i vattnet och bildar en lösning",
                 "options": [
                   "Saltpartiklar sprids i vattnet och bildar en lösning",
@@ -24397,7 +24397,7 @@
                 "id": "supp-kemi-g6-b1-q6"
               },
               {
-                "question": "Vad händer vid en kemisk reaktion?",
+                "question": "Vad kännetecknar en kemisk reaktion jämfört med en fysisk förändring?",
                 "answer": "Nya ämnen bildas",
                 "options": [
                   "Alla atomer försvinner",
@@ -24479,7 +24479,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "En mycket liten byggsten som grundämnen består av är en …",
+              "question": "Vad kallas den lilla partikel som bygger upp ett grundämne?",
               "answer": "atom",
               "options": [
                 "lösning",
@@ -24496,7 +24496,7 @@
               "id": "supp-kemi-g6-b2-q1"
             },
             {
-              "question": "En mycket liten byggsten som grundämnen består av är en …",
+              "question": "Vilken byggsten består grundämnen av?",
               "answer": "atom",
               "options": [
                 "vävnad",
@@ -24584,7 +24584,7 @@
                 "id": "supp-kemi-g6-b2-q6"
               },
               {
-                "question": "När ämnen omvandlas till andra ämnen sker en …",
+                "question": "Vilken process kan bilda ämnen med nya egenskaper?",
                 "answer": "kemisk reaktion",
                 "options": [
                   "sortering",
@@ -24601,7 +24601,7 @@
                 "id": "supp-kemi-g6-b2-q7"
               },
               {
-                "question": "När ämnen omvandlas till andra ämnen sker en …",
+                "question": "Vad kallas en förändring där nya ämnen bildas?",
                 "answer": "kemisk reaktion",
                 "options": [
                   "smältning alltid",
@@ -24683,7 +24683,7 @@
               "id": "supp-kemi-g6-b3-q1"
             },
             {
-              "question": "Ett ämne som bildas i en kemisk reaktion kallas en …",
+              "question": "Vad kallas ett nytt ämne som uppstår under en kemisk reaktion?",
               "answer": "reaktionsprodukt",
               "options": [
                 "grundämne alltid",
@@ -24700,7 +24700,7 @@
               "id": "supp-kemi-g6-b3-q2"
             },
             {
-              "question": "Ett ämne som bildas i en kemisk reaktion kallas en …",
+              "question": "Vilket ord används för ett ämne som bildas när reaktanter reagerar?",
               "answer": "reaktionsprodukt",
               "options": [
                 "reaktionsprodukt",
@@ -24771,7 +24771,7 @@
                 "id": "supp-kemi-g6-b3-q6"
               },
               {
-                "question": "Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
+                "question": "Vilken skala används för att beskriva om en lösning är sur eller basisk?",
                 "answer": "pH",
                 "options": [
                   "pH",
@@ -24788,7 +24788,7 @@
                 "id": "supp-kemi-g6-b3-q7"
               },
               {
-                "question": "Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
+                "question": "Vad kallas värdet som ofta anges mellan 0 och 14 för en lösnings surhetsgrad?",
                 "answer": "pH",
                 "options": [
                   "volym",
@@ -24870,7 +24870,7 @@
               "id": "supp-kemi-g6-b4-q1"
             },
             {
-              "question": "En vattenlösning med pH under 7 brukar beskrivas som …",
+              "question": "Hur klassas en vattenlösning med pH 3?",
               "answer": "sur",
               "options": [
                 "metallisk",
@@ -24887,7 +24887,7 @@
               "id": "supp-kemi-g6-b4-q2"
             },
             {
-              "question": "En vattenlösning med pH under 7 brukar beskrivas som …",
+              "question": "Vilket ord beskriver en lösning med pH lägre än 7?",
               "answer": "sur",
               "options": [
                 "basisk",
@@ -24975,7 +24975,7 @@
                 "id": "supp-kemi-g6-b4-q7"
               },
               {
-                "question": "Att skilja ämnen i en blandning åt med en metod kallas …",
+                "question": "Vad kallas det när man använder exempelvis filtrering eller destillation för att dela upp en blandning?",
                 "answer": "separation",
                 "options": [
                   "fotosyntes",
@@ -24992,7 +24992,7 @@
                 "id": "supp-kemi-g6-b4-q8"
               },
               {
-                "question": "Att skilja ämnen i en blandning åt med en metod kallas …",
+                "question": "Vilket begrepp omfattar metoder för att dela upp en blandning i dess delar?",
                 "answer": "separation",
                 "options": [
                   "korrosion",
@@ -25074,7 +25074,7 @@
               "id": "supp-kemi-g6-b5-q2"
             },
             {
-              "question": "Kol, olja och naturgas räknas som …",
+              "question": "Vilken grupp av energiråvaror omfattar kol, olja och naturgas?",
               "answer": "fossila bränslen",
               "options": [
                 "metaller",
@@ -25091,7 +25091,7 @@
               "id": "supp-kemi-g6-b5-q3"
             },
             {
-              "question": "Kol, olja och naturgas räknas som …",
+              "question": "Vad kallas bränslen som har bildats av organiskt material under miljontals år?",
               "answer": "fossila bränslen",
               "options": [
                 "fossila bränslen",
@@ -25162,7 +25162,7 @@
                 "id": "supp-kemi-g6-b5-q7"
               },
               {
-                "question": "Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
+                "question": "Vilket system gör att material kan återvinnas och komma till ny användning i stället för att bli avfall?",
                 "answer": "kretslopp",
                 "options": [
                   "kretslopp",
@@ -25179,7 +25179,7 @@
                 "id": "supp-kemi-g6-b5-q8"
               },
               {
-                "question": "Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
+                "question": "Vad kallas ett system där material cirkulerar och används igen?",
                 "answer": "kretslopp",
                 "options": [
                   "filter",
@@ -25196,7 +25196,7 @@
                 "id": "supp-kemi-g6-b5-q9"
               },
               {
-                "question": "En mycket liten byggsten som grundämnen består av är en …",
+                "question": "Vad är den minsta enheten av ett grundämne som fortfarande är en atom?",
                 "answer": "atom",
                 "options": [
                   "cell",
