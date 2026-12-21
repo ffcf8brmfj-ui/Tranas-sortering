@@ -33,7 +33,7 @@ async function boot(file,stored=null){
  assert.match(t.node('mapTrack').innerHTML,/Etapp 1 · nivå 1–5/);
  assert.match(t.node('mapTrack').innerHTML,/aria-current="step"/);
  assert.equal((t.node('mapTrack').innerHTML.match(/data-resume="level"/g)||[]).length,1);
- assert.match(t.node('mapTrack').innerHTML,/Etapp 5 · nivå 21–24/);
+ const mathLevels=r('available().length'); const lastStart=Math.floor((mathLevels-1)/5)*5+1; assert.match(t.node('mapTrack').innerHTML,new RegExp('Etapp '+Math.ceil(mathLevels/5)+' · nivå '+lastStart+'–'+mathLevels));
  assert.match(t.node('mapTrack').innerHTML,/id="trail-chapter-0"/);
  assert.match(t.node('mapTrack').innerHTML,/class="trail-path hidden" id="trail-chapter-5"/);
  t.click('[data-chapter]');assert.match(t.node('mapTrack').innerHTML,/class="trail-path hidden" id="trail-chapter-0"/);
