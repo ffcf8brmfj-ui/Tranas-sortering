@@ -14557,176 +14557,176 @@
           "practiceQuestions": [
             {
               "id": "religion-reviewed-g3-b4-q1",
-              "question": "En elev måste välja mellan att hålla ett löfte och att hjälpa någon som behöver stöd. Vad kan situationen vara?",
-              "answer": "etiskt dilemma",
+              "question": "Vilken byggnad samlas kristna ofta i för gudstjänst?",
+              "answer": "Kyrka",
               "options": [
-                "nederbörd",
-                "omkrets",
-                "etiskt dilemma",
-                "primärkälla"
+                "Kyrka",
+                "Moské",
+                "Synagoga",
+                "Bostadshus"
               ],
-              "correctIndex": 2,
-              "explanation": "Ett etiskt dilemma innebär att viktiga värden eller skyldigheter står i konflikt.",
+              "correctIndex": 0,
+              "explanation": "Kyrkor används ofta för kristna gudstjänster, men hur och när de används varierar.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b4-q2",
-              "question": "Varför kan en religiös symbol betyda mycket för en grupp människor?",
-              "answer": "symbol",
+              "question": "Vilken byggnad samlas muslimer ofta i för gemensam bön?",
+              "answer": "Moské",
               "options": [
-                "temperatur",
-                "symbol",
-                "omkrets",
-                "verb"
+                "Synagoga",
+                "Moské",
+                "Bibliotek",
+                "Teater"
               ],
               "correctIndex": 1,
-              "explanation": "En symbol kan uttrycka tro, tillhörighet eller en berättelse; betydelsen beror på sammanhanget.",
+              "explanation": "Moskéer är platser där muslimer kan samlas för bön och gemenskap.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b4-q3",
-              "question": "En familj följer en tradition som påminner om en viktig berättelse. Vilket begrepp passar?",
-              "answer": "högtid",
+              "question": "Vad kallas en judisk gudstjänstbyggnad?",
+              "answer": "Synagoga",
               "options": [
-                "högtid",
-                "longitud",
-                "källkritik",
-                "division"
+                "Kyrka",
+                "Moské",
+                "Synagoga",
+                "Kloster"
               ],
-              "correctIndex": 0,
-              "explanation": "En religiös högtid kan uppmärksamma viktiga händelser, idéer och gemenskap.",
+              "correctIndex": 2,
+              "explanation": "En synagoga används för judisk gudstjänst, studier och gemenskap.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b4-q4",
-              "question": "Varför betyder sekulär inte automatiskt att alla människor är ateister?",
-              "answer": "sekulär",
+              "question": "Vilken helig skrift är central inom kristendomen?",
+              "answer": "Bibeln",
               "options": [
-                "pilgrimsresa",
-                "ritual",
-                "helig text",
-                "sekulär"
+                "Koranen",
+                "Veda",
+                "Tripitaka",
+                "Bibeln"
               ],
               "correctIndex": 3,
-              "explanation": "Sekulär betyder att något inte är religiöst eller inte styrs av religion.",
+              "explanation": "Bibeln är kristendomens centrala heliga skrift.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b4-q5",
-              "question": "Varför är religionsfrihet viktig i ett samhälle med olika övertygelser?",
-              "answer": "religionsfrihet",
+              "question": "Vilken helig skrift är central inom islam?",
+              "answer": "Koranen",
               "options": [
-                "att bara majoriteten får välja",
-                "att religion alltid ska förbjudas",
-                "religionsfrihet",
-                "att alla måste följa samma tro"
+                "Koranen",
+                "Bibeln",
+                "Toran",
+                "Veda"
               ],
-              "correctIndex": 2,
-              "explanation": "Religionsfrihet innebär rätt att ha, byta eller avstå från religion.",
+              "correctIndex": 0,
+              "explanation": "Koranen är islams heliga skrift.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "religion-reviewed-g3-b4-q6",
-                "question": "En person funderar på vad som gör livet meningsfullt och hur människor bör leva. Vilket begrepp passar?",
-                "answer": "livsåskådning",
+                "question": "Vilken text är särskilt viktig inom judendomen?",
+                "answer": "Toran",
                 "options": [
-                  "ordklass",
-                  "livsåskådning",
-                  "väderstreck",
-                  "naturresurs"
+                  "Koranen",
+                  "Toran",
+                  "Nya testamentet",
+                  "Tripitaka"
                 ],
                 "correctIndex": 1,
-                "explanation": "En livsåskådning handlar om grundläggande tankar om livet, människan och vad som är viktigt.",
+                "explanation": "Toran är en central del av judendomens heliga texter.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b4-q7",
-                "question": "En religiös gemenskap följer en bestämd handling med särskild betydelse. Vilket begrepp passar?",
-                "answer": "ritual",
+                "question": "Vad kallas islams fastemånad?",
+                "answer": "Ramadan",
                 "options": [
-                  "ritual",
-                  "naturresurs",
-                  "tidslinje",
-                  "väderkarta"
+                  "Diwali",
+                  "Påsk",
+                  "Ramadan",
+                  "Vesak"
                 ],
-                "correctIndex": 0,
-                "explanation": "En ritual är en handling som följer ett mönster och har särskild betydelse.",
+                "correctIndex": 2,
+                "explanation": "Under Ramadan fastar många muslimer dagtid och ägnar sig också åt bön och eftertanke.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b4-q8",
-                "question": "Vad gör att en text kan räknas som helig inom en tradition?",
-                "answer": "helig text",
+                "question": "Vilken högtid firar många kristna Jesu födelse?",
+                "answer": "Jul",
                 "options": [
-                  "väderkarta",
-                  "räkneuttryck",
-                  "historisk tidslinje",
-                  "helig text"
+                  "Påsk",
+                  "Ramadan",
+                  "Vesak",
+                  "Jul"
                 ],
                 "correctIndex": 3,
-                "explanation": "En helig text har särskild religiös betydelse inom en tradition.",
+                "explanation": "Jul firas av många kristna till minne av Jesu födelse.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b4-q9",
-                "question": "Vad skiljer en pilgrimsresa från en resa som enbart görs för nöjes skull?",
-                "answer": "pilgrimsresa",
+                "question": "Vilken kristen högtid är kopplad till berättelsen om Jesu uppståndelse?",
+                "answer": "Påsk",
                 "options": [
-                  "division",
-                  "nederbörd",
-                  "pilgrimsresa",
-                  "urbanisering"
+                  "Påsk",
+                  "Jul",
+                  "Diwali",
+                  "Ramadan"
                 ],
-                "correctIndex": 2,
-                "explanation": "En pilgrimsresa går till en plats med religiös eller andlig betydelse.",
+                "correctIndex": 0,
+                "explanation": "Påsken är central i kristendomen och handlar bland annat om Jesu död och uppståndelse.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b4-q10",
-                "question": "Varför räcker det inte alltid att bara säga vad man tycker i en etisk fråga?",
-                "answer": "etik",
+                "question": "Vad kallas en högtid som ofta förknippas med ljus inom hinduism och flera andra traditioner?",
+                "answer": "Diwali",
                 "options": [
-                  "källkritik",
-                  "etik",
-                  "geometri",
-                  "klimat"
+                  "Ramadan",
+                  "Diwali",
+                  "Påsk",
+                  "Shabbat"
                 ],
                 "correctIndex": 1,
-                "explanation": "Etik handlar om hur människor bör handla och resonera om rätt och fel.",
+                "explanation": "Diwali kallas ofta ljusets högtid, men firandet kan se olika ut.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               }
             ],
             "passPercent": 80
@@ -14744,176 +14744,176 @@
           "practiceQuestions": [
             {
               "id": "religion-reviewed-g3-b5-q1",
-              "question": "En grupp samlas varje år för att uppmärksamma en viktig religiös händelse. Vad kan det vara?",
-              "answer": "högtid",
+              "question": "Vilken stad är målet för den muslimska vallfärden hajj?",
+              "answer": "Mecka",
               "options": [
-                "division",
-                "högtid",
-                "longitud",
-                "källkritik"
+                "Jerusalem",
+                "Rom",
+                "Mecka",
+                "Aten"
               ],
-              "correctIndex": 1,
-              "explanation": "En religiös högtid kan uppmärksamma viktiga händelser, idéer och gemenskap.",
+              "correctIndex": 2,
+              "explanation": "Hajj går till Mecka och är en viktig religiös plikt för muslimer som har möjlighet att genomföra den.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b5-q2",
-              "question": "Vad betyder det att en institution är sekulär?",
-              "answer": "sekulär",
+              "question": "Vad betyder fasta i en religiös tradition?",
+              "answer": "Att avstå från mat eller något annat under en viss tid",
               "options": [
-                "sekulär",
-                "pilgrimsresa",
-                "ritual",
-                "helig text"
+                "Att äta extra mycket varje dag",
+                "Att aldrig dricka vatten under hela livet",
+                "Att sluta fira alla högtider",
+                "Att avstå från mat eller något annat under en viss tid"
               ],
-              "correctIndex": 0,
-              "explanation": "Sekulär betyder att något inte är religiöst eller inte styrs av religion.",
+              "correctIndex": 3,
+              "explanation": "Regler för fasta varierar mellan religioner och personer.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b5-q3",
-              "question": "En skola ska beskriva olika religioner utan att tvinga elever att tro. Vilken princip är central?",
-              "answer": "religionsfrihet",
+              "question": "Vad menas med en helig plats?",
+              "answer": "En plats som har särskild religiös betydelse",
               "options": [
-                "att alla måste följa samma tro",
-                "att bara majoriteten får välja",
-                "att religion alltid ska förbjudas",
-                "religionsfrihet"
+                "En plats som har särskild religiös betydelse",
+                "En plats där ingen får gå",
+                "En plats som alltid är nybyggd",
+                "En plats som bara används för sport"
               ],
-              "correctIndex": 3,
-              "explanation": "Religionsfrihet innebär rätt att ha, byta eller avstå från religion.",
+              "correctIndex": 0,
+              "explanation": "Heliga platser kan ha betydelse för bön, berättelser, minnen eller pilgrimsresor.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b5-q4",
-              "question": "En person beskriver sina grundläggande tankar om livet och världen. Vad beskriver personen?",
-              "answer": "livsåskådning",
+              "question": "Varför ber vissa människor?",
+              "answer": "För att uttrycka tro, tacksamhet eller be om hjälp",
               "options": [
-                "naturresurs",
-                "ordklass",
-                "livsåskådning",
-                "väderstreck"
+                "För att alla måste be på samma sätt",
+                "För att uttrycka tro, tacksamhet eller be om hjälp",
+                "För att visa att andra har fel",
+                "För att slippa tänka på andra"
               ],
-              "correctIndex": 2,
-              "explanation": "En livsåskådning handlar om grundläggande tankar om livet, människan och vad som är viktigt.",
+              "correctIndex": 1,
+              "explanation": "Bön kan ha olika betydelser och former i olika traditioner.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g3-b5-q5",
-              "question": "Vad skiljer ofta en ritual från en helt slumpmässig handling?",
-              "answer": "ritual",
+              "question": "Vad kan meditation innebära i vissa religiösa eller andliga traditioner?",
+              "answer": "Att öva uppmärksamhet och stilla eftertanke",
               "options": [
-                "väderkarta",
-                "ritual",
-                "naturresurs",
-                "tidslinje"
+                "Att alltid sjunga högt",
+                "Att läsa en karta",
+                "Att öva uppmärksamhet och stilla eftertanke",
+                "Att tävla i snabbhet"
               ],
-              "correctIndex": 1,
-              "explanation": "En ritual är en handling som följer ett mönster och har särskild betydelse.",
+              "correctIndex": 2,
+              "explanation": "Meditation används på olika sätt i flera religiösa och icke-religiösa sammanhang.",
               "grade": 3,
-              "difficulty": 1,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 2,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "religion-reviewed-g3-b5-q6",
-                "question": "En bok har särskild religiös betydelse för en grupp troende. Vilket begrepp passar?",
-                "answer": "helig text",
+                "question": "Varför är det fel att anta att alla inom en religion gör exakt likadant?",
+                "answer": "Människor och traditioner kan skilja sig åt",
                 "options": [
-                  "helig text",
-                  "väderkarta",
-                  "räkneuttryck",
-                  "historisk tidslinje"
+                  "Alla religioner är egentligen identiska",
+                  "Ingen kan välja hur de praktiserar",
+                  "Alla familjer har samma regler",
+                  "Människor och traditioner kan skilja sig åt"
                 ],
-                "correctIndex": 0,
-                "explanation": "En helig text har särskild religiös betydelse inom en tradition.",
+                "correctIndex": 3,
+                "explanation": "Det finns variation mellan och inom religiösa traditioner.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b5-q7",
-                "question": "Varför gör vissa människor en pilgrimsresa?",
-                "answer": "pilgrimsresa",
+                "question": "Varför tar vissa människor av sig skorna i en religiös byggnad?",
+                "answer": "För att visa respekt eller följa platsens sed",
                 "options": [
-                  "urbanisering",
-                  "division",
-                  "nederbörd",
-                  "pilgrimsresa"
+                  "För att visa respekt eller följa platsens sed",
+                  "För att alla byggnader kräver det",
+                  "För att skor inte får finnas någonstans",
+                  "För att det alltid är en tävling"
                 ],
-                "correctIndex": 3,
-                "explanation": "En pilgrimsresa går till en plats med religiös eller andlig betydelse.",
+                "correctIndex": 0,
+                "explanation": "Seder varierar mellan platser och traditioner; man bör följa de regler som gäller där.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b5-q8",
-                "question": "Vilket ämne hjälper oss att resonera om rätt och fel i svåra situationer?",
-                "answer": "etik",
+                "question": "Vad kan en religiös berättelse hjälpa människor att utforska?",
+                "answer": "Frågor om tro, mening och hur människor bör leva",
                 "options": [
-                  "klimat",
-                  "källkritik",
-                  "etik",
-                  "geometri"
+                  "Hur man bygger en bil",
+                  "Frågor om tro, mening och hur människor bör leva",
+                  "Vilket lag som vinner en match",
+                  "Hur man räknar ut en vinkel"
                 ],
-                "correctIndex": 2,
-                "explanation": "Etik handlar om hur människor bör handla och resonera om rätt och fel.",
+                "correctIndex": 1,
+                "explanation": "Berättelser kan förmedla idéer, värderingar och religiösa föreställningar.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b5-q9",
-                "question": "En person hamnar mellan två skyldigheter som båda känns viktiga. Vad beskriver situationen?",
-                "answer": "etiskt dilemma",
+                "question": "Hur är det bäst att tala om en religion man inte känner så väl?",
+                "answer": "Respektfullt och utan att påstå att alla tror likadant",
                 "options": [
-                  "omkrets",
-                  "etiskt dilemma",
-                  "primärkälla",
-                  "nederbörd"
+                  "Genom att använda fördomar",
+                  "Genom att skämta om alla anhängare",
+                  "Respektfullt och utan att påstå att alla tror likadant",
+                  "Genom att säga att alla traditioner är likadana"
                 ],
-                "correctIndex": 1,
-                "explanation": "Ett etiskt dilemma innebär att viktiga värden eller skyldigheter står i konflikt.",
+                "correctIndex": 2,
+                "explanation": "Respektfullt språk hjälper oss att beskriva religiös mångfald rättvist.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g3-b5-q10",
-                "question": "En enkel bild representerar en större idé. Vad kallas en sådan representation?",
-                "answer": "symbol",
+                "question": "Vad kan en religiös gemenskap ge vissa människor?",
+                "answer": "Möjlighet till gemenskap, stöd och gemensamma traditioner",
                 "options": [
-                  "symbol",
-                  "omkrets",
-                  "verb",
-                  "temperatur"
+                  "En garanti för att alla tycker lika",
+                  "Ett krav att aldrig ställa frågor",
+                  "Ett förbud mot vänskap utanför gruppen",
+                  "Möjlighet till gemenskap, stöd och gemensamma traditioner"
                 ],
-                "correctIndex": 0,
-                "explanation": "En symbol kan uttrycka tro, tillhörighet eller en berättelse; betydelsen beror på sammanhanget.",
+                "correctIndex": 3,
+                "explanation": "Gemenskaper kan ge stöd, men människor upplever religion på olika sätt.",
                 "grade": 3,
-                "difficulty": 1,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 2,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               }
             ],
             "passPercent": 80
@@ -15492,176 +15492,176 @@
           "practiceQuestions": [
             {
               "id": "religion-reviewed-g5-b4-q1",
-              "question": "En elev måste välja mellan att hålla ett löfte och att hjälpa någon som behöver stöd. Vad kan situationen vara? Motivera ditt val.",
-              "answer": "etiskt dilemma",
+              "question": "Vilken helig text är central inom judendomen?",
+              "answer": "Toran",
               "options": [
-                "etiskt dilemma",
-                "primärkälla",
-                "nederbörd",
-                "omkrets"
+                "Toran",
+                "Koranen",
+                "Bibeln",
+                "Veda"
               ],
               "correctIndex": 0,
-              "explanation": "Ett etiskt dilemma innebär att viktiga värden eller skyldigheter står i konflikt.",
+              "explanation": "Toran är central i judendomen och ingår i den hebreiska Bibeln.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b4-q2",
-              "question": "Varför kan en religiös symbol betyda mycket för en grupp människor? Motivera ditt val.",
-              "answer": "symbol",
+              "question": "Vilken bok är central inom kristendomen?",
+              "answer": "Bibeln",
               "options": [
-                "omkrets",
-                "verb",
-                "temperatur",
-                "symbol"
+                "Koranen",
+                "Bibeln",
+                "Toran",
+                "Tripitaka"
               ],
-              "correctIndex": 3,
-              "explanation": "En symbol kan uttrycka tro, tillhörighet eller en berättelse; betydelsen beror på sammanhanget.",
+              "correctIndex": 1,
+              "explanation": "Bibeln innehåller Gamla och Nya testamentet.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b4-q3",
-              "question": "En familj följer en tradition som påminner om en viktig berättelse. Vilket begrepp passar? Motivera ditt val.",
-              "answer": "högtid",
+              "question": "Vilken helig skrift är central inom islam?",
+              "answer": "Koranen",
               "options": [
-                "källkritik",
-                "division",
-                "högtid",
-                "longitud"
+                "Toran",
+                "Veda",
+                "Koranen",
+                "Bibeln"
               ],
               "correctIndex": 2,
-              "explanation": "En religiös högtid kan uppmärksamma viktiga händelser, idéer och gemenskap.",
+              "explanation": "Koranen är islams heliga skrift.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b4-q4",
-              "question": "Varför betyder sekulär inte automatiskt att alla människor är ateister? Motivera ditt val.",
-              "answer": "sekulär",
+              "question": "Vad är Vesak i många buddhistiska traditioner?",
+              "answer": "En högtid kopplad till Buddhas liv",
               "options": [
-                "helig text",
-                "sekulär",
-                "pilgrimsresa",
-                "ritual"
+                "En muslimsk fastemånad",
+                "En judisk veckovilodag",
+                "En kristen högtid för Jesu födelse",
+                "En högtid kopplad till Buddhas liv"
               ],
-              "correctIndex": 1,
-              "explanation": "Sekulär betyder att något inte är religiöst eller inte styrs av religion.",
+              "correctIndex": 3,
+              "explanation": "Vesak uppmärksammar händelser i Buddhas liv; firandet varierar mellan traditioner.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b4-q5",
-              "question": "Varför är religionsfrihet viktig i ett samhälle med olika övertygelser? Motivera ditt val.",
-              "answer": "religionsfrihet",
+              "question": "Vad förknippas Diwali ofta med?",
+              "answer": "Ljus och berättelser om det godas seger",
               "options": [
-                "religionsfrihet",
-                "att alla måste följa samma tro",
-                "att bara majoriteten får välja",
-                "att religion alltid ska förbjudas"
+                "Ljus och berättelser om det godas seger",
+                "Fastan före påsk",
+                "Enbart en judisk vilodag",
+                "Bara en kristen gudstjänst"
               ],
               "correctIndex": 0,
-              "explanation": "Religionsfrihet innebär rätt att ha, byta eller avstå från religion.",
+              "explanation": "Diwali firas på olika sätt och har flera betydelser inom och mellan traditioner.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "religion-reviewed-g5-b4-q6",
-                "question": "En person funderar på vad som gör livet meningsfullt och hur människor bör leva. Vilket begrepp passar? Motivera ditt val.",
-                "answer": "livsåskådning",
+                "question": "Vad innebär hajj inom islam?",
+                "answer": "En vallfärd till Mecka",
                 "options": [
-                  "väderstreck",
-                  "naturresurs",
-                  "ordklass",
-                  "livsåskådning"
+                  "En veckovis vilodag",
+                  "En vallfärd till Mecka",
+                  "En bok med kristna evangelier",
+                  "En buddhistisk meditationsteknik"
                 ],
-                "correctIndex": 3,
-                "explanation": "En livsåskådning handlar om grundläggande tankar om livet, människan och vad som är viktigt.",
+                "correctIndex": 1,
+                "explanation": "Hajj är en viktig vallfärd för muslimer som har möjlighet att genomföra den.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b4-q7",
-                "question": "En religiös gemenskap följer en bestämd handling med särskild betydelse. Vilket begrepp passar? Motivera ditt val.",
-                "answer": "ritual",
+                "question": "Vad betyder zakat inom islam?",
+                "answer": "Att ge till behövande som en religiös skyldighet",
                 "options": [
-                  "tidslinje",
-                  "väderkarta",
-                  "ritual",
-                  "naturresurs"
+                  "Att fasta varje fredag",
+                  "Att läsa enbart historieböcker",
+                  "Att ge till behövande som en religiös skyldighet",
+                  "Att resa till Jerusalem varje år"
                 ],
                 "correctIndex": 2,
-                "explanation": "En ritual är en handling som följer ett mönster och har särskild betydelse.",
+                "explanation": "Zakat är en form av allmosa och en av islams fem pelare.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b4-q8",
-                "question": "Vad gör att en text kan räknas som helig inom en tradition? Motivera ditt val.",
-                "answer": "helig text",
+                "question": "Vad betyder puja i många hinduiska traditioner?",
+                "answer": "En form av tillbedjan eller religiös vördnad",
                 "options": [
-                  "historisk tidslinje",
-                  "helig text",
-                  "väderkarta",
-                  "räkneuttryck"
+                  "En judisk helig text",
+                  "En muslimsk fastemånad",
+                  "En kristen trosbekännelse",
+                  "En form av tillbedjan eller religiös vördnad"
                 ],
-                "correctIndex": 1,
-                "explanation": "En helig text har särskild religiös betydelse inom en tradition.",
+                "correctIndex": 3,
+                "explanation": "Puja kan omfatta böner, offergåvor och andra uttryck för vördnad.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b4-q9",
-                "question": "Vad skiljer en pilgrimsresa från en resa som enbart görs för nöjes skull? Motivera ditt val.",
-                "answer": "pilgrimsresa",
+                "question": "Vad betyder ahimsa i flera indiska religiösa traditioner?",
+                "answer": "Att inte skada levande varelser",
                 "options": [
-                  "pilgrimsresa",
-                  "urbanisering",
-                  "division",
-                  "nederbörd"
+                  "Att inte skada levande varelser",
+                  "Att alla måste ha samma tro",
+                  "Att avstå från alla högtider",
+                  "Att aldrig läsa heliga texter"
                 ],
                 "correctIndex": 0,
-                "explanation": "En pilgrimsresa går till en plats med religiös eller andlig betydelse.",
+                "explanation": "Ahimsa är en viktig idé om icke-våld i bland annat hinduism, buddhism och jainism.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b4-q10",
-                "question": "Varför räcker det inte alltid att bara säga vad man tycker i en etisk fråga? Motivera ditt val.",
-                "answer": "etik",
+                "question": "Vad handlar de fyra ädla sanningarna inom buddhismen bland annat om?",
+                "answer": "Lidande, dess orsaker och vägen mot att upphöra med det",
                 "options": [
-                  "geometri",
-                  "klimat",
-                  "källkritik",
-                  "etik"
+                  "Hur man bygger en synagoga",
+                  "Lidande, dess orsaker och vägen mot att upphöra med det",
+                  "Enbart regler för fasta",
+                  "Hur man väljer en kung"
                 ],
-                "correctIndex": 3,
-                "explanation": "Etik handlar om hur människor bör handla och resonera om rätt och fel.",
+                "correctIndex": 1,
+                "explanation": "De fyra ädla sanningarna är centrala i buddhistisk lära.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               }
             ],
             "passPercent": 80
@@ -15679,176 +15679,176 @@
           "practiceQuestions": [
             {
               "id": "religion-reviewed-g5-b5-q1",
-              "question": "En grupp samlas varje år för att uppmärksamma en viktig religiös händelse. Vad kan det vara? Motivera ditt val.",
-              "answer": "högtid",
+              "question": "Vad kallas tron på en gud?",
+              "answer": "Monoteism",
               "options": [
-                "longitud",
-                "källkritik",
-                "division",
-                "högtid"
+                "Polyteism",
+                "Ateism",
+                "Monoteism",
+                "Sekularism"
               ],
-              "correctIndex": 3,
-              "explanation": "En religiös högtid kan uppmärksamma viktiga händelser, idéer och gemenskap.",
+              "correctIndex": 2,
+              "explanation": "Monoteism betyder tro på en gud.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b5-q2",
-              "question": "Vad betyder det att en institution är sekulär? Motivera ditt val.",
-              "answer": "sekulär",
+              "question": "Vad kallas tron på flera gudar?",
+              "answer": "Polyteism",
               "options": [
-                "ritual",
-                "helig text",
-                "sekulär",
-                "pilgrimsresa"
+                "Monoteism",
+                "Ateism",
+                "Agnosticism",
+                "Polyteism"
               ],
-              "correctIndex": 2,
-              "explanation": "Sekulär betyder att något inte är religiöst eller inte styrs av religion.",
+              "correctIndex": 3,
+              "explanation": "Polyteism betyder tro på flera gudar.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b5-q3",
-              "question": "En skola ska beskriva olika religioner utan att tvinga elever att tro. Vilken princip är central? Motivera ditt val.",
-              "answer": "religionsfrihet",
+              "question": "Vad betyder ateism i vanlig användning?",
+              "answer": "Att inte tro på någon gud",
               "options": [
-                "att religion alltid ska förbjudas",
-                "religionsfrihet",
-                "att alla måste följa samma tro",
-                "att bara majoriteten får välja"
+                "Att inte tro på någon gud",
+                "Att tro på många gudar",
+                "Att tillhöra alla religioner",
+                "Att alltid vara emot religiösa människor"
               ],
-              "correctIndex": 1,
-              "explanation": "Religionsfrihet innebär rätt att ha, byta eller avstå från religion.",
+              "correctIndex": 0,
+              "explanation": "Ateism handlar om gudstro; det säger inte automatiskt vad en person tycker i andra frågor.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b5-q4",
-              "question": "En person beskriver sina grundläggande tankar om livet och världen. Vad beskriver personen? Motivera ditt val.",
-              "answer": "livsåskådning",
+              "question": "Varför ska man inte anta att alla inom en religion tolkar texter likadant?",
+              "answer": "Traditioner, erfarenheter och tolkningar kan variera",
               "options": [
-                "livsåskådning",
-                "väderstreck",
-                "naturresurs",
-                "ordklass"
+                "Alla texter har bara en möjlig tolkning",
+                "Traditioner, erfarenheter och tolkningar kan variera",
+                "Ingen religion har några texter",
+                "Alla troende bor på samma plats"
               ],
-              "correctIndex": 0,
-              "explanation": "En livsåskådning handlar om grundläggande tankar om livet, människan och vad som är viktigt.",
+              "correctIndex": 1,
+              "explanation": "Det finns ofta olika tolkningar och praktiker inom samma religion.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g5-b5-q5",
-              "question": "Vad skiljer ofta en ritual från en helt slumpmässig handling? Motivera ditt val.",
-              "answer": "ritual",
+              "question": "Vad kan religionsdialog bidra till?",
+              "answer": "Ökad förståelse genom samtal mellan människor med olika religioner",
               "options": [
-                "naturresurs",
-                "tidslinje",
-                "väderkarta",
-                "ritual"
+                "Att alla måste byta religion",
+                "Att skillnader alltid försvinner",
+                "Ökad förståelse genom samtal mellan människor med olika religioner",
+                "Att en grupp får bestämma över alla andra"
               ],
-              "correctIndex": 3,
-              "explanation": "En ritual är en handling som följer ett mönster och har särskild betydelse.",
+              "correctIndex": 2,
+              "explanation": "Religionsdialog syftar till förståelse och samtal, inte att alla ska bli lika.",
               "grade": 5,
-              "difficulty": 2,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 3,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "religion-reviewed-g5-b5-q6",
-                "question": "En bok har särskild religiös betydelse för en grupp troende. Vilket begrepp passar? Motivera ditt val.",
-                "answer": "helig text",
+                "question": "Vad studerar religionsvetenskap?",
+                "answer": "Religioner och religiösa uttryck med undersökande metoder",
                 "options": [
-                  "räkneuttryck",
-                  "historisk tidslinje",
-                  "helig text",
-                  "väderkarta"
+                  "Bara hur man ska tro",
+                  "Endast väder och klimat",
+                  "Enbart matematiska formler",
+                  "Religioner och religiösa uttryck med undersökande metoder"
                 ],
-                "correctIndex": 2,
-                "explanation": "En helig text har särskild religiös betydelse inom en tradition.",
+                "correctIndex": 3,
+                "explanation": "Religionsvetenskap studerar religioner utan att kräva att forskaren själv tror.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b5-q7",
-                "question": "Varför gör vissa människor en pilgrimsresa? Motivera ditt val.",
-                "answer": "pilgrimsresa",
+                "question": "Vad är en fördom?",
+                "answer": "En förenklad uppfattning om en grupp utan tillräcklig grund",
                 "options": [
-                  "nederbörd",
-                  "pilgrimsresa",
-                  "urbanisering",
-                  "division"
+                  "En förenklad uppfattning om en grupp utan tillräcklig grund",
+                  "En noggrant kontrollerad historisk källa",
+                  "En religiös högtid",
+                  "En neutral mätning"
                 ],
-                "correctIndex": 1,
-                "explanation": "En pilgrimsresa går till en plats med religiös eller andlig betydelse.",
+                "correctIndex": 0,
+                "explanation": "Fördomar kan leda till orättvisa bedömningar av människor.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b5-q8",
-                "question": "Vilket ämne hjälper oss att resonera om rätt och fel i svåra situationer? Motivera ditt val.",
-                "answer": "etik",
+                "question": "Varför kan en religiös sed också påverkas av kultur och familj?",
+                "answer": "Traditioner formas av både religion, historia och lokala vanor",
                 "options": [
-                  "etik",
-                  "geometri",
-                  "klimat",
-                  "källkritik"
+                  "Alla seder kommer från en enda bok",
+                  "Traditioner formas av både religion, historia och lokala vanor",
+                  "Kultur påverkar aldrig vardagen",
+                  "Alla familjer följer samma traditioner"
                 ],
-                "correctIndex": 0,
-                "explanation": "Etik handlar om hur människor bör handla och resonera om rätt och fel.",
+                "correctIndex": 1,
+                "explanation": "Religiösa och kulturella traditioner kan samspela men är inte alltid samma sak.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b5-q9",
-                "question": "En person hamnar mellan två skyldigheter som båda känns viktiga. Vad beskriver situationen? Motivera ditt val.",
-                "answer": "etiskt dilemma",
+                "question": "Varför kan två personer tolka samma heliga text olika?",
+                "answer": "De kan utgå från olika traditioner, erfarenheter och sammanhang",
                 "options": [
-                  "primärkälla",
-                  "nederbörd",
-                  "omkrets",
-                  "etiskt dilemma"
+                  "En av dem måste alltid ljuga",
+                  "Texter kan aldrig tolkas",
+                  "De kan utgå från olika traditioner, erfarenheter och sammanhang",
+                  "Alla läsare har identiska erfarenheter"
                 ],
-                "correctIndex": 3,
-                "explanation": "Ett etiskt dilemma innebär att viktiga värden eller skyldigheter står i konflikt.",
+                "correctIndex": 2,
+                "explanation": "Tolkning påverkas bland annat av språk, tradition och livserfarenhet.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g5-b5-q10",
-                "question": "En enkel bild representerar en större idé. Vad kallas en sådan representation? Motivera ditt val.",
-                "answer": "symbol",
+                "question": "Vad innebär det att en religion har olika riktningar eller inriktningar?",
+                "answer": "Anhängare kan skilja sig åt i tolkningar och religiös praktik",
                 "options": [
-                  "verb",
-                  "temperatur",
-                  "symbol",
-                  "omkrets"
+                  "Alla anhängare följer exakt samma regler",
+                  "Religionen saknar helt historia",
+                  "Alla riktningar måste vara olika religioner",
+                  "Anhängare kan skilja sig åt i tolkningar och religiös praktik"
                 ],
-                "correctIndex": 2,
-                "explanation": "En symbol kan uttrycka tro, tillhörighet eller en berättelse; betydelsen beror på sammanhanget.",
+                "correctIndex": 3,
+                "explanation": "Många religioner rymmer olika riktningar och sätt att praktisera tron.",
                 "grade": 5,
-                "difficulty": 2,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 3,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               }
             ],
             "passPercent": 80
@@ -16427,176 +16427,176 @@
           "practiceQuestions": [
             {
               "id": "religion-reviewed-g6-b4-q1",
-              "question": "En elev måste välja mellan att hålla ett löfte och att hjälpa någon som behöver stöd. Vad kan situationen vara? Väg in både rättigheter och sammanhang.",
-              "answer": "etiskt dilemma",
+              "question": "Vad är skillnaden mellan en sekulär stat och en person som inte tror på någon gud?",
+              "answer": "En sekulär stat styrs inte av en religion; en persons gudstro är en separat fråga",
               "options": [
-                "primärkälla",
-                "nederbörd",
-                "omkrets",
-                "etiskt dilemma"
+                "En sekulär stat styrs inte av en religion; en persons gudstro är en separat fråga",
+                "De betyder alltid exakt samma sak",
+                "En sekulär stat förbjuder all religion",
+                "En person som inte tror styr alltid staten"
               ],
-              "correctIndex": 3,
-              "explanation": "Ett etiskt dilemma innebär att viktiga värden eller skyldigheter står i konflikt.",
+              "correctIndex": 0,
+              "explanation": "Sekularism beskriver statens förhållande till religion, inte vad varje invånare tror.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b4-q2",
-              "question": "Varför kan en religiös symbol betyda mycket för en grupp människor? Välj den mest precisa förklaringen.",
-              "answer": "symbol",
+              "question": "Hur kan religiös identitet samspela med andra delar av en människas identitet?",
+              "answer": "Den kan samspela med familj, språk, kultur och personliga erfarenheter",
               "options": [
-                "verb",
-                "temperatur",
-                "symbol",
-                "omkrets"
+                "Den bestämmer alltid allt om en person",
+                "Den kan samspela med familj, språk, kultur och personliga erfarenheter",
+                "Den kan aldrig förändras",
+                "Alla med samma religion har samma identitet"
               ],
-              "correctIndex": 2,
-              "explanation": "En symbol kan uttrycka tro, tillhörighet eller en berättelse; betydelsen beror på sammanhanget.",
+              "correctIndex": 1,
+              "explanation": "Identitet formas av flera faktorer och ser olika ut för olika människor.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b4-q3",
-              "question": "En familj följer en tradition som påminner om en viktig berättelse. Vilket begrepp passar? Bedöm påståendet utifrån ämneskunskap.",
-              "answer": "högtid",
+              "question": "Vad är ett mål med religionsdialog?",
+              "answer": "Att skapa förståelse genom samtal trots skillnader",
               "options": [
-                "division",
-                "högtid",
-                "longitud",
-                "källkritik"
+                "Att tvinga alla att enas om samma tro",
+                "Att bevisa att en religion är bäst",
+                "Att skapa förståelse genom samtal trots skillnader",
+                "Att undvika att lyssna på andra"
               ],
-              "correctIndex": 1,
-              "explanation": "En religiös högtid kan uppmärksamma viktiga händelser, idéer och gemenskap.",
+              "correctIndex": 2,
+              "explanation": "Dialog handlar om att lyssna och förstå, inte att alla måste hålla med.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b4-q4",
-              "question": "Varför betyder sekulär inte automatiskt att alla människor är ateister? Skilj mellan begreppet och närliggande idéer.",
-              "answer": "sekulär",
+              "question": "Varför är påståendet ”alla anhängare av en religion tror likadant” missvisande?",
+              "answer": "Det bortser från variation mellan individer och traditioner",
               "options": [
-                "sekulär",
-                "pilgrimsresa",
-                "ritual",
-                "helig text"
+                "Alla religioner saknar traditioner",
+                "Religiösa människor har aldrig gemensamma idéer",
+                "Det finns bara en religion i världen",
+                "Det bortser från variation mellan individer och traditioner"
               ],
-              "correctIndex": 0,
-              "explanation": "Sekulär betyder att något inte är religiöst eller inte styrs av religion.",
+              "correctIndex": 3,
+              "explanation": "Människor tolkar och praktiserar traditioner på olika sätt.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b4-q5",
-              "question": "Varför är religionsfrihet viktig i ett samhälle med olika övertygelser? Motivera varför alternativen inte passar lika bra.",
-              "answer": "religionsfrihet",
+              "question": "Vad studerar religionsvetenskap?",
+              "answer": "Religioner, texter, praktiker och samhällsroller med undersökande metoder",
               "options": [
-                "att alla måste följa samma tro",
-                "att bara majoriteten får välja",
-                "att religion alltid ska förbjudas",
-                "religionsfrihet"
+                "Religioner, texter, praktiker och samhällsroller med undersökande metoder",
+                "Hur man väljer vilken religion som är sann",
+                "Bara religiösa ceremonier inifrån tron",
+                "Enbart kyrkors byggnadsteknik"
               ],
-              "correctIndex": 3,
-              "explanation": "Religionsfrihet innebär rätt att ha, byta eller avstå från religion.",
+              "correctIndex": 0,
+              "explanation": "Religionsvetenskap undersöker religioner analytiskt och kräver inte personlig tro.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "religion-reviewed-g6-b4-q6",
-                "question": "En person funderar på vad som gör livet meningsfullt och hur människor bör leva. Vilket begrepp passar? Väg in både rättigheter och sammanhang.",
-                "answer": "livsåskådning",
+                "question": "Vad är skillnaden mellan monoteism och polyteism?",
+                "answer": "Monoteism avser tro på en gud och polyteism tro på flera gudar",
                 "options": [
-                  "naturresurs",
-                  "ordklass",
-                  "livsåskådning",
-                  "väderstreck"
+                  "Monoteism betyder ingen religion och polyteism betyder en religion",
+                  "Monoteism avser tro på en gud och polyteism tro på flera gudar",
+                  "Båda betyder alltid ateism",
+                  "Polyteism betyder att alla gudar förnekas"
                 ],
-                "correctIndex": 2,
-                "explanation": "En livsåskådning handlar om grundläggande tankar om livet, människan och vad som är viktigt.",
+                "correctIndex": 1,
+                "explanation": "Begreppen beskriver olika föreställningar om antal gudar.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b4-q7",
-                "question": "En religiös gemenskap följer en bestämd handling med särskild betydelse. Vilket begrepp passar? Välj den mest precisa förklaringen.",
-                "answer": "ritual",
+                "question": "Vad beskriver agnosticism i en vanlig användning?",
+                "answer": "En hållning där man menar att man inte vet om en gud finns",
                 "options": [
-                  "väderkarta",
-                  "ritual",
-                  "naturresurs",
-                  "tidslinje"
+                  "Tro på många gudar",
+                  "En religiös högtid",
+                  "En hållning där man menar att man inte vet om en gud finns",
+                  "En helig byggnad"
                 ],
-                "correctIndex": 1,
-                "explanation": "En ritual är en handling som följer ett mönster och har särskild betydelse.",
+                "correctIndex": 2,
+                "explanation": "Agnosticism handlar ofta om kunskap eller osäkerhet kring gudars existens.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b4-q8",
-                "question": "Vad gör att en text kan räknas som helig inom en tradition? Bedöm påståendet utifrån ämneskunskap.",
-                "answer": "helig text",
+                "question": "Hur kan stereotyper om religiösa grupper skada människor?",
+                "answer": "De kan leda till orättvis behandling och felaktiga antaganden",
                 "options": [
-                  "helig text",
-                  "väderkarta",
-                  "räkneuttryck",
-                  "historisk tidslinje"
+                  "De garanterar att alla blir förstådda",
+                  "De gör alla traditioner identiska",
+                  "De ersätter behovet av kunskap",
+                  "De kan leda till orättvis behandling och felaktiga antaganden"
                 ],
-                "correctIndex": 0,
-                "explanation": "En helig text har särskild religiös betydelse inom en tradition.",
+                "correctIndex": 3,
+                "explanation": "Stereotyper förenklar människor och kan bidra till diskriminering.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b4-q9",
-                "question": "Vad skiljer en pilgrimsresa från en resa som enbart görs för nöjes skull? Skilj mellan begreppet och närliggande idéer.",
-                "answer": "pilgrimsresa",
+                "question": "Vad menas med religiös diskriminering?",
+                "answer": "Orättvis behandling på grund av religion eller övertygelse",
                 "options": [
-                  "urbanisering",
-                  "division",
-                  "nederbörd",
-                  "pilgrimsresa"
+                  "Orättvis behandling på grund av religion eller övertygelse",
+                  "Att jämföra två heliga texter",
+                  "Att fira en högtid",
+                  "Att studera religion i skolan"
                 ],
-                "correctIndex": 3,
-                "explanation": "En pilgrimsresa går till en plats med religiös eller andlig betydelse.",
+                "correctIndex": 0,
+                "explanation": "Diskriminering innebär att människor behandlas sämre av ett otillåtet eller orättvist skäl.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b4-q10",
-                "question": "Varför räcker det inte alltid att bara säga vad man tycker i en etisk fråga? Motivera varför alternativen inte passar lika bra.",
-                "answer": "etik",
+                "question": "Varför kan heliga texter tolkas olika inom samma tradition?",
+                "answer": "Språk, historiskt sammanhang, erfarenheter och religiösa riktningar kan påverka",
                 "options": [
-                  "klimat",
-                  "källkritik",
-                  "etik",
-                  "geometri"
+                  "Alla texter har bara en mening för alla",
+                  "Språk, historiskt sammanhang, erfarenheter och religiösa riktningar kan påverka",
+                  "Texter kan inte läsas i sitt sammanhang",
+                  "Tolkningar bestäms alltid av vädret"
                 ],
-                "correctIndex": 2,
-                "explanation": "Etik handlar om hur människor bör handla och resonera om rätt och fel.",
+                "correctIndex": 1,
+                "explanation": "Tolkningar kan skilja sig utan att alla inom traditionen tänker likadant.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               }
             ],
             "passPercent": 80
@@ -16614,176 +16614,176 @@
           "practiceQuestions": [
             {
               "id": "religion-reviewed-g6-b5-q1",
-              "question": "En grupp samlas varje år för att uppmärksamma en viktig religiös händelse. Vad kan det vara? Väg in både rättigheter och sammanhang.",
-              "answer": "högtid",
+              "question": "Varför är Jerusalem en viktig stad för flera religioner?",
+              "answer": "Den har religiös betydelse inom judendom, kristendom och islam",
               "options": [
-                "källkritik",
-                "division",
-                "högtid",
-                "longitud"
+                "Den är en helig stad endast för buddhismen",
+                "Den har ingen religiös betydelse",
+                "Den har religiös betydelse inom judendom, kristendom och islam",
+                "Alla religioner har samma berättelse om staden"
               ],
               "correctIndex": 2,
-              "explanation": "En religiös högtid kan uppmärksamma viktiga händelser, idéer och gemenskap.",
+              "explanation": "Olika traditioner knyter olika berättelser och platser till Jerusalem.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b5-q2",
-              "question": "Vad betyder det att en institution är sekulär? Välj den mest precisa förklaringen.",
-              "answer": "sekulär",
+              "question": "Vilken texttradition innehåller Veda, som är viktig inom hinduismen?",
+              "answer": "Hinduismens heliga texter",
               "options": [
-                "helig text",
-                "sekulär",
-                "pilgrimsresa",
-                "ritual"
+                "Islams heliga skrift",
+                "Kristendomens Nya testamente",
+                "En judisk högtid",
+                "Hinduismens heliga texter"
               ],
-              "correctIndex": 1,
-              "explanation": "Sekulär betyder att något inte är religiöst eller inte styrs av religion.",
+              "correctIndex": 3,
+              "explanation": "Veda är en grupp gamla heliga texter som har stor betydelse i hinduistiska traditioner.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b5-q3",
-              "question": "En skola ska beskriva olika religioner utan att tvinga elever att tro. Vilken princip är central? Bedöm påståendet utifrån ämneskunskap.",
-              "answer": "religionsfrihet",
+              "question": "Vem var Siddhartha Gautama enligt buddhistisk tradition?",
+              "answer": "Läraren som blev känd som Buddha",
               "options": [
-                "religionsfrihet",
-                "att alla måste följa samma tro",
-                "att bara majoriteten får välja",
-                "att religion alltid ska förbjudas"
+                "Läraren som blev känd som Buddha",
+                "En kung som grundade islam",
+                "En profet inom judendomen",
+                "En romersk kejsare"
               ],
               "correctIndex": 0,
-              "explanation": "Religionsfrihet innebär rätt att ha, byta eller avstå från religion.",
+              "explanation": "Buddha betyder ungefär den upplyste; hans lära blev central för buddhismen.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b5-q4",
-              "question": "En person beskriver sina grundläggande tankar om livet och världen. Vad beskriver personen? Skilj mellan begreppet och närliggande idéer.",
-              "answer": "livsåskådning",
+              "question": "Vad syftar samsara ofta på inom hinduism och buddhism?",
+              "answer": "Kretsloppet av återfödelse",
               "options": [
-                "väderstreck",
-                "naturresurs",
-                "ordklass",
-                "livsåskådning"
+                "En särskild helig byggnad",
+                "Kretsloppet av återfödelse",
+                "En veckovis vilodag",
+                "En bok med kristna evangelier"
               ],
-              "correctIndex": 3,
-              "explanation": "En livsåskådning handlar om grundläggande tankar om livet, människan och vad som är viktigt.",
+              "correctIndex": 1,
+              "explanation": "Begreppet används i flera indiska religiösa traditioner, men förklaras inte helt identiskt i alla.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             },
             {
               "id": "religion-reviewed-g6-b5-q5",
-              "question": "Vad skiljer ofta en ritual från en helt slumpmässig handling? Motivera varför alternativen inte passar lika bra.",
-              "answer": "ritual",
+              "question": "Vad handlar karma om i flera indiska religiösa traditioner?",
+              "answer": "Att handlingar får konsekvenser",
               "options": [
-                "tidslinje",
-                "väderkarta",
-                "ritual",
-                "naturresurs"
+                "Att alla människor har samma tro",
+                "Att man måste resa till Mecka",
+                "Att handlingar får konsekvenser",
+                "Att en helig text aldrig får tolkas"
               ],
               "correctIndex": 2,
-              "explanation": "En ritual är en handling som följer ett mönster och har särskild betydelse.",
+              "explanation": "Karma handlar om handlingars följder, men detaljerna skiljer sig mellan traditioner.",
               "grade": 6,
-              "difficulty": 3,
-              "source": "religion-audit-v1",
-              "reviewStatus": "reviewed_draft"
+              "difficulty": 4,
+              "source": "religion-topic-diversity-2026-12",
+              "reviewStatus": "reviewed_subject_specific"
             }
           ],
           "diagnostic": {
             "questions": [
               {
                 "id": "religion-reviewed-g6-b5-q6",
-                "question": "En bok har särskild religiös betydelse för en grupp troende. Vilket begrepp passar? Väg in både rättigheter och sammanhang.",
-                "answer": "helig text",
+                "question": "Vad uppmärksammar Eid al-Fitr?",
+                "answer": "Att fastemånaden Ramadan är slut",
                 "options": [
-                  "historisk tidslinje",
-                  "helig text",
-                  "väderkarta",
-                  "räkneuttryck"
+                  "Buddhas födelse i alla traditioner",
+                  "Jesu födelse",
+                  "Den judiska veckovilodagen",
+                  "Att fastemånaden Ramadan är slut"
                 ],
-                "correctIndex": 1,
-                "explanation": "En helig text har särskild religiös betydelse inom en tradition.",
+                "correctIndex": 3,
+                "explanation": "Eid al-Fitr firas av många muslimer efter Ramadan.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b5-q7",
-                "question": "Varför gör vissa människor en pilgrimsresa? Välj den mest precisa förklaringen.",
-                "answer": "pilgrimsresa",
+                "question": "Vad är shabbat inom judendomen?",
+                "answer": "En veckovis vilodag som börjar fredag kväll",
                 "options": [
-                  "pilgrimsresa",
-                  "urbanisering",
-                  "division",
-                  "nederbörd"
+                  "En veckovis vilodag som börjar fredag kväll",
+                  "En fastemånad inom islam",
+                  "En buddhistisk helig text",
+                  "En kristen högtid för Jesu uppståndelse"
                 ],
                 "correctIndex": 0,
-                "explanation": "En pilgrimsresa går till en plats med religiös eller andlig betydelse.",
+                "explanation": "Shabbat är en central vilodag i judendomen och varar från fredag kväll till lördag kväll.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b5-q8",
-                "question": "Vilket ämne hjälper oss att resonera om rätt och fel i svåra situationer? Bedöm påståendet utifrån ämneskunskap.",
-                "answer": "etik",
+                "question": "Vad firar kristna vid påsk?",
+                "answer": "Jesu död och uppståndelse enligt kristen tro",
                 "options": [
-                  "geometri",
-                  "klimat",
-                  "källkritik",
-                  "etik"
+                  "Att Ramadan börjar",
+                  "Jesu död och uppståndelse enligt kristen tro",
+                  "Buddhas upplysning i alla traditioner",
+                  "Att Toran skrevs"
                 ],
-                "correctIndex": 3,
-                "explanation": "Etik handlar om hur människor bör handla och resonera om rätt och fel.",
+                "correctIndex": 1,
+                "explanation": "Påskens berättelser och betydelse är centrala i kristendomen.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b5-q9",
-                "question": "En person hamnar mellan två skyldigheter som båda känns viktiga. Vad beskriver situationen? Skilj mellan begreppet och närliggande idéer.",
-                "answer": "etiskt dilemma",
+                "question": "Varför kan samma religiösa högtid firas på olika sätt?",
+                "answer": "Lokala traditioner, familjer och religiösa riktningar kan skilja sig åt",
                 "options": [
-                  "nederbörd",
-                  "omkrets",
-                  "etiskt dilemma",
-                  "primärkälla"
+                  "Alla högtider har samma regler överallt",
+                  "Högtider påverkas aldrig av kultur",
+                  "Lokala traditioner, familjer och religiösa riktningar kan skilja sig åt",
+                  "Alla anhängare måste fira på exakt samma sätt"
                 ],
                 "correctIndex": 2,
-                "explanation": "Ett etiskt dilemma innebär att viktiga värden eller skyldigheter står i konflikt.",
+                "explanation": "Religiösa högtider har ofta gemensamma teman men varierar i praktik och betydelse.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               },
               {
                 "id": "religion-reviewed-g6-b5-q10",
-                "question": "En enkel bild representerar en större idé. Vad kallas en sådan representation? Motivera varför alternativen inte passar lika bra.",
-                "answer": "symbol",
+                "question": "Hur kan en jämförelse mellan religioner göras utan att rangordna människor?",
+                "answer": "Undersöka likheter, skillnader och variation med respekt för sammanhang",
                 "options": [
-                  "temperatur",
-                  "symbol",
-                  "omkrets",
-                  "verb"
+                  "Välja vilken grupp som är bäst",
+                  "Utgå från stereotyper",
+                  "Anta att alla anhängare tycker lika",
+                  "Undersöka likheter, skillnader och variation med respekt för sammanhang"
                 ],
-                "correctIndex": 1,
-                "explanation": "En symbol kan uttrycka tro, tillhörighet eller en berättelse; betydelsen beror på sammanhanget.",
+                "correctIndex": 3,
+                "explanation": "Saklig jämförelse fokuserar på idéer och praktiker utan att värdera människors värde.",
                 "grade": 6,
-                "difficulty": 3,
-                "source": "religion-audit-v1",
-                "reviewStatus": "reviewed_draft"
+                "difficulty": 4,
+                "source": "religion-topic-diversity-2026-12",
+                "reviewStatus": "reviewed_subject_specific"
               }
             ],
             "passPercent": 80
