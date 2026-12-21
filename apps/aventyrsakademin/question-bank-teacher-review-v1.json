@@ -36470,7 +36470,7 @@
                   "Fler kunde bo mer permanent"
                 ],
                 "correctIndex": 3,
-                "explanation": "",
+                "explanation": "Jordbruk och djurhållning gjorde det möjligt för fler människor att stanna längre på samma plats och bygga mer bofasta samhällen.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -36479,14 +36479,14 @@
               },
               {
                 "question": "Vad kan ett gammalt mynt berätta om?",
-                "answer": "Ingenting om historien",
+                "answer": "Handel, makt eller bilder från sin tid",
                 "options": [
                   "Ingenting om historien",
                   "Handel, makt eller bilder från sin tid",
                   "Hur framtiden blir",
                   "Exakt vad alla tänkte"
                 ],
-                "correctIndex": 0,
+                "correctIndex": 1,
                 "explanation": "Föremål är historiska källor som behöver tolkas.",
                 "grade": 5,
                 "difficulty": null,
@@ -37777,7 +37777,7 @@
                   "En källa utan innehåll"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "En primärkälla kommer från den tid eller händelse som undersöks, till exempel ett brev, fotografi eller föremål från perioden.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -37794,7 +37794,7 @@
                   "Det visar ett perspektiv, inte hela bilden"
                 ],
                 "correctIndex": 3,
-                "explanation": "",
+                "explanation": "Ett brev kan ge inblick i en persons erfarenheter, men visar bara ett perspektiv och kanske inte hela händelsen.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -38568,7 +38568,7 @@
                   "För att slippa undersöka sammanhang"
                 ],
                 "correctIndex": 1,
-                "explanation": "",
+                "explanation": "Genom att jämföra källor kan historiker kontrollera uppgifter, upptäcka skillnader och se vilka perspektiv som saknas.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -38577,14 +38577,14 @@
               },
               {
                 "question": "Vad kan ett gammalt mynt berätta om?",
-                "answer": "Ingenting om historien",
+                "answer": "Handel, makt eller bilder från sin tid",
                 "options": [
                   "Hur framtiden blir",
                   "Handel, makt eller bilder från sin tid",
                   "Exakt vad alla tänkte",
                   "Ingenting om historien"
                 ],
-                "correctIndex": 3,
+                "correctIndex": 1,
                 "explanation": "Föremål är historiska källor som behöver tolkas.",
                 "grade": 6,
                 "difficulty": null,
@@ -38594,14 +38594,14 @@
               },
               {
                 "question": "Vad kallas tiden före skriftspråk i ett område?",
-                "answer": "Medeltiden överallt",
+                "answer": "Förhistorisk tid",
                 "options": [
                   "Medeltiden överallt",
                   "Förhistorisk tid",
                   "Nutid",
                   "Framtid"
                 ],
-                "correctIndex": 0,
+                "correctIndex": 1,
                 "explanation": "Förhistorisk tid är tiden före skriftliga källor i området.",
                 "grade": 6,
                 "difficulty": null,
@@ -39402,15 +39402,15 @@
               },
               {
                 "question": "Vad kan ett gammalt mynt berätta om?",
-                "answer": "Ingenting om historien",
+                "answer": "Handel, makt eller bilder från sin tid",
                 "options": [
                   "Hur framtiden blir",
                   "Ingenting om historien",
                   "Handel, makt eller bilder från sin tid",
                   "Exakt vad alla tänkte"
                 ],
-                "correctIndex": 1,
-                "explanation": "",
+                "correctIndex": 2,
+                "explanation": "Mynt kan ge ledtrådar om handel, ekonomi och vilka som hade makt. De behöver tolkas tillsammans med andra källor.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -39419,15 +39419,15 @@
               },
               {
                 "question": "Vad kallas tiden före skriftspråk i ett område?",
-                "answer": "Medeltiden överallt",
+                "answer": "Förhistorisk tid",
                 "options": [
                   "Framtid",
                   "Medeltiden överallt",
                   "Nutid",
                   "Förhistorisk tid"
                 ],
-                "correctIndex": 1,
-                "explanation": "",
+                "correctIndex": 3,
+                "explanation": "Förhistorisk tid är tiden innan människor i området började använda skriftspråk. Arkeologer kan då undersöka till exempel föremål, ben och boplatser.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
@@ -40958,7 +40958,7 @@
                   "En källa utan avsändare"
                 ],
                 "correctIndex": 2,
-                "explanation": "",
+                "explanation": "En sekundärkälla är en senare framställning som bygger på andra källor, till exempel en historiebok som tolkar äldre dokument.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "awaiting_teacher_review",
