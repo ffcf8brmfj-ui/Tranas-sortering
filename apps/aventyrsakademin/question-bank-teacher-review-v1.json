@@ -30471,104 +30471,104 @@
           "sequence": 2,
           "practiceQuestions": [
             {
-              "question": "Du ska förklara detta för en klasskamrat: Instrument som hjälper oss hitta väderstreck är en … Vilket begrepp menas?",
-              "answer": "kompass",
+              "question": "Vilket verktyg hjälper dig att hitta norr med hjälp av jordens magnetfält?",
+              "answer": "Kompass",
               "options": [
-                "linjal",
-                "klocka",
-                "termometer",
-                "kompass"
+                "Kompass",
+                "Termometer",
+                "Regnmätare",
+                "Våg"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: kompass. Instrument som hjälper oss hitta väderstreck är en …",
+              "correctIndex": 0,
+              "explanation": "En kompass visar riktning och används tillsammans med karta eller annan information.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-2-p1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Instrument som hjälper oss hitta väderstreck är en …",
-              "answer": "kompass",
+              "question": "Du går från skolan mot öster. Vilket håll har du till vänster?",
+              "answer": "Norr",
               "options": [
-                "linjal",
-                "kompass",
-                "klocka",
-                "termometer"
+                "Norr",
+                "Söder",
+                "Väster",
+                "Öster"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: kompass. Instrument som hjälper oss hitta väderstreck är en …",
+              "correctIndex": 0,
+              "explanation": "När du vänder dig mot öster ligger norr till vänster.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-2-p2"
             },
             {
-              "question": "Välj rätt begrepp. Instrument som hjälper oss hitta väderstreck är en …",
-              "answer": "kompass",
+              "question": "Vad kan en kompassros på en karta visa?",
+              "answer": "Väderstreck",
               "options": [
-                "termometer",
-                "linjal",
-                "klocka",
-                "kompass"
+                "Väderstreck",
+                "Befolkningens ålder",
+                "Årlig nederbörd",
+                "Höjden på varje hus"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: kompass. Instrument som hjälper oss hitta väderstreck är en …",
+              "correctIndex": 0,
+              "explanation": "En kompassros hjälper läsaren att orientera kartan.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-2-p3"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Instrument som hjälper oss hitta väderstreck är en …",
-              "answer": "kompass",
+              "question": "Varför kan en kompass visa fel nära en stor metallföremål eller magnet?",
+              "answer": "Magnetfältet kan påverka nålen",
               "options": [
-                "termometer",
-                "kompass",
-                "linjal",
-                "klocka"
+                "Magnetfältet kan påverka nålen",
+                "Nålen mäter temperaturen",
+                "Kartan ändrar skala",
+                "Jorden slutar rotera"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: kompass. Instrument som hjälper oss hitta väderstreck är en …",
+              "correctIndex": 0,
+              "explanation": "En kompassnål påverkas av magnetfält och kan störas av andra magneter.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-2-p4"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: En förenklad bild av ett område uppifrån är en ….",
-              "answer": "karta",
+              "question": "Vilket väderstreck ligger mellan norr och öster?",
+              "answer": "Nordost",
               "options": [
-                "tabell",
-                "berättelse",
-                "karta",
-                "kalender"
+                "Nordost",
+                "Sydväst",
+                "Sydost",
+                "Nordväst"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: karta. En förenklad bild av ett område uppifrån är en …",
+              "correctIndex": 0,
+              "explanation": "Mellan två huvudväderstreck finns mellanväderstreck som nordost.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-2-p5"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En förenklad bild av ett område uppifrån är en … Vilket begrepp menas?",
-              "answer": "karta",
+              "question": "Du vet att biblioteket ligger väster om torget. Åt vilket håll går du från torget till biblioteket?",
+              "answer": "Väster",
               "options": [
-                "karta",
-                "tabell",
-                "berättelse",
-                "kalender"
+                "Väster",
+                "Öster",
+                "Norr",
+                "Söder"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: karta. En förenklad bild av ett område uppifrån är en …",
+              "explanation": "Beskrivningen säger att biblioteket ligger väster om torget.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-2-p6"
             },
@@ -30746,104 +30746,104 @@
           "sequence": 3,
           "practiceQuestions": [
             {
-              "question": "Du ska förklara detta för en klasskamrat: Delen av kartan som förklarar symbolerna heter … Vilket begrepp menas?",
-              "answer": "teckenförklaring",
+              "question": "Vad hjälper en teckenförklaring dig att förstå på en karta?",
+              "answer": "Vad kartans symboler betyder",
               "options": [
-                "rubrik",
-                "teckenförklaring",
-                "skala",
-                "kompass"
+                "Vad kartans symboler betyder",
+                "Hur gammal kartläsaren är",
+                "Hur vädret blir i morgon",
+                "Hur många invånare varje hus har"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: teckenförklaring. Delen av kartan som förklarar symbolerna heter …",
+              "correctIndex": 0,
+              "explanation": "Teckenförklaringen kopplar symboler och färger till det de representerar.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-3-p1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Delen av kartan som förklarar symbolerna heter …",
-              "answer": "teckenförklaring",
+              "question": "På en karta visas en blå linje. Vad bör du göra innan du bestämmer vad den betyder?",
+              "answer": "Läsa teckenförklaringen",
               "options": [
-                "kompass",
-                "rubrik",
-                "skala",
-                "teckenförklaring"
+                "Läsa teckenförklaringen",
+                "Anta att det är en motorväg",
+                "Mäta lufttemperaturen",
+                "Vända kartan upp och ned"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: teckenförklaring. Delen av kartan som förklarar symbolerna heter …",
+              "correctIndex": 0,
+              "explanation": "Samma färg eller symbol kan betyda olika saker på olika kartor.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-3-p2"
             },
             {
-              "question": "Välj rätt begrepp. Delen av kartan som förklarar symbolerna heter …",
-              "answer": "teckenförklaring",
+              "question": "Varför används symboler på kartor?",
+              "answer": "För att visa information utan att rita allt i verklig storlek",
               "options": [
-                "kompass",
-                "teckenförklaring",
-                "rubrik",
-                "skala"
+                "För att visa information utan att rita allt i verklig storlek",
+                "För att göra platser omöjliga att hitta",
+                "För att alla kartor ska se likadana ut",
+                "För att ersätta skalan"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: teckenförklaring. Delen av kartan som förklarar symbolerna heter …",
+              "correctIndex": 0,
+              "explanation": "Symboler gör det möjligt att visa exempelvis vägar, byggnader och naturtyper tydligt.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-3-p3"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Delen av kartan som förklarar symbolerna heter …",
-              "answer": "teckenförklaring",
+              "question": "Vad betyder en symbol för ett sjukhus på en stadskarta?",
+              "answer": "Platsen där sjukhuset finns",
               "options": [
-                "skala",
-                "kompass",
-                "rubrik",
-                "teckenförklaring"
+                "Platsen där sjukhuset finns",
+                "Att hela staden är ett sjukhus",
+                "Hur många läkare som arbetar just nu",
+                "Att vägen är avstängd"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: teckenförklaring. Delen av kartan som förklarar symbolerna heter …",
+              "correctIndex": 0,
+              "explanation": "Kartans teckenförklaring visar vad symbolen representerar.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-3-p4"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: En hög del av landskapet kallas ofta ett ….",
-              "answer": "berg",
+              "question": "Vad är skillnaden mellan kartans titel och teckenförklaring?",
+              "answer": "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
               "options": [
-                "delta",
-                "slätt",
-                "vik",
-                "berg"
+                "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+                "De betyder exakt samma sak",
+                "Titeln visar alltid skalan",
+                "Teckenförklaringen visar bara norr"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: berg. En hög del av landskapet kallas ofta ett …",
+              "correctIndex": 0,
+              "explanation": "Titel och teckenförklaring hjälper läsaren att tolka kartans innehåll.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-3-p5"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En hög del av landskapet kallas ofta ett … Vilket begrepp menas?",
-              "answer": "berg",
+              "question": "En karta markerar nationalparker med gröna ytor. Var kontrollerar du vad färgen betyder?",
+              "answer": "I teckenförklaringen",
               "options": [
-                "delta",
-                "berg",
-                "slätt",
-                "vik"
+                "I teckenförklaringen",
+                "I kartans tryckår enbart",
+                "På kompassnålen",
+                "I väderprognosen"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: berg. En hög del av landskapet kallas ofta ett …",
+              "correctIndex": 0,
+              "explanation": "Färger och symboler behöver tolkas enligt just den kartans förklaring.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-3-p6"
             },
@@ -31021,104 +31021,104 @@
           "sequence": 4,
           "practiceQuestions": [
             {
-              "question": "Du ska förklara detta för en klasskamrat: Norr, söder, öster och väster är … Vilket begrepp menas?",
-              "answer": "väderstreck",
+              "question": "Vad kallas riktningen mellan söder och väster?",
+              "answer": "Sydväst",
               "options": [
-                "karttecken",
-                "årstider",
-                "väderstreck",
-                "molnslag"
+                "Sydväst",
+                "Nordost",
+                "Nordväst",
+                "Sydost"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: väderstreck. Norr, söder, öster och väster är …",
+              "correctIndex": 0,
+              "explanation": "Sydväst ligger mellan huvudväderstrecken söder och väster.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-4-p1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Norr, söder, öster och väster är …",
-              "answer": "väderstreck",
+              "question": "Du står vänd mot norr. Vilket väderstreck ligger bakom dig?",
+              "answer": "Söder",
               "options": [
-                "väderstreck",
-                "karttecken",
-                "årstider",
-                "molnslag"
+                "Söder",
+                "Öster",
+                "Väster",
+                "Nordost"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: väderstreck. Norr, söder, öster och väster är …",
+              "explanation": "När du står vänd mot norr ligger söder bakom dig.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-4-p2"
             },
             {
-              "question": "Välj rätt begrepp. Norr, söder, öster och väster är …",
-              "answer": "väderstreck",
+              "question": "Solen går ungefär upp i vilket väderstreck?",
+              "answer": "Öster",
               "options": [
-                "molnslag",
-                "karttecken",
-                "väderstreck",
-                "årstider"
+                "Öster",
+                "Väster",
+                "Norr",
+                "Söder"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: väderstreck. Norr, söder, öster och väster är …",
+              "correctIndex": 0,
+              "explanation": "Solen går ungefär upp i öster och ned i väster; exakt riktning varierar med årstid.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-4-p3"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Norr, söder, öster och väster är …",
-              "answer": "väderstreck",
+              "question": "Vilket väderstreck ligger mellan väster och norr?",
+              "answer": "Nordväst",
               "options": [
-                "väderstreck",
-                "molnslag",
-                "karttecken",
-                "årstider"
+                "Nordväst",
+                "Sydost",
+                "Nordost",
+                "Sydväst"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: väderstreck. Norr, söder, öster och väster är …",
+              "explanation": "Nordväst är mellanväderstrecket mellan väster och norr.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-4-p4"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Ett större område med vissa naturdrag kan kallas ett ….",
-              "answer": "landskap",
+              "question": "På en karta är norr uppåt. Vilket håll ligger till höger?",
+              "answer": "Öster",
               "options": [
-                "diagram",
-                "landskap",
-                "kompass",
-                "måttband"
+                "Öster",
+                "Väster",
+                "Söder",
+                "Nordväst"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: landskap. Ett större område med vissa naturdrag kan kallas ett …",
+              "correctIndex": 0,
+              "explanation": "På en vanlig norrvänd karta ligger öster till höger.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-4-p5"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett större område med vissa naturdrag kan kallas ett … Vilket begrepp menas?",
-              "answer": "landskap",
+              "question": "En person går först norrut och sedan österut. Vilket håll är den andra sträckan?",
+              "answer": "Öster",
               "options": [
-                "måttband",
-                "diagram",
-                "kompass",
-                "landskap"
+                "Öster",
+                "Väster",
+                "Söder",
+                "Norr"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: landskap. Ett större område med vissa naturdrag kan kallas ett …",
+              "correctIndex": 0,
+              "explanation": "Öster är riktningen mot höger på en vanlig norrvänd karta.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-4-p6"
             },
@@ -31296,104 +31296,104 @@
           "sequence": 5,
           "practiceQuestions": [
             {
-              "question": "Vad är en orsak till att människor flyttar från ett land?",
-              "answer": "Arbete, studier, familj eller säkerhet",
+              "question": "Vilket kan vara en orsak till att människor lämnar ett område?",
+              "answer": "Krig eller brist på försörjning",
               "options": [
-                "Alla flyttar av samma skäl",
-                "Ingen flyttar frivilligt",
-                "Endast vädret",
-                "Arbete, studier, familj eller säkerhet"
+                "Krig eller brist på försörjning",
+                "Att alla vägar alltid är raka",
+                "Att kartor har en skala",
+                "Att ett område har en huvudstad"
               ],
-              "correctIndex": 3,
-              "explanation": "Migration kan ha många olika orsaker.",
+              "correctIndex": 0,
+              "explanation": "Människor kan flytta på grund av konflikt, arbete, familj, miljö eller andra orsaker.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-5-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Avstånd norr eller söder om ekvatorn mäts med ….",
-              "answer": "latitud",
+              "question": "Vad mäter breddgrad?",
+              "answer": "Avstånd norr eller söder om ekvatorn",
               "options": [
-                "longitud",
-                "höjd över havet",
-                "kartskala",
-                "latitud"
+                "Avstånd norr eller söder om ekvatorn",
+                "Avstånd öster eller väster om nollmeridianen",
+                "Höjd över havet",
+                "Avstånd till närmaste stad"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: latitud. Avstånd norr eller söder om ekvatorn mäts med …",
+              "correctIndex": 0,
+              "explanation": "Breddgrader mäts från ekvatorn mot nordpolen eller sydpolen.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-5-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Avstånd norr eller söder om ekvatorn mäts med … Vilket begrepp menas?",
-              "answer": "latitud",
+              "question": "Vad är ekvatorn?",
+              "answer": "En tänkt linje runt jorden mitt emellan polerna",
               "options": [
-                "longitud",
-                "latitud",
-                "höjd över havet",
-                "kartskala"
+                "En tänkt linje runt jorden mitt emellan polerna",
+                "En flod i Europa",
+                "En linje som visar alla landsgränser",
+                "En linje runt varje stad"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: latitud. Avstånd norr eller söder om ekvatorn mäts med …",
+              "correctIndex": 0,
+              "explanation": "Ekvatorn delar jorden i norra och södra halvklotet.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-5-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Avstånd norr eller söder om ekvatorn mäts med …",
-              "answer": "latitud",
+              "question": "Vad beskriver längdgrad?",
+              "answer": "Läge öster eller väster om nollmeridianen",
               "options": [
-                "kartskala",
-                "longitud",
-                "höjd över havet",
-                "latitud"
+                "Läge öster eller väster om nollmeridianen",
+                "Avstånd norr om ekvatorn enbart",
+                "Hur högt ett berg är",
+                "Hur mycket regn som faller"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: latitud. Avstånd norr eller söder om ekvatorn mäts med …",
+              "correctIndex": 0,
+              "explanation": "Längdgrader används tillsammans med breddgrader för att ange positioner.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-5-p4"
             },
             {
-              "question": "Välj rätt begrepp. Avstånd norr eller söder om ekvatorn mäts med …",
-              "answer": "latitud",
+              "question": "Vilken faktor kan locka människor till en plats?",
+              "answer": "Arbete, trygghet eller tillgång till utbildning",
               "options": [
-                "kartskala",
-                "latitud",
-                "longitud",
-                "höjd över havet"
+                "Arbete, trygghet eller tillgång till utbildning",
+                "Att det saknas vatten överallt",
+                "Att alla människor måste flytta",
+                "Att kartan är gammal"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: latitud. Avstånd norr eller söder om ekvatorn mäts med …",
+              "correctIndex": 0,
+              "explanation": "Sådana faktorer kan bidra till att människor väljer att flytta till en plats.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-5-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Avstånd norr eller söder om ekvatorn mäts med …",
-              "answer": "latitud",
+              "question": "Vad betyder migration?",
+              "answer": "Att människor flyttar från en plats till en annan",
               "options": [
-                "höjd över havet",
-                "kartskala",
-                "longitud",
-                "latitud"
+                "Att människor flyttar från en plats till en annan",
+                "Att regn faller från moln",
+                "Att jorden roterar",
+                "Att en karta visar höjd"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: latitud. Avstånd norr eller söder om ekvatorn mäts med …",
+              "correctIndex": 0,
+              "explanation": "Migration omfattar flyttning inom ett land eller mellan länder.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-5-p6"
             },
@@ -31571,104 +31571,104 @@
           "sequence": 6,
           "practiceQuestions": [
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Avstånd öster eller väster om nollmeridianen mäts med …",
-              "answer": "longitud",
+              "question": "Vad betyder ett samhälles sårbarhet inför en naturfara?",
+              "answer": "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
               "options": [
-                "longitud",
-                "nederbörd",
-                "breddgrad",
-                "latitud"
+                "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+                "Hur många kartor samhället äger",
+                "Hur långt landet är från ekvatorn",
+                "Hur många berg som finns"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: longitud. Avstånd öster eller väster om nollmeridianen mäts med …",
+              "explanation": "Sårbarhet påverkas bland annat av byggnader, beredskap, ekonomi och människors möjligheter.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-6-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Hur känsligt ett samhälle är för en fara beskriver dess ….",
-              "answer": "sårbarhet",
+              "question": "Varför kan översvämningar få större följder i vissa områden?",
+              "answer": "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
               "options": [
-                "sårbarhet",
-                "latitud",
-                "befolkningstäthet",
-                "skala"
+                "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+                "Alla områden har samma risk",
+                "Vatten påverkar aldrig vägar",
+                "Översvämningar sker bara i öknar"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: sårbarhet. Hur känsligt ett samhälle är för en fara beskriver dess …",
+              "explanation": "Risk beror både på faran och hur utsatta och förberedda människor är.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-6-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Hur känsligt ett samhälle är för en fara beskriver dess … Vilket begrepp menas?",
-              "answer": "sårbarhet",
+              "question": "Vad kan minska ett samhälles sårbarhet vid stormar?",
+              "answer": "Varningssystem, säkra byggnader och beredskapsplaner",
               "options": [
-                "skala",
-                "latitud",
-                "sårbarhet",
-                "befolkningstäthet"
+                "Varningssystem, säkra byggnader och beredskapsplaner",
+                "Att ignorera vädervarningar",
+                "Att bygga alla hus på flodbankar",
+                "Att ta bort all kommunikation"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: sårbarhet. Hur känsligt ett samhälle är för en fara beskriver dess …",
+              "correctIndex": 0,
+              "explanation": "Förberedelser och fungerande infrastruktur kan minska skador och hjälpa människor att agera.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-6-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Hur känsligt ett samhälle är för en fara beskriver dess …",
-              "answer": "sårbarhet",
+              "question": "Vad är skillnaden mellan naturfara och katastrof?",
+              "answer": "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
               "options": [
-                "sårbarhet",
-                "skala",
-                "latitud",
-                "befolkningstäthet"
+                "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+                "De betyder alltid exakt samma sak",
+                "En katastrof är alltid ofarlig",
+                "En naturfara kan aldrig förutses"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: sårbarhet. Hur känsligt ett samhälle är för en fara beskriver dess …",
+              "explanation": "Konsekvenserna beror bland annat på exponering, sårbarhet och beredskap.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-6-p4"
             },
             {
-              "question": "Välj rätt begrepp. Hur känsligt ett samhälle är för en fara beskriver dess …",
-              "answer": "sårbarhet",
+              "question": "Varför kan samma jordbävning ge olika stora skador i två städer?",
+              "answer": "Byggnader, markförhållanden och beredskap kan skilja sig",
               "options": [
-                "befolkningstäthet",
-                "skala",
-                "sårbarhet",
-                "latitud"
+                "Byggnader, markförhållanden och beredskap kan skilja sig",
+                "Jordbävningar påverkar bara huvudstäder",
+                "Alla byggnader är lika säkra",
+                "Kartor bestämmer skadornas storlek"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: sårbarhet. Hur känsligt ett samhälle är för en fara beskriver dess …",
+              "correctIndex": 0,
+              "explanation": "Skador påverkas av hur byggt och förberett ett område är.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-6-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Hur känsligt ett samhälle är för en fara beskriver dess …",
-              "answer": "sårbarhet",
+              "question": "Hur kan klimatförändringar påverka människors sårbarhet?",
+              "answer": "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
               "options": [
-                "sårbarhet",
-                "befolkningstäthet",
-                "skala",
-                "latitud"
+                "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+                "De påverkar aldrig samhällen",
+                "De gör alla platser lika torra",
+                "De stoppar all migration"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: sårbarhet. Hur känsligt ett samhälle är för en fara beskriver dess …",
+              "explanation": "Effekterna varierar regionalt och påverkas av både naturförhållanden och samhällets resurser.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-6-p6"
             },
@@ -32379,104 +32379,104 @@
           "sequence": 9,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: Något från naturen som människor använder är en ….",
-              "answer": "naturresurs",
+              "question": "Vilken är en naturresurs?",
+              "answer": "Solenergi från solljus",
               "options": [
-                "kontinent",
-                "naturresurs",
-                "kartskala",
-                "väderprognos"
+                "Solenergi från solljus",
+                "En plastleksak som kastats",
+                "En vägskylt",
+                "En påhittad ö"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: naturresurs. Något från naturen som människor använder är en …",
+              "correctIndex": 0,
+              "explanation": "Naturresurser kommer från naturen och kan användas av människor.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-9-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Något från naturen som människor använder är en … Vilket begrepp menas?",
-              "answer": "naturresurs",
+              "question": "Varför kan sötvatten räknas som en viktig naturresurs?",
+              "answer": "Människor och ekosystem behöver det för att fungera",
               "options": [
-                "väderprognos",
-                "kontinent",
-                "kartskala",
-                "naturresurs"
+                "Människor och ekosystem behöver det för att fungera",
+                "Det finns obegränsat med dricksvatten överallt",
+                "Det behövs bara för transporter",
+                "Det kan aldrig förorenas"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: naturresurs. Något från naturen som människor använder är en …",
+              "correctIndex": 0,
+              "explanation": "Tillgång till rent sötvatten är viktig men varierar mellan platser.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-9-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Något från naturen som människor använder är en …",
-              "answer": "naturresurs",
+              "question": "Vilken skillnad finns mellan förnybara och icke-förnybara resurser?",
+              "answer": "Förnybara kan återbildas på relativt kort tid; icke-förnybara bildas mycket långsamt",
               "options": [
-                "väderprognos",
-                "naturresurs",
-                "kontinent",
-                "kartskala"
+                "Förnybara kan återbildas på relativt kort tid; icke-förnybara bildas mycket långsamt",
+                "Icke-förnybara är alltid gratis",
+                "Förnybara resurser tar aldrig slut oavsett användning",
+                "Skillnaden handlar bara om färg"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: naturresurs. Något från naturen som människor använder är en …",
+              "correctIndex": 0,
+              "explanation": "Hur hållbart en resurs används beror också på hur snabbt den återbildas och hur mycket som tas ut.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-9-p3"
             },
             {
-              "question": "Välj rätt begrepp. Något från naturen som människor använder är en …",
-              "answer": "naturresurs",
+              "question": "Vad kan hända om en skog avverkas snabbare än den växer tillbaka?",
+              "answer": "Skogens resurser och livsmiljöer kan minska",
               "options": [
-                "kartskala",
-                "väderprognos",
-                "kontinent",
-                "naturresurs"
+                "Skogens resurser och livsmiljöer kan minska",
+                "Skogen växer alltid tillbaka direkt",
+                "Jord och vatten påverkas aldrig",
+                "Det blir fler träd samma dag"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: naturresurs. Något från naturen som människor använder är en …",
+              "correctIndex": 0,
+              "explanation": "Avverkningstakten kan påverka biologisk mångfald, mark och skogens framtida tillgång.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-9-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Något från naturen som människor använder är en …",
-              "answer": "naturresurs",
+              "question": "Vad innebär att använda naturresurser hållbart?",
+              "answer": "Att använda dem så att miljö och framtida behov tas hänsyn till",
               "options": [
-                "kartskala",
-                "naturresurs",
-                "väderprognos",
-                "kontinent"
+                "Att använda dem så att miljö och framtida behov tas hänsyn till",
+                "Att alltid använda så mycket som möjligt direkt",
+                "Att bara tänka på kostnaden idag",
+                "Att aldrig undersöka följderna"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: naturresurs. Något från naturen som människor använder är en …",
+              "correctIndex": 0,
+              "explanation": "Hållbar användning tar hänsyn till miljö, samhälle och ekonomi över tid.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-9-p5"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: När mark eller berg nöts bort av vatten, vind eller is kallas det ….",
-              "answer": "erosion",
+              "question": "Varför kan mineraler vara viktiga för samhället?",
+              "answer": "De används i exempelvis byggnader, elektronik och verktyg",
               "options": [
-                "erosion",
-                "urbanisering",
-                "avdunstning",
-                "förädling"
+                "De används i exempelvis byggnader, elektronik och verktyg",
+                "De växer alltid tillbaka varje vecka",
+                "De finns bara i havet",
+                "De behövs inte i modern teknik"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: erosion. När mark eller berg nöts bort av vatten, vind eller is kallas det …",
+              "explanation": "Mineraler är råvaror i många produkter, men utvinning kan påverka miljön.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-9-p6"
             },
@@ -32929,104 +32929,104 @@
           "sequence": 11,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: Ett system där ämnen återanvänds i naturen är ett ….",
-              "answer": "kretslopp",
+              "question": "Vad menas med kretslopp i naturen?",
+              "answer": "Ämnen rör sig mellan organismer och miljö och återanvänds",
               "options": [
-                "kretslopp",
-                "klimatdiagram",
-                "nollmeridian",
-                "stadskärna"
+                "Ämnen rör sig mellan organismer och miljö och återanvänds",
+                "Allt avfall försvinner utan påverkan",
+                "Vatten kan inte byta form",
+                "Naturens ämnen används bara en gång"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: kretslopp. Ett system där ämnen återanvänds i naturen är ett …",
+              "explanation": "I naturliga kretslopp flyttas ämnen mellan luft, vatten, mark och levande organismer.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-11-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett system där ämnen återanvänds i naturen är ett … Vilket begrepp menas?",
-              "answer": "kretslopp",
+              "question": "Vilken roll har nedbrytare i naturens kretslopp?",
+              "answer": "De bryter ner dött material och frigör näringsämnen",
               "options": [
-                "stadskärna",
-                "klimatdiagram",
-                "kretslopp",
-                "nollmeridian"
+                "De bryter ner dött material och frigör näringsämnen",
+                "De stoppar all växtlighet",
+                "De skapar solljus",
+                "De gör vatten salt"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: kretslopp. Ett system där ämnen återanvänds i naturen är ett …",
+              "correctIndex": 0,
+              "explanation": "Svampar och bakterier är exempel på nedbrytare som återför ämnen till miljön.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-11-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett system där ämnen återanvänds i naturen är ett …",
-              "answer": "kretslopp",
+              "question": "Hur ingår vatten i ett kretslopp?",
+              "answer": "Det avdunstar, kondenserar och faller tillbaka som nederbörd",
               "options": [
-                "kretslopp",
-                "stadskärna",
-                "klimatdiagram",
-                "nollmeridian"
+                "Det avdunstar, kondenserar och faller tillbaka som nederbörd",
+                "Det försvinner permanent när solen skiner",
+                "Det rör sig bara under marken",
+                "Det kan inte bli is"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: kretslopp. Ett system där ämnen återanvänds i naturen är ett …",
+              "explanation": "Vattnets kretslopp drivs bland annat av solenergi och gravitation.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-11-p3"
             },
             {
-              "question": "Välj rätt begrepp. Ett system där ämnen återanvänds i naturen är ett …",
-              "answer": "kretslopp",
+              "question": "Vad kan hända om för mycket näring hamnar i en sjö?",
+              "answer": "Övergödning kan leda till algblomning och syrebrist",
               "options": [
-                "nollmeridian",
-                "stadskärna",
-                "kretslopp",
-                "klimatdiagram"
+                "Övergödning kan leda till algblomning och syrebrist",
+                "Vattnet blir alltid helt rent",
+                "Alla fiskar får mer syre",
+                "Sjöar slutar påverkas av väder"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: kretslopp. Ett system där ämnen återanvänds i naturen är ett …",
+              "correctIndex": 0,
+              "explanation": "För mycket näringsämnen kan orsaka kraftig algtillväxt och syrebrist när material bryts ner.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-11-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett system där ämnen återanvänds i naturen är ett …",
-              "answer": "kretslopp",
+              "question": "Varför är kretslopp viktiga för ekosystem?",
+              "answer": "De gör viktiga ämnen tillgängliga igen för organismer",
               "options": [
-                "kretslopp",
-                "nollmeridian",
-                "stadskärna",
-                "klimatdiagram"
+                "De gör viktiga ämnen tillgängliga igen för organismer",
+                "De hindrar alla organismer från att växa",
+                "De skapar oändligt med energi",
+                "De gör naturresurser onödiga"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: kretslopp. Ett system där ämnen återanvänds i naturen är ett …",
+              "explanation": "Näringsämnen återanvänds, även om energi flödar genom ekosystemet i stället för att cirkulera på samma sätt.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-11-p5"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Område med liknande klimat kallas en ….",
-              "answer": "klimatzon",
+              "question": "Vilket mänskligt val kan minska avfall och spara resurser?",
+              "answer": "Återanvända och återvinna material när det är lämpligt",
               "options": [
-                "naturresurs",
-                "kommun",
-                "klimatzon",
-                "kontinent"
+                "Återanvända och återvinna material när det är lämpligt",
+                "Kasta allt i naturen",
+                "Köpa nytt av allt varje dag",
+                "Blanda alla farliga ämnen med matavfall"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: klimatzon. Område med liknande klimat kallas en …",
+              "correctIndex": 0,
+              "explanation": "Återanvändning och återvinning kan minska behovet av nya råvaror och mängden avfall.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-11-p6"
             },
