@@ -1,7 +1,7 @@
 {
   "name": "Äventyrsakademin",
   "short_name": "Äventyr",
-  "description": "Äventyrsträning i matematik, svenska, engelska, geografi, historia, religionskunskap, samhällskunskap, biologi, fysik och kemi.",
+  "description": "Äventyrsträning i matematik, svenska, engelska, franska, tyska, geografi, historia, religionskunskap, samhällskunskap, biologi, fysik och kemi.",
   "lang": "sv-SE",
   "start_url": "./index.html",
   "scope": "./",
