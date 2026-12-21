@@ -9458,7 +9458,7 @@
               },
               {
                 "id": "geo-reviewed-g5-b1-q7",
-                "question": "Beskriv hur avdunstning och nederbörd ingår i vattnets kretslopp.",
+                "question": "Hur ingår avdunstning och nederbörd i vattnets kretslopp?",
                 "answer": "vatten avdunstar, bildar moln och faller som nederbörd",
                 "options": [
                   "vatten avdunstar, bildar moln och faller som nederbörd",
@@ -9587,7 +9587,7 @@
             },
             {
               "id": "geo-reviewed-g5-b2-q4",
-              "question": "Ge ett exempel på hur global uppvärmning kan påverka människor.",
+              "question": "På vilket sätt kan global uppvärmning påverka människor?",
               "answer": "den kan bidra till stigande havsnivå och förändrad nederbörd",
               "options": [
                 "alla stormar upphör",
@@ -10241,7 +10241,7 @@
               },
               {
                 "id": "geo-reviewed-g5-b5-q10",
-                "question": "Ge ett exempel på hur tillgång till arbete eller sjukvård kan skilja sig mellan regioner.",
+                "question": "Hur kan tillgången till arbete eller sjukvård skilja sig mellan regioner?",
                 "answer": "att tillgång till arbete, inkomster eller service skiljer sig mellan områden",
                 "options": [
                   "att alla platser har samma villkor",
@@ -10373,7 +10373,7 @@
               },
               {
                 "id": "geo-reviewed-g6-b1-q7",
-                "question": "Förklara hur energi från solen driver vattnets kretslopp.",
+                "question": "Hur driver energi från solen vattnets kretslopp?",
                 "answer": "vatten avdunstar, bildar moln och faller som nederbörd",
                 "options": [
                   "vatten försvinner permanent",
