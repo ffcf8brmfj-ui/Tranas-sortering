@@ -38919,138 +38919,138 @@
           "sequence": 11,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: Det som består och inte förändras särskilt mycket över tid är ….",
-              "answer": "kontinuitet",
+              "question": "Vad betyder kontinuitet när man studerar historia?",
+              "answer": "Att något består över tid",
               "options": [
-                "konsekvens",
-                "kontinuitet",
-                "förändring",
-                "orsak"
+                "Att allt förändras på en gång",
+                "Att något består över tid",
+                "Att en källa alltid ljuger",
+                "Att en händelse saknar orsak"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: kontinuitet. Det som består och inte förändras särskilt mycket över tid är …",
+              "explanation": "Kontinuitet betyder att vissa förhållanden fortsätter trots att annat förändras.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Det som består och inte förändras särskilt mycket över tid är … Vilket begrepp menas?",
-              "answer": "kontinuitet",
+              "question": "Vilket exempel visar förändrade levnadsvillkor?",
+              "answer": "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
               "options": [
-                "orsak",
-                "konsekvens",
-                "förändring",
-                "kontinuitet"
+                "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+                "En gammal sten ligger kvar",
+                "En flod har samma namn",
+                "Ett årtal skrivs på en tidslinje"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: kontinuitet. Det som består och inte förändras särskilt mycket över tid är …",
+              "correctIndex": 0,
+              "explanation": "Levnadsvillkor handlar bland annat om hur människor bor, arbetar och klarar vardagen.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Det som består och inte förändras särskilt mycket över tid är …",
-              "answer": "kontinuitet",
+              "question": "Vad är en historisk period?",
+              "answer": "En avgränsad tidsdel som används för att beskriva historien",
               "options": [
-                "orsak",
-                "kontinuitet",
-                "konsekvens",
-                "förändring"
+                "En sorts karta",
+                "En person som skriver brev",
+                "En avgränsad tidsdel som används för att beskriva historien",
+                "Ett bevis på att alla levde likadant"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: kontinuitet. Det som består och inte förändras särskilt mycket över tid är …",
+              "correctIndex": 2,
+              "explanation": "Historiker delar ibland in tiden i perioder för att göra förändringar lättare att undersöka.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p3"
             },
             {
-              "question": "Välj rätt begrepp. Det som består och inte förändras särskilt mycket över tid är …",
-              "answer": "kontinuitet",
+              "question": "Vad menas med en historisk källa?",
+              "answer": "Information eller spår som kan berätta om det förflutna",
               "options": [
-                "förändring",
-                "orsak",
-                "konsekvens",
-                "kontinuitet"
+                "Enbart en bok från skolan",
+                "Information eller spår som kan berätta om det förflutna",
+                "En gissning om framtiden",
+                "Alltid en text skriven av en kung"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: kontinuitet. Det som består och inte förändras särskilt mycket över tid är …",
+              "correctIndex": 1,
+              "explanation": "Källor kan vara texter, bilder, föremål, byggnader eller muntliga berättelser.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Det som består och inte förändras särskilt mycket över tid är …",
-              "answer": "kontinuitet",
+              "question": "Vilket är ett exempel på en konsekvens?",
+              "answer": "Att en ny lag gör att fler barn får gå i skolan",
               "options": [
-                "förändring",
-                "kontinuitet",
-                "orsak",
-                "konsekvens"
+                "En anledning till att en strejk börjar",
+                "Ett brev som skrevs före en händelse",
+                "Att en ny lag gör att fler barn får gå i skolan",
+                "Ett årtal på en karta"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: kontinuitet. Det som består och inte förändras särskilt mycket över tid är …",
+              "correctIndex": 2,
+              "explanation": "En konsekvens är något som händer som följd av en händelse eller ett beslut.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p5"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Hur människor bor, arbetar och lever beskriver deras ….",
-              "answer": "levnadsvillkor",
+              "question": "Vad beskriver begreppet levnadsvillkor?",
+              "answer": "Hur människor bor, arbetar och lever",
               "options": [
-                "källförteckning",
-                "styrelseskick",
-                "tidslinje",
-                "levnadsvillkor"
+                "Hur människor bor, arbetar och lever",
+                "Hur en karta ritas",
+                "Hur gammal en källa är, och inget annat",
+                "Ordningen på årtal"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: levnadsvillkor. Hur människor bor, arbetar och lever beskriver deras …",
+              "correctIndex": 0,
+              "explanation": "Levnadsvillkor kan omfatta bostad, arbete, hälsa, utbildning och ekonomi.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Hur människor bor, arbetar och lever beskriver deras … Vilket begrepp menas?",
-              "answer": "levnadsvillkor",
+              "question": "Varför jämför historiker dåtid och nutid?",
+              "answer": "För att förstå både förändring och sådant som består",
               "options": [
-                "källförteckning",
-                "levnadsvillkor",
-                "styrelseskick",
-                "tidslinje"
+                "För att visa att allt var exakt likadant",
+                "För att förstå både förändring och sådant som består",
+                "För att kunna förutsäga alla framtida händelser",
+                "För att slippa använda källor"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: levnadsvillkor. Hur människor bor, arbetar och lever beskriver deras …",
+              "explanation": "Jämförelser kan visa vad som förändrats och vad som levt kvar.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Hur människor bor, arbetar och lever beskriver deras …",
-              "answer": "levnadsvillkor",
+              "question": "Vad är ett rimligt historiskt påstående?",
+              "answer": "Ett påstående som stöds av undersökta källor",
               "options": [
-                "tidslinje",
-                "källförteckning",
-                "styrelseskick",
-                "levnadsvillkor"
+                "Ett påstående som stöds av undersökta källor",
+                "Ett påstående som låter spännande",
+                "Ett påstående som ingen får kontrollera",
+                "Ett påstående som alltid bygger på en enda film"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: levnadsvillkor. Hur människor bor, arbetar och lever beskriver deras …",
+              "correctIndex": 0,
+              "explanation": "Historiska slutsatser behöver stöd i källor och bör kunna granskas.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-11-p8"
             },
@@ -39194,104 +39194,104 @@
           "sequence": 12,
           "practiceQuestions": [
             {
-              "question": "Vad kallas tiden innan människor började använda skriftspråk?",
-              "answer": "Förhistorisk tid",
+              "question": "Varför är det viktigt att tänka på att skrift började användas vid olika tider i olika områden?",
+              "answer": "Förhistorisk tid tar slut vid olika tidpunkter beroende på område",
               "options": [
-                "Medeltiden",
-                "Nutiden",
-                "Framtiden",
-                "Förhistorisk tid"
+                "Alla människor började skriva samma år",
+                "Förhistorisk tid tar slut vid olika tidpunkter beroende på område",
+                "Skrift finns bara i vår tid",
+                "Arkeologer kan inte undersöka tiden före skrift"
               ],
-              "correctIndex": 3,
-              "explanation": "Förhistorisk tid är tiden före skriftliga källor i ett område.",
+              "correctIndex": 1,
+              "explanation": "Begreppet förhistorisk tid syftar på tiden före skriftliga källor i ett visst område.",
               "grade": 3,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-12-p1"
             },
             {
-              "question": "Vad kan ett gammalt mynt berätta för historiker?",
-              "answer": "Något om handel, makt eller bilder från sin tid",
+              "question": "Vad kan arkeologer undersöka när det saknas skriftliga källor?",
+              "answer": "Föremål, gravar, ben och boplatser",
               "options": [
-                "Hur framtiden blir",
-                "Ingenting om det förflutna",
-                "Något om handel, makt eller bilder från sin tid",
-                "Exakt vad alla människor tänkte"
+                "Bara moderna tidningar",
+                "Endast kungars brev",
+                "Föremål, gravar, ben och boplatser",
+                "Framtida uppfinningar"
               ],
               "correctIndex": 2,
-              "explanation": "Föremål är historiska källor, men de behöver tolkas i sitt sammanhang.",
+              "explanation": "Materiella spår kan ge kunskap om hur människor levde även utan texter.",
               "grade": 3,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-12-p2"
             },
             {
-              "question": "Vad kan ett gammalt mynt berätta om?",
-              "answer": "Handel, makt eller bilder från sin tid",
+              "question": "Varför kan ett mynt med en härskares bild vara historiskt värdefullt?",
+              "answer": "Det kan ge ledtrådar om makt, ekonomi och symboler",
               "options": [
-                "Exakt vad alla tänkte",
-                "Handel, makt eller bilder från sin tid",
-                "Ingenting om historien",
-                "Hur framtiden blir"
+                "Det visar exakt vad alla invånare tyckte",
+                "Det kan ge ledtrådar om makt, ekonomi och symboler",
+                "Det berättar säkert vad som händer i framtiden",
+                "Det behöver aldrig dateras"
               ],
               "correctIndex": 1,
-              "explanation": "Mynt kan ge ledtrådar om handel, ekonomi och vilka som hade makt. De behöver tolkas tillsammans med andra källor.",
+              "explanation": "Mynt kan undersökas som källor men säger inte ensamma allt om ett samhälle.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-12-p3"
             },
             {
-              "question": "Vad kallas tiden före skriftspråk i ett område?",
-              "answer": "Förhistorisk tid",
+              "question": "Vad kan jordbrukets utveckling ha lett till på många platser?",
+              "answer": "Mer bofasta samhällen och förändrade arbetsuppgifter",
               "options": [
-                "Förhistorisk tid",
-                "Nutid",
-                "Medeltiden överallt",
-                "Framtid"
+                "Att människor aldrig flyttade igen",
+                "Att alla blev kungar",
+                "Mer bofasta samhällen och förändrade arbetsuppgifter",
+                "Att handel upphörde överallt"
               ],
-              "correctIndex": 0,
-              "explanation": "Förhistorisk tid är tiden innan människor i området började använda skriftspråk. Arkeologer kan då undersöka till exempel föremål, ben och boplatser.",
+              "correctIndex": 2,
+              "explanation": "Jordbruk bidrog ofta till bofasthet och nya former av samarbete, men utvecklingen såg olika ut.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-12-p4"
             },
             {
-              "question": "Vad var en följd av att människor började odla och hålla djur?",
-              "answer": "Fler kunde bo mer permanent",
+              "question": "En historiker har hittat två källor som säger olika saker. Vad är bäst att göra?",
+              "answer": "Undersöka avsändare, tid, syfte och andra belägg",
               "options": [
-                "Alla verktyg försvann",
-                "Städer försvann överallt",
-                "Fler kunde bo mer permanent",
-                "Människor slutade samarbeta"
+                "Välja den mest dramatiska berättelsen",
+                "Undersöka avsändare, tid, syfte och andra belägg",
+                "Kasta bort båda direkt",
+                "Anta att båda är helt sanna"
               ],
-              "correctIndex": 2,
-              "explanation": "Jordbruk bidrog på många platser till bofasthet.",
+              "correctIndex": 1,
+              "explanation": "Motstridiga källor behöver granskas och jämföras innan man drar slutsatser.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-12-p5"
             },
             {
-              "question": "Vad innebär att sätta en historisk händelse i sitt sammanhang?",
-              "answer": "Undersöka orsaker, förlopp och konsekvenser",
+              "question": "Vad menas med att tolka en historisk källa?",
+              "answer": "Att använda källans innehåll för att dra slutsatser med eftertanke",
               "options": [
-                "Undersöka orsaker, förlopp och konsekvenser",
-                "Gissa framtiden",
-                "Ta bort bakgrunden",
-                "Bara memorera årtalet"
+                "Att använda källans innehåll för att dra slutsatser med eftertanke",
+                "Att ändra texten så den passar",
+                "Att hitta på sådant som saknas",
+                "Att bara läsa rubriken"
               ],
               "correctIndex": 0,
-              "explanation": "Sammanhang hjälper oss förstå varför och hur något hände.",
+              "explanation": "Tolkning innebär att väga källans information och begränsningar.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-12-p6"
             },
@@ -39469,138 +39469,138 @@
           "sequence": 13,
           "practiceQuestions": [
             {
-              "question": "Vilket ord hör ihop med beskrivningen? När människor byter eller säljer varor sker …",
-              "answer": "handel",
+              "question": "Vad betyder generation?",
+              "answer": "En grupp människor födda ungefär under samma tidsperiod",
               "options": [
-                "arkeologi",
-                "handel",
-                "odling",
-                "vandring"
+                "En grupp människor födda ungefär under samma tidsperiod",
+                "En sorts gammal byggnad",
+                "En handelsvara",
+                "En tidslinje över kungar"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: handel. När människor byter eller säljer varor sker …",
+              "correctIndex": 0,
+              "explanation": "En generation används ofta om människor som är ungefär jämnåriga eller tillhör samma led.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Människor i ungefär samma åldersled kan beskrivas som en ….",
-              "answer": "generation",
+              "question": "Hur kan handel påverka samhällen?",
+              "answer": "Den kan föra varor, idéer och kunskaper mellan platser",
               "options": [
-                "dynasti",
-                "kontinent",
-                "källa",
-                "generation"
+                "Den hindrar alltid idéer från att spridas",
+                "Den kan föra varor, idéer och kunskaper mellan platser",
+                "Den gör att alla får samma språk direkt",
+                "Den förekommer bara i modern tid"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: generation. Människor i ungefär samma åldersled kan beskrivas som en …",
+              "correctIndex": 1,
+              "explanation": "Handel har genom historien knutit samman människor och samhällen.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Människor i ungefär samma åldersled kan beskrivas som en … Vilket begrepp menas?",
-              "answer": "generation",
+              "question": "Varför kan människor flytta från en plats till en annan?",
+              "answer": "På grund av arbete, krig, klimat, familj eller andra skäl",
               "options": [
-                "dynasti",
-                "generation",
-                "kontinent",
-                "källa"
+                "Det finns bara en möjlig orsak till all migration",
+                "Bara för att följa en kung",
+                "På grund av arbete, krig, klimat, familj eller andra skäl",
+                "Människor flyttade aldrig förr"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: generation. Människor i ungefär samma åldersled kan beskrivas som en …",
+              "correctIndex": 2,
+              "explanation": "Migration har många orsaker, och människors erfarenheter kan skilja sig åt.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Människor i ungefär samma åldersled kan beskrivas som en …",
-              "answer": "generation",
+              "question": "Vad kan en historiker lära sig av en gammal handelsplats?",
+              "answer": "Vilka varor och kontakter som kan ha funnits",
               "options": [
-                "källa",
-                "dynasti",
-                "kontinent",
-                "generation"
+                "Ingenting om människor",
+                "Vilka varor och kontakter som kan ha funnits",
+                "Exakt vad varje besökare tänkte",
+                "Vilket väder det blir nästa år"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: generation. Människor i ungefär samma åldersled kan beskrivas som en …",
+              "correctIndex": 1,
+              "explanation": "Fynd från handelsplatser kan visa på utbyte och kontakter mellan områden.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p4"
             },
             {
-              "question": "Välj rätt begrepp. Människor i ungefär samma åldersled kan beskrivas som en …",
-              "answer": "generation",
+              "question": "Varför är det missvisande att säga att alla i en generation levde likadant?",
+              "answer": "Människors liv påverkas av bland annat plats, ekonomi och könsroller",
               "options": [
-                "källa",
-                "generation",
-                "dynasti",
-                "kontinent"
+                "Alla människor har samma erfarenheter",
+                "Människors liv påverkas av bland annat plats, ekonomi och könsroller",
+                "Generationer saknar betydelse",
+                "Det fanns inga barn förr"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: generation. Människor i ungefär samma åldersled kan beskrivas som en …",
+              "explanation": "Människor i samma generation kan ha mycket olika livsvillkor och erfarenheter.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Människor i ungefär samma åldersled kan beskrivas som en …",
-              "answer": "generation",
+              "question": "Vad kan spridning av en uppfinning leda till?",
+              "answer": "Att arbete och kommunikation förändras",
               "options": [
-                "kontinent",
-                "källa",
-                "dynasti",
-                "generation"
+                "Att vardagslivet aldrig påverkas",
+                "Att arbete och kommunikation förändras",
+                "Att alla äldre källor försvinner",
+                "Att historia slutar"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: generation. Människor i ungefär samma åldersled kan beskrivas som en …",
+              "correctIndex": 1,
+              "explanation": "Uppfinningar kan påverka hur människor arbetar, reser och kommunicerar.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p6"
             },
             {
-              "question": "Vilket begrepp beskrivs? När människor byter eller säljer varor sker …",
-              "answer": "handel",
+              "question": "Vad är ett exempel på kulturmöte?",
+              "answer": "Två samhällen utbyter idéer, varor eller traditioner",
               "options": [
-                "arkeologi",
-                "odling",
-                "vandring",
-                "handel"
+                "Två samhällen utbyter idéer, varor eller traditioner",
+                "En sten ligger ensam i marken",
+                "En tidslinje visar ett årtal",
+                "En person läser en termometer"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt svar är handel. Beskrivningen handlar om begreppet handel.",
+              "correctIndex": 0,
+              "explanation": "Kulturmöten kan ske genom handel, resor, migration och andra kontakter.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p7"
             },
             {
-              "question": "Vilket begrepp beskrivs? Människor i ungefär samma åldersled kan beskrivas som en …",
-              "answer": "generation",
+              "question": "Varför behöver vi vara försiktiga med historiska generaliseringar?",
+              "answer": "Olika människor kan ha haft olika erfarenheter under samma tid",
               "options": [
-                "källa",
-                "generation",
-                "dynasti",
-                "kontinent"
+                "En enda persons upplevelse beskriver alltid alla",
+                "Olika människor kan ha haft olika erfarenheter under samma tid",
+                "Det går aldrig att lära sig historia",
+                "Alla källor är identiska"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt svar är generation. Beskrivningen handlar om begreppet generation.",
+              "explanation": "Historiska samhällen rymde skillnader mellan människor och grupper.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-13-p8"
             }
@@ -39710,138 +39710,138 @@
           "sequence": 14,
           "practiceQuestions": [
             {
-              "question": "Vad var en viktig förändring när människor började odla och hålla djur?",
-              "answer": "Fler kunde bo mer permanent på samma plats",
+              "question": "Vilken faktor kan vara en orsak till att människor flyttar till städer?",
+              "answer": "Fler arbeten i fabriker och service",
               "options": [
-                "Människor slutade samarbeta",
-                "Fler kunde bo mer permanent på samma plats",
-                "Alla slutade använda verktyg",
-                "Städer försvann"
+                "Fler arbeten i fabriker och service",
+                "Att städer alltid saknar arbete",
+                "Att jordbruk förbjuds i hela världen",
+                "Att alla hus på landsbygden försvinner samtidigt"
               ],
-              "correctIndex": 1,
-              "explanation": "Jordbruket bidrog på många platser till bofasthet och nya samhällen.",
+              "correctIndex": 0,
+              "explanation": "Arbete och försörjning har varit viktiga orsaker till urbanisering.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Det som bidrar till att en händelse inträffar är en ….",
-              "answer": "orsak",
+              "question": "Vilket påstående skiljer orsak från konsekvens?",
+              "answer": "Orsak är varför något händer; konsekvens är vad det leder till",
               "options": [
-                "följd",
-                "källa",
-                "tidslinje",
-                "orsak"
+                "Orsak är varför något händer; konsekvens är vad det leder till",
+                "Orsak och konsekvens betyder alltid samma sak",
+                "Konsekvens sker alltid före orsaken",
+                "Orsak betyder en källa"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: orsak. Det som bidrar till att en händelse inträffar är en …",
+              "correctIndex": 0,
+              "explanation": "Historiker undersöker både varför händelser sker och vilka följder de får.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Det som bidrar till att en händelse inträffar är en … Vilket begrepp menas?",
-              "answer": "orsak",
+              "question": "En ny järnväg gör resor snabbare och städer växer längs spåret. Vad är järnvägen i exemplet?",
+              "answer": "En möjlig orsak till att städer växer",
               "options": [
-                "följd",
-                "orsak",
-                "källa",
-                "tidslinje"
+                "En konsekvens av att städer vuxit",
+                "En möjlig orsak till att städer växer",
+                "En primärkälla i alla sammanhang",
+                "En historisk period"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: orsak. Det som bidrar till att en händelse inträffar är en …",
+              "explanation": "Järnvägen kan bidra till att människor och företag samlas på vissa platser.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Det som bidrar till att en händelse inträffar är en …",
-              "answer": "orsak",
+              "question": "Vad kan vara en oavsiktlig konsekvens av en historisk förändring?",
+              "answer": "En följd som inte var det ursprungliga målet",
               "options": [
-                "tidslinje",
-                "följd",
-                "källa",
-                "orsak"
+                "En följd som inte var det ursprungliga målet",
+                "En orsak som inträffar före allt annat",
+                "Ett årtal som aldrig kan kontrolleras",
+                "En källa utan avsändare"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: orsak. Det som bidrar till att en händelse inträffar är en …",
+              "correctIndex": 0,
+              "explanation": "Förändringar kan få följder som beslutsfattare inte planerade.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p4"
             },
             {
-              "question": "Välj rätt begrepp. Det som bidrar till att en händelse inträffar är en …",
-              "answer": "orsak",
+              "question": "Varför är det ofta svårt att förklara en stor historisk händelse med bara en orsak?",
+              "answer": "Historiska händelser påverkas ofta av flera samverkande faktorer",
               "options": [
-                "tidslinje",
-                "orsak",
-                "följd",
-                "källa"
+                "Historiska händelser påverkas ofta av flera samverkande faktorer",
+                "Det finns aldrig orsaker",
+                "Alla källor visar samma sak",
+                "Händelser sker bara av slump"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: orsak. Det som bidrar till att en händelse inträffar är en …",
+              "correctIndex": 0,
+              "explanation": "Ekonomi, politik, idéer och andra faktorer kan samverka.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Det som bidrar till att en händelse inträffar är en …",
-              "answer": "orsak",
+              "question": "Vad kan en historisk förändring innebära för olika grupper?",
+              "answer": "En grupp kan vinna på förändringen medan en annan får det svårare",
               "options": [
-                "källa",
-                "tidslinje",
-                "följd",
-                "orsak"
+                "Alla påverkas alltid exakt lika",
+                "En grupp kan vinna på förändringen medan en annan får det svårare",
+                "Ingen påverkas någonsin",
+                "Endast kungar påverkas"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: orsak. Det som bidrar till att en händelse inträffar är en …",
+              "correctIndex": 1,
+              "explanation": "Historiska förändringar kan ge olika konsekvenser för olika grupper.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p6"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Det som händer som resultat av en händelse är en ….",
-              "answer": "konsekvens",
+              "question": "Vilket är ett exempel på kontinuitet mitt i en förändring?",
+              "answer": "Nya maskiner införs men människor behöver fortfarande mat och bostad",
               "options": [
-                "period",
-                "konsekvens",
-                "orsak",
-                "källa"
+                "Nya maskiner införs men människor behöver fortfarande mat och bostad",
+                "Alla traditioner försvinner på en dag",
+                "Ingen arbetar längre",
+                "Tiden börjar om från början"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: konsekvens. Det som händer som resultat av en händelse är en …",
+              "correctIndex": 0,
+              "explanation": "Kontinuitet är sådant som består även när andra delar av samhället förändras.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p7"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Det som händer som resultat av en händelse är en … Vilket begrepp menas?",
-              "answer": "konsekvens",
+              "question": "Hur kan historiker undersöka varför en förändring skedde?",
+              "answer": "Jämföra flera källor och leta efter belägg för olika orsaker",
               "options": [
-                "källa",
-                "period",
-                "orsak",
-                "konsekvens"
+                "Jämföra flera källor och leta efter belägg för olika orsaker",
+                "Gissa utifrån dagens åsikter enbart",
+                "Bara titta på ett årtal",
+                "Undvika att läsa källor"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: konsekvens. Det som händer som resultat av en händelse är en …",
+              "correctIndex": 0,
+              "explanation": "Flera källor och perspektiv gör analysen mer underbyggd.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-14-p8"
             },
@@ -39985,138 +39985,138 @@
           "sequence": 15,
           "practiceQuestions": [
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Det som händer som resultat av en händelse är en …",
-              "answer": "konsekvens",
+              "question": "Vad kan en revolution innebära?",
+              "answer": "En snabb och omfattande förändring av makt eller samhällsordning",
               "options": [
-                "konsekvens",
-                "källa",
-                "period",
-                "orsak"
+                "En snabb och omfattande förändring av makt eller samhällsordning",
+                "En vanlig väderförändring",
+                "En tidslinje med ett enda årtal",
+                "En sorts jordbruk"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: konsekvens. Det som händer som resultat av en händelse är en …",
+              "explanation": "Revolutioner innebär stora förändringar, men deras orsaker och följder varierar.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: En snabb och omfattande förändring av makten eller samhället kan vara en ….",
-              "answer": "revolution",
+              "question": "Vilken skillnad finns mellan reform och revolution?",
+              "answer": "En reform är en förändring inom ett system; revolution innebär ofta ett mer genomgripande brott",
               "options": [
-                "revolution",
-                "generation",
-                "källa",
-                "folkräkning"
+                "En reform är en förändring inom ett system; revolution innebär ofta ett mer genomgripande brott",
+                "Reform betyder krig och revolution betyder handel",
+                "Orden betyder alltid samma sak",
+                "En revolution är alltid fredlig och liten"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: revolution. En snabb och omfattande förändring av makten eller samhället kan vara en …",
+              "explanation": "Reformer sker ofta stegvis, medan revolutioner kan förändra makt och institutioner snabbt.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En snabb och omfattande förändring av makten eller samhället kan vara en … Vilket begrepp menas?",
-              "answer": "revolution",
+              "question": "Varför kan människor protestera mot ett samhällssystem?",
+              "answer": "De kan uppleva orättvisor eller sakna inflytande",
               "options": [
-                "folkräkning",
-                "generation",
-                "revolution",
-                "källa"
+                "De kan uppleva orättvisor eller sakna inflytande",
+                "Människor protesterar alltid utan anledning",
+                "Alla protester har samma mål",
+                "Protester sker bara i nutiden"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: revolution. En snabb och omfattande förändring av makten eller samhället kan vara en …",
+              "correctIndex": 0,
+              "explanation": "Missnöje med makt, rättigheter och levnadsvillkor kan bidra till protester.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? En snabb och omfattande förändring av makten eller samhället kan vara en …",
-              "answer": "revolution",
+              "question": "Vad bör man undersöka för att förstå en revolution?",
+              "answer": "Bakgrund, olika gruppers mål och händelsernas följder",
               "options": [
-                "revolution",
-                "folkräkning",
-                "generation",
-                "källa"
+                "Bakgrund, olika gruppers mål och händelsernas följder",
+                "Bara färgen på flaggan",
+                "En enda persons åsikt utan jämförelse",
+                "Endast vilket år den började"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: revolution. En snabb och omfattande förändring av makten eller samhället kan vara en …",
+              "explanation": "Historisk förståelse kräver att man ser både orsaker, förlopp och konsekvenser.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p4"
             },
             {
-              "question": "Välj rätt begrepp. En snabb och omfattande förändring av makten eller samhället kan vara en …",
-              "answer": "revolution",
+              "question": "Kan en revolution leda till både förbättringar och problem?",
+              "answer": "Ja, olika grupper kan påverkas på olika sätt",
               "options": [
-                "källa",
-                "folkräkning",
-                "revolution",
-                "generation"
+                "Nej, alla följder är alltid positiva",
+                "Ja, olika grupper kan påverkas på olika sätt",
+                "Nej, inget förändras efter en revolution",
+                "Ja, men bara för en enda person"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: revolution. En snabb och omfattande förändring av makten eller samhället kan vara en …",
+              "correctIndex": 1,
+              "explanation": "Stora samhällsförändringar kan skapa nya rättigheter men också konflikter och osäkerhet.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? En snabb och omfattande förändring av makten eller samhället kan vara en …",
-              "answer": "revolution",
+              "question": "Varför kan samma revolution beskrivas på olika sätt i olika källor?",
+              "answer": "Källor kan spegla olika intressen och perspektiv",
               "options": [
-                "revolution",
-                "källa",
-                "folkräkning",
-                "generation"
+                "Källor kan spegla olika intressen och perspektiv",
+                "En av källorna måste vara påhittad",
+                "Historiker får aldrig jämföra källor",
+                "Alla människor var överens"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: revolution. En snabb och omfattande förändring av makten eller samhället kan vara en …",
+              "explanation": "Avsändare, syfte och erfarenheter påverkar hur händelser beskrivs.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p6"
             },
             {
-              "question": "Vilket begrepp beskrivs? Det som bidrar till att en händelse inträffar är en …",
-              "answer": "orsak",
+              "question": "Vad är en viktig fråga när man läser en historisk berättelse om uppror?",
+              "answer": "Vem berättar och vilka röster saknas?",
               "options": [
-                "tidslinje",
-                "orsak",
-                "följd",
-                "källa"
+                "Vem berättar och vilka röster saknas?",
+                "Vilken färg har papperet?",
+                "Hur kan vi veta framtiden?",
+                "Måste alla ha samma åsikt?"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är orsak. Beskrivningen handlar om begreppet orsak.",
+              "correctIndex": 0,
+              "explanation": "Källkritik innebär bland annat att undersöka perspektiv och vilka som inte kommer till tals.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p7"
             },
             {
-              "question": "Vilket begrepp beskrivs? Det som händer som resultat av en händelse är en …",
-              "answer": "konsekvens",
+              "question": "Hur kan en historisk revolution påverka senare samhällen?",
+              "answer": "Idéer och lagar från revolutionen kan påverka politiken långt efteråt",
               "options": [
-                "orsak",
-                "källa",
-                "period",
-                "konsekvens"
+                "Idéer och lagar från revolutionen kan påverka politiken långt efteråt",
+                "Den kan aldrig påverka något senare",
+                "Den ändrar automatiskt alla länder på samma sätt",
+                "Den gör historiska källor oanvändbara"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt svar är konsekvens. Beskrivningen handlar om begreppet konsekvens.",
+              "correctIndex": 0,
+              "explanation": "Revolutioners idéer och institutioner kan få långvariga följder, men påverkan varierar.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-15-p8"
             },
@@ -40243,138 +40243,138 @@
           "sequence": 16,
           "practiceQuestions": [
             {
-              "question": "Vad innebär att sätta en historisk händelse i sitt sammanhang?",
-              "answer": "Att undersöka vad som hände före, under och efter samt vilka villkor som påverkade",
+              "question": "Vad var reformationen i Europa på 1500-talet?",
+              "answer": "En religiös rörelse som ledde till stora förändringar inom kristendomen",
               "options": [
-                "Att bara memorera ett årtal",
-                "Att jämföra den med vädret i dag",
-                "Att ta bort orsakerna",
-                "Att undersöka vad som hände före, under och efter samt vilka villkor som påverkade"
+                "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+                "En uppfinning av ångmaskinen",
+                "En period utan några kyrkor",
+                "En ny typ av jordbruk"
               ],
-              "correctIndex": 3,
-              "explanation": "Sammanhang hjälper oss förstå orsaker, förlopp och konsekvenser.",
+              "correctIndex": 0,
+              "explanation": "Reformationen förändrade kyrkan och ledde till att protestantiska kyrkor växte fram.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas ….",
-              "answer": "reformationen",
+              "question": "Vad kännetecknade ståndssamhället i Sverige under äldre tid?",
+              "answer": "Människor hade olika rättigheter och skyldigheter beroende på stånd",
               "options": [
-                "upplysningen",
-                "industrialiseringen",
-                "reformationen",
-                "renässansen"
+                "Människor hade olika rättigheter och skyldigheter beroende på stånd",
+                "Alla hade samma politiska rättigheter",
+                "Det fanns inga lagar",
+                "Alla arbetade i fabriker"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: reformationen. Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
+              "correctIndex": 0,
+              "explanation": "Ståndssamhället delade in människor i grupper med olika ställning och villkor.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas … Vilket begrepp menas?",
-              "answer": "reformationen",
+              "question": "Varför kunde reformationen påverka kungamakten?",
+              "answer": "Kyrkans egendom och auktoritet förändrades, vilket kunde stärka kungens makt",
               "options": [
-                "reformationen",
-                "upplysningen",
-                "industrialiseringen",
-                "renässansen"
+                "Kyrkans egendom och auktoritet förändrades, vilket kunde stärka kungens makt",
+                "Den gjorde alla kungar maktlösa direkt",
+                "Den avskaffade all handel",
+                "Den förändrade bara klädernas färger"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: reformationen. Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
+              "explanation": "I flera länder tog kungar och stater större kontroll över kyrkliga frågor och resurser.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
-              "answer": "reformationen",
+              "question": "Vilka kunde ingå i det svenska ståndssamhället?",
+              "answer": "Adel, präster, borgare och bönder",
               "options": [
-                "renässansen",
-                "upplysningen",
-                "reformationen",
-                "industrialiseringen"
+                "Adel, präster, borgare och bönder",
+                "Bara soldater och kungar",
+                "Fabriksägare, astronauter och piloter",
+                "Alla medborgare med samma rösträtt"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: reformationen. Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
+              "correctIndex": 0,
+              "explanation": "De fyra stånden hade olika roller och inflytande i det äldre svenska samhället.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p4"
             },
             {
-              "question": "Välj rätt begrepp. Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
-              "answer": "reformationen",
+              "question": "Varför ska man undvika att beskriva medeltida människor som om de alla levde likadant?",
+              "answer": "Livsvillkoren varierade efter plats, rikedom, kön och social ställning",
               "options": [
-                "reformationen",
-                "renässansen",
-                "upplysningen",
-                "industrialiseringen"
+                "Livsvillkoren varierade efter plats, rikedom, kön och social ställning",
+                "Alla hade identiska bostäder",
+                "Det fanns ingen skillnad mellan stad och land",
+                "Alla var kungar"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: reformationen. Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
+              "explanation": "Historiska samhällen innehöll stora skillnader mellan människors liv.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
-              "answer": "reformationen",
+              "question": "Vad kan en historisk karta hjälpa oss att undersöka?",
+              "answer": "Hur gränser, riken och handelsvägar förändrats",
               "options": [
-                "industrialiseringen",
-                "renässansen",
-                "reformationen",
-                "upplysningen"
+                "Hur gränser, riken och handelsvägar förändrats",
+                "Vad alla människor tänkte",
+                "Exakt hur framtiden ser ut",
+                "Om en källa alltid är sann"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: reformationen. Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
+              "correctIndex": 0,
+              "explanation": "Kartor kan visa geografiska förhållanden vid en viss tid, men behöver tolkas i sitt sammanhang.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p6"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Ett samhälle indelat i juridiskt olika grupper kallades ett ….",
-              "answer": "ståndssamhälle",
+              "question": "Vad innebär att en historisk tolkning bygger på belägg?",
+              "answer": "Slutsatsen stöds av källor och tydliga argument",
               "options": [
-                "klasslöst samhälle",
-                "industrisamhälle",
-                "ståndssamhälle",
-                "välfärdssamhälle"
+                "Slutsatsen stöds av källor och tydliga argument",
+                "Slutsatsen väljs för att den låter rolig",
+                "Källor ignoreras",
+                "Alla gissningar räknas som fakta"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: ståndssamhälle. Ett samhälle indelat i juridiskt olika grupper kallades ett …",
+              "correctIndex": 0,
+              "explanation": "En välgrundad tolkning visar hur källorna stödjer slutsatsen.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p7"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett samhälle indelat i juridiskt olika grupper kallades ett … Vilket begrepp menas?",
-              "answer": "ståndssamhälle",
+              "question": "Vad kan förändringar i religion och kyrka påverka i ett samhälle?",
+              "answer": "Makt, utbildning, vardagsliv och lagar",
               "options": [
-                "ståndssamhälle",
-                "klasslöst samhälle",
-                "industrisamhälle",
-                "välfärdssamhälle"
+                "Makt, utbildning, vardagsliv och lagar",
+                "Bara vädret",
+                "Ingenting utanför kyrkobyggnaden",
+                "Endast kartornas storlek"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: ståndssamhälle. Ett samhälle indelat i juridiskt olika grupper kallades ett …",
+              "explanation": "Religion och kyrkliga institutioner har i olika tider påverkat flera delar av samhället.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-16-p8"
             },
@@ -40518,138 +40518,138 @@
           "sequence": 17,
           "practiceQuestions": [
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett samhälle indelat i juridiskt olika grupper kallades ett …",
-              "answer": "ståndssamhälle",
+              "question": "Vad betyder det att tolka arkeologiska fynd?",
+              "answer": "Att dra slutsatser om människors liv med stöd av fynd och andra belägg",
               "options": [
-                "välfärdssamhälle",
-                "ståndssamhälle",
-                "klasslöst samhälle",
-                "industrisamhälle"
+                "Att dra slutsatser om människors liv med stöd av fynd och andra belägg",
+                "Att anta att ett föremål berättar allt direkt",
+                "Att bara gissa utan undersökning",
+                "Att ändra föremålets ålder"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: ståndssamhälle. Ett samhälle indelat i juridiskt olika grupper kallades ett …",
+              "correctIndex": 0,
+              "explanation": "Fynd måste sättas i sammanhang och jämföras med andra spår.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: När historiker försöker förklara vad spår från förr betyder gör de en ….",
-              "answer": "historisk tolkning",
+              "question": "Varför kan två historiker dra olika slutsatser från samma källa?",
+              "answer": "De kan ställa olika frågor eller väga beläggen olika",
               "options": [
-                "historisk tolkning",
-                "väderprognos",
-                "laborationsrapport",
-                "beräkning"
+                "De kan ställa olika frågor eller väga beläggen olika",
+                "Källan ändras automatiskt",
+                "Bara en historiker får läsa den",
+                "Alla tolkningar är lika väl underbyggda"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: historisk tolkning. När historiker försöker förklara vad spår från förr betyder gör de en …",
+              "explanation": "Tolkningar kan skilja sig, men behöver fortfarande stöd i källor och argument.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När historiker försöker förklara vad spår från förr betyder gör de en … Vilket begrepp menas?",
-              "answer": "historisk tolkning",
+              "question": "Vad var en viktig skillnad mellan ståndssamhälle och demokratiskt medborgarskap?",
+              "answer": "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
               "options": [
-                "beräkning",
-                "väderprognos",
-                "historisk tolkning",
-                "laborationsrapport"
+                "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+                "Ståndssamhället hade allmän rösträtt",
+                "Demokrati innebär att bara adeln röstar",
+                "Det fanns ingen skillnad"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: historisk tolkning. När historiker försöker förklara vad spår från förr betyder gör de en …",
+              "correctIndex": 0,
+              "explanation": "Utvecklingen mot demokrati innebar bland annat kamp för bredare politiska rättigheter.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När historiker försöker förklara vad spår från förr betyder gör de en …",
-              "answer": "historisk tolkning",
+              "question": "Hur kan ett arkeologiskt fynd dateras?",
+              "answer": "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
               "options": [
-                "historisk tolkning",
-                "beräkning",
-                "väderprognos",
-                "laborationsrapport"
+                "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+                "Genom att fråga föremålet",
+                "Enbart genom att gissa dess färg",
+                "Alla fynd dateras till samma år"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: historisk tolkning. När historiker försöker förklara vad spår från förr betyder gör de en …",
+              "explanation": "Arkeologer använder olika metoder beroende på material och fyndets sammanhang.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p4"
             },
             {
-              "question": "Välj rätt begrepp. När historiker försöker förklara vad spår från förr betyder gör de en …",
-              "answer": "historisk tolkning",
+              "question": "Vad kan en gammal grav berätta?",
+              "answer": "Möjliga ledtrådar om begravningsseder, status och föreställningar",
               "options": [
-                "laborationsrapport",
-                "beräkning",
-                "historisk tolkning",
-                "väderprognos"
+                "Möjliga ledtrådar om begravningsseder, status och föreställningar",
+                "Exakt allt om en persons liv",
+                "Vad dagens människor kommer att göra",
+                "Ingenting någonsin"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: historisk tolkning. När historiker försöker förklara vad spår från förr betyder gör de en …",
+              "correctIndex": 0,
+              "explanation": "Gravar ger information men slutsatser måste vara försiktiga och bygga på flera belägg.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? När historiker försöker förklara vad spår från förr betyder gör de en …",
-              "answer": "historisk tolkning",
+              "question": "Varför är det viktigt att ange osäkerhet i historiska förklaringar?",
+              "answer": "Källorna kan vara ofullständiga och ge flera möjliga tolkningar",
               "options": [
-                "historisk tolkning",
-                "laborationsrapport",
-                "beräkning",
-                "väderprognos"
+                "Källorna kan vara ofullständiga och ge flera möjliga tolkningar",
+                "Historiker vet aldrig någonting alls",
+                "Alla källor är falska",
+                "Osäkerhet gör fakta förbjudna"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: historisk tolkning. När historiker försöker förklara vad spår från förr betyder gör de en …",
+              "explanation": "Historiker skiljer mellan vad källor visar tydligt och vad som är mer osäkert.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p6"
             },
             {
-              "question": "Vilket begrepp beskrivs? Den religiösa förändringsrörelse som på 1500-talet delade västkyrkan kallas …",
-              "answer": "reformationen",
+              "question": "Vilket är ett exempel på perspektiv i en källa?",
+              "answer": "En fabriksägare och en arbetare beskriver samma strejk olika",
               "options": [
-                "upplysningen",
-                "industrialiseringen",
-                "reformationen",
-                "renässansen"
+                "En fabriksägare och en arbetare beskriver samma strejk olika",
+                "Ett årtal skrivs med siffror",
+                "En karta har en skala",
+                "Ett mynt väger fem gram"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt svar är reformationen. Beskrivningen handlar om begreppet reformationen.",
+              "correctIndex": 0,
+              "explanation": "Personers position och erfarenheter kan påverka hur de beskriver en händelse.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p7"
             },
             {
-              "question": "Vilket begrepp beskrivs? Ett samhälle indelat i juridiskt olika grupper kallades ett …",
-              "answer": "ståndssamhälle",
+              "question": "Vad är skillnaden mellan ett fynd och en slutsats?",
+              "answer": "Fyndet är det man hittar; slutsatsen är vad man menar att fyndet visar",
               "options": [
-                "klasslöst samhälle",
-                "industrisamhälle",
-                "ståndssamhälle",
-                "välfärdssamhälle"
+                "Fyndet är det man hittar; slutsatsen är vad man menar att fyndet visar",
+                "De betyder alltid exakt samma sak",
+                "Slutsatsen måste komma före fyndet",
+                "Fynd finns bara i böcker"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt svar är ståndssamhälle. Beskrivningen handlar om begreppet ståndssamhälle.",
+              "correctIndex": 0,
+              "explanation": "Det är viktigt att skilja mellan observationer och tolkningar.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-17-p8"
             },
@@ -40777,137 +40777,137 @@
           "practiceQuestions": [
             {
               "question": "Vad är en sekundärkälla?",
-              "answer": "En senare framställning som bygger på andra källor",
+              "answer": "En källa som i efterhand beskriver eller analyserar en händelse",
               "options": [
-                "En källa utan avsändare",
-                "En senare framställning som bygger på andra källor",
-                "Alltid ett föremål från händelsen",
-                "En källa som aldrig kan granskas"
+                "En källa som i efterhand beskriver eller analyserar en händelse",
+                "Alltid en källa som är falsk",
+                "Ett föremål som aldrig använts",
+                "En källa skapad innan händelsen i alla fall"
               ],
-              "correctIndex": 1,
-              "explanation": "En sekundärkälla är en senare framställning som bygger på andra källor, till exempel en historiebok som tolkar äldre dokument.",
+              "correctIndex": 0,
+              "explanation": "En sekundärkälla bygger ofta på andra källor eller senare analys.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p1"
             },
             {
-              "question": "Vad är en historisk tidslinje bra för?",
-              "answer": "Ordna händelser i tidsföljd",
+              "question": "Vad kan en tidslinje hjälpa dig att se?",
+              "answer": "I vilken ordning händelser inträffade och hur de ligger i tiden",
               "options": [
-                "Ordna händelser i tidsföljd",
-                "Mäta temperatur",
-                "Visa dagens väder",
-                "Räkna ut area"
+                "I vilken ordning händelser inträffade och hur de ligger i tiden",
+                "Vilken källa är alltid sann",
+                "Vad alla personer kände",
+                "Exakt varför varje händelse skedde"
               ],
               "correctIndex": 0,
-              "explanation": "En tidslinje visar när händelser inträffade.",
+              "explanation": "En tidslinje visar kronologi, men förklarar inte ensam orsakerna.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p2"
             },
             {
-              "question": "Vad är en primärkälla?",
-              "answer": "En källa från tiden eller händelsen som undersöks",
+              "question": "Vad är en primärkälla i studiet av en viss händelse?",
+              "answer": "En källa från tiden eller från någon med direkt anknytning till händelsen",
               "options": [
-                "Alltid en modern lärobok",
-                "En påhittad berättelse",
-                "En källa utan innehåll",
-                "En källa från tiden eller händelsen som undersöks"
+                "En källa från tiden eller från någon med direkt anknytning till händelsen",
+                "En modern roman som alltid är sann",
+                "En lärobok som sammanfattar allt",
+                "En källa utan koppling till ämnet"
               ],
-              "correctIndex": 3,
-              "explanation": "Ett brev eller foto från tiden kan vara en primärkälla.",
+              "correctIndex": 0,
+              "explanation": "Primärkällor kan till exempel vara brev, fotografier eller protokoll från den studerade tiden.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p3"
             },
             {
-              "question": "Varför kan ett brev vara en användbar men begränsad historisk källa?",
-              "answer": "Det visar ett perspektiv, inte hela bilden",
+              "question": "Varför kan ett brev vara användbart men ändå begränsat?",
+              "answer": "Det visar en avsändares upplevelse men inte nödvändigtvis allas erfarenheter",
               "options": [
-                "Det kan aldrig innehålla fakta",
-                "Det berättar om alla grupper",
-                "Det är alltid helt neutralt",
-                "Det visar ett perspektiv, inte hela bilden"
+                "Det visar en avsändares upplevelse men inte nödvändigtvis allas erfarenheter",
+                "Brev innehåller aldrig information",
+                "Brev kan alltid förutsäga framtiden",
+                "Ett brev är alltid neutralt"
               ],
-              "correctIndex": 3,
-              "explanation": "Brev speglar avsändarens perspektiv och syfte.",
+              "correctIndex": 0,
+              "explanation": "Brev kan ge nära inblick men speglar en viss avsändare och situation.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p4"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Att granska vem som skapat en källa, när och varför kallas ….",
-              "answer": "källkritik",
+              "question": "Vad innebär källkritik?",
+              "answer": "Att granska bland annat avsändare, tid, syfte och trovärdighet",
               "options": [
-                "kronologi",
-                "arkeologi",
-                "industrialisering",
-                "källkritik"
+                "Att granska bland annat avsändare, tid, syfte och trovärdighet",
+                "Att automatiskt tro på gamla texter",
+                "Att bara bedöma handstilen",
+                "Att undvika att jämföra information"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: källkritik. Att granska vem som skapat en källa, när och varför kallas …",
+              "correctIndex": 0,
+              "explanation": "Källkritik hjälper oss bedöma vad en källa kan och inte kan visa.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p5"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Att granska vem som skapat en källa, när och varför kallas … Vilket begrepp menas?",
-              "answer": "källkritik",
+              "question": "Vad menas med tendens i en källa?",
+              "answer": "Att källan kan vara vinklad för att påverka hur något uppfattas",
               "options": [
-                "kronologi",
-                "källkritik",
-                "arkeologi",
-                "industrialisering"
+                "Att källan kan vara vinklad för att påverka hur något uppfattas",
+                "Att källan alltid är gammal",
+                "Att källan saknar avsändare",
+                "Att texten är skriven på vers"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: källkritik. Att granska vem som skapat en källa, när och varför kallas …",
+              "correctIndex": 0,
+              "explanation": "Tendens handlar om intressen eller vinkling som kan påverka innehållet.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p6"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Att granska vem som skapat en källa, när och varför kallas …",
-              "answer": "källkritik",
+              "question": "Varför spelar tidssamband roll när man bedömer en källa?",
+              "answer": "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
               "options": [
-                "industrialisering",
-                "kronologi",
-                "arkeologi",
-                "källkritik"
+                "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+                "En ny källa är alltid sann",
+                "En gammal källa är alltid värdelös",
+                "Datum behöver aldrig kontrolleras"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: källkritik. Att granska vem som skapat en källa, när och varför kallas …",
+              "correctIndex": 0,
+              "explanation": "Närhet i tid kan vara viktig, men gör inte en källa automatiskt tillförlitlig.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p7"
             },
             {
-              "question": "Välj rätt begrepp. Att granska vem som skapat en källa, när och varför kallas …",
-              "answer": "källkritik",
+              "question": "Vad betyder perspektiv i historia?",
+              "answer": "Den synvinkel eller erfarenhet som präglar hur något beskrivs",
               "options": [
-                "industrialisering",
-                "källkritik",
-                "kronologi",
-                "arkeologi"
+                "Den synvinkel eller erfarenhet som präglar hur något beskrivs",
+                "Enbart en geografisk riktning",
+                "Ett exakt årtal",
+                "Ett föremåls vikt"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: källkritik. Att granska vem som skapat en källa, när och varför kallas …",
+              "correctIndex": 0,
+              "explanation": "Perspektiv påverkar vad som lyfts fram och vad som lämnas utanför.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-18-p8"
             },
@@ -41051,104 +41051,104 @@
           "sequence": 19,
           "practiceQuestions": [
             {
-              "question": "Du ska förklara detta för en klasskamrat: Att en källa visar en viss persons synvinkel handlar om … Vilket begrepp menas?",
-              "answer": "perspektiv",
+              "question": "En tidningsartikel hyllar en politiker och nämner inga motargument. Vad bör du undersöka?",
+              "answer": "Vem som skrivit den, syftet och om andra källor bekräftar uppgifterna",
               "options": [
-                "kronologi",
-                "perspektiv",
-                "geografi",
-                "årtal"
+                "Vem som skrivit den, syftet och om andra källor bekräftar uppgifterna",
+                "Om rubriken är stor nog",
+                "Om artikeln har många bilder, och inget annat",
+                "Om den passar ens egna åsikter"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: perspektiv. Att en källa visar en viss persons synvinkel handlar om …",
+              "correctIndex": 0,
+              "explanation": "Källkritik innebär att granska avsändare, tendens och stöd från andra källor.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-19-p1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Att en källa visar en viss persons synvinkel handlar om …",
-              "answer": "perspektiv",
+              "question": "Vad kan hjälpa dig upptäcka tendens i en källa?",
+              "answer": "Att se vilka fakta och perspektiv som lyfts fram eller utelämnas",
               "options": [
-                "årtal",
-                "kronologi",
-                "geografi",
-                "perspektiv"
+                "Att se vilka fakta och perspektiv som lyfts fram eller utelämnas",
+                "Att bara räkna meningarna",
+                "Att anta att alla avsändare är neutrala",
+                "Att bortse från sammanhanget"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: perspektiv. Att en källa visar en viss persons synvinkel handlar om …",
+              "correctIndex": 0,
+              "explanation": "Vinkling kan märkas genom urval, språk och vilka röster som saknas.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-19-p2"
             },
             {
-              "question": "Välj rätt begrepp. Att en källa visar en viss persons synvinkel handlar om …",
-              "answer": "perspektiv",
+              "question": "Varför ska en historiker jämföra källor med olika avsändare?",
+              "answer": "För att se om uppgifter bekräftas och vilka perspektiv som skiljer sig",
               "options": [
-                "årtal",
-                "perspektiv",
-                "kronologi",
-                "geografi"
+                "För att se om uppgifter bekräftas och vilka perspektiv som skiljer sig",
+                "För att alla ska säga samma sak",
+                "För att välja den äldsta automatiskt",
+                "För att slippa kontrollera fakta"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: perspektiv. Att en källa visar en viss persons synvinkel handlar om …",
+              "correctIndex": 0,
+              "explanation": "Jämförelse hjälper till att upptäcka både gemensamma uppgifter och motsägelser.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-19-p3"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Att en källa visar en viss persons synvinkel handlar om …",
-              "answer": "perspektiv",
+              "question": "En källa skapades långt efter händelsen. Vad är viktigt att fråga?",
+              "answer": "Vilka tidigare källor eller minnen den bygger på",
               "options": [
-                "geografi",
-                "årtal",
-                "kronologi",
-                "perspektiv"
+                "Vilka tidigare källor eller minnen den bygger på",
+                "Om den använder blått bläck",
+                "Om den är längre än en sida",
+                "Om den nämner framtiden"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: perspektiv. Att en källa visar en viss persons synvinkel handlar om …",
+              "correctIndex": 0,
+              "explanation": "Senare källor kan vara användbara, men man bör undersöka hur informationen kommit till.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-19-p4"
             },
             {
-              "question": "Vilket begrepp beskrivs? Att granska vem som skapat en källa, när och varför kallas …",
-              "answer": "källkritik",
+              "question": "Vad är ett problem med att använda bara en persons dagbok för att beskriva ett helt samhälle?",
+              "answer": "Dagboken visar ett begränsat personligt perspektiv",
               "options": [
-                "källkritik",
-                "kronologi",
-                "arkeologi",
-                "industrialisering"
+                "Dagboken visar ett begränsat personligt perspektiv",
+                "Dagböcker innehåller aldrig något sant",
+                "En dagbok kan inte vara en källa",
+                "Alla människor skriver dagbok"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt svar är källkritik. Beskrivningen handlar om begreppet källkritik.",
+              "explanation": "En personlig källa kan ge värdefulla detaljer men representerar inte automatiskt alla.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-19-p5"
             },
             {
-              "question": "Vilket begrepp beskrivs? Att en källa visar en viss persons synvinkel handlar om …",
-              "answer": "perspektiv",
+              "question": "Vad innebär att en källa är beroende av en annan källa?",
+              "answer": "Den återger information från den andra i stället för att vara ett oberoende belägg",
               "options": [
-                "årtal",
-                "perspektiv",
-                "kronologi",
-                "geografi"
+                "Den återger information från den andra i stället för att vara ett oberoende belägg",
+                "Den är alltid äldre",
+                "Den är automatiskt mer trovärdig",
+                "Den saknar alltid datum"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är perspektiv. Beskrivningen handlar om begreppet perspektiv.",
+              "correctIndex": 0,
+              "explanation": "Om flera texter bygger på samma ursprungskälla är de inte flera oberoende bekräftelser.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-19-p6"
             }
@@ -41258,138 +41258,138 @@
           "sequence": 20,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: Den mycket gamla tiden innan medeltiden kallas ofta ….",
-              "answer": "forntiden",
+              "question": "Vilken tidsperiod brukar komma före medeltiden i svensk historia?",
+              "answer": "Forntiden",
               "options": [
-                "forntiden",
-                "framtiden",
-                "nutiden",
-                "industrisamhället"
+                "Forntiden",
+                "Industrisamhället",
+                "Framtiden",
+                "Nutiden"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: forntiden. Den mycket gamla tiden innan medeltiden kallas ofta …",
+              "explanation": "Forntiden omfattar äldre delar av historien före medeltiden i den vanliga svenska periodindelningen.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Den mycket gamla tiden innan medeltiden kallas ofta … Vilket begrepp menas?",
-              "answer": "forntiden",
+              "question": "Vad kan arkeologer lära sig av rester efter en gammal boplats?",
+              "answer": "Hur människor kan ha bott, arbetat och använt föremål",
               "options": [
-                "industrisamhället",
-                "framtiden",
-                "forntiden",
-                "nutiden"
+                "Hur människor kan ha bott, arbetat och använt föremål",
+                "Exakt vad varje människa tänkte",
+                "Vilka lagar som gäller idag",
+                "Hur vädret blir nästa år"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: forntiden. Den mycket gamla tiden innan medeltiden kallas ofta …",
+              "correctIndex": 0,
+              "explanation": "Boplatser och föremål ger ledtrådar om vardagsliv, men tolkningen behöver belägg.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Den mycket gamla tiden innan medeltiden kallas ofta …",
-              "answer": "forntiden",
+              "question": "Varför är det missvisande att beskriva forntiden som en enda oföränderlig tid?",
+              "answer": "Människors levnadssätt och samhällen förändrades under mycket långa tidsperioder",
               "options": [
-                "forntiden",
-                "industrisamhället",
-                "framtiden",
-                "nutiden"
+                "Människors levnadssätt och samhällen förändrades under mycket långa tidsperioder",
+                "Alla levde exakt likadant",
+                "Det fanns inga uppfinningar",
+                "Historien började först med internet"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: forntiden. Den mycket gamla tiden innan medeltiden kallas ofta …",
+              "explanation": "Forntiden rymmer stora förändringar, till exempel i redskap, bosättning och försörjning.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p3"
             },
             {
-              "question": "Välj rätt begrepp. Den mycket gamla tiden innan medeltiden kallas ofta …",
-              "answer": "forntiden",
+              "question": "Vad kan ett redskap av sten berätta för arkeologer?",
+              "answer": "Ledtrådar om teknik och aktiviteter",
               "options": [
-                "nutiden",
-                "industrisamhället",
-                "forntiden",
-                "framtiden"
+                "Ledtrådar om teknik och aktiviteter",
+                "Exakt användarens namn",
+                "Att människor aldrig hade kontakt med andra",
+                "Vad som hände i framtiden"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: forntiden. Den mycket gamla tiden innan medeltiden kallas ofta …",
+              "correctIndex": 0,
+              "explanation": "Föremålets form, material och plats kan ge ledtrådar om hur det användes.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Den mycket gamla tiden innan medeltiden kallas ofta …",
-              "answer": "forntiden",
+              "question": "Varför undersöker arkeologer var ett föremål hittades?",
+              "answer": "Platsen och lagret kan ge sammanhang och ledtrådar om ålder och användning",
               "options": [
-                "forntiden",
-                "nutiden",
-                "industrisamhället",
-                "framtiden"
+                "Platsen och lagret kan ge sammanhang och ledtrådar om ålder och användning",
+                "Platsen har aldrig betydelse",
+                "Föremål berättar allt utan sammanhang",
+                "Det avgör automatiskt vem som ägde det"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: forntiden. Den mycket gamla tiden innan medeltiden kallas ofta …",
+              "explanation": "Fyndplats och lagerföljd hjälper forskare att tolka föremål och datera dem.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p5"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: En person som undersöker spår från tidigare samhällen är en ….",
-              "answer": "arkeolog",
+              "question": "Vad är en historisk kvarleva?",
+              "answer": "Ett materiellt spår från det förflutna, som en byggnad eller ett verktyg",
               "options": [
-                "biolog",
-                "journalist",
-                "arkeolog",
-                "meteorolog"
+                "Ett materiellt spår från det förflutna, som en byggnad eller ett verktyg",
+                "En plan för nästa år",
+                "En påhittad framtidsberättelse",
+                "En väderprognos"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: arkeolog. En person som undersöker spår från tidigare samhällen är en …",
+              "correctIndex": 0,
+              "explanation": "Kvarlevor är spår som finns kvar från tidigare tider.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En person som undersöker spår från tidigare samhällen är en … Vilket begrepp menas?",
-              "answer": "arkeolog",
+              "question": "Varför behöver arkeologiska tolkningar vara försiktiga?",
+              "answer": "Samma fynd kan ha flera möjliga förklaringar",
               "options": [
-                "arkeolog",
-                "biolog",
-                "journalist",
-                "meteorolog"
+                "Samma fynd kan ha flera möjliga förklaringar",
+                "Fynd går aldrig att undersöka",
+                "Alla föremål har bara en självklar betydelse",
+                "Arkeologer använder aldrig metoder"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: arkeolog. En person som undersöker spår från tidigare samhällen är en …",
+              "explanation": "Forskare jämför fynd och sammanhang innan de drar slutsatser.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? En person som undersöker spår från tidigare samhällen är en …",
-              "answer": "arkeolog",
+              "question": "Vad kan förändringen från jakt och samlande till jordbruk ha inneburit?",
+              "answer": "Nya sätt att skaffa mat och ofta mer bofasta samhällen",
               "options": [
-                "meteorolog",
-                "biolog",
-                "arkeolog",
-                "journalist"
+                "Nya sätt att skaffa mat och ofta mer bofasta samhällen",
+                "Att människor slutade använda verktyg",
+                "Att handel försvann överallt",
+                "Att alla började bo i städer direkt"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: arkeolog. En person som undersöker spår från tidigare samhällen är en …",
+              "correctIndex": 0,
+              "explanation": "Övergången skedde olika på olika platser och förändrade ofta vardagsliv och bosättning.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-20-p8"
             },
@@ -41533,138 +41533,138 @@
           "sequence": 21,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: Tiden mellan forntid och tidigmodern tid kallas ….",
-              "answer": "medeltiden",
+              "question": "Varför kallas medeltiden olika saker i olika delar av världen?",
+              "answer": "Historisk periodindelning beror på vilka förändringar man studerar i ett område",
               "options": [
-                "framtiden",
-                "nutiden",
-                "medeltiden",
-                "istiden"
+                "Historisk periodindelning beror på vilka förändringar man studerar i ett område",
+                "Alla områden hade exakt samma historia",
+                "Medeltiden började samtidigt överallt",
+                "Historiker använder aldrig perioder"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: medeltiden. Tiden mellan forntid och tidigmodern tid kallas …",
+              "correctIndex": 0,
+              "explanation": "Periodnamn är verktyg och passar inte alltid lika bra på alla regioners historia.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Tiden mellan forntid och tidigmodern tid kallas … Vilket begrepp menas?",
-              "answer": "medeltiden",
+              "question": "Vilken förändring bidrog till att Sverige gick mot ett mer demokratiskt samhälle?",
+              "answer": "Fler grupper fick stegvis politiska rättigheter och rösträtt",
               "options": [
-                "medeltiden",
-                "framtiden",
-                "nutiden",
-                "istiden"
+                "Fler grupper fick stegvis politiska rättigheter och rösträtt",
+                "Rösträtten togs bort för alla",
+                "Bara adeln fick mer makt för alltid",
+                "Val slutade hållas"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: medeltiden. Tiden mellan forntid och tidigmodern tid kallas …",
+              "explanation": "Demokratiseringen skedde stegvis genom politiska reformer och människors kamp för rättigheter.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Tiden mellan forntid och tidigmodern tid kallas …",
-              "answer": "medeltiden",
+              "question": "Vad är ett exempel på att samhället förändras över tid?",
+              "answer": "Fler människor får tillgång till utbildning genom nya lagar och skolor",
               "options": [
-                "istiden",
-                "framtiden",
-                "medeltiden",
-                "nutiden"
+                "Fler människor får tillgång till utbildning genom nya lagar och skolor",
+                "Ett gammalt föremål ligger kvar på samma plats",
+                "En källa nämner ett årtal",
+                "En karta har en skala"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: medeltiden. Tiden mellan forntid och tidigmodern tid kallas …",
+              "correctIndex": 0,
+              "explanation": "Förändring kan synas i lagar, institutioner och människors möjligheter.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p3"
             },
             {
-              "question": "Välj rätt begrepp. Tiden mellan forntid och tidigmodern tid kallas …",
-              "answer": "medeltiden",
+              "question": "Vad är ett exempel på kontinuitet i Sverige trots teknisk utveckling?",
+              "answer": "Människor behöver fortfarande mat, trygghet och gemenskap",
               "options": [
-                "medeltiden",
-                "istiden",
-                "framtiden",
-                "nutiden"
+                "Människor behöver fortfarande mat, trygghet och gemenskap",
+                "Ingen arbetar längre",
+                "Alla bor alltid på samma sätt",
+                "Alla språk försvinner"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: medeltiden. Tiden mellan forntid och tidigmodern tid kallas …",
+              "explanation": "Vissa mänskliga behov består även när teknik och vardagsliv förändras.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Tiden mellan forntid och tidigmodern tid kallas …",
-              "answer": "medeltiden",
+              "question": "Hur kan industrialisering förändra människors vardag?",
+              "answer": "Fler kan arbeta i fabriker och flytta till växande städer",
               "options": [
-                "nutiden",
-                "istiden",
-                "medeltiden",
-                "framtiden"
+                "Fler kan arbeta i fabriker och flytta till växande städer",
+                "Alla slutar använda varor",
+                "Jordbruk upphör omedelbart överallt",
+                "Resor blir omöjliga"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: medeltiden. Tiden mellan forntid och tidigmodern tid kallas …",
+              "correctIndex": 0,
+              "explanation": "Industrialiseringen förändrade arbete, produktion och bosättning, men på olika sätt.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p5"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: När samhället blir annorlunda över tid sker en ….",
-              "answer": "förändring",
+              "question": "Varför är det viktigt att ange vilket område en historisk period gäller?",
+              "answer": "Samma periodnamn kan passa olika bra beroende på region och utveckling",
               "options": [
-                "mätning",
-                "prognos",
-                "översättning",
-                "förändring"
+                "Samma periodnamn kan passa olika bra beroende på region och utveckling",
+                "Alla länder har alltid samma gränser",
+                "Det finns bara en tidslinje i världen",
+                "Området saknar betydelse"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: förändring. När samhället blir annorlunda över tid sker en …",
+              "correctIndex": 0,
+              "explanation": "Historisk kronologi och periodindelning behöver sättas i geografiskt sammanhang.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När samhället blir annorlunda över tid sker en … Vilket begrepp menas?",
-              "answer": "förändring",
+              "question": "Vad kan en historisk tidslinje inte visa på egen hand?",
+              "answer": "Alla orsaker och perspektiv bakom varje händelse",
               "options": [
-                "mätning",
-                "förändring",
-                "prognos",
-                "översättning"
+                "Alla orsaker och perspektiv bakom varje händelse",
+                "Ordningen mellan markerade årtal",
+                "Att flera händelser skedde under samma period",
+                "Vilken händelse som kom först"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: förändring. När samhället blir annorlunda över tid sker en …",
+              "correctIndex": 0,
+              "explanation": "Tidslinjer visar främst kronologi; förklaringar kräver ytterligare källor och analys.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När samhället blir annorlunda över tid sker en …",
-              "answer": "förändring",
+              "question": "Varför kan en ny lag vara en viktig historisk förändring?",
+              "answer": "Den kan ändra människors rättigheter och skyldigheter",
               "options": [
-                "översättning",
-                "mätning",
-                "prognos",
-                "förändring"
+                "Den kan ändra människors rättigheter och skyldigheter",
+                "Den ändrar automatiskt klimatet",
+                "Den gör alla källor opålitliga",
+                "Den gör att tid slutar gå"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: förändring. När samhället blir annorlunda över tid sker en …",
+              "correctIndex": 0,
+              "explanation": "Lagar kan påverka hur samhället fungerar och vilka möjligheter människor har.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-21-p8"
             },
@@ -41808,138 +41808,138 @@
           "sequence": 22,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: Att odla växter och hålla husdjur är ….",
-              "answer": "jordbruk",
+              "question": "Vad behöver människor för att bedriva jordbruk?",
+              "answer": "Mark, vatten, kunskap och arbete",
               "options": [
-                "jordbruk",
-                "gruvdrift",
-                "handel endast",
-                "fiske endast"
+                "Mark, vatten, kunskap och arbete",
+                "Enbart mynt från framtiden",
+                "Endast fabriker",
+                "Inga naturresurser"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: jordbruk. Att odla växter och hålla husdjur är …",
+              "explanation": "Jordbruk påverkas av naturförhållanden, teknik, kunskap och människors arbete.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Att odla växter och hålla husdjur är … Vilket begrepp menas?",
-              "answer": "jordbruk",
+              "question": "Hur kan jordbruk förändra hur människor bor?",
+              "answer": "Det kan göra det möjligt för fler att bo kvar på samma plats",
               "options": [
-                "fiske endast",
-                "gruvdrift",
-                "jordbruk",
-                "handel endast"
+                "Det kan göra det möjligt för fler att bo kvar på samma plats",
+                "Det gör att människor alltid måste flytta varje dag",
+                "Det hindrar alla samhällen från att växa",
+                "Det gör hus onödiga"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: jordbruk. Att odla växter och hålla husdjur är …",
+              "correctIndex": 0,
+              "explanation": "Odling och djurhållning bidrog på många platser till mer bofasta samhällen.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Att odla växter och hålla husdjur är …",
-              "answer": "jordbruk",
+              "question": "Varför var lagring av mat betydelsefullt i jordbrukssamhällen?",
+              "answer": "Mat kunde sparas till perioder då skörden inte räckte",
               "options": [
-                "jordbruk",
-                "fiske endast",
-                "gruvdrift",
-                "handel endast"
+                "Mat kunde sparas till perioder då skörden inte räckte",
+                "Matlagring gjorde väder oviktigt",
+                "Alla blev genast rika",
+                "Handel försvann"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: jordbruk. Att odla växter och hålla husdjur är …",
+              "explanation": "Lagring kunde hjälpa människor att klara tiden mellan skördar, även om brist fortfarande förekom.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p3"
             },
             {
-              "question": "Välj rätt begrepp. Att odla växter och hålla husdjur är …",
-              "answer": "jordbruk",
+              "question": "Vilka förändringar kan uppstå när ett samhälle producerar mer mat än det behöver direkt?",
+              "answer": "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
               "options": [
-                "handel endast",
-                "fiske endast",
-                "jordbruk",
-                "gruvdrift"
+                "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+                "Alla måste sluta samarbeta",
+                "Ingen behöver längre planera",
+                "Samhället försvinner"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: jordbruk. Att odla växter och hålla husdjur är …",
+              "correctIndex": 0,
+              "explanation": "Överskott kan stödja specialiserade yrken och handel, men utfallet varierade.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Att odla växter och hålla husdjur är …",
-              "answer": "jordbruk",
+              "question": "Vad är en möjlig nackdel med att vara beroende av en enda gröda?",
+              "answer": "En sjukdom eller dålig skörd kan slå hårt mot matförsörjningen",
               "options": [
-                "jordbruk",
-                "handel endast",
-                "fiske endast",
-                "gruvdrift"
+                "En sjukdom eller dålig skörd kan slå hårt mot matförsörjningen",
+                "Skörden kan aldrig misslyckas",
+                "Vädret påverkar inte grödor",
+                "Det blir omöjligt att odla"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: jordbruk. Att odla växter och hålla husdjur är …",
+              "explanation": "Mångsidig matproduktion kan minska sårbarheten för vissa risker.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p5"
             },
             {
-              "question": "Vilket begrepp beskrivs? Den mycket gamla tiden innan medeltiden kallas ofta …",
-              "answer": "forntiden",
+              "question": "Varför är jordbrukets historia olika i olika delar av världen?",
+              "answer": "Klimat, växter, djur och lokala kunskaper varierade",
               "options": [
-                "industrisamhället",
-                "forntiden",
-                "framtiden",
-                "nutiden"
+                "Klimat, växter, djur och lokala kunskaper varierade",
+                "Alla områden hade samma natur",
+                "Jordbruk uppstod överallt samma dag",
+                "Människor hade ingen kontakt med sin miljö"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är forntiden. Beskrivningen handlar om begreppet forntiden.",
+              "correctIndex": 0,
+              "explanation": "Jordbruk utvecklades på olika sätt beroende på lokala förutsättningar.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p6"
             },
             {
-              "question": "Vilket begrepp beskrivs? En person som undersöker spår från tidigare samhällen är en …",
-              "answer": "arkeolog",
+              "question": "Hur kan arkeologer se att människor höll djur?",
+              "answer": "De kan undersöka ben, boplatser och andra spår",
               "options": [
-                "meteorolog",
-                "biolog",
-                "journalist",
-                "arkeolog"
+                "De kan undersöka ben, boplatser och andra spår",
+                "De kan fråga djuren idag",
+                "Det syns alltid på en modern karta",
+                "Det går bara att veta genom framtidsprognoser"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt svar är arkeolog. Beskrivningen handlar om begreppet arkeolog.",
+              "correctIndex": 0,
+              "explanation": "Djurben och andra fynd kan ge ledtrådar om djurhållning, men måste tolkas i sammanhang.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p7"
             },
             {
-              "question": "Vilket begrepp beskrivs? Tiden mellan forntid och tidigmodern tid kallas …",
-              "answer": "medeltiden",
+              "question": "Vad är ett bra sätt att beskriva övergången till jordbruk?",
+              "answer": "En lång process som skedde vid olika tider på olika platser",
               "options": [
-                "medeltiden",
-                "istiden",
-                "framtiden",
-                "nutiden"
+                "En lång process som skedde vid olika tider på olika platser",
+                "En enda händelse som skedde samtidigt överallt",
+                "En förändring som inte påverkade vardagen",
+                "En period då människor slutade använda redskap"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt svar är medeltiden. Beskrivningen handlar om begreppet medeltiden.",
+              "explanation": "Övergången till jordbruk skedde gradvis och på olika sätt i olika regioner.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-22-p8"
             },
