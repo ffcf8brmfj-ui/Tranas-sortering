@@ -5631,13 +5631,13 @@
               "question": "Extraövning åk 3, ämne Engelska, del 1, fråga 1: What is the plural of “book”?",
               "answer": "books",
               "options": [
-                "bookies",
+                "books",
                 "book",
                 "bookes",
-                "books"
+                "bookings"
               ],
-              "correctIndex": 3,
-              "explanation": "De flesta engelska substantiv får -s i plural.",
+              "correctIndex": 0,
+              "explanation": "Most English nouns form the plural by adding -s: book → books.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -5869,13 +5869,13 @@
               "question": "Extraövning åk 3, ämne Engelska, del 2, fråga 4: Choose the plural of “cat”.",
               "answer": "cats",
               "options": [
-                "cating",
-                "cates",
                 "cats",
-                "the cat"
+                "cat",
+                "cates",
+                "catting"
               ],
-              "correctIndex": 2,
-              "explanation": 1,
+              "correctIndex": 0,
+              "explanation": "Most English nouns form the plural by adding -s: cat → cats.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -5886,13 +5886,13 @@
               "question": "Extraövning åk 3, ämne Engelska, del 2, fråga 5: Choose the plural of “dog”.",
               "answer": "dogs",
               "options": [
-                "doges",
-                "doging",
                 "dogs",
-                "the dog"
+                "dog",
+                "doges",
+                "dogging"
               ],
-              "correctIndex": 2,
-              "explanation": 1,
+              "correctIndex": 0,
+              "explanation": "Most English nouns form the plural by adding -s: dog → dogs.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -6054,15 +6054,15 @@
             },
             {
               "question": "Extraövning åk 3, ämne Engelska, del 3, fråga 4: Choose the correct past tense: “Yesterday I ___ to school.”",
-              "answer": "go",
+              "answer": "went",
               "options": [
                 "going",
                 "go",
                 "went",
                 "goes"
               ],
-              "correctIndex": 1,
-              "explanation": "The past tense of go is went.",
+              "correctIndex": 2,
+              "explanation": "The past tense of “go” is “went”; “yesterday” signals the past.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -6108,15 +6108,15 @@
               },
               {
                 "question": "Extraövning åk 3, ämne Engelska, del 3, fråga 7: Choose the grammatically correct sentence.",
-                "answer": "She have finished.",
+                "answer": "She has finished.",
                 "options": [
                   "She finishing.",
                   "She finish yesterday.",
                   "She has finished.",
                   "She have finished."
                 ],
-                "correctIndex": 3,
-                "explanation": "Use has with she in the present perfect.",
+                "correctIndex": 2,
+                "explanation": "With “she”, the present perfect uses “has” + past participle: “She has finished.”",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
@@ -6125,15 +6125,15 @@
               },
               {
                 "question": "Extraövning åk 3, ämne Engelska, del 3, fråga 8: Which is an opinion rather than a checkable fact?",
-                "answer": "The shop opens at nine.",
+                "answer": "This is the most exciting book ever.",
                 "options": [
                   "The bus leaves at noon.",
                   "The shop opens at nine.",
                   "This is the most exciting book ever.",
                   "Water contains hydrogen and oxygen."
                 ],
-                "correctIndex": 1,
-                "explanation": "A judgement such as most exciting is an opinion.",
+                "correctIndex": 2,
+                "explanation": "This is a subjective judgement. Opening times and scientific statements can be checked against evidence.",
                 "grade": 3,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
@@ -6703,15 +6703,15 @@
               },
               {
                 "question": "Extraövning åk 5, ämne Engelska, del 1, fråga 9: Choose the correct past tense: “Yesterday I ___ to school.”",
-                "answer": "go",
+                "answer": "went",
                 "options": [
                   "went",
                   "going",
                   "go",
                   "goes"
                 ],
-                "correctIndex": 2,
-                "explanation": 2,
+                "correctIndex": 0,
+                "explanation": "The past tense of “go” is “went”; “yesterday” signals the past.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
@@ -6753,13 +6753,13 @@
               "question": "Extraövning åk 5, ämne Engelska, del 2, fråga 1: Choose the plural of “dog”.",
               "answer": "dogs",
               "options": [
-                "doges",
                 "dogs",
-                "the dog",
-                "doging"
+                "dog",
+                "doges",
+                "dogging"
               ],
-              "correctIndex": 1,
-              "explanation": "Plural nouns usually name more than one.",
+              "correctIndex": 0,
+              "explanation": "Most English nouns form the plural by adding -s: dog → dogs.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -6768,15 +6768,15 @@
             },
             {
               "question": "Extraövning åk 5, ämne Engelska, del 2, fråga 2: Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She has finished.",
                 "She finish yesterday.",
                 "She have finished.",
                 "She finishing."
               ],
-              "correctIndex": 2,
-              "explanation": "Use has with she in the present perfect.",
+              "correctIndex": 0,
+              "explanation": "With “she”, the present perfect uses “has” + past participle: “She has finished.”",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -6785,15 +6785,15 @@
             },
             {
               "question": "Extraövning åk 5, ämne Engelska, del 2, fråga 3: Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "This is the most exciting book ever.",
                 "The shop opens at nine.",
                 "Water contains hydrogen and oxygen.",
                 "The bus leaves at noon."
               ],
-              "correctIndex": 1,
-              "explanation": "A judgement such as most exciting is an opinion.",
+              "correctIndex": 0,
+              "explanation": "This is a subjective judgement. Opening times and scientific statements can be checked against evidence.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -7720,15 +7720,15 @@
             },
             {
               "question": "Extraövning åk 6, ämne Engelska, del 2, fråga 3: Choose the grammatically correct sentence.",
-              "answer": "She have finished.",
+              "answer": "She has finished.",
               "options": [
                 "She have finished.",
                 "She has finished.",
                 "She finishing.",
                 "She finish yesterday."
               ],
-              "correctIndex": 0,
-              "explanation": 1,
+              "correctIndex": 1,
+              "explanation": "With “she”, the present perfect uses “has” + past participle: “She has finished.”",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -7737,15 +7737,15 @@
             },
             {
               "question": "Extraövning åk 6, ämne Engelska, del 2, fråga 4: Which is an opinion rather than a checkable fact?",
-              "answer": "The shop opens at nine.",
+              "answer": "This is the most exciting book ever.",
               "options": [
                 "Water contains hydrogen and oxygen.",
                 "This is the most exciting book ever.",
                 "The bus leaves at noon.",
                 "The shop opens at nine."
               ],
-              "correctIndex": 3,
-              "explanation": 2,
+              "correctIndex": 1,
+              "explanation": "This is a subjective judgement. Opening times and scientific statements can be checked against evidence.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -7774,15 +7774,15 @@
             "questions": [
               {
                 "question": "Extraövning åk 6, ämne Engelska, del 2, fråga 6: Choose the correct past tense: “Yesterday I ___ to school.”",
-                "answer": "go",
+                "answer": "went",
                 "options": [
                   "going",
                   "go",
                   "went",
                   "goes"
                 ],
-                "correctIndex": 1,
-                "explanation": "The past tense of go is went.",
+                "correctIndex": 2,
+                "explanation": "The past tense of “go” is “went”; “yesterday” signals the past.",
                 "grade": 6,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
