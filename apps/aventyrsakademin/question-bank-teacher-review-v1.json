@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "1.0-draft",
+  "version": "1.1-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär block- och frågekartläggning mot Lgr22; officiella kursplanlänkar tillagda, nyckelordsmatchning kräver lärarverifiering.",
@@ -4559,7 +4559,108 @@
             }
           ],
           "diagnostic": {
-            "questions": [],
+            "questions": [
+              {
+                "question": "Vilket tal är 10 större än 486?",
+                "answer": "496",
+                "options": [
+                  "476",
+                  "486",
+                  "496",
+                  "586"
+                ],
+                "correctIndex": 2,
+                "explanation": "Lägg till 10 till 486: 486 + 10 = 496.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-10-1",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vilket tal är 100 mindre än 732?",
+                "answer": "632",
+                "options": [
+                  "622",
+                  "632",
+                  "732",
+                  "832"
+                ],
+                "correctIndex": 1,
+                "explanation": "Dra bort 100: 732 − 100 = 632.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-10-2",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vilket tal är störst: 405, 450, 4050 eller 4500?",
+                "answer": "4500",
+                "options": [
+                  "405",
+                  "450",
+                  "4050",
+                  "4500"
+                ],
+                "correctIndex": 3,
+                "explanation": "Tusental är större än hundratal. 4500 är störst.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-10-3",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vilket värde har siffran 7 i talet 3 742?",
+                "answer": "700",
+                "options": [
+                  "7",
+                  "70",
+                  "700",
+                  "7000"
+                ],
+                "correctIndex": 2,
+                "explanation": "Siffran 7 står på hundratalsplatsen och har därför värdet 700.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-10-4",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vad är hälften av 86?",
+                "answer": "43",
+                "options": [
+                  "42",
+                  "43",
+                  "44",
+                  "46"
+                ],
+                "correctIndex": 1,
+                "explanation": "Hälften betyder att dela med två: 86 ÷ 2 = 43.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-10-5",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              }
+            ],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -4700,7 +4801,108 @@
             }
           ],
           "diagnostic": {
-            "questions": [],
+            "questions": [
+              {
+                "question": "Vilket bråk visar en av fyra lika stora delar?",
+                "answer": "1/4",
+                "options": [
+                  "1/2",
+                  "1/3",
+                  "1/4",
+                  "4/4"
+                ],
+                "correctIndex": 2,
+                "explanation": "En av fyra lika stora delar skrivs 1/4.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-11-6",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vad är hälften av 30?",
+                "answer": "15",
+                "options": [
+                  "10",
+                  "12",
+                  "15",
+                  "20"
+                ],
+                "correctIndex": 2,
+                "explanation": "30 ÷ 2 = 15.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-11-7",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vad är 3 × 25?",
+                "answer": "75",
+                "options": [
+                  "65",
+                  "70",
+                  "75",
+                  "85"
+                ],
+                "correctIndex": 2,
+                "explanation": "25 + 25 + 25 = 75.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-11-8",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vilket tal saknas: 12, 16, 20, __?",
+                "answer": "24",
+                "options": [
+                  "22",
+                  "24",
+                  "26",
+                  "28"
+                ],
+                "correctIndex": 1,
+                "explanation": "Talföljden ökar med 4 varje gång. 20 + 4 = 24.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-11-9",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Algebra",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Runda 348 till närmaste hundratal.",
+                "answer": "300",
+                "options": [
+                  "300",
+                  "350",
+                  "400",
+                  "340"
+                ],
+                "correctIndex": 0,
+                "explanation": "348 ligger närmare 300 än 400.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-11-10",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              }
+            ],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -4917,7 +5119,108 @@
             }
           ],
           "diagnostic": {
-            "questions": [],
+            "questions": [
+              {
+                "question": "Vad är 700 − 268?",
+                "answer": "432",
+                "options": [
+                  "422",
+                  "432",
+                  "442",
+                  "468"
+                ],
+                "correctIndex": 1,
+                "explanation": "700 − 200 = 500 och 500 − 68 = 432.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-12-11",
+                "topic": "Subtraktion – skillnad och växel",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vad är 500 − 175?",
+                "answer": "325",
+                "options": [
+                  "325",
+                  "335",
+                  "375",
+                  "425"
+                ],
+                "correctIndex": 0,
+                "explanation": "500 − 100 = 400 och 400 − 75 = 325.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-12-12",
+                "topic": "Subtraktion – skillnad och växel",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "En bok kostar 89 kr. Du betalar 100 kr. Hur mycket får du tillbaka?",
+                "answer": "11 kr",
+                "options": [
+                  "9 kr",
+                  "11 kr",
+                  "19 kr",
+                  "21 kr"
+                ],
+                "correctIndex": 1,
+                "explanation": "100 − 89 = 11 kr.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-12-13",
+                "topic": "Subtraktion – skillnad och växel",
+                "lgr22Focus": "Problemlösning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vilket tal saknas: 64 − __ = 29?",
+                "answer": "35",
+                "options": [
+                  "25",
+                  "29",
+                  "35",
+                  "45"
+                ],
+                "correctIndex": 2,
+                "explanation": "64 − 29 = 35, så det saknade talet är 35.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-12-14",
+                "topic": "Subtraktion – skillnad och växel",
+                "lgr22Focus": "Problemlösning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "En buss har 48 passagerare. 19 går av. Hur många är kvar?",
+                "answer": "29",
+                "options": [
+                  "19",
+                  "29",
+                  "31",
+                  "39"
+                ],
+                "correctIndex": 1,
+                "explanation": "48 − 19 = 29 passagerare.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-12-15",
+                "topic": "Subtraktion – skillnad och växel",
+                "lgr22Focus": "Problemlösning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              }
+            ],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -6002,7 +6305,108 @@
             }
           ],
           "diagnostic": {
-            "questions": [],
+            "questions": [
+              {
+                "question": "Vad är 368 + 127?",
+                "answer": "495",
+                "options": [
+                  "485",
+                  "495",
+                  "505",
+                  "595"
+                ],
+                "correctIndex": 1,
+                "explanation": "368 + 100 = 468 och 468 + 27 = 495.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-32-16",
+                "topic": "Addition – huvudräkning och uppställning",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vad är 245 + 189?",
+                "answer": "434",
+                "options": [
+                  "424",
+                  "434",
+                  "444",
+                  "454"
+                ],
+                "correctIndex": 1,
+                "explanation": "245 + 189 = 245 + 200 − 11 = 434.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-32-17",
+                "topic": "Addition – huvudräkning och uppställning",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "En förening har 126 barn och 98 vuxna. Hur många personer är det totalt?",
+                "answer": "224",
+                "options": [
+                  "214",
+                  "224",
+                  "234",
+                  "244"
+                ],
+                "correctIndex": 1,
+                "explanation": "126 + 98 = 126 + 100 − 2 = 224 personer.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-32-18",
+                "topic": "Addition – huvudräkning och uppställning",
+                "lgr22Focus": "Problemlösning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vad är summan av 275 och 325?",
+                "answer": "600",
+                "options": [
+                  "500",
+                  "550",
+                  "600",
+                  "650"
+                ],
+                "correctIndex": 2,
+                "explanation": "275 + 325 = 600.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-32-19",
+                "topic": "Addition – huvudräkning och uppställning",
+                "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vilket tal saknas: 340 + __ = 500?",
+                "answer": "160",
+                "options": [
+                  "140",
+                  "150",
+                  "160",
+                  "180"
+                ],
+                "correctIndex": 2,
+                "explanation": "500 − 340 = 160.",
+                "grade": 3,
+                "difficulty": 2,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-32-20",
+                "topic": "Addition – huvudräkning och uppställning",
+                "lgr22Focus": "Problemlösning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              }
+            ],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -68181,14 +68585,14 @@
       "serviceWorkerCache": "aventyrsakademin-v34",
       "subjects": 12,
       "blocks": 307,
-      "sourceRecords": 3098,
+      "sourceRecords": 3118,
       "blocksSimulated": 307,
       "duplicateQuestionsWithinSelectedSet": 0,
       "duplicateQuestionsBetweenAdjacentBlocks": 0,
       "invalidSelectedAnswerKeys": 0,
       "mathSharedPool": {
         "grade3And5SameArray": true,
-        "uniqueQuestionTexts": 223
+        "uniqueQuestionTexts": 243
       },
       "languages": {
         "franska": {
@@ -68199,7 +68603,8 @@
           "grade": 5,
           "practiceQuestions": 120
         }
-      }
+      },
+      "note": "After adding candidates, rerun the smoke test before treating these counts as final."
     },
     "gradeMismatchCount": 0,
     "crossSubjectExactDuplicateGroups": 0,
@@ -68208,7 +68613,7 @@
       "status": "PROVISIONAL",
       "officialSyllabusLinks": 12,
       "blocksMapped": 307,
-      "questionsTagged": 3098,
+      "questionsTagged": 3118,
       "method": "Subject-specific official Skolverket syllabus URL + grade band + provisional central-content focus matched from block title/topic.",
       "teacherReviewRequired": true,
       "notes": "Mapping is deliberately marked provisional. Verify each block/question against the applicable central content for the grade band and update any mismatches before using for formal assessment or reward decisions."
@@ -68225,6 +68630,7 @@
     "2026-12-21: Rephrased exact cross-subject prompt duplicates in geography/civics, history/civics and French/German so each question better fits its subject.",
     "2026-12-21: Replaced remaining generic German translation prompts with the actual German phrases.",
     "2026-12-21: Re-ran smoke tests after runtime pool deduplication and math scratchpad changes. All 307 blocks selected 10 valid questions with no exact repeats within a set or between adjacent blocks in the simulation. Grade 3 and grade 5 use the same 223-question unique math pool.",
-    "2026-12-21: Added provisional Lgr22 syllabus references and central-content focus tags to all 307 blocks and 3,098 source question records. Each tag is explicitly marked for teacher verification."
+    "2026-12-21: Added provisional Lgr22 syllabus references and central-content focus tags to all 307 blocks and 3,098 source question records. Each tag is explicitly marked for teacher verification.",
+    "2026-12-21: Added 20 unique math candidate questions across number sense, fractions, addition, subtraction and word problems. They are stored as optional source candidates; the app selects the same shared math pool for grades 3 and 5, with progress kept separately."
   ]
 }
