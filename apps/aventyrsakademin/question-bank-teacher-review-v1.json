@@ -36297,7 +36297,7 @@
                 "Människor slutade samarbeta"
               ],
               "correctIndex": 0,
-              "explanation": "",
+              "explanation": "Jordbruk och djurhållning gjorde det möjligt för fler människor att stanna längre på samma plats och bygga mer bofasta samhällen.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -36306,15 +36306,15 @@
             },
             {
               "question": "Vad kan ett gammalt mynt berätta om?",
-              "answer": "Ingenting om historien",
+              "answer": "Handel, makt eller bilder från sin tid",
               "options": [
                 "Exakt vad alla tänkte",
                 "Hur framtiden blir",
                 "Handel, makt eller bilder från sin tid",
                 "Ingenting om historien"
               ],
-              "correctIndex": 3,
-              "explanation": "Föremål är historiska källor som behöver tolkas.",
+              "correctIndex": 2,
+              "explanation": "Mynt kan ge ledtrådar om handel, ekonomi och vilka som hade makt. De behöver tolkas tillsammans med andra källor.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -37655,7 +37655,7 @@
                 "En påhittad berättelse"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "En primärkälla kommer från den tid eller händelse som undersöks, till exempel ett brev, fotografi eller föremål från perioden.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -37672,7 +37672,7 @@
                 "Det berättar om alla grupper"
               ],
               "correctIndex": 0,
-              "explanation": "",
+              "explanation": "Ett brev kan ge inblick i en persons erfarenheter, men visar bara ett perspektiv och kanske inte hela händelsen.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -38395,7 +38395,7 @@
                 "För att alla källor alltid ljuger"
               ],
               "correctIndex": 2,
-              "explanation": "",
+              "explanation": "Genom att jämföra källor kan historiker kontrollera uppgifter, upptäcka skillnader och se vilka perspektiv som saknas.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -38404,15 +38404,15 @@
             },
             {
               "question": "Vad kan ett gammalt mynt berätta om?",
-              "answer": "Ingenting om historien",
+              "answer": "Handel, makt eller bilder från sin tid",
               "options": [
                 "Ingenting om historien",
                 "Exakt vad alla tänkte",
                 "Handel, makt eller bilder från sin tid",
                 "Hur framtiden blir"
               ],
-              "correctIndex": 0,
-              "explanation": "Föremål är historiska källor som behöver tolkas.",
+              "correctIndex": 2,
+              "explanation": "Mynt kan ge ledtrådar om handel, ekonomi och vilka som hade makt. De behöver tolkas tillsammans med andra källor.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -39229,15 +39229,15 @@
             },
             {
               "question": "Vad kan ett gammalt mynt berätta om?",
-              "answer": "Ingenting om historien",
+              "answer": "Handel, makt eller bilder från sin tid",
               "options": [
                 "Exakt vad alla tänkte",
                 "Handel, makt eller bilder från sin tid",
                 "Ingenting om historien",
                 "Hur framtiden blir"
               ],
-              "correctIndex": 2,
-              "explanation": "",
+              "correctIndex": 1,
+              "explanation": "Mynt kan ge ledtrådar om handel, ekonomi och vilka som hade makt. De behöver tolkas tillsammans med andra källor.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -40785,7 +40785,7 @@
                 "En källa som aldrig kan granskas"
               ],
               "correctIndex": 1,
-              "explanation": "",
+              "explanation": "En sekundärkälla är en senare framställning som bygger på andra källor, till exempel en historiebok som tolkar äldre dokument.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
