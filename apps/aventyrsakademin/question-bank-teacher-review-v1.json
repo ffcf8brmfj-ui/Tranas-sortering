@@ -17272,16 +17272,16 @@
               "id": "svenska-6-p4"
             },
             {
-              "question": "Vilket ord i meningen är ett substantiv: 'Eleven öppnade dörren försiktigt.'",
-              "answer": "dörren",
+              "question": "Vilket ord är ett substantiv i meningen 'Katten sover lugnt'?",
+              "answer": "Katten",
               "options": [
-                "öppnade",
-                "försiktigt",
-                "dörren",
-                "eleven"
+                "Katten",
+                "sover",
+                "lugnt",
+                "snabbt"
               ],
-              "correctIndex": 2,
-              "explanation": "Dörren är ett substantiv. Även eleven är ett substantiv, så frågan behöver ha ett entydigt svar.",
+              "correctIndex": 0,
+              "explanation": "Katten betecknar ett djur och är ett substantiv. Sover är ett verb och lugnt/snabbt är adverb.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -17547,7 +17547,7 @@
               "id": "svenska-7-p4"
             },
             {
-              "question": "Vilket skiljetecken saknas: 'Jag packade tröja, byxor___ och strumpor.'",
+              "question": "Vilket skiljetecken används ofta för att skilja åt saker i en uppräkning?",
               "answer": "komma",
               "options": [
                 "frågetecken",
@@ -17556,7 +17556,7 @@
                 "punkt"
               ],
               "correctIndex": 1,
-              "explanation": "Komma skiljer ofta åt saker i en uppräkning. Här står det före 'och' i den givna meningen, men i normal svensk interpunktion brukar man inte sätta komma före 'och' i en enkel uppräkning.",
+              "explanation": "Komma används ofta mellan saker i en uppräkning, till exempel 'äpple, päron och banan'.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
