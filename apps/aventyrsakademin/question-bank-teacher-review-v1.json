@@ -36373,36 +36373,36 @@
               "id": "historia-1-p8"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När maskiner och fabriker förändrar produktionen sker … Vilket begrepp menas?",
-              "answer": "industrialisering",
+              "question": "Vilken förändring hänger tydligast ihop med industrialiseringen?",
+              "answer": "Maskiner började användas i större skala i produktionen",
               "options": [
-                "urbanisering enbart",
-                "industrialisering",
-                "demokratisering",
-                "global uppvärmning"
+                "Maskiner började användas i större skala i produktionen",
+                "Människor slutade använda alla verktyg",
+                "Alla flyttade från städer till landsbygd",
+                "Handel mellan länder upphörde"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: industrialisering. När maskiner och fabriker förändrar produktionen sker …",
+              "correctIndex": 0,
+              "explanation": "Industrialiseringen innebar att maskiner och fabriker fick större betydelse för hur varor tillverkades.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-1-p9"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När maskiner och fabriker förändrar produktionen sker …",
-              "answer": "industrialisering",
+              "question": "Varför förändrade fabriker många människors arbetsliv under 1800-talet?",
+              "answer": "Fler arbetade med maskiner i fabriker",
               "options": [
-                "urbanisering enbart",
-                "demokratisering",
-                "industrialisering",
-                "global uppvärmning"
+                "Fler arbetade med maskiner i fabriker",
+                "Allt arbete flyttade tillbaka till hemmen",
+                "Jordbruk försvann helt",
+                "Människor behövde aldrig längre arbeta"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: industrialisering. När maskiner och fabriker förändrar produktionen sker …",
+              "correctIndex": 0,
+              "explanation": "Fabriker samlade arbetare och maskiner på samma plats och förändrade hur produktionen organiserades.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-1-p10"
             }
@@ -36529,19 +36529,19 @@
               "id": "historia-2-p1"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? När maskiner och fabriker förändrar produktionen sker …",
-              "answer": "industrialisering",
+              "question": "Vad kunde bli en följd av att många flyttade från landsbygden till städerna?",
+              "answer": "Städerna växte och behövde fler bostäder",
               "options": [
-                "global uppvärmning",
-                "urbanisering enbart",
-                "industrialisering",
-                "demokratisering"
+                "Städerna växte och behövde fler bostäder",
+                "Alla städer blev mindre",
+                "Jordbruket upphörde överallt direkt",
+                "Människor slutade handla med varandra"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: industrialisering. När maskiner och fabriker förändrar produktionen sker …",
+              "correctIndex": 0,
+              "explanation": "När många människor flyttade till städerna ökade behovet av bostäder, arbete, vatten och transporter.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-2-p2"
             },
@@ -36563,70 +36563,70 @@
               "id": "historia-2-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När många flyttar från landsbygd till stad kallas det … Vilket begrepp menas?",
-              "answer": "urbanisering",
+              "question": "Vad kallas det när en stor del av befolkningen flyttar till städer?",
+              "answer": "Urbanisering",
               "options": [
-                "reformation",
-                "industrialisering",
-                "urbanisering",
-                "kolonisering"
+                "Urbanisering",
+                "Reformation",
+                "Förhistorisk tid",
+                "Källkritik"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: urbanisering. När många flyttar från landsbygd till stad kallas det …",
+              "correctIndex": 0,
+              "explanation": "Urbanisering är när andelen människor som bor i städer ökar, ofta genom inflyttning från landsbygden.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-2-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När många flyttar från landsbygd till stad kallas det …",
-              "answer": "urbanisering",
+              "question": "Vilken skillnad finns mellan industrialisering och urbanisering?",
+              "answer": "Industrialisering förändrar produktionen; urbanisering innebär att städer växer",
               "options": [
-                "urbanisering",
-                "reformation",
-                "industrialisering",
-                "kolonisering"
+                "Industrialisering förändrar produktionen; urbanisering innebär att städer växer",
+                "De betyder båda att människor börjar skriva",
+                "Urbanisering betyder att fabriker stängs överallt",
+                "Industrialisering betyder att alla flyttar till landsbygden"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: urbanisering. När många flyttar från landsbygd till stad kallas det …",
+              "explanation": "Industrialisering handlar om förändringar i produktion och arbete, medan urbanisering handlar om att städer växer.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-2-p5"
             },
             {
-              "question": "Välj rätt begrepp. När många flyttar från landsbygd till stad kallas det …",
-              "answer": "urbanisering",
+              "question": "Varför sökte många människor arbete i städer under industrialiseringen?",
+              "answer": "Fabriker och andra verksamheter erbjöd arbeten",
               "options": [
-                "kolonisering",
-                "reformation",
-                "urbanisering",
-                "industrialisering"
+                "Fabriker och andra verksamheter erbjöd arbeten",
+                "Städerna saknade allt arbete",
+                "Alla människor tvingades bli kungar",
+                "Jordbruket erbjöd alltid fler arbeten än tidigare"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: urbanisering. När många flyttar från landsbygd till stad kallas det …",
+              "correctIndex": 0,
+              "explanation": "Fabriker och växande städer erbjöd nya arbeten, vilket bidrog till flytt från landsbygden.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-2-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? När många flyttar från landsbygd till stad kallas det …",
-              "answer": "urbanisering",
+              "question": "Vilket är ett exempel på hur industrialiseringen kunde påverka vardagen?",
+              "answer": "Arbetstider och arbete i fabriker fick större betydelse",
               "options": [
-                "urbanisering",
-                "kolonisering",
-                "reformation",
-                "industrialisering"
+                "Arbetstider och arbete i fabriker fick större betydelse",
+                "Människor slutade använda varor",
+                "Alla barn började bestämma över staten",
+                "Skriftliga källor försvann helt"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: urbanisering. När många flyttar från landsbygd till stad kallas det …",
+              "explanation": "Fabriksarbete förändrade arbetsdagar, arbetsmiljö och hur många familjer organiserade sin vardag.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-2-p7"
             },
@@ -36648,36 +36648,36 @@
               "id": "historia-2-p8"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett styrelseskick där folket har politiskt inflytande är … Vilket begrepp menas?",
-              "answer": "demokrati",
+              "question": "Vad är ett viktigt kännetecken för demokrati?",
+              "answer": "Medborgare kan påverka politiska beslut",
               "options": [
-                "demokrati",
-                "monarki alltid",
-                "koloni",
-                "diktatur"
+                "Medborgare kan påverka politiska beslut",
+                "En person bestämmer alltid allt utan insyn",
+                "Ingen får uttrycka åsikter",
+                "Lagar gäller bara vissa personer"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: demokrati. Ett styrelseskick där folket har politiskt inflytande är …",
+              "explanation": "I en demokrati har människor möjligheter att påverka politiken, bland annat genom fria val och yttrandefrihet.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-2-p9"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett styrelseskick där folket har politiskt inflytande är …",
-              "answer": "demokrati",
+              "question": "Varför är fria val viktiga i en demokrati?",
+              "answer": "De ger människor möjlighet att välja sina representanter",
               "options": [
-                "koloni",
-                "diktatur",
-                "monarki alltid",
-                "demokrati"
+                "De ger människor möjlighet att välja sina representanter",
+                "De gör att inga lagar behövs",
+                "De innebär att bara en person får rösta",
+                "De gör att alla måste tycka likadant"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: demokrati. Ett styrelseskick där folket har politiskt inflytande är …",
+              "correctIndex": 0,
+              "explanation": "Fria val låter väljare välja mellan kandidater och partier utan otillbörlig tvång eller manipulation.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-2-p10"
             }
@@ -36804,19 +36804,19 @@
               "id": "historia-3-p1"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett styrelseskick där folket har politiskt inflytande är …",
-              "answer": "demokrati",
+              "question": "Vad kan människor göra för att påverka beslut i en demokrati?",
+              "answer": "Rösta och delta i samhällsdebatten",
               "options": [
-                "diktatur",
-                "demokrati",
-                "monarki alltid",
-                "koloni"
+                "Rösta och delta i samhällsdebatten",
+                "Förbjuda andra att ha åsikter",
+                "Bestämma att lagar inte gäller någon",
+                "Ta bort alla val"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: demokrati. Ett styrelseskick där folket har politiskt inflytande är …",
+              "correctIndex": 0,
+              "explanation": "Att rösta och delta i debatt är exempel på hur människor kan påverka demokratiska beslut.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-3-p2"
             },
@@ -36838,70 +36838,70 @@
               "id": "historia-3-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: För att jämföra historiska berättelser undersöker man deras … Vilket begrepp menas?",
-              "answer": "källor",
+              "question": "Vilket av dessa är en historisk källa?",
+              "answer": "Ett brev skrivet av en person som var med om händelsen",
               "options": [
-                "färger",
-                "källor",
-                "längd enbart",
-                "rubriker enbart"
+                "Ett brev skrivet av en person som var med om händelsen",
+                "En gissning utan belägg",
+                "En påhittad framtidsprognos",
+                "En tom sida utan information"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: källor. För att jämföra historiska berättelser undersöker man deras …",
+              "correctIndex": 0,
+              "explanation": "Ett brev från tiden kan ge information om hur en person upplevde en händelse, men visar inte automatiskt hela bilden.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-3-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? För att jämföra historiska berättelser undersöker man deras …",
-              "answer": "källor",
+              "question": "Vad innebär källkritik?",
+              "answer": "Att granska hur trovärdig och användbar en källa är",
               "options": [
-                "rubriker enbart",
-                "färger",
-                "längd enbart",
-                "källor"
+                "Att granska hur trovärdig och användbar en källa är",
+                "Att tro på allt man läser",
+                "Att bara välja källor man håller med om",
+                "Att ändra historiska uppgifter för att de ska passa"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: källor. För att jämföra historiska berättelser undersöker man deras …",
+              "correctIndex": 0,
+              "explanation": "Källkritik innebär att undersöka bland annat avsändare, tid, syfte och om uppgifter kan jämföras med andra källor.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-3-p5"
             },
             {
-              "question": "Välj rätt begrepp. För att jämföra historiska berättelser undersöker man deras …",
-              "answer": "källor",
+              "question": "Varför kan en historisk källa ge en ofullständig bild?",
+              "answer": "Den kan visa bara en persons perspektiv eller en del av händelsen",
               "options": [
-                "rubriker enbart",
-                "källor",
-                "färger",
-                "längd enbart"
+                "Den kan visa bara en persons perspektiv eller en del av händelsen",
+                "Alla källor innehåller alltid allt som hänt",
+                "Historiska händelser kan aldrig undersökas",
+                "Källor har aldrig någon avsändare"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: källor. För att jämföra historiska berättelser undersöker man deras …",
+              "correctIndex": 0,
+              "explanation": "En källa kan vara användbar men ändå begränsad, så historiker jämför ofta flera källor.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-3-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? För att jämföra historiska berättelser undersöker man deras …",
-              "answer": "källor",
+              "question": "Vilken fråga hjälper dig att granska en historisk källa?",
+              "answer": "Vem skapade den och i vilket syfte?",
               "options": [
-                "längd enbart",
-                "rubriker enbart",
-                "färger",
-                "källor"
+                "Vem skapade den och i vilket syfte?",
+                "Vilken färg tycker jag bäst om?",
+                "Hur kan jag ändra den så att den passar min åsikt?",
+                "Varför ska jag undvika andra källor?"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: källor. För att jämföra historiska berättelser undersöker man deras …",
+              "correctIndex": 0,
+              "explanation": "Avsändare och syfte kan påverka vad källan berättar och vilka uppgifter den utelämnar.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-3-p7"
             },
@@ -36923,36 +36923,36 @@
               "id": "historia-3-p8"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När människor flyttar från en plats till en annan sker … Vilket begrepp menas?",
-              "answer": "migration",
+              "question": "Vilken anledning kan få människor att flytta till ett annat land?",
+              "answer": "Arbete, trygghet eller familj",
               "options": [
-                "industrialisering",
-                "migration",
-                "reformation",
-                "skatt"
+                "Arbete, trygghet eller familj",
+                "Att historien slutar förändras",
+                "Att alla språk blir likadana",
+                "Att det inte finns några andra människor där"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: migration. När människor flyttar från en plats till en annan sker …",
+              "correctIndex": 0,
+              "explanation": "Människor flyttar av många skäl, till exempel arbete, studier, familj eller för att söka skydd.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-3-p9"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När människor flyttar från en plats till en annan sker …",
-              "answer": "migration",
+              "question": "Vad kan migration leda till i ett samhälle?",
+              "answer": "Människor med olika erfarenheter och språk möts",
               "options": [
-                "industrialisering",
-                "reformation",
-                "migration",
-                "skatt"
+                "Människor med olika erfarenheter och språk möts",
+                "Alla traditioner försvinner direkt",
+                "Ingen kultur påverkas någonsin",
+                "Alla invånare får automatiskt samma erfarenheter"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: migration. När människor flyttar från en plats till en annan sker …",
+              "correctIndex": 0,
+              "explanation": "När människor flyttar kan språk, kunskaper, traditioner och erfarenheter mötas och påverka samhället.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-3-p10"
             }
@@ -37079,19 +37079,19 @@
               "id": "historia-4-p1"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? När människor flyttar från en plats till en annan sker …",
-              "answer": "migration",
+              "question": "Vad kan vara en orsak till att människor migrerar?",
+              "answer": "De söker arbete, trygghet eller återförening med familjen",
               "options": [
-                "skatt",
-                "industrialisering",
-                "migration",
-                "reformation"
+                "De söker arbete, trygghet eller återförening med familjen",
+                "Alla människor måste bo på samma plats",
+                "Det finns inga skillnader mellan länder",
+                "Alla flyttar alltid av samma anledning"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: migration. När människor flyttar från en plats till en annan sker …",
+              "correctIndex": 0,
+              "explanation": "Migration kan ha många orsaker, bland annat arbete, studier, familj och behov av skydd.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-4-p2"
             },
@@ -37113,70 +37113,70 @@
               "id": "historia-4-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett område som styrs av en annan stat kan kallas en … Vilket begrepp menas?",
-              "answer": "koloni",
+              "question": "Vad kunde kolonialism innebära för människor som bodde i ett koloniserat område?",
+              "answer": "Andra makter kunde ta kontroll över land och resurser",
               "options": [
-                "republik",
-                "demokrati",
-                "koloni",
-                "fackförening"
+                "Andra makter kunde ta kontroll över land och resurser",
+                "Alla invånare fick automatiskt lika mycket makt",
+                "Området styrde alltid den koloniserande staten",
+                "Handel och makt påverkades aldrig"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: koloni. Ett område som styrs av en annan stat kan kallas en …",
+              "correctIndex": 0,
+              "explanation": "Kolonialism innebar ofta att en yttre makt tog politisk och ekonomisk kontroll, ibland med våld och exploatering.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-4-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett område som styrs av en annan stat kan kallas en …",
-              "answer": "koloni",
+              "question": "Varför är det viktigt att undersöka flera perspektiv när man studerar kolonialism?",
+              "answer": "Olika grupper kunde uppleva och beskriva händelser på olika sätt",
               "options": [
-                "koloni",
-                "republik",
-                "demokrati",
-                "fackförening"
+                "Olika grupper kunde uppleva och beskriva händelser på olika sätt",
+                "Alla grupper hade alltid samma makt",
+                "Bara den mäktigaste gruppens berättelse räknas",
+                "Perspektiv påverkar aldrig historiska källor"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: koloni. Ett område som styrs av en annan stat kan kallas en …",
+              "explanation": "Kolonialism påverkade olika människor olika. Flera perspektiv ger en mer nyanserad bild av historien.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-4-p5"
             },
             {
-              "question": "Välj rätt begrepp. Ett område som styrs av en annan stat kan kallas en …",
-              "answer": "koloni",
+              "question": "Vad kan en historiker undersöka för att förstå hur kolonialismen påverkade ett område?",
+              "answer": "Källor om styre, handel, arbete och människors erfarenheter",
               "options": [
-                "fackförening",
-                "republik",
-                "koloni",
-                "demokrati"
+                "Källor om styre, handel, arbete och människors erfarenheter",
+                "Bara en karta över dagens väder",
+                "Enbart gissningar om framtiden",
+                "Endast berättelser från en enda person"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: koloni. Ett område som styrs av en annan stat kan kallas en …",
+              "correctIndex": 0,
+              "explanation": "Olika typer av källor kan visa hur kolonialismen påverkade politik, ekonomi och människors liv.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-4-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett område som styrs av en annan stat kan kallas en …",
-              "answer": "koloni",
+              "question": "Vilken formulering beskriver bäst en koloni?",
+              "answer": "Ett område som kontrolleras av en annan stat eller makt",
               "options": [
-                "koloni",
-                "fackförening",
-                "republik",
-                "demokrati"
+                "Ett område som kontrolleras av en annan stat eller makt",
+                "Ett område som aldrig har kontakt med andra",
+                "En stad där alla väljer sin egen kung",
+                "Ett område utan invånare eller historia"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: koloni. Ett område som styrs av en annan stat kan kallas en …",
+              "explanation": "En koloni är ett område som står under kontroll av en annan stat eller makt.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-4-p7"
             },
@@ -37198,36 +37198,36 @@
               "id": "historia-4-p8"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Något människor har rätt att få eller göra är en … Vilket begrepp menas?",
-              "answer": "rättighet",
+              "question": "Vilken rättighet är viktig för att människor ska kunna uttrycka sina åsikter?",
+              "answer": "Yttrandefrihet",
               "options": [
-                "orsak",
-                "konsekvens",
-                "skyldighet endast",
-                "rättighet"
+                "Yttrandefrihet",
+                "Skattskyldighet",
+                "Arbetsplikt",
+                "Äganderätt till alla andras saker"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: rättighet. Något människor har rätt att få eller göra är en …",
+              "correctIndex": 0,
+              "explanation": "Yttrandefrihet innebär att människor har rätt att uttrycka tankar och åsikter inom lagens ramar.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-4-p9"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Något människor har rätt att få eller göra är en …",
-              "answer": "rättighet",
+              "question": "Varför har rättigheter varit en viktig fråga i historien?",
+              "answer": "Människor har kämpat för större frihet och lika behandling",
               "options": [
-                "skyldighet endast",
-                "orsak",
-                "rättighet",
-                "konsekvens"
+                "Människor har kämpat för större frihet och lika behandling",
+                "Rättigheter har alltid varit lika för alla i alla tider",
+                "Ingen har någonsin protesterat mot orättvisor",
+                "Rättigheter betyder att ingen behöver följa lagar"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: rättighet. Något människor har rätt att få eller göra är en …",
+              "correctIndex": 0,
+              "explanation": "Historiskt har grupper kämpat för att få fler rättigheter och bli behandlade mer jämlikt.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-4-p10"
             }
@@ -37921,70 +37921,70 @@
               "id": "historia-7-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett föremål eller en text som berättar om förr är en historisk … Vilket begrepp menas?",
-              "answer": "källa",
+              "question": "Vad kan arkeologer använda för att lära sig om människor förr?",
+              "answer": "Föremål, ben och rester av boplatser",
               "options": [
-                "regel",
-                "karta",
-                "prognos",
-                "källa"
+                "Föremål, ben och rester av boplatser",
+                "Enbart dagens väderprognoser",
+                "Påhittade berättelser utan spår",
+                "Bara framtida uppfinningar"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: källa. Ett föremål eller en text som berättar om förr är en historisk …",
+              "correctIndex": 0,
+              "explanation": "Arkeologer undersöker fysiska spår, som redskap, ben och husgrunder, för att förstå tidigare samhällen.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-7-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett föremål eller en text som berättar om förr är en historisk …",
-              "answer": "källa",
+              "question": "Vilken källa kan berätta om en persons tankar och erfarenheter förr?",
+              "answer": "Ett brev eller en dagbok från tiden",
               "options": [
-                "regel",
-                "källa",
-                "karta",
-                "prognos"
+                "Ett brev eller en dagbok från tiden",
+                "En gissning utan belägg",
+                "En tom karta utan markeringar",
+                "En modern reklam utan historisk koppling"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: källa. Ett föremål eller en text som berättar om förr är en historisk …",
+              "correctIndex": 0,
+              "explanation": "Brev och dagböcker kan berätta om en persons upplevelser, men behöver tolkas kritiskt.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-7-p8"
             },
             {
-              "question": "Välj rätt begrepp. Ett föremål eller en text som berättar om förr är en historisk …",
-              "answer": "källa",
+              "question": "Vad är skillnaden mellan en historisk källa och en historisk tolkning?",
+              "answer": "Källan är spåret eller materialet; tolkningen är slutsatsen man drar",
               "options": [
-                "prognos",
-                "regel",
-                "karta",
-                "källa"
+                "Källan är spåret eller materialet; tolkningen är slutsatsen man drar",
+                "De betyder alltid exakt samma sak",
+                "En tolkning är alltid ett originalföremål",
+                "En källa kan aldrig undersökas"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: källa. Ett föremål eller en text som berättar om förr är en historisk …",
+              "correctIndex": 0,
+              "explanation": "En källa är material som ger information om det förflutna. En tolkning är hur vi förstår och förklarar materialet.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-7-p9"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett föremål eller en text som berättar om förr är en historisk …",
-              "answer": "källa",
+              "question": "Varför behöver vi jämföra flera historiska källor?",
+              "answer": "För att kontrollera uppgifter och upptäcka olika perspektiv",
               "options": [
-                "källa",
-                "regel",
-                "karta",
-                "prognos"
+                "För att kontrollera uppgifter och upptäcka olika perspektiv",
+                "För att undvika att granska information",
+                "För att alla källor alltid säger samma sak",
+                "För att hitta på sådant som saknas"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: källa. Ett föremål eller en text som berättar om förr är en historisk …",
+              "explanation": "Jämförelser kan visa vilka uppgifter som stöds av flera källor och var olika perspektiv finns.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-7-p10"
             }
@@ -38111,70 +38111,70 @@
               "id": "historia-8-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En bild som visar händelser i tidsordning är en … Vilket begrepp menas?",
-              "answer": "tidslinje",
+              "question": "Varför är en tidslinje användbar när man studerar historia?",
+              "answer": "Den visar i vilken ordning händelser inträffade",
               "options": [
-                "kompass",
-                "teckenförklaring",
-                "tidslinje",
-                "ordlista"
+                "Den visar i vilken ordning händelser inträffade",
+                "Den visar alltid varför varje händelse skedde",
+                "Den bevisar att alla händelser sker samtidigt",
+                "Den ersätter alla historiska källor"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: tidslinje. En bild som visar händelser i tidsordning är en …",
+              "correctIndex": 0,
+              "explanation": "En tidslinje hjälper oss att ordna händelser kronologiskt, men den förklarar inte ensam varför de inträffade.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? En bild som visar händelser i tidsordning är en …",
-              "answer": "tidslinje",
+              "question": "Vad behöver du veta för att placera en händelse på en tidslinje?",
+              "answer": "När händelsen inträffade",
               "options": [
-                "tidslinje",
-                "kompass",
-                "teckenförklaring",
-                "ordlista"
+                "När händelsen inträffade",
+                "Vilken färg händelsen hade",
+                "Vad framtida människor kommer att tycka",
+                "Hur lång texten om händelsen är"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: tidslinje. En bild som visar händelser i tidsordning är en …",
+              "explanation": "För att placera en händelse i rätt tidsordning behöver man veta eller uppskatta när den inträffade.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p3"
             },
             {
-              "question": "Välj rätt begrepp. En bild som visar händelser i tidsordning är en …",
-              "answer": "tidslinje",
+              "question": "Vad betyder det att händelser ordnas kronologiskt?",
+              "answer": "De ordnas efter tid",
               "options": [
-                "ordlista",
-                "kompass",
-                "tidslinje",
-                "teckenförklaring"
+                "De ordnas efter tid",
+                "De ordnas efter färg",
+                "De ordnas efter hur populära de är",
+                "De ordnas utan någon ordning"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: tidslinje. En bild som visar händelser i tidsordning är en …",
+              "correctIndex": 0,
+              "explanation": "Kronologisk ordning betyder att händelser placeras i den ordning de inträffade.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? En bild som visar händelser i tidsordning är en …",
-              "answer": "tidslinje",
+              "question": "Vad visar en tidslinje inte automatiskt?",
+              "answer": "Alla orsaker bakom händelserna",
               "options": [
-                "tidslinje",
-                "ordlista",
-                "kompass",
-                "teckenförklaring"
+                "Alla orsaker bakom händelserna",
+                "Att händelser har en tidsordning",
+                "Att årtal kan placeras i ordning",
+                "Vilken händelse som kom först"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: tidslinje. En bild som visar händelser i tidsordning är en …",
+              "explanation": "En tidslinje visar främst ordningsföljd. För att förstå orsaker behöver man undersöka mer information.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p5"
             },
@@ -38196,70 +38196,70 @@
               "id": "historia-8-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett gammalt brev som berättar om en händelse kan vara en … Vilket begrepp menas?",
-              "answer": "historisk källa",
+              "question": "Varför kan ett gammalt brev vara en begränsad källa?",
+              "answer": "Det berättar bara vad brevskrivaren kände till eller ville skriva",
               "options": [
-                "matematisk regel",
-                "reklam",
-                "väderkarta",
-                "historisk källa"
+                "Det berättar bara vad brevskrivaren kände till eller ville skriva",
+                "Det kan aldrig innehålla någon information",
+                "Alla brev beskriver alltid hela samhället",
+                "Brev är aldrig historiska källor"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: historisk källa. Ett gammalt brev som berättar om en händelse kan vara en …",
+              "correctIndex": 0,
+              "explanation": "Ett brev kan vara värdefullt men speglar en viss persons kunskap, minne och syfte.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett gammalt brev som berättar om en händelse kan vara en …",
-              "answer": "historisk källa",
+              "question": "Vad kan en gammal bild hjälpa historiker att undersöka?",
+              "answer": "Hur människor, kläder eller miljöer framställdes",
               "options": [
-                "matematisk regel",
-                "historisk källa",
-                "reklam",
-                "väderkarta"
+                "Hur människor, kläder eller miljöer framställdes",
+                "Exakt vad alla människor tänkte",
+                "Vad som kommer att hända i framtiden",
+                "Att alla avbildningar alltid är helt neutrala"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: historisk källa. Ett gammalt brev som berättar om en händelse kan vara en …",
+              "correctIndex": 0,
+              "explanation": "Bilder kan ge ledtrådar om miljöer och hur människor framställdes, men de behöver tolkas i sitt sammanhang.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p8"
             },
             {
-              "question": "Välj rätt begrepp. Ett gammalt brev som berättar om en händelse kan vara en …",
-              "answer": "historisk källa",
+              "question": "Varför ska man kontrollera när en historisk källa skapades?",
+              "answer": "Tidpunkten kan påverka vad avsändaren visste",
               "options": [
-                "väderkarta",
-                "matematisk regel",
-                "reklam",
-                "historisk källa"
+                "Tidpunkten kan påverka vad avsändaren visste",
+                "Datumet visar alltid att allt är sant",
+                "Äldre källor är alltid falska",
+                "Tidpunkten saknar alltid betydelse"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: historisk källa. Ett gammalt brev som berättar om en händelse kan vara en …",
+              "correctIndex": 0,
+              "explanation": "En källa som skapades nära en händelse kan innehålla andra uppgifter än en senare återberättelse, men båda behöver granskas.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p9"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett gammalt brev som berättar om en händelse kan vara en …",
-              "answer": "historisk källa",
+              "question": "Vilken fråga kan hjälpa dig att förstå en historisk bild?",
+              "answer": "Vem skapade bilden och i vilket syfte?",
               "options": [
-                "reklam",
-                "väderkarta",
-                "historisk källa",
-                "matematisk regel"
+                "Vem skapade bilden och i vilket syfte?",
+                "Vilken bild skulle jag helst vilja se?",
+                "Hur kan jag göra bilden till ett bevis utan att granska den?",
+                "Varför ska alla andra källor ignoreras?"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: historisk källa. Ett gammalt brev som berättar om en händelse kan vara en …",
+              "correctIndex": 0,
+              "explanation": "Avsändare och syfte kan påverka vad en bild visar och hur den är utformad.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-8-p10"
             }
@@ -38471,70 +38471,70 @@
               "id": "historia-9-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Budskap som försöker påverka människors åsikter ensidigt kan vara … Vilket begrepp menas?",
-              "answer": "propaganda",
+              "question": "Hur kan propaganda skilja sig från en balanserad historisk beskrivning?",
+              "answer": "Den väljer ofta information för att påverka mottagaren",
               "options": [
-                "neutral statistik",
-                "propaganda",
-                "primärkälla alltid",
-                "tidslinje"
+                "Den väljer ofta information för att påverka mottagaren",
+                "Den redovisar alltid alla perspektiv lika noggrant",
+                "Den kan aldrig innehålla bilder eller slagord",
+                "Den saknar alltid ett budskap"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: propaganda. Budskap som försöker påverka människors åsikter ensidigt kan vara …",
+              "correctIndex": 0,
+              "explanation": "Propaganda försöker påverka åsikter och kan därför välja ut eller vinkla information.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-9-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Budskap som försöker påverka människors åsikter ensidigt kan vara …",
-              "answer": "propaganda",
+              "question": "Vilket tecken kan tyda på att ett budskap är propaganda?",
+              "answer": "Det använder ensidig information för att påverka",
               "options": [
-                "tidslinje",
-                "neutral statistik",
-                "primärkälla alltid",
-                "propaganda"
+                "Det använder ensidig information för att påverka",
+                "Det redovisar öppet flera perspektiv och belägg",
+                "Det berättar tydligt vem som står bakom och varför",
+                "Det uppmuntrar mottagaren att kontrollera flera källor"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: propaganda. Budskap som försöker påverka människors åsikter ensidigt kan vara …",
+              "correctIndex": 0,
+              "explanation": "Propaganda kan använda ensidiga budskap, känslor och utvalda fakta för att påverka mottagaren.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-9-p8"
             },
             {
-              "question": "Välj rätt begrepp. Budskap som försöker påverka människors åsikter ensidigt kan vara …",
-              "answer": "propaganda",
+              "question": "Varför bör historiker granska propaganda som historisk källa?",
+              "answer": "Den kan visa hur någon försökte påverka människor",
               "options": [
-                "tidslinje",
-                "propaganda",
-                "neutral statistik",
-                "primärkälla alltid"
+                "Den kan visa hur någon försökte påverka människor",
+                "Den berättar alltid hela sanningen",
+                "Den behöver aldrig jämföras med andra källor",
+                "Den saknar alltid historiskt värde"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: propaganda. Budskap som försöker påverka människors åsikter ensidigt kan vara …",
+              "correctIndex": 0,
+              "explanation": "Propaganda kan vara användbar för att studera budskap och påverkan, men dess påståenden måste granskas kritiskt.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-9-p9"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Budskap som försöker påverka människors åsikter ensidigt kan vara …",
-              "answer": "propaganda",
+              "question": "Vilken fråga är särskilt viktig när du analyserar ett propagandabudskap?",
+              "answer": "Vem vill påverka vem, och med vilket syfte?",
               "options": [
-                "tidslinje",
-                "neutral statistik",
-                "propaganda",
-                "primärkälla alltid"
+                "Vem vill påverka vem, och med vilket syfte?",
+                "Vilken färg är mest tilltalande?",
+                "Hur kan budskapet spridas utan att granskas?",
+                "Varför ska man bara läsa en enda källa?"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: propaganda. Budskap som försöker påverka människors åsikter ensidigt kan vara …",
+              "correctIndex": 0,
+              "explanation": "Att undersöka avsändare, målgrupp och syfte hjälper oss att förstå hur propaganda försöker påverka.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-9-p10"
             }
@@ -38661,70 +38661,70 @@
               "id": "historia-10-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En idéströmning som betonade förnuft och vetenskap under 1700-talet var … Vilket begrepp menas?",
-              "answer": "upplysningen",
+              "question": "Vilken idé blev viktig under upplysningen?",
+              "answer": "Att använda förnuft och undersöka påståenden",
               "options": [
-                "kalla kriget",
-                "medeltiden",
-                "upplysningen",
-                "bronsåldern"
+                "Att använda förnuft och undersöka påståenden",
+                "Att förbjuda all vetenskap",
+                "Att aldrig ifrågasätta makthavare",
+                "Att alla böcker måste förstöras"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: upplysningen. En idéströmning som betonade förnuft och vetenskap under 1700-talet var …",
+              "correctIndex": 0,
+              "explanation": "Upplysningen betonade bland annat förnuft, vetenskap och att granska etablerade idéer.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? En idéströmning som betonade förnuft och vetenskap under 1700-talet var …",
-              "answer": "upplysningen",
+              "question": "Varför utmanade upplysningens idéer vissa makthavare?",
+              "answer": "De uppmuntrade människor att ifrågasätta traditioner och makt",
               "options": [
-                "upplysningen",
-                "kalla kriget",
-                "medeltiden",
-                "bronsåldern"
+                "De uppmuntrade människor att ifrågasätta traditioner och makt",
+                "De krävde att ingen skulle tänka själv",
+                "De ville avskaffa all kunskap",
+                "De förbjöd diskussion om samhället"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: upplysningen. En idéströmning som betonade förnuft och vetenskap under 1700-talet var …",
+              "explanation": "Upplysningens tänkare diskuterade rättigheter, makt och hur samhället borde organiseras, vilket utmanade vissa etablerade ordningar.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p3"
             },
             {
-              "question": "Välj rätt begrepp. En idéströmning som betonade förnuft och vetenskap under 1700-talet var …",
-              "answer": "upplysningen",
+              "question": "Vilket område påverkades av upplysningens idéer?",
+              "answer": "Diskussioner om lagar, rättigheter och styrelseskick",
               "options": [
-                "bronsåldern",
-                "kalla kriget",
-                "upplysningen",
-                "medeltiden"
+                "Diskussioner om lagar, rättigheter och styrelseskick",
+                "Enbart hur man byggde stenåldersverktyg",
+                "Bara vädret under vintern",
+                "Endast hur man namngav djur"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: upplysningen. En idéströmning som betonade förnuft och vetenskap under 1700-talet var …",
+              "correctIndex": 0,
+              "explanation": "Upplysningens idéer bidrog till diskussioner om mänskliga rättigheter, lagar och politisk makt.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? En idéströmning som betonade förnuft och vetenskap under 1700-talet var …",
-              "answer": "upplysningen",
+              "question": "Vad är en rimlig beskrivning av upplysningen?",
+              "answer": "En idéströmning som betonade förnuft, kunskap och vetenskap",
               "options": [
-                "upplysningen",
-                "bronsåldern",
-                "kalla kriget",
-                "medeltiden"
+                "En idéströmning som betonade förnuft, kunskap och vetenskap",
+                "En medeltida uppfinning av elektricitet",
+                "Ett krig som pågick i hela världen",
+                "En regel om att ingen fick läsa"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: upplysningen. En idéströmning som betonade förnuft och vetenskap under 1700-talet var …",
+              "explanation": "Upplysningen var en idéströmning som särskilt förknippas med 1600- och 1700-talens Europa och betonade förnuft och kunskap.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p5"
             },
@@ -38746,70 +38746,70 @@
               "id": "historia-10-p6"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Rätten att delta i val kallas … Vilket begrepp menas?",
-              "answer": "rösträtt",
+              "question": "Varför var rösträtt en viktig del av kampen för demokrati?",
+              "answer": "Den gav fler människor möjlighet att påverka val",
               "options": [
-                "rösträtt",
-                "äganderätt",
-                "skolplikt",
-                "yttrandefrihet"
+                "Den gav fler människor möjlighet att påverka val",
+                "Den innebar att inga beslut behövde fattas",
+                "Den gav alltid samma person all makt",
+                "Den förbjöd människor att delta i samhället"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: rösträtt. Rätten att delta i val kallas …",
+              "explanation": "Utökad rösträtt gjorde att fler grupper kunde delta i val och påverka politiska beslut.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p7"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Rätten att delta i val kallas …",
-              "answer": "rösträtt",
+              "question": "Varför har rösträtten förändrats över tid i många länder?",
+              "answer": "Människor har kämpat för att fler ska få delta i val",
               "options": [
-                "yttrandefrihet",
-                "äganderätt",
-                "rösträtt",
-                "skolplikt"
+                "Människor har kämpat för att fler ska få delta i val",
+                "Rösträtt har alltid varit densamma för alla",
+                "Ingen har någonsin diskuterat vem som får rösta",
+                "Val har aldrig haft betydelse för samhället"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: rösträtt. Rätten att delta i val kallas …",
+              "correctIndex": 0,
+              "explanation": "Rösträtten har ofta utvidgats genom politiska beslut och långvariga rörelser för jämlikhet och demokrati.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p8"
             },
             {
-              "question": "Välj rätt begrepp. Rätten att delta i val kallas …",
-              "answer": "rösträtt",
+              "question": "Vad innebär allmän rösträtt i grundläggande mening?",
+              "answer": "Att alla vuxna medborgare som uppfyller reglerna har rösträtt",
               "options": [
-                "rösträtt",
-                "yttrandefrihet",
-                "äganderätt",
-                "skolplikt"
+                "Att alla vuxna medborgare som uppfyller reglerna har rösträtt",
+                "Att bara rika personer får rösta",
+                "Att endast en familj får rösta",
+                "Att val hålls utan väljare"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: rösträtt. Rätten att delta i val kallas …",
+              "explanation": "Allmän rösträtt innebär att rösträtten inte begränsas till exempelvis en viss förmögenhet eller samhällsgrupp, med de villkor som landets lag anger.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p9"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Rätten att delta i val kallas …",
-              "answer": "rösträtt",
+              "question": "Vad är skillnaden mellan rösträtt och demokrati?",
+              "answer": "Rösträtt är en möjlighet att rösta; demokrati är ett bredare styrelseskick",
               "options": [
-                "yttrandefrihet",
-                "rösträtt",
-                "äganderätt",
-                "skolplikt"
+                "Rösträtt är en möjlighet att rösta; demokrati är ett bredare styrelseskick",
+                "De är helt orelaterade ord",
+                "Demokrati betyder att ingen får rösta",
+                "Rösträtt betyder att en person bestämmer allt"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: rösträtt. Rätten att delta i val kallas …",
+              "correctIndex": 0,
+              "explanation": "Rösträtt är en viktig demokratisk rättighet, men demokrati omfattar också exempelvis fria val, politiska friheter och rättsstatliga principer.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "historia-10-p10"
             }
