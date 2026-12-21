@@ -48,9 +48,9 @@
 - This is a question-quality pass, not a complete expert fact-check. Diagnostic questions and blocks 23–24 still need further review, along with historical accuracy and Lgr22 alignment.
 
 ## Geography follow-up (latest)
-- Replaced 42 repetitive/template-style practice questions in geography blocks 2–6, 9 and 11 with varied questions about compass directions, map legends, latitude/longitude, migration, vulnerability to hazards, natural resources and natural cycles.
+- Replaced 72 repetitive/template-style practice questions in geography blocks 2–6, 9, 11, 14–17, 19 and 21 with varied questions about compass directions, map legends, latitude/longitude, migration, vulnerability to hazards, natural resources, natural cycles, population density, urbanization and landforms.
 - Full-bank structural check remains: 4,054 questions; zero missing explanations and zero invalid answer keys/options. Exact repeated practice stems within history blocks: 0; within geography blocks: 0.
-- Geography review is partial. Continue with the remaining repetitive blocks, then inspect diagnostic questions and factual accuracy.
+- Geography review is partial. Continue with the remaining blocks, then inspect diagnostic questions and factual accuracy.
 
 ## Remaining blockers
 1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1`) and merged into each matching subject. Confirm deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
