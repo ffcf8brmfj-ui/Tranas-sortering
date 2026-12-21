@@ -57086,7 +57086,7 @@
               "answerWord": "Ich wohne in Schweden"
             },
             {
-              "question": "Vad betyder meningen?",
+              "question": "Vad betyder ”Ich komme aus Schweden”?",
               "answer": "Jag kommer från Sverige",
               "options": [
                 "Jag kommer från Sverige",
@@ -57181,7 +57181,7 @@
               "answerWord": "Und du?"
             },
             {
-              "question": "Vad betyder meningen?",
+              "question": "Vad betyder ”Ich spreche ein bisschen Deutsch”?",
               "answer": "Jag talar lite tyska",
               "options": [
                 "Jag förstår allt",
@@ -59345,6 +59345,7 @@
     "Biology question bank deduplicated across blocks within each grade; each biology block now provides ten distinct questions for the app's five-practice/five-diagnostic split.",
     "Rebuilt all grade-6 biology block question sets as eight distinct topic blocks with ten varied questions each; app splits each block into five practice and five diagnostic questions.",
     "2026-12-21: Removed redundant diagnostic records whose question text exactly duplicated a practice question in the same block. The app builds the active 5-question practice and 5-question diagnostic set from a de-duplicated runtime selection; source diagnostic duplicates were inflating the candidate pool without adding new question variety.",
-    "2026-12-21: Audited correctIndex against options and answer; all retained source records passed this structural check. Remaining duplicate/near-duplicate wording and pedagogical/factual review are still outstanding."
+    "2026-12-21: Audited correctIndex against options and answer; all retained source records passed this structural check. Remaining duplicate/near-duplicate wording and pedagogical/factual review are still outstanding.",
+    "2026-12-21: Replaced two identical generic German prompts with the actual German phrases, so each question names the sentence being translated."
   ]
 }
