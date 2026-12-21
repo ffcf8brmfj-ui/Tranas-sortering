@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "0.5-draft",
+  "version": "0.6-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär koppling till Lgr22; lärargranskning krävs",
@@ -75,16 +75,16 @@
               "id": "matte-17-p3"
             },
             {
-              "question": "En resa är 4 km och tar 2 timmar. Vad är medelhastigheten?",
-              "answer": "2",
+              "question": "En resa är 4 km och tar 2 timmar. Vad är medelhastigheten i km/h?",
+              "answer": "2 km/h",
               "options": [
-                "7",
-                "8",
-                "2",
-                "1.3333333333333333"
+                "7 km/h",
+                "8 km/h",
+                "2 km/h",
+                "1,3 km/h"
               ],
               "correctIndex": 2,
-              "explanation": "Hastighet = sträcka delat med tid.",
+              "explanation": "Medelhastighet = sträcka ÷ tid. 4 ÷ 2 = 2 km/h.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -126,16 +126,16 @@
               "id": "matte-17-p6"
             },
             {
-              "question": "En resa är 10 km och tar 5 timmar. Vad är medelhastigheten?",
-              "answer": "2",
+              "question": "En resa är 10 km och tar 5 timmar. Vad är medelhastigheten i km/h?",
+              "answer": "2 km/h",
               "options": [
-                "5",
-                "1.6666666666666667",
-                "2",
-                "50"
+                "5 km/h",
+                "1,7 km/h",
+                "2 km/h",
+                "50 km/h"
               ],
               "correctIndex": 2,
-              "explanation": "Hastighet = sträcka delat med tid.",
+              "explanation": "Medelhastighet = sträcka ÷ tid. 10 ÷ 5 = 2 km/h.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -143,16 +143,16 @@
               "id": "matte-17-p7"
             },
             {
-              "question": "En resa är 4 km och tar 6 timmar. Vad är medelhastigheten?",
-              "answer": "0.6666666666666666",
+              "question": "En resa är 4 km och tar 6 timmar. Vad är medelhastigheten i km/h? Avrunda till två decimaler.",
+              "answer": "0,67 km/h",
               "options": [
-                "0.5714285714285714",
-                "24",
-                "0.6666666666666666",
-                "-2"
+                "0,57 km/h",
+                "24 km/h",
+                "0,67 km/h",
+                "2 km/h"
               ],
               "correctIndex": 2,
-              "explanation": "Hastighet = sträcka delat med tid.",
+              "explanation": "Medelhastighet = sträcka ÷ tid. 4 ÷ 6 ≈ 0,67 km/h.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -160,16 +160,16 @@
               "id": "matte-17-p8"
             },
             {
-              "question": "En resa är 6 km och tar 7 timmar. Vad är medelhastigheten?",
-              "answer": "0.8571428571428571",
+              "question": "En resa är 6 km och tar 7 timmar. Vad är medelhastigheten i km/h? Avrunda till två decimaler.",
+              "answer": "0,86 km/h",
               "options": [
-                "-1",
-                "42",
-                "0.8571428571428571",
-                "0.75"
+                "1 km/h",
+                "42 km/h",
+                "0,86 km/h",
+                "0,75 km/h"
               ],
               "correctIndex": 2,
-              "explanation": "Hastighet = sträcka delat med tid.",
+              "explanation": "Medelhastighet = sträcka ÷ tid. 6 ÷ 7 ≈ 0,86 km/h.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -177,16 +177,16 @@
               "id": "matte-17-p9"
             },
             {
-              "question": "En resa är 8 km och tar 8 timmar. Vad är medelhastigheten?",
-              "answer": "1",
+              "question": "En resa är 8 km och tar 8 timmar. Vad är medelhastigheten i km/h?",
+              "answer": "1 km/h",
               "options": [
-                "0.8888888888888888",
-                "64",
-                "0",
-                "1"
+                "0,89 km/h",
+                "64 km/h",
+                "0 km/h",
+                "1 km/h"
               ],
               "correctIndex": 3,
-              "explanation": "Hastighet = sträcka delat med tid.",
+              "explanation": "Medelhastighet = sträcka ÷ tid. 8 ÷ 8 = 1 km/h.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -230,16 +230,16 @@
               "id": "matte-18-p1"
             },
             {
-              "question": "Vad är medelvärdet av 7, 5 och 14?",
-              "answer": "8.666666666666666",
+              "question": "Vad är medelvärdet av 7, 5 och 14? Avrunda till en decimal.",
+              "answer": "8,7",
               "options": [
-                "8.666666666666666",
+                "8,7",
                 "13",
-                "9.666666666666666",
+                "9,7",
                 "26"
               ],
               "correctIndex": 0,
-              "explanation": "Addera värdena och dela med antalet värden.",
+              "explanation": "Addera talen: 7 + 5 + 14 = 26. Dela med 3: 26 ÷ 3 ≈ 8,7.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -1074,16 +1074,16 @@
           "sequence": 22,
           "practiceQuestions": [
             {
-              "question": "Vad är medelvärdet av 11, 10 och 5?",
-              "answer": "8.666666666666666",
+              "question": "Vad är medelvärdet av 11, 10 och 5? Avrunda till en decimal.",
+              "answer": "8,7",
               "options": [
-                "9.666666666666666",
-                "8.666666666666666",
+                "9,7",
+                "8,7",
                 "26",
                 "13"
               ],
               "correctIndex": 1,
-              "explanation": "Addera talen och dela summan med tre.",
+              "explanation": "Addera talen: 11 + 10 + 5 = 26. Dela med 3: 26 ÷ 3 ≈ 8,7.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -1692,16 +1692,16 @@
               "id": "matte-36-p5"
             },
             {
-              "question": "Lös: 7x = 3. Vad är x?",
-              "answer": "0.42857142857142855",
+              "question": "Lös: 7x = 3. Vad är x? Avrunda till två decimaler.",
+              "answer": "0,43",
               "options": [
                 "10",
-                "-4",
-                "1.4285714285714286",
-                "0.42857142857142855"
+                "−4",
+                "1,43",
+                "0,43"
               ],
               "correctIndex": 3,
-              "explanation": "Dela båda sidor med koefficienten.",
+              "explanation": "Dela båda sidor med 7: x = 3 ÷ 7 ≈ 0,43.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -1726,16 +1726,16 @@
               "id": "matte-36-p7"
             },
             {
-              "question": "Lös: 9x = 7. Vad är x?",
-              "answer": "0.7777777777777778",
+              "question": "Lös: 9x = 7. Vad är x? Avrunda till två decimaler.",
+              "answer": "0,78",
               "options": [
-                "1.7777777777777777",
+                "1,78",
                 "16",
-                "-2",
-                "0.7777777777777778"
+                "−2",
+                "0,78"
               ],
               "correctIndex": 3,
-              "explanation": "Dela båda sidor med koefficienten.",
+              "explanation": "Dela båda sidor med 9: x = 7 ÷ 9 ≈ 0,78.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -1760,16 +1760,16 @@
               "id": "matte-36-p9"
             },
             {
-              "question": "Lös: 11x = 3. Vad är x?",
-              "answer": "0.2727272727272727",
+              "question": "Lös: 11x = 3. Vad är x? Avrunda till två decimaler.",
+              "answer": "0,27",
               "options": [
-                "-8",
-                "1.2727272727272727",
-                "0.2727272727272727",
+                "−8",
+                "1,27",
+                "0,27",
                 "14"
               ],
               "correctIndex": 2,
-              "explanation": "Dela båda sidor med koefficienten.",
+              "explanation": "Dela båda sidor med 11: x = 3 ÷ 11 ≈ 0,27.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -3858,16 +3858,16 @@
               "id": "matte-10-p3"
             },
             {
-              "question": "Vad är medelvärdet av 3, 8 och 6?",
-              "answer": "5.666666666666667",
+              "question": "Vad är medelvärdet av 3, 8 och 6? Avrunda till en decimal.",
+              "answer": "5,7",
               "options": [
-                "6.666666666666667",
+                "6,7",
                 "17",
-                "5.666666666666667",
-                "8.5"
+                "5,7",
+                "8,5"
               ],
               "correctIndex": 2,
-              "explanation": "Addera värdena och dela med antalet värden.",
+              "explanation": "Addera talen: 3 + 8 + 6 = 17. Dela med 3: 17 ÷ 3 ≈ 5,7.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -5629,16 +5629,16 @@
           "sequence": 38,
           "practiceQuestions": [
             {
-              "question": "En resa är 5 km och tar 10 timmar. Vad är medelhastigheten?",
-              "answer": "0.5",
+              "question": "En resa är 5 km och tar 10 timmar. Vad är medelhastigheten i km/h?",
+              "answer": "0,5 km/h",
               "options": [
-                "50",
-                "-5",
-                "0.45454545454545453",
-                "0.5"
+                "50 km/h",
+                "−5 km/h",
+                "0,45 km/h",
+                "0,5 km/h"
               ],
               "correctIndex": 3,
-              "explanation": "Hastighet är sträcka delat med tid.",
+              "explanation": "Medelhastighet = sträcka ÷ tid. 5 ÷ 10 = 0,5 km/h.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -8241,16 +8241,16 @@
               "id": "matte-g5-mirror-10-p-3"
             },
             {
-              "question": "Vad är medelvärdet av 3, 8 och 6?",
-              "answer": "5.666666666666667",
+              "question": "Vad är medelvärdet av 3, 8 och 6? Avrunda till en decimal.",
+              "answer": "5,7",
               "options": [
-                "6.666666666666667",
+                "6,7",
                 "17",
-                "5.666666666666667",
-                "8.5"
+                "5,7",
+                "8,5"
               ],
               "correctIndex": 2,
-              "explanation": "Addera värdena och dela med antalet värden.",
+              "explanation": "Addera talen: 3 + 8 + 6 = 17. Dela med 3: 17 ÷ 3 ≈ 5,7.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -10012,16 +10012,16 @@
           "sequence": 138,
           "practiceQuestions": [
             {
-              "question": "En resa är 5 km och tar 10 timmar. Vad är medelhastigheten?",
-              "answer": "0.5",
+              "question": "En resa är 5 km och tar 10 timmar. Vad är medelhastigheten i km/h?",
+              "answer": "0,5 km/h",
               "options": [
-                "50",
-                "-5",
-                "0.45454545454545453",
-                "0.5"
+                "50 km/h",
+                "−5 km/h",
+                "0,45 km/h",
+                "0,5 km/h"
               ],
               "correctIndex": 3,
-              "explanation": "Hastighet är sträcka delat med tid.",
+              "explanation": "Medelhastighet = sträcka ÷ tid. 5 ÷ 10 = 0,5 km/h.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -59338,7 +59338,8 @@
     "diagnosticRecordsRetained": 179,
     "practiceInternalExactDuplicateGroups": 2,
     "correctIndexAnswerMismatchCount": 0,
-    "teacherReviewStillRequired": true
+    "teacherReviewStillRequired": true,
+    "longFloatingPointOptionsRemaining": 0
   },
   "updated": "2026-12-21",
   "changeNotes": [
@@ -59346,6 +59347,7 @@
     "Rebuilt all grade-6 biology block question sets as eight distinct topic blocks with ten varied questions each; app splits each block into five practice and five diagnostic questions.",
     "2026-12-21: Removed redundant diagnostic records whose question text exactly duplicated a practice question in the same block. The app builds the active 5-question practice and 5-question diagnostic set from a de-duplicated runtime selection; source diagnostic duplicates were inflating the candidate pool without adding new question variety.",
     "2026-12-21: Audited correctIndex against options and answer; all retained source records passed this structural check. Remaining duplicate/near-duplicate wording and pedagogical/factual review are still outstanding.",
-    "2026-12-21: Replaced two identical generic German prompts with the actual German phrases, so each question names the sentence being translated."
+    "2026-12-21: Replaced two identical generic German prompts with the actual German phrases, so each question names the sentence being translated.",
+    "2026-12-21: Reworked 14 mathematics records with machine-generated long floating-point decimals. Answers now use Swedish decimal commas, clear rounding instructions where needed, plausible option formatting and worked explanations. Grade 3/5 mirrored records were kept identical."
   ]
 }
