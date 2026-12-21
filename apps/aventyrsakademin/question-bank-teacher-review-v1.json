@@ -23880,7 +23880,7 @@
               "id": "engelska-5-p1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? What does behind mean?",
+              "question": "The cat is behind the chair. Where is the cat? (På svenska)",
               "answer": "bakom",
               "options": [
                 "framför",
@@ -23889,7 +23889,7 @@
                 "mellan"
               ],
               "correctIndex": 2,
-              "explanation": "Rätt begrepp: bakom. What does behind mean?",
+              "explanation": "Behind betyder bakom. Katten är bakom stolen.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -23897,16 +23897,16 @@
               "id": "engelska-5-p2"
             },
             {
-              "question": "Välj rätt begrepp. What does behind mean?",
-              "answer": "bakom",
+              "question": "Which sentence uses 'behind' correctly?",
+              "answer": "The garden is behind the house.",
               "options": [
-                "bakom",
-                "framför",
-                "bredvid",
-                "mellan"
+                "The garden is behind the house.",
+                "The garden is yesterday the house.",
+                "The garden is blue the house.",
+                "The garden is quickly the house."
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: bakom. What does behind mean?",
+              "explanation": "Behind beskriver var något finns: trädgården ligger bakom huset.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -23914,16 +23914,16 @@
               "id": "engelska-5-p3"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? What does behind mean?",
-              "answer": "bakom",
+              "question": "You cannot see the bike because it is ___ the garage. Vilket ord passar?",
+              "answer": "behind",
               "options": [
-                "mellan",
-                "framför",
-                "bakom",
-                "bredvid"
+                "between",
+                "behind",
+                "understand",
+                "yellow"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: bakom. What does behind mean?",
+              "correctIndex": 1,
+              "explanation": "Behind betyder bakom, så meningen blir att cykeln är bakom garaget.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24396,16 +24396,16 @@
               "id": "engelska-7-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Which word means skola? Vilket begrepp menas?",
+              "question": "You go here to learn and meet your teacher. What is it?",
               "answer": "school",
               "options": [
                 "shoe",
-                "school",
                 "river",
+                "school",
                 "bread"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: school. Which word means skola?",
+              "correctIndex": 2,
+              "explanation": "School betyder skola, en plats där elever lär sig.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24413,16 +24413,16 @@
               "id": "engelska-7-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Which word means skola?",
-              "answer": "school",
+              "question": "Choose the correct sentence.",
+              "answer": "My school is near the park.",
               "options": [
-                "bread",
-                "shoe",
-                "river",
-                "school"
+                "My school is near the park.",
+                "My school are near the park.",
+                "My school am near the park.",
+                "My school be near the park."
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: school. Which word means skola?",
+              "correctIndex": 0,
+              "explanation": "My school är singular och passar med verbet is.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24430,7 +24430,7 @@
               "id": "engelska-7-p4"
             },
             {
-              "question": "Välj rätt begrepp. Which word means skola?",
+              "question": "Which word completes the sentence: 'We learn maths at ___.'",
               "answer": "school",
               "options": [
                 "bread",
@@ -24439,7 +24439,7 @@
                 "river"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: school. Which word means skola?",
+              "explanation": "School är platsen där elever bland annat lär sig matematik.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24447,16 +24447,16 @@
               "id": "engelska-7-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Which word means skola?",
-              "answer": "school",
+              "question": "What is the Swedish meaning of 'school bag'?",
+              "answer": "skolväska",
               "options": [
-                "river",
-                "bread",
-                "shoe",
-                "school"
+                "skolväska",
+                "skolgård",
+                "skolmat",
+                "skolbuss"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: school. Which word means skola?",
+              "correctIndex": 0,
+              "explanation": "School bag betyder skolväska.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24481,16 +24481,16 @@
               "id": "engelska-7-p7"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Which word is a colour? Vilket begrepp menas?",
+              "question": "Which word describes the sky on a clear day?",
               "answer": "blue",
               "options": [
-                "blue",
                 "jump",
                 "table",
+                "blue",
                 "book"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: blue. Which word is a colour?",
+              "correctIndex": 2,
+              "explanation": "Blue betyder blå och kan beskriva himlens färg en klar dag.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24498,16 +24498,16 @@
               "id": "engelska-7-p8"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Which word is a colour?",
-              "answer": "blue",
+              "question": "Choose the colour: 'The banana is yellow.' Which word is the colour?",
+              "answer": "yellow",
               "options": [
-                "book",
-                "jump",
-                "blue",
-                "table"
+                "banana",
+                "is",
+                "yellow",
+                "the"
               ],
               "correctIndex": 2,
-              "explanation": "Rätt begrepp: blue. Which word is a colour?",
+              "explanation": "Yellow betyder gul och beskriver bananens färg i meningen.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24515,16 +24515,16 @@
               "id": "engelska-7-p9"
             },
             {
-              "question": "Välj rätt begrepp. Which word is a colour?",
-              "answer": "blue",
+              "question": "What is the opposite of 'black'?",
+              "answer": "white",
               "options": [
-                "table",
-                "blue",
-                "book",
-                "jump"
+                "green",
+                "white",
+                "brown",
+                "purple"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: blue. Which word is a colour?",
+              "explanation": "White betyder vit och är den vanliga färgmotsatsen till black, svart.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24671,16 +24671,16 @@
               "id": "engelska-8-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Which word means i går? Vilket begrepp menas?",
-              "answer": "yesterday",
+              "question": "If today is Tuesday, what day was yesterday?",
+              "answer": "Monday",
               "options": [
-                "yesterday",
-                "today",
-                "morning",
-                "tomorrow"
+                "Sunday",
+                "Monday",
+                "Wednesday",
+                "Friday"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: yesterday. Which word means i går?",
+              "correctIndex": 1,
+              "explanation": "Yesterday betyder dagen före i dag. Dagen före tisdag är måndag.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24688,16 +24688,16 @@
               "id": "engelska-8-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Which word means i går?",
+              "question": "Complete the sentence: 'I visited my grandma ___.' The visit was one day ago.",
               "answer": "yesterday",
               "options": [
                 "tomorrow",
-                "today",
                 "yesterday",
+                "today",
                 "morning"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: yesterday. Which word means i går?",
+              "correctIndex": 1,
+              "explanation": "Yesterday används om något som hände dagen före i dag.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24705,16 +24705,16 @@
               "id": "engelska-8-p4"
             },
             {
-              "question": "Välj rätt begrepp. Which word means i går?",
-              "answer": "yesterday",
+              "question": "Which word means the day after today?",
+              "answer": "tomorrow",
               "options": [
                 "yesterday",
-                "tomorrow",
                 "today",
+                "tomorrow",
                 "morning"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: yesterday. Which word means i går?",
+              "correctIndex": 2,
+              "explanation": "Tomorrow betyder i morgon, alltså dagen efter i dag.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24722,16 +24722,16 @@
               "id": "engelska-8-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Which word means i går?",
-              "answer": "yesterday",
+              "question": "Which sentence uses 'yesterday' correctly?",
+              "answer": "We played outside yesterday.",
               "options": [
-                "morning",
-                "tomorrow",
-                "yesterday",
-                "today"
+                "We will play yesterday.",
+                "Yesterday we play tomorrow.",
+                "We played outside yesterday.",
+                "We yesterday will playing."
               ],
               "correctIndex": 2,
-              "explanation": "Rätt begrepp: yesterday. Which word means i går?",
+              "explanation": "Yesterday syftar på dåtid, så played är rätt verbform i meningen.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24756,16 +24756,16 @@
               "id": "engelska-8-p7"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Which word makes a polite request? Vilket begrepp menas?",
+              "question": "You ask politely for water. Which word makes the request polite?",
               "answer": "please",
               "options": [
-                "yellow",
                 "never",
                 "please",
-                "under"
+                "under",
+                "yellow"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: please. Which word makes a polite request?",
+              "correctIndex": 1,
+              "explanation": "Please används för att göra en fråga eller begäran artigare, till exempel 'Water, please.'",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24773,16 +24773,16 @@
               "id": "engelska-8-p8"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Which word makes a polite request?",
-              "answer": "please",
+              "question": "Choose the polite sentence.",
+              "answer": "Can I have some water, please?",
               "options": [
-                "please",
-                "yellow",
-                "never",
-                "under"
+                "Give water now!",
+                "Can I have some water, please?",
+                "Water. Never.",
+                "You water under."
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: please. Which word makes a polite request?",
+              "correctIndex": 1,
+              "explanation": "Please gör begäran artigare. Hela meningen är en vanlig artig fråga.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24790,16 +24790,16 @@
               "id": "engelska-8-p9"
             },
             {
-              "question": "Välj rätt begrepp. Which word makes a polite request?",
-              "answer": "please",
+              "question": "Complete the polite request: '___, can you help me?'",
+              "answer": "Please",
               "options": [
-                "yellow",
-                "please",
-                "never",
-                "under"
+                "Please",
+                "Yesterday",
+                "Under",
+                "Blue"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: please. Which word makes a polite request?",
+              "correctIndex": 0,
+              "explanation": "Please används för att be någon om hjälp på ett artigt sätt.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24929,7 +24929,7 @@
               "id": "engelska-9-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Which word means familj?.",
+              "question": "Which word means a group of people related to each other, such as parents and children?",
               "answer": "family",
               "options": [
                 "famous",
@@ -24938,7 +24938,7 @@
                 "factory"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: family. Which word means familj?",
+              "explanation": "Family betyder familj.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24946,24 +24946,7 @@
               "id": "engelska-9-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Which word means familj? Vilket begrepp menas?",
-              "answer": "family",
-              "options": [
-                "factory",
-                "famous",
-                "farmer",
-                "family"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: family. Which word means familj?",
-              "grade": 3,
-              "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
-              "source": "existing-app-bank",
-              "id": "engelska-9-p3"
-            },
-            {
-              "question": "Vilket ämnesord beskriver följande? Which word means familj?",
+              "question": "Complete the sentence: 'I live with my ___.'",
               "answer": "family",
               "options": [
                 "factory",
@@ -24972,7 +24955,24 @@
                 "farmer"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: family. Which word means familj?",
+              "explanation": "Family passar i meningen och betyder familj.",
+              "grade": 3,
+              "difficulty": 1,
+              "reviewStatus": "awaiting_teacher_review",
+              "source": "existing-app-bank",
+              "id": "engelska-9-p3"
+            },
+            {
+              "question": "Which word is spelled correctly for 'familj'?",
+              "answer": "family",
+              "options": [
+                "famly",
+                "family",
+                "familly",
+                "famely"
+              ],
+              "correctIndex": 1,
+              "explanation": "Den korrekta stavningen är family.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24980,16 +24980,16 @@
               "id": "engelska-9-p4"
             },
             {
-              "question": "Välj rätt begrepp. Which word means familj?",
-              "answer": "family",
+              "question": "Which sentence uses 'family' correctly?",
+              "answer": "My family lives in Sweden.",
               "options": [
-                "farmer",
-                "factory",
-                "famous",
-                "family"
+                "My family lives in Sweden.",
+                "My family are a blue.",
+                "I family the school.",
+                "Family yesterday quickly."
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: family. Which word means familj?",
+              "correctIndex": 0,
+              "explanation": "My family lives in Sweden betyder Min familj bor i Sverige.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -24997,16 +24997,16 @@
               "id": "engelska-9-p5"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Which word means familj?",
-              "answer": "family",
+              "question": "Which word means 'familjemedlem' in English?",
+              "answer": "family member",
               "options": [
-                "farmer",
-                "family",
-                "factory",
-                "famous"
+                "family member",
+                "family room",
+                "family name",
+                "family day"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: family. Which word means familj?",
+              "correctIndex": 0,
+              "explanation": "Family member betyder en person som tillhör familjen, alltså familjemedlem.",
               "grade": 3,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
