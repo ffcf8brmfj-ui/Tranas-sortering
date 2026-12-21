@@ -6090,69 +6090,69 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Engelska, del 3, fråga 6: What does “although” express?",
-                "answer": "A contrast",
+                "question": "Which word means “big” in Swedish?",
+                "answer": "stor",
                 "options": [
-                  "A place",
-                  "A number",
-                  "A contrast",
-                  "A greeting"
+                  "liten",
+                  "snabb",
+                  "stor",
+                  "glad"
                 ],
                 "correctIndex": 2,
-                "explanation": "Although introduces a contrast.",
+                "explanation": "“Big” means “stor” in Swedish.",
                 "grade": 3,
-                "difficulty": null,
+                "difficulty": "grundläggande",
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
                 "id": "supp-engelska-g3-b3-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Engelska, del 3, fråga 7: Choose the grammatically correct sentence.",
-                "answer": "She has finished.",
+                "question": "Choose the correct sentence: “I ___ a dog.”",
+                "answer": "have",
                 "options": [
-                  "She finishing.",
-                  "She finish yesterday.",
-                  "She has finished.",
-                  "She have finished."
+                  "has",
+                  "having",
+                  "have",
+                  "haves"
                 ],
                 "correctIndex": 2,
-                "explanation": "With “she”, the present perfect uses “has” + past participle: “She has finished.”",
+                "explanation": "Use “I have” when talking about something you own.",
                 "grade": 3,
-                "difficulty": null,
+                "difficulty": "grundläggande",
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
                 "id": "supp-engelska-g3-b3-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Engelska, del 3, fråga 8: Which is an opinion rather than a checkable fact?",
-                "answer": "This is the most exciting book ever.",
+                "question": "What does “under” mean in Swedish?",
+                "answer": "under",
                 "options": [
-                  "The bus leaves at noon.",
-                  "The shop opens at nine.",
-                  "This is the most exciting book ever.",
-                  "Water contains hydrogen and oxygen."
+                  "över",
+                  "bakom",
+                  "mellan",
+                  "under"
                 ],
-                "correctIndex": 2,
-                "explanation": "This is a subjective judgement. Opening times and scientific statements can be checked against evidence.",
+                "correctIndex": 3,
+                "explanation": "“Under” means “under” in Swedish.",
                 "grade": 3,
-                "difficulty": null,
+                "difficulty": "grundläggande",
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
                 "id": "supp-engelska-g3-b3-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Engelska, del 3, fråga 9: What does “reliable source” mean?",
-                "answer": "A source likely to provide trustworthy information",
+                "question": "Which English word means “vän”?",
+                "answer": "friend",
                 "options": [
-                  "A source that agrees with you",
-                  "A source with a funny title",
-                  "A source with no author ever",
-                  "A source likely to provide trustworthy information"
+                  "friend",
+                  "window",
+                  "green",
+                  "water"
                 ],
-                "correctIndex": 3,
-                "explanation": "Reliable sources use evidence and can be checked.",
+                "correctIndex": 0,
+                "explanation": "“Friend” means “vän” in Swedish.",
                 "grade": 3,
-                "difficulty": null,
+                "difficulty": "grundläggande",
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
                 "id": "supp-engelska-g3-b3-q9"
