@@ -21,6 +21,20 @@ for(const b of newSwedish)for(const q of b.practiceQuestions){
 assert.equal(newKeys.size,44);
 assert.deepEqual([0,1,2,3].map(i=>newSwedish.flatMap(b=>b.practiceQuestions).filter(q=>q.correctIndex===i).length),[11,11,11,11]);
 
+
+// The 2.28 Swedish refresh replaces repeated template stems without changing levels.
+const conceptKey=v=>questionKey(String(v).replace(/^du ska förklara detta för en klasskamrat:\s*/i,'').replace(/^vilket begrepp passar beskrivningen:\s*/i,'').replace(/^vilket ämnesord beskriver följande\?\s*/i,'').replace(/^välj rätt begrepp[.:]?\s*/i,'').replace(/^vilket ord hör ihop med beskrivningen\?\s*/i,'').replace(/^vilket begrepp beskrivs\?\s*/i,'').replace(/\s+vilket begrepp menas\??\s*$/i,'').replace(/\s*\.{2,}\s*/g,' ').replace(/[.…]+$/g,''));
+for(const [grade,levelCount,replacementCount,questionCount] of [[3,12,49,123],[5,10,44,102],[6,8,41,78]]){
+ const blocks=bank.subjects.svenska.blocks.filter(b=>b.grade===grade);
+ assert(blocks.length>=levelCount);
+ const qs=blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ assert(qs.length>=questionCount);
+ assert.equal(new Set(qs.map(q=>conceptKey(q.question))).size,qs.length);
+ assert.equal(qs.filter(q=>q.source==='new-authored-draft-2.28').length,replacementCount);
+ for(const q of qs){assert.equal(q.grade,grade);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.trim());}
+ for(const q of qs.filter(q=>q.source==='new-authored-draft-2.28'))assert(q.id.endsWith('-r28'));
+}
+
 async function boot(file,stored=null){
  const nodes=new Map(),storage=new Map(stored?[['aventyrsakademin-block-v1',JSON.stringify(stored)]]:[]),timers=new Map();let sequence=0;
  class Node {
@@ -43,6 +57,23 @@ async function boot(file,stored=null){
 (async()=>{
  const t=await boot(path.join(appDir,'index.html')),r=t.run;
  const active=()=>r('data.active'),idx=()=>r('progress().questionIndex'),total=()=>r('player().total'),hidden=()=>t.node('diagnostic').classList.contains('hidden');
+
+// A saved Swedish level may contain retired source questions. Keep the entire
+// in-progress snapshot, earned stars and historical answers rather than regrading.
+ const oldSaved=await boot(path.join(appDir,'index.html')),or=oldSaved.run;
+ or("data.active='9';data.subject='svenska';renderAll();showQuestion();progress().questionIndex=1;player().stars=7;player().total=9;player().correct=7");
+ const snapshot=oldSaved.state();
+ const legacyQ={"question":"Du ska förklara detta för en klasskamrat: Textens titel kallas ofta … Vilket begrepp menas?","answer":"rubrik","options":["stycke","rubrik","slut","dialog"],"correctIndex":1,"explanation":"Rätt begrepp: rubrik. Textens titel kallas ofta …","grade":3,"difficulty":1,"reviewStatus":"awaiting_teacher_review","source":"existing-app-bank","id":"svenska-1-p9","lgr22Focus":"Läsa och skriva","lgr22ReviewStatus":"provisional_teacher_review_required"};
+ snapshot.profiles['9'].progress.svenska.questionSet.questions[1]=legacyQ;
+ snapshot.profiles['9'].progress.svenska.history.push({id:legacyQ.id,textKey:questionKey(legacyQ.question),ok:true,answer:legacyQ.answer,sourceTopic:'Läsförståelse och text'});
+ const oldReloaded=await boot(path.join(appDir,'index.html'),snapshot);
+ assert.equal(oldReloaded.run('currentQuestion.question'),legacyQ.question);
+ assert.equal(oldReloaded.run('currentQuestion.answer'),legacyQ.answer);
+ assert.equal(oldReloaded.run('progress().questionIndex'),1);
+ assert.equal(oldReloaded.run('player().stars'),7);
+ assert.deepEqual(oldReloaded.state().profiles['9'].progress.svenska.history,snapshot.profiles['9'].progress.svenska.history);
+ assert.deepEqual(oldReloaded.state().profiles['9'].progress.svenska.questionSet,snapshot.profiles['9'].progress.svenska.questionSet);
+
  // Journey model and knowledge map: actual progress only, no storage mutation.
  const initial=JSON.stringify(t.state());
  r('renderProgressMap();renderKnowledgeMap()');
