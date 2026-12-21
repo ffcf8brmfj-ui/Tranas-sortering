@@ -94,31 +94,39 @@ function normalizeQuestionBank(bank){
 }
 function selectQuestionSetForProfile(block,profileProgress){
  const pool=bank.__candidatePools?.[data.subject];if(!pool)return [...block.practiceQuestions,...block.diagnostic.questions];
- const tiers=[pool.byBlock.get(block.id)||[],pool.byGradeTitle.get(child().grade+'||'+block.title)||[],pool.byGrade.get(child().grade)||[]];
+ const grade=child().grade,sharedMath=data.subject==='matte'&&(grade===3||grade===5);
+ const tiers=sharedMath?[pool.byGrade.get(grade)||[],pool.byBlock.get(block.id)||[],pool.byGradeTitle.get(grade+'||'+block.title)||[]]:[pool.byBlock.get(block.id)||[],pool.byGradeTitle.get(grade+'||'+block.title)||[],pool.byGrade.get(grade)||[]];
  const history=profileProgress.history||[];
- const seenKeys=new Set(history.map(item=>item.textKey||bank.__questionTextById[item.id]).filter(Boolean).map(questionTextKey));
- const recentKeys=new Set(history.slice(-50).map(item=>item.textKey||bank.__questionTextById[item.id]).filter(Boolean).map(questionTextKey));
- const selectedTexts=new Set(),halfConcepts=[new Set(),new Set()],chosen=[];
+ const keyOf=item=>questionTextKey(item.textKey||bank.__questionTextById[item.id]||'');
+ const seenKeys=new Set(history.map(keyOf).filter(Boolean));
+ const recentKeys=new Set(history.slice(-50).map(keyOf).filter(Boolean));
+ const selectedTexts=new Set(),selectedConcepts=new Set(),selectedAnswers=new Set(),chosen=[];
+ const answerHistory=new Set(history.slice(-20).map(item=>questionTextKey(item.answer||'' )).filter(Boolean));
  for(let slot=0;slot<10;slot++){
-  const half=slot<5?0:1;let found=null;
+  let found=null;
   const passes=[
-   {avoid:seenKeys,distinctConcept:true},
-   {avoid:seenKeys,distinctConcept:false},
-   {avoid:recentKeys,distinctConcept:true},
-   {avoid:recentKeys,distinctConcept:false},
-   {avoid:new Set(),distinctConcept:true},
-   {avoid:new Set(),distinctConcept:false}
+   {avoid:seenKeys,distinctConcept:true,freshAnswer:true,avoidAnswer:true},
+   {avoid:seenKeys,distinctConcept:true,freshAnswer:true,avoidAnswer:false},
+   {avoid:seenKeys,distinctConcept:true,freshAnswer:false,avoidAnswer:true},
+   {avoid:seenKeys,distinctConcept:true,freshAnswer:false,avoidAnswer:false},
+   {avoid:recentKeys,distinctConcept:true,freshAnswer:true,avoidAnswer:true},
+   {avoid:recentKeys,distinctConcept:true,freshAnswer:true,avoidAnswer:false},
+   {avoid:recentKeys,distinctConcept:true,freshAnswer:false,avoidAnswer:true},
+   {avoid:recentKeys,distinctConcept:true,freshAnswer:false,avoidAnswer:false},
+   {avoid:new Set(),distinctConcept:true,freshAnswer:true,avoidAnswer:false},
+   {avoid:new Set(),distinctConcept:true,freshAnswer:false,avoidAnswer:false},
+   {avoid:new Set(),distinctConcept:false,freshAnswer:false,avoidAnswer:false}
   ];
   for(const pass of passes){
    for(const tier of tiers){
-    found=tier.find(record=>{const q=record.q,key=questionTextKey(q.question),concept=questionConceptKey(q.question);return key&&!selectedTexts.has(key)&&!pass.avoid.has(key)&&(!pass.distinctConcept||!halfConcepts[half].has(concept))&&Array.isArray(q.options)&&q.options.length===4&&Number.isInteger(q.correctIndex)&&q.options[q.correctIndex]===q.answer});
+    found=tier.find(record=>{const q=record.q,key=questionTextKey(q.question),concept=questionConceptKey(q.question),answerKey=questionTextKey(q.answer);return key&&!selectedTexts.has(key)&&!pass.avoid.has(key)&&(!pass.distinctConcept||!selectedConcepts.has(concept))&&(!pass.freshAnswer||!selectedAnswers.has(answerKey))&&(!pass.avoidAnswer||!answerHistory.has(answerKey))&&Array.isArray(q.options)&&q.options.length===4&&Number.isInteger(q.correctIndex)&&q.correctIndex>=0&&q.correctIndex<4&&q.options[q.correctIndex]===q.answer});
     if(found)break;
    }
    if(found)break;
   }
-  if(!found)throw new Error('Frågepoolen är slut för '+data.subject+', årskurs '+child().grade+'.');
+  if(!found)throw new Error('Frågepoolen är slut för '+data.subject+', årskurs '+grade+'.');
   const q={...found.q,id:'runtime-'+data.active+'-'+data.subject+'-'+block.id+'-'+(slot+1),grade:block.grade};
-  chosen.push(q);selectedTexts.add(questionTextKey(q.question));halfConcepts[half].add(questionConceptKey(q.question));
+  chosen.push(q);selectedTexts.add(questionTextKey(q.question));selectedConcepts.add(questionConceptKey(q.question));selectedAnswers.add(questionTextKey(q.answer));
  }
  return chosen;
 }
