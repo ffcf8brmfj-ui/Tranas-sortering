@@ -49477,7 +49477,7 @@
               "answer": "Ljus och vatten samt koldioxid och näringsämnen",
               "options": [
                 "Bara mörker",
-                "Bara mörker",
+                "Bara vatten utan ljus",
                 "Bara sand utan vatten",
                 "Ljus och vatten samt koldioxid och näringsämnen"
               ],
@@ -49652,7 +49652,7 @@
                   "Ljus och vatten samt koldioxid och näringsämnen",
                   "Bara sand utan vatten",
                   "Bara mörker",
-                  "Bara mörker"
+                  "Bara vatten utan ljus"
                 ],
                 "correctIndex": 0,
                 "explanation": "De flesta gröna växter behöver ljus, vatten, koldioxid och näringsämnen för att växa.",
@@ -52572,7 +52572,7 @@
                 "Bara mörker",
                 "Bara sand utan vatten",
                 "Ljus och vatten samt koldioxid och näringsämnen",
-                "Bara mörker"
+                "Bara vatten utan ljus"
               ],
               "correctIndex": 2,
               "explanation": "De flesta gröna växter behöver ljus, vatten, koldioxid och näringsämnen för att växa.",
