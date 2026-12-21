@@ -74,3 +74,9 @@ Continue by reviewing the remaining history content in the main bank, then check
 - Full main-bank structural validation after these changes: no missing question/answer/explanation text, no malformed four-option sets, and no correctIndex/answer mismatches.
 - These are targeted cleanups, not a full semantic or subject-expert review. Continue the same focused pass through SO/NO subjects, then re-scan near-duplicates and validate the deployed app.
 
+## Continued subject-by-subject cleanup (2026-12-21)
+- Replaced 10 repetitive practice questions in religion block 2 with varied application questions about religious practice, rituals, diversity within religions, holidays and respectful discussion.
+- Across the latest focused passes, 17 mathematics, 23 Swedish, 22 English and 10 religion practice items have been rewritten (72 total). This count excludes the earlier history/geography rewrites noted above.
+- Full main-bank structural validation after the religion edits: zero missing question/answer/explanation text, zero malformed option sets, and zero correctIndex/answer mismatches.
+- Latest edits are committed. GitHub Pages deployment is queued for the latest repository state; wait for a successful run before claiming these latest changes are live.
+
