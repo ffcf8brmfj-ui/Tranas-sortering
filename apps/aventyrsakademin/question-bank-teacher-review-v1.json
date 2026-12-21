@@ -36323,15 +36323,15 @@
             },
             {
               "question": "Vad kallas tiden före skriftspråk i ett område?",
-              "answer": "Medeltiden överallt",
+              "answer": "Förhistorisk tid",
               "options": [
                 "Framtid",
                 "Medeltiden överallt",
                 "Förhistorisk tid",
                 "Nutid"
               ],
-              "correctIndex": 1,
-              "explanation": "Förhistorisk tid är tiden före skriftliga källor i området.",
+              "correctIndex": 2,
+              "explanation": "Förhistorisk tid är tiden innan människor i området började använda skriftspråk. Arkeologer kan då undersöka till exempel föremål, ben och boplatser.",
               "grade": 5,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -38421,15 +38421,15 @@
             },
             {
               "question": "Vad kallas tiden före skriftspråk i ett område?",
-              "answer": "Medeltiden överallt",
+              "answer": "Förhistorisk tid",
               "options": [
                 "Framtid",
                 "Nutid",
                 "Förhistorisk tid",
                 "Medeltiden överallt"
               ],
-              "correctIndex": 3,
-              "explanation": "Förhistorisk tid är tiden före skriftliga källor i området.",
+              "correctIndex": 2,
+              "explanation": "Förhistorisk tid är tiden innan människor i området började använda skriftspråk. Arkeologer kan då undersöka till exempel föremål, ben och boplatser.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -39246,15 +39246,15 @@
             },
             {
               "question": "Vad kallas tiden före skriftspråk i ett område?",
-              "answer": "Medeltiden överallt",
+              "answer": "Förhistorisk tid",
               "options": [
                 "Förhistorisk tid",
                 "Nutid",
                 "Medeltiden överallt",
                 "Framtid"
               ],
-              "correctIndex": 2,
-              "explanation": "",
+              "correctIndex": 0,
+              "explanation": "Förhistorisk tid är tiden innan människor i området började använda skriftspråk. Arkeologer kan då undersöka till exempel föremål, ben och boplatser.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
