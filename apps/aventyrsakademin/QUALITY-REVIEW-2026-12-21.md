@@ -1,7 +1,7 @@
 # Äventyrsakademin – kvalitetskontroll 2026-12-21
 
 ## Status
-**Supplemental question bank: structurally validated, still a draft for teacher review.** It is not yet integrated into the published app's block flow.
+**Supplemental question bank: structurally validated, still a draft for teacher review.** The current `index.html` loads this JSON and appends its blocks to the main question bank. Deployment and end-to-end browser behavior still need verification.
 
 ## Supplemental bank inventory
 - 10 subjects.
@@ -24,7 +24,7 @@
 - `d6f6dd2`: replaced 60 repetitive history question variants in the supplemental bank with distinct questions.
 
 ## Remaining blockers
-1. The supplemental bank is a separate JSON file and has not yet been connected to the published app's exercise/diagnostic flow.
+1. The supplemental bank is loaded by the app source via `fetch('./question-bank-supplemental-draft-v1.json?rev=1')` and merged into each matching subject. Confirm the deployment finishes successfully and test the actual exercise/diagnostic flow in a browser.
 2. Automated structure checks do not prove every historical fact, distractor, or explanation is accurate. Human subject review is still required.
 3. The older main teacher-review bank still contains many near-duplicate/template-style history questions. Three repeated wrong answer keys were corrected, but that larger history section has not been fully rewritten or fact-checked.
 4. No real iPhone/Safari end-to-end test has been completed in this review.
