@@ -84,6 +84,32 @@ const otherGeographyKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])
 for(const q of geographyNew)assert(!otherGeographyKeys.has(questionKey(q.question)),q.question);
 assert(!geographyQs.some(q=>/hitta en gata i en stad/i.test(q.question)&&q.answer==='Berggrundskarta'));
 
+// History 2.31: preserve original level order, refresh repeated prompts and append one level per grade.
+const historyOriginalIds=[["historia-block-7","historia-block-8","historia-block-12","historia-block-13","historia-block-20","historia-block-21","historia-block-22","historia-block-23","historia-block-24"],["historia-block-1","historia-block-2","historia-block-3","historia-block-4","historia-block-5","historia-block-6","historia-block-14","historia-block-15"],["historia-block-9","historia-block-10","historia-block-11","historia-block-16","historia-block-17","historia-block-18","historia-block-19"]];
+const historyExpIds=['historia-block-25','historia-block-26','historia-block-27'];
+const historyBlocks=bank.subjects.historia.blocks;
+const historyQs=historyBlocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+for(const [i,[grade,levels,replaced,added,questions]] of [[3,10,69,18,131],[5,9,55,18,112],[6,8,46,12,105]].entries()){
+ const blocks=historyBlocks.filter(b=>b.grade===grade);
+ assert.deepEqual(blocks.slice(0,historyOriginalIds[i].length).map(b=>b.id),historyOriginalIds[i]);
+ assert.equal(blocks[historyOriginalIds[i].length].id,historyExpIds[i]);
+ assert(blocks.length>=levels);
+ const qs=blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ assert(qs.length>=questions);
+ assert.equal(new Set(qs.map(q=>conceptKey(q.question))).size,qs.length);
+ assert.equal(qs.filter(q=>q.source==='new-authored-draft-2.31').length,replaced);
+ assert.equal(qs.filter(q=>['new-authored-draft-2.31-addition','new-authored-draft-2.31-expansion'].includes(q.source)).length,added);
+ for(const b of blocks){assert(b.practiceQuestions.length+b.diagnostic.questions.length>=11);for(const q of [...b.practiceQuestions,...b.diagnostic.questions]){
+ assert.equal(q.grade,grade);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.trim());}}
+ for(const q of qs.filter(q=>q.source==='new-authored-draft-2.31'))assert(q.id.endsWith('-r31'));
+}
+const historyNew=historyQs.filter(q=>q.source?.startsWith('new-authored-draft-2.31'));
+assert.equal(historyNew.length,218);
+assert.equal(new Set(historyNew.map(q=>questionKey(q.question))).size,218);
+assert.deepEqual([0,1,2,3].map(i=>historyNew.filter(q=>q.correctIndex===i).length),[54,55,55,54]);
+const otherHistoryKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].filter(q=>sid!=='historia'||!q.source?.startsWith('new-authored-draft-2.31')).map(q=>questionKey(q.question)))));
+for(const q of historyNew)assert(!otherHistoryKeys.has(questionKey(q.question)),q.question);
+
 async function boot(file,stored=null){
  const nodes=new Map(),storage=new Map(stored?[['aventyrsakademin-block-v1',JSON.stringify(stored)]]:[]),timers=new Map();let sequence=0;
  class Node {
@@ -138,6 +164,22 @@ async function boot(file,stored=null){
  assert.equal(geoReload.run('player().stars'),8);
  assert.deepEqual(geoReload.state().profiles['9'].progress.geografi.history,geoSnapshot.profiles['9'].progress.geografi.history);
  assert.deepEqual(geoReload.state().profiles['9'].progress.geografi.questionSet,geoSnapshot.profiles['9'].progress.geografi.questionSet);
+
+
+// Legacy history session survives the refresh without losing stars, history or snapshot.
+ const oldHist=await boot(path.join(appDir,'index.html')),ohr=oldHist.run;
+ ohr("data.active='9';data.subject='historia';renderAll();showQuestion();progress().questionIndex=1;player().stars=9;player().total=12;player().correct=9");
+ const histSnapshot=oldHist.state();
+ const legacyHist={"question":"Vad är en primärkälla?","answer":"En källa från tiden eller händelsen som undersöks","options":["Alltid en modern lärobok","En påhittad berättelse","En källa utan innehåll","En källa från tiden eller händelsen som undersöks"],"correctIndex":3,"explanation":"Ett brev eller foto från tiden kan vara en primärkälla.","grade":3,"difficulty":null,"reviewStatus":"awaiting_teacher_review","source":"existing-app-bank","id":"historia-7-p3","lgr22Focus":"Historiska källor, tolkningar och historiebruk","lgr22ReviewStatus":"provisional_teacher_review_required"};
+ histSnapshot.profiles['9'].progress.historia.questionSet.questions[1]=legacyHist;
+ histSnapshot.profiles['9'].progress.historia.history.push({id:legacyHist.id,textKey:questionKey(legacyHist.question),ok:true,answer:legacyHist.answer,sourceTopic:'Tidslinjer och historiska källor'});
+ const histReload=await boot(path.join(appDir,'index.html'),histSnapshot);
+ assert.equal(histReload.run('currentQuestion.question'),legacyHist.question);
+ assert.equal(histReload.run('currentQuestion.answer'),legacyHist.answer);
+ assert.equal(histReload.run('progress().questionIndex'),1);
+ assert.equal(histReload.run('player().stars'),9);
+ assert.deepEqual(histReload.state().profiles['9'].progress.historia.history,histSnapshot.profiles['9'].progress.historia.history);
+ assert.deepEqual(histReload.state().profiles['9'].progress.historia.questionSet,histSnapshot.profiles['9'].progress.historia.questionSet);
 
  // Journey model and knowledge map: actual progress only, no storage mutation.
  const initial=JSON.stringify(t.state());
