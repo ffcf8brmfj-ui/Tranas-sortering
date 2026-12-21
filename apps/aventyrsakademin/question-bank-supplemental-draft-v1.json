@@ -10,7 +10,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 1: Vad är 25 % av 240?",
+              "question": "Vad är 25 % av 240?",
               "answer": "60",
               "options": [
                 "40",
@@ -27,7 +27,7 @@
               "id": "supp-matte-g6-b1-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 2: En tröja kostar 600 kr efter 25 % rabatt. Vad var ordinarie pris?",
+              "question": "En tröja kostar 600 kr efter 25 % rabatt. Vad var ordinarie pris?",
               "answer": "800 kr",
               "options": [
                 "800 kr",
@@ -44,7 +44,7 @@
               "id": "supp-matte-g6-b1-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 3: Efter en höjning med 10 % kostar en vara 330 kr. Vad kostade den före höjningen?",
+              "question": "Efter en höjning med 10 % kostar en vara 330 kr. Vad kostade den före höjningen?",
               "answer": "300 kr",
               "options": [
                 "297 kr",
@@ -61,7 +61,7 @@
               "id": "supp-matte-g6-b1-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 4: En resa är 4 km och tar 2 timmar. Vad är medelhastigheten?",
+              "question": "En resa är 4 km och tar 2 timmar. Vad är medelhastigheten?",
               "answer": "2",
               "options": [
                 "7",
@@ -78,7 +78,7 @@
               "id": "supp-matte-g6-b1-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 5: En resa är 6 km och tar 3 timmar. Vad är medelhastigheten?",
+              "question": "En resa är 6 km och tar 3 timmar. Vad är medelhastigheten?",
               "answer": "2",
               "options": [
                 "3",
@@ -98,7 +98,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 6: En resa är 8 km och tar 4 timmar. Vad är medelhastigheten?",
+                "question": "En resa är 8 km och tar 4 timmar. Vad är medelhastigheten?",
                 "answer": "2",
                 "options": [
                   "32",
@@ -115,7 +115,7 @@
                 "id": "supp-matte-g6-b1-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 7: En resa är 10 km och tar 5 timmar. Vad är medelhastigheten?",
+                "question": "En resa är 10 km och tar 5 timmar. Vad är medelhastigheten?",
                 "answer": "2",
                 "options": [
                   "5",
@@ -132,7 +132,7 @@
                 "id": "supp-matte-g6-b1-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 8: En resa är 4 km och tar 6 timmar. Vad är medelhastigheten?",
+                "question": "En resa är 4 km och tar 6 timmar. Vad är medelhastigheten?",
                 "answer": "0.6666666666666666",
                 "options": [
                   "0.5714285714285714",
@@ -149,7 +149,7 @@
                 "id": "supp-matte-g6-b1-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 9: En resa är 6 km och tar 7 timmar. Vad är medelhastigheten?",
+                "question": "En resa är 6 km och tar 7 timmar. Vad är medelhastigheten?",
                 "answer": "0.8571428571428571",
                 "options": [
                   "-1",
@@ -166,7 +166,7 @@
                 "id": "supp-matte-g6-b1-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 10: En resa är 8 km och tar 8 timmar. Vad är medelhastigheten?",
+                "question": "En resa är 8 km och tar 8 timmar. Vad är medelhastigheten?",
                 "answer": "1",
                 "options": [
                   "0.8888888888888888",
@@ -197,7 +197,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 1: Vilket tal är lika med 0,6?",
+              "question": "Vilket tal är lika med 0,6?",
               "answer": "60/100",
               "options": [
                 "6/1000",
@@ -214,7 +214,7 @@
               "id": "supp-matte-g6-b2-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 2: Vad är medelvärdet av 7, 5 och 14?",
+              "question": "Vad är medelvärdet av 7, 5 och 14?",
               "answer": "8.666666666666666",
               "options": [
                 "8.666666666666666",
@@ -231,7 +231,7 @@
               "id": "supp-matte-g6-b2-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 3: Vilket begrepp passar beskrivningen: När två storheter ökar i samma förhållande talar man om ….",
+              "question": "Vilket begrepp passar beskrivningen: När två storheter ökar i samma förhållande talar man om ….",
               "answer": "proportionalitet",
               "options": [
                 "medelvärde",
@@ -248,7 +248,7 @@
               "id": "supp-matte-g6-b2-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 4: Du ska förklara detta för en klasskamrat: När två storheter ökar i samma förhållande talar man om … Vilket begrepp menas?",
+              "question": "Du ska förklara detta för en klasskamrat: När två storheter ökar i samma förhållande talar man om … Vilket begrepp menas?",
               "answer": "proportionalitet",
               "options": [
                 "omkrets",
@@ -265,7 +265,7 @@
               "id": "supp-matte-g6-b2-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 5: Vilket ämnesord beskriver följande? När två storheter ökar i samma förhållande talar man om …",
+              "question": "Vilket ämnesord beskriver följande? När två storheter ökar i samma förhållande talar man om …",
               "answer": "proportionalitet",
               "options": [
                 "omkrets",
@@ -285,7 +285,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 6: Välj rätt begrepp. När två storheter ökar i samma förhållande talar man om …",
+                "question": "Välj rätt begrepp. När två storheter ökar i samma förhållande talar man om …",
                 "answer": "proportionalitet",
                 "options": [
                   "symmetri",
@@ -302,7 +302,7 @@
                 "id": "supp-matte-g6-b2-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 7: Vilket ord hör ihop med beskrivningen? När två storheter ökar i samma förhållande talar man om …",
+                "question": "Vilket ord hör ihop med beskrivningen? När två storheter ökar i samma förhållande talar man om …",
                 "answer": "proportionalitet",
                 "options": [
                   "symmetri",
@@ -319,7 +319,7 @@
                 "id": "supp-matte-g6-b2-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 8: Vilket begrepp passar beskrivningen: Ett tal mindre än noll kallas ….",
+                "question": "Vilket begrepp passar beskrivningen: Ett tal mindre än noll kallas ….",
                 "answer": "negativt tal",
                 "options": [
                   "bråkform",
@@ -336,7 +336,7 @@
                 "id": "supp-matte-g6-b2-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 9: Du ska förklara detta för en klasskamrat: Ett tal mindre än noll kallas … Vilket begrepp menas?",
+                "question": "Du ska förklara detta för en klasskamrat: Ett tal mindre än noll kallas … Vilket begrepp menas?",
                 "answer": "negativt tal",
                 "options": [
                   "negativt tal",
@@ -353,7 +353,7 @@
                 "id": "supp-matte-g6-b2-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 10: Vilket ämnesord beskriver följande? Ett tal mindre än noll kallas …",
+                "question": "Vilket ämnesord beskriver följande? Ett tal mindre än noll kallas …",
                 "answer": "negativt tal",
                 "options": [
                   "bråkform",
@@ -384,7 +384,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 1: Välj rätt begrepp. Ett tal mindre än noll kallas …",
+              "question": "Välj rätt begrepp. Ett tal mindre än noll kallas …",
               "answer": "negativt tal",
               "options": [
                 "primtal",
@@ -401,7 +401,7 @@
               "id": "supp-matte-g6-b3-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 2: Vilket ord hör ihop med beskrivningen? Ett tal mindre än noll kallas …",
+              "question": "Vilket ord hör ihop med beskrivningen? Ett tal mindre än noll kallas …",
               "answer": "negativt tal",
               "options": [
                 "primtal",
@@ -418,7 +418,7 @@
               "id": "supp-matte-g6-b3-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 3: Vilket begrepp passar beskrivningen: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett ….",
+              "question": "Vilket begrepp passar beskrivningen: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett ….",
               "answer": "primtal",
               "options": [
                 "kvadrattal",
@@ -435,7 +435,7 @@
               "id": "supp-matte-g6-b3-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 4: Du ska förklara detta för en klasskamrat: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett … Vilket begrepp menas?",
+              "question": "Du ska förklara detta för en klasskamrat: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett … Vilket begrepp menas?",
               "answer": "primtal",
               "options": [
                 "kvadrattal",
@@ -452,7 +452,7 @@
               "id": "supp-matte-g6-b3-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 5: Vilket ämnesord beskriver följande? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "question": "Vilket ämnesord beskriver följande? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
               "answer": "primtal",
               "options": [
                 "sammansatt tal",
@@ -472,7 +472,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 6: Välj rätt begrepp. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "question": "Välj rätt begrepp. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
                 "answer": "primtal",
                 "options": [
                   "sammansatt tal",
@@ -489,7 +489,7 @@
                 "id": "supp-matte-g6-b3-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 7: Vilket ord hör ihop med beskrivningen? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "question": "Vilket ord hör ihop med beskrivningen? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
                 "answer": "primtal",
                 "options": [
                   "decimaltal",
@@ -506,7 +506,7 @@
                 "id": "supp-matte-g6-b3-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 8: Vilket begrepp passar beskrivningen: En bokstav som står för ett okänt eller varierande tal är en ….",
+                "question": "Vilket begrepp passar beskrivningen: En bokstav som står för ett okänt eller varierande tal är en ….",
                 "answer": "variabel",
                 "options": [
                   "kvot",
@@ -523,7 +523,7 @@
                 "id": "supp-matte-g6-b3-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 9: Du ska förklara detta för en klasskamrat: En bokstav som står för ett okänt eller varierande tal är en … Vilket begrepp menas?",
+                "question": "Du ska förklara detta för en klasskamrat: En bokstav som står för ett okänt eller varierande tal är en … Vilket begrepp menas?",
                 "answer": "variabel",
                 "options": [
                   "vinkel",
@@ -540,7 +540,7 @@
                 "id": "supp-matte-g6-b3-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 10: Vilket ämnesord beskriver följande? En bokstav som står för ett okänt eller varierande tal är en …",
+                "question": "Vilket ämnesord beskriver följande? En bokstav som står för ett okänt eller varierande tal är en …",
                 "answer": "variabel",
                 "options": [
                   "koefficient",
@@ -571,7 +571,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 1: Välj rätt begrepp. En bokstav som står för ett okänt eller varierande tal är en …",
+              "question": "Välj rätt begrepp. En bokstav som står för ett okänt eller varierande tal är en …",
               "answer": "variabel",
               "options": [
                 "koefficient",
@@ -588,7 +588,7 @@
               "id": "supp-matte-g6-b4-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 2: Vilket ord hör ihop med beskrivningen? En bokstav som står för ett okänt eller varierande tal är en …",
+              "question": "Vilket ord hör ihop med beskrivningen? En bokstav som står för ett okänt eller varierande tal är en …",
               "answer": "variabel",
               "options": [
                 "koefficient",
@@ -605,7 +605,7 @@
               "id": "supp-matte-g6-b4-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 3: Vilket begrepp passar beskrivningen: Ett påstående med likhet och ett okänt tal kallas ….",
+              "question": "Vilket begrepp passar beskrivningen: Ett påstående med likhet och ett okänt tal kallas ….",
               "answer": "ekvation",
               "options": [
                 "tabell",
@@ -622,7 +622,7 @@
               "id": "supp-matte-g6-b4-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 4: Du ska förklara detta för en klasskamrat: Ett påstående med likhet och ett okänt tal kallas … Vilket begrepp menas?",
+              "question": "Du ska förklara detta för en klasskamrat: Ett påstående med likhet och ett okänt tal kallas … Vilket begrepp menas?",
               "answer": "ekvation",
               "options": [
                 "tabell",
@@ -639,7 +639,7 @@
               "id": "supp-matte-g6-b4-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 5: Vilket ämnesord beskriver följande? Ett påstående med likhet och ett okänt tal kallas …",
+              "question": "Vilket ämnesord beskriver följande? Ett påstående med likhet och ett okänt tal kallas …",
               "answer": "ekvation",
               "options": [
                 "diagram",
@@ -659,7 +659,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 6: Välj rätt begrepp. Ett påstående med likhet och ett okänt tal kallas …",
+                "question": "Välj rätt begrepp. Ett påstående med likhet och ett okänt tal kallas …",
                 "answer": "ekvation",
                 "options": [
                   "diagram",
@@ -676,7 +676,7 @@
                 "id": "supp-matte-g6-b4-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 7: Vilket ord hör ihop med beskrivningen? Ett påstående med likhet och ett okänt tal kallas …",
+                "question": "Vilket ord hör ihop med beskrivningen? Ett påstående med likhet och ett okänt tal kallas …",
                 "answer": "ekvation",
                 "options": [
                   "skala",
@@ -693,7 +693,7 @@
                 "id": "supp-matte-g6-b4-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 8: Vilket begrepp beskrivs? När två storheter ökar i samma förhållande talar man om …",
+                "question": "Vilket begrepp beskrivs? När två storheter ökar i samma förhållande talar man om …",
                 "answer": "proportionalitet",
                 "options": [
                   "symmetri",
@@ -710,7 +710,7 @@
                 "id": "supp-matte-g6-b4-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 9: Vilket begrepp beskrivs? Ett tal mindre än noll kallas …",
+                "question": "Vilket begrepp beskrivs? Ett tal mindre än noll kallas …",
                 "answer": "negativt tal",
                 "options": [
                   "negativt tal",
@@ -727,7 +727,7 @@
                 "id": "supp-matte-g6-b4-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 10: Vilket begrepp beskrivs? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "question": "Vilket begrepp beskrivs? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
                 "answer": "primtal",
                 "options": [
                   "kvadrattal",
@@ -758,7 +758,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 1: En jacka kostar 800 kr och reas med 15 %. Vad blir rabatten?",
+              "question": "En jacka kostar 800 kr och reas med 15 %. Vad blir rabatten?",
               "answer": "120 kr",
               "options": [
                 "150 kr",
@@ -775,7 +775,7 @@
               "id": "supp-matte-g6-b5-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 2: Lös ekvationen 3x + 5 = 20.",
+              "question": "Lös ekvationen 3x + 5 = 20.",
               "answer": "x = 5",
               "options": [
                 "x = 3",
@@ -792,7 +792,7 @@
               "id": "supp-matte-g6-b5-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 3: Vad är medelvärdet av 3, 10 och 11?",
+              "question": "Vad är medelvärdet av 3, 10 och 11?",
               "answer": "8",
               "options": [
                 "12",
@@ -809,7 +809,7 @@
               "id": "supp-matte-g6-b5-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 4: Vad är medelvärdet av 4, 4 och 4?",
+              "question": "Vad är medelvärdet av 4, 4 och 4?",
               "answer": "4",
               "options": [
                 "5",
@@ -826,7 +826,7 @@
               "id": "supp-matte-g6-b5-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 5: Vad är medelvärdet av 5, 6 och 7?",
+              "question": "Vad är medelvärdet av 5, 6 och 7?",
               "answer": "6",
               "options": [
                 "18",
@@ -846,7 +846,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 6: Vad är medelvärdet av 6, 8 och 10?",
+                "question": "Vad är medelvärdet av 6, 8 och 10?",
                 "answer": "8",
                 "options": [
                   "9",
@@ -863,7 +863,7 @@
                 "id": "supp-matte-g6-b5-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 7: Vad är medelvärdet av 7, 10 och 13?",
+                "question": "Vad är medelvärdet av 7, 10 och 13?",
                 "answer": "10",
                 "options": [
                   "15",
@@ -880,7 +880,7 @@
                 "id": "supp-matte-g6-b5-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 8: Vad är medelvärdet av 8, 4 och 6?",
+                "question": "Vad är medelvärdet av 8, 4 och 6?",
                 "answer": "6",
                 "options": [
                   "7",
@@ -897,7 +897,7 @@
                 "id": "supp-matte-g6-b5-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 9: Vad är medelvärdet av 9, 6 och 9?",
+                "question": "Vad är medelvärdet av 9, 6 och 9?",
                 "answer": "8",
                 "options": [
                   "24",
@@ -914,7 +914,7 @@
                 "id": "supp-matte-g6-b5-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 10: Vad är medelvärdet av 10, 8 och 12?",
+                "question": "Vad är medelvärdet av 10, 8 och 12?",
                 "answer": "10",
                 "options": [
                   "15",
@@ -945,7 +945,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 1: Vad är 7 × 8?",
+              "question": "Vad är 7 × 8?",
               "answer": "56",
               "options": [
                 "56",
@@ -962,7 +962,7 @@
               "id": "supp-matte-g3-b1-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 2: En bok kostar 38 kr. Du köper två och betalar med 100 kr. Hur mycket får du tillbaka?",
+              "question": "En bok kostar 38 kr. Du köper två och betalar med 100 kr. Hur mycket får du tillbaka?",
               "answer": "24 kr",
               "options": [
                 "32 kr",
@@ -979,7 +979,7 @@
               "id": "supp-matte-g3-b1-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 3: En låda rymmer 6 pennor. Hur många pennor ryms i 7 lådor och hur många blir över om du har 50 pennor?",
+              "question": "En låda rymmer 6 pennor. Hur många pennor ryms i 7 lådor och hur många blir över om du har 50 pennor?",
               "answer": "42 ryms, 8 över",
               "options": [
                 "36 ryms, 14 över",
@@ -996,7 +996,7 @@
               "id": "supp-matte-g3-b1-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 4: En samling har 4 påsar med 8 kulor i varje. Du ger bort 9 kulor. Hur många återstår?",
+              "question": "En samling har 4 påsar med 8 kulor i varje. Du ger bort 9 kulor. Hur många återstår?",
               "answer": "23",
               "options": [
                 "23",
@@ -1013,7 +1013,7 @@
               "id": "supp-matte-g3-b1-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 5: En låda har 6 rader med 4 kulor i varje. Hur många kulor?",
+              "question": "En låda har 6 rader med 4 kulor i varje. Hur många kulor?",
               "answer": "24",
               "options": [
                 "20",
@@ -1033,7 +1033,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 6: Vad är 4 × 5?",
+                "question": "Vad är 4 × 5?",
                 "answer": "20",
                 "options": [
                   "20",
@@ -1050,7 +1050,7 @@
                 "id": "supp-matte-g3-b1-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 7: Vad är 5 × 7?",
+                "question": "Vad är 5 × 7?",
                 "answer": "35",
                 "options": [
                   "35",
@@ -1067,7 +1067,7 @@
                 "id": "supp-matte-g3-b1-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 8: Vad är 6 × 9?",
+                "question": "Vad är 6 × 9?",
                 "answer": "54",
                 "options": [
                   "54",
@@ -1084,7 +1084,7 @@
                 "id": "supp-matte-g3-b1-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 9: Vad är 7 × 3?",
+                "question": "Vad är 7 × 3?",
                 "answer": "21",
                 "options": [
                   "21",
@@ -1101,7 +1101,7 @@
                 "id": "supp-matte-g3-b1-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 1, fråga 10: Vad är 8 × 5?",
+                "question": "Vad är 8 × 5?",
                 "answer": "40",
                 "options": [
                   "13",
@@ -1132,7 +1132,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 1: Vad är 9 × 7?",
+              "question": "Vad är 9 × 7?",
               "answer": "63",
               "options": [
                 "16",
@@ -1149,7 +1149,7 @@
               "id": "supp-matte-g3-b2-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 2: Vad är 10 × 9?",
+              "question": "Vad är 10 × 9?",
               "answer": "90",
               "options": [
                 "99",
@@ -1166,7 +1166,7 @@
               "id": "supp-matte-g3-b2-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 3: Vad är 11 × 3?",
+              "question": "Vad är 11 × 3?",
               "answer": "33",
               "options": [
                 "32",
@@ -1183,7 +1183,7 @@
               "id": "supp-matte-g3-b2-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 4: Vad är 12 × 5?",
+              "question": "Vad är 12 × 5?",
               "answer": "60",
               "options": [
                 "17",
@@ -1200,7 +1200,7 @@
               "id": "supp-matte-g3-b2-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 5: Vad är 13 × 7?",
+              "question": "Vad är 13 × 7?",
               "answer": "91",
               "options": [
                 "20",
@@ -1220,7 +1220,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 6: En rektangel är 9 cm lång och 2 cm bred. Vad är arean?",
+                "question": "En rektangel är 9 cm lång och 2 cm bred. Vad är arean?",
                 "answer": "18",
                 "options": [
                   "22",
@@ -1237,7 +1237,7 @@
                 "id": "supp-matte-g3-b2-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 7: Vilket begrepp passar beskrivningen: Multiplikation betyder att lika stora grupper läggs ihop..",
+                "question": "Vilket begrepp passar beskrivningen: Multiplikation betyder att lika stora grupper läggs ihop..",
                 "answer": "multiplikation",
                 "options": [
                   "addition",
@@ -1254,7 +1254,7 @@
                 "id": "supp-matte-g3-b2-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 8: Du ska förklara detta för en klasskamrat: Multiplikation betyder att lika stora grupper läggs ihop. Vilket begrepp menas?",
+                "question": "Du ska förklara detta för en klasskamrat: Multiplikation betyder att lika stora grupper läggs ihop. Vilket begrepp menas?",
                 "answer": "multiplikation",
                 "options": [
                   "addition",
@@ -1271,7 +1271,7 @@
                 "id": "supp-matte-g3-b2-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 9: Vilket ämnesord beskriver följande? Multiplikation betyder att lika stora grupper läggs ihop.",
+                "question": "Vilket ämnesord beskriver följande? Multiplikation betyder att lika stora grupper läggs ihop.",
                 "answer": "multiplikation",
                 "options": [
                   "subtraktion",
@@ -1288,7 +1288,7 @@
                 "id": "supp-matte-g3-b2-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 2, fråga 10: Välj rätt begrepp. Multiplikation betyder att lika stora grupper läggs ihop.",
+                "question": "Välj rätt begrepp. Multiplikation betyder att lika stora grupper läggs ihop.",
                 "answer": "multiplikation",
                 "options": [
                   "division",
@@ -1319,7 +1319,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 1: Vilket ord hör ihop med beskrivningen? Multiplikation betyder att lika stora grupper läggs ihop.",
+              "question": "Vilket ord hör ihop med beskrivningen? Multiplikation betyder att lika stora grupper läggs ihop.",
               "answer": "multiplikation",
               "options": [
                 "subtraktion",
@@ -1336,7 +1336,7 @@
               "id": "supp-matte-g3-b3-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 2: Vilket begrepp beskrivs? Multiplikation betyder att lika stora grupper läggs ihop.",
+              "question": "Vilket begrepp beskrivs? Multiplikation betyder att lika stora grupper läggs ihop.",
               "answer": "multiplikation",
               "options": [
                 "subtraktion",
@@ -1353,7 +1353,7 @@
               "id": "supp-matte-g3-b3-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 3: Vad är 2 × 2?",
+              "question": "Vad är 2 × 2?",
               "answer": "4",
               "options": [
                 "5",
@@ -1370,7 +1370,7 @@
               "id": "supp-matte-g3-b3-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 4: Vad är 2 × 3?",
+              "question": "Vad är 2 × 3?",
               "answer": "6",
               "options": [
                 "5",
@@ -1387,7 +1387,7 @@
               "id": "supp-matte-g3-b3-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 5: Vad är 2 × 4?",
+              "question": "Vad är 2 × 4?",
               "answer": "8",
               "options": [
                 "18",
@@ -1407,7 +1407,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 6: Vad är 2 × 5?",
+                "question": "Vad är 2 × 5?",
                 "answer": "10",
                 "options": [
                   "10",
@@ -1424,7 +1424,7 @@
                 "id": "supp-matte-g3-b3-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 7: Vad är 2 × 6?",
+                "question": "Vad är 2 × 6?",
                 "answer": "12",
                 "options": [
                   "13",
@@ -1441,7 +1441,7 @@
                 "id": "supp-matte-g3-b3-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 8: Vad är 2 × 7?",
+                "question": "Vad är 2 × 7?",
                 "answer": "14",
                 "options": [
                   "13",
@@ -1458,7 +1458,7 @@
                 "id": "supp-matte-g3-b3-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 9: Vad är 2 × 8?",
+                "question": "Vad är 2 × 8?",
                 "answer": "16",
                 "options": [
                   "26",
@@ -1475,7 +1475,7 @@
                 "id": "supp-matte-g3-b3-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 3, fråga 10: Vad är 2 × 9?",
+                "question": "Vad är 2 × 9?",
                 "answer": "18",
                 "options": [
                   "19",
@@ -1506,7 +1506,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 1: Vad är 2 × 10?",
+              "question": "Vad är 2 × 10?",
               "answer": "20",
               "options": [
                 "19",
@@ -1523,7 +1523,7 @@
               "id": "supp-matte-g3-b4-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 2: Vad är 3 × 2?",
+              "question": "Vad är 3 × 2?",
               "answer": "6",
               "options": [
                 "16",
@@ -1540,7 +1540,7 @@
               "id": "supp-matte-g3-b4-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 3: Vad är 3 × 3?",
+              "question": "Vad är 3 × 3?",
               "answer": "9",
               "options": [
                 "9",
@@ -1557,7 +1557,7 @@
               "id": "supp-matte-g3-b4-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 4: Vad är 3 × 4?",
+              "question": "Vad är 3 × 4?",
               "answer": "12",
               "options": [
                 "13",
@@ -1574,7 +1574,7 @@
               "id": "supp-matte-g3-b4-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 5: Vad är 3 × 5?",
+              "question": "Vad är 3 × 5?",
               "answer": "15",
               "options": [
                 "14",
@@ -1594,7 +1594,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 6: Vad är 3 × 6?",
+                "question": "Vad är 3 × 6?",
                 "answer": "18",
                 "options": [
                   "28",
@@ -1611,7 +1611,7 @@
                 "id": "supp-matte-g3-b4-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 7: Vad är 3 × 7?",
+                "question": "Vad är 3 × 7?",
                 "answer": "21",
                 "options": [
                   "21",
@@ -1628,7 +1628,7 @@
                 "id": "supp-matte-g3-b4-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 8: Vad är 3 × 8?",
+                "question": "Vad är 3 × 8?",
                 "answer": "24",
                 "options": [
                   "25",
@@ -1645,7 +1645,7 @@
                 "id": "supp-matte-g3-b4-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 9: Vad är 3 × 9?",
+                "question": "Vad är 3 × 9?",
                 "answer": "27",
                 "options": [
                   "26",
@@ -1662,7 +1662,7 @@
                 "id": "supp-matte-g3-b4-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 4, fråga 10: Vad är 3 × 10?",
+                "question": "Vad är 3 × 10?",
                 "answer": "30",
                 "options": [
                   "29",
@@ -1693,7 +1693,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 1: Vad är 4 × 2?",
+              "question": "Vad är 4 × 2?",
               "answer": "8",
               "options": [
                 "9",
@@ -1710,7 +1710,7 @@
               "id": "supp-matte-g3-b5-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 2: Vad är 4 × 3?",
+              "question": "Vad är 4 × 3?",
               "answer": "12",
               "options": [
                 "11",
@@ -1727,7 +1727,7 @@
               "id": "supp-matte-g3-b5-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 3: Vad är 4 × 4?",
+              "question": "Vad är 4 × 4?",
               "answer": "16",
               "options": [
                 "26",
@@ -1744,7 +1744,7 @@
               "id": "supp-matte-g3-b5-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 4: Vad är 4 × 6?",
+              "question": "Vad är 4 × 6?",
               "answer": "24",
               "options": [
                 "24",
@@ -1761,7 +1761,7 @@
               "id": "supp-matte-g3-b5-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 5: Vad är 4 × 7?",
+              "question": "Vad är 4 × 7?",
               "answer": "28",
               "options": [
                 "29",
@@ -1781,7 +1781,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 6: Vad är 4 × 8?",
+                "question": "Vad är 4 × 8?",
                 "answer": "32",
                 "options": [
                   "31",
@@ -1798,7 +1798,7 @@
                 "id": "supp-matte-g3-b5-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 7: Vad är 4 × 9?",
+                "question": "Vad är 4 × 9?",
                 "answer": "36",
                 "options": [
                   "46",
@@ -1815,7 +1815,7 @@
                 "id": "supp-matte-g3-b5-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 8: Vad är 4 × 10?",
+                "question": "Vad är 4 × 10?",
                 "answer": "40",
                 "options": [
                   "40",
@@ -1832,7 +1832,7 @@
                 "id": "supp-matte-g3-b5-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 9: Vad är 5 × 2?",
+                "question": "Vad är 5 × 2?",
                 "answer": "10",
                 "options": [
                   "11",
@@ -1849,7 +1849,7 @@
                 "id": "supp-matte-g3-b5-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Matematik, del 5, fråga 10: Vad är 5 × 3?",
+                "question": "Vad är 5 × 3?",
                 "answer": "15",
                 "options": [
                   "25",
@@ -1880,7 +1880,7 @@
           "sequence": 300,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 1: Vad är 7 × 8?",
+              "question": "Vad är 7 × 8?",
               "answer": "56",
               "options": [
                 "56",
@@ -1897,7 +1897,7 @@
               "id": "supp-matte-g5-mirror-block-1-p-1"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 2: En bok kostar 38 kr. Du köper två och betalar med 100 kr. Hur mycket får du tillbaka?",
+              "question": "En bok kostar 38 kr. Du köper två och betalar med 100 kr. Hur mycket får du tillbaka?",
               "answer": "24 kr",
               "options": [
                 "32 kr",
@@ -1914,7 +1914,7 @@
               "id": "supp-matte-g5-mirror-block-1-p-2"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 3: En låda rymmer 6 pennor. Hur många pennor ryms i 7 lådor och hur många blir över om du har 50 pennor?",
+              "question": "En låda rymmer 6 pennor. Hur många pennor ryms i 7 lådor och hur många blir över om du har 50 pennor?",
               "answer": "42 ryms, 8 över",
               "options": [
                 "36 ryms, 14 över",
@@ -1931,7 +1931,7 @@
               "id": "supp-matte-g5-mirror-block-1-p-3"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 4: En samling har 4 påsar med 8 kulor i varje. Du ger bort 9 kulor. Hur många återstår?",
+              "question": "En samling har 4 påsar med 8 kulor i varje. Du ger bort 9 kulor. Hur många återstår?",
               "answer": "23",
               "options": [
                 "23",
@@ -1948,7 +1948,7 @@
               "id": "supp-matte-g5-mirror-block-1-p-4"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 5: En låda har 6 rader med 4 kulor i varje. Hur många kulor?",
+              "question": "En låda har 6 rader med 4 kulor i varje. Hur många kulor?",
               "answer": "24",
               "options": [
                 "20",
@@ -1968,7 +1968,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 6: Vad är 4 × 5?",
+                "question": "Vad är 4 × 5?",
                 "answer": "20",
                 "options": [
                   "20",
@@ -1985,7 +1985,7 @@
                 "id": "supp-matte-g5-mirror-block-1-d-1"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 7: Vad är 5 × 7?",
+                "question": "Vad är 5 × 7?",
                 "answer": "35",
                 "options": [
                   "35",
@@ -2002,7 +2002,7 @@
                 "id": "supp-matte-g5-mirror-block-1-d-2"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 8: Vad är 6 × 9?",
+                "question": "Vad är 6 × 9?",
                 "answer": "54",
                 "options": [
                   "54",
@@ -2019,7 +2019,7 @@
                 "id": "supp-matte-g5-mirror-block-1-d-3"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 9: Vad är 7 × 3?",
+                "question": "Vad är 7 × 3?",
                 "answer": "21",
                 "options": [
                   "21",
@@ -2036,7 +2036,7 @@
                 "id": "supp-matte-g5-mirror-block-1-d-4"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 10: Vad är 8 × 5?",
+                "question": "Vad är 8 × 5?",
                 "answer": "40",
                 "options": [
                   "13",
@@ -2067,7 +2067,7 @@
           "sequence": 301,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 1: Vad är 9 × 7?",
+              "question": "Vad är 9 × 7?",
               "answer": "63",
               "options": [
                 "16",
@@ -2084,7 +2084,7 @@
               "id": "supp-matte-g5-mirror-block-2-p-1"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 2: Vad är 10 × 9?",
+              "question": "Vad är 10 × 9?",
               "answer": "90",
               "options": [
                 "99",
@@ -2101,7 +2101,7 @@
               "id": "supp-matte-g5-mirror-block-2-p-2"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 3: Vad är 11 × 3?",
+              "question": "Vad är 11 × 3?",
               "answer": "33",
               "options": [
                 "32",
@@ -2118,7 +2118,7 @@
               "id": "supp-matte-g5-mirror-block-2-p-3"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 4: Vad är 12 × 5?",
+              "question": "Vad är 12 × 5?",
               "answer": "60",
               "options": [
                 "17",
@@ -2135,7 +2135,7 @@
               "id": "supp-matte-g5-mirror-block-2-p-4"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 5: Vad är 13 × 7?",
+              "question": "Vad är 13 × 7?",
               "answer": "91",
               "options": [
                 "20",
@@ -2155,7 +2155,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 6: En rektangel är 9 cm lång och 2 cm bred. Vad är arean?",
+                "question": "En rektangel är 9 cm lång och 2 cm bred. Vad är arean?",
                 "answer": "18",
                 "options": [
                   "22",
@@ -2172,7 +2172,7 @@
                 "id": "supp-matte-g5-mirror-block-2-d-1"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 7: Vilket begrepp passar beskrivningen: Multiplikation betyder att lika stora grupper läggs ihop..",
+                "question": "Vilket begrepp passar beskrivningen: Multiplikation betyder att lika stora grupper läggs ihop..",
                 "answer": "multiplikation",
                 "options": [
                   "addition",
@@ -2189,7 +2189,7 @@
                 "id": "supp-matte-g5-mirror-block-2-d-2"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 8: Du ska förklara detta för en klasskamrat: Multiplikation betyder att lika stora grupper läggs ihop. Vilket begrepp menas?",
+                "question": "Du ska förklara detta för en klasskamrat: Multiplikation betyder att lika stora grupper läggs ihop. Vilket begrepp menas?",
                 "answer": "multiplikation",
                 "options": [
                   "addition",
@@ -2206,7 +2206,7 @@
                 "id": "supp-matte-g5-mirror-block-2-d-3"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 9: Vilket ämnesord beskriver följande? Multiplikation betyder att lika stora grupper läggs ihop.",
+                "question": "Vilket ämnesord beskriver följande? Multiplikation betyder att lika stora grupper läggs ihop.",
                 "answer": "multiplikation",
                 "options": [
                   "subtraktion",
@@ -2223,7 +2223,7 @@
                 "id": "supp-matte-g5-mirror-block-2-d-4"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 10: Välj rätt begrepp. Multiplikation betyder att lika stora grupper läggs ihop.",
+                "question": "Välj rätt begrepp. Multiplikation betyder att lika stora grupper läggs ihop.",
                 "answer": "multiplikation",
                 "options": [
                   "division",
@@ -2254,7 +2254,7 @@
           "sequence": 302,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 1: Vilket ord hör ihop med beskrivningen? Multiplikation betyder att lika stora grupper läggs ihop.",
+              "question": "Vilket ord hör ihop med beskrivningen? Multiplikation betyder att lika stora grupper läggs ihop.",
               "answer": "multiplikation",
               "options": [
                 "subtraktion",
@@ -2271,7 +2271,7 @@
               "id": "supp-matte-g5-mirror-block-3-p-1"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 2: Vilket begrepp beskrivs? Multiplikation betyder att lika stora grupper läggs ihop.",
+              "question": "Vilket begrepp beskrivs? Multiplikation betyder att lika stora grupper läggs ihop.",
               "answer": "multiplikation",
               "options": [
                 "subtraktion",
@@ -2288,7 +2288,7 @@
               "id": "supp-matte-g5-mirror-block-3-p-2"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 3: Vad är 2 × 2?",
+              "question": "Vad är 2 × 2?",
               "answer": "4",
               "options": [
                 "5",
@@ -2305,7 +2305,7 @@
               "id": "supp-matte-g5-mirror-block-3-p-3"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 4: Vad är 2 × 3?",
+              "question": "Vad är 2 × 3?",
               "answer": "6",
               "options": [
                 "5",
@@ -2322,7 +2322,7 @@
               "id": "supp-matte-g5-mirror-block-3-p-4"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 5: Vad är 2 × 4?",
+              "question": "Vad är 2 × 4?",
               "answer": "8",
               "options": [
                 "18",
@@ -2342,7 +2342,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 6: Vad är 2 × 5?",
+                "question": "Vad är 2 × 5?",
                 "answer": "10",
                 "options": [
                   "10",
@@ -2359,7 +2359,7 @@
                 "id": "supp-matte-g5-mirror-block-3-d-1"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 7: Vad är 2 × 6?",
+                "question": "Vad är 2 × 6?",
                 "answer": "12",
                 "options": [
                   "13",
@@ -2376,7 +2376,7 @@
                 "id": "supp-matte-g5-mirror-block-3-d-2"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 8: Vad är 2 × 7?",
+                "question": "Vad är 2 × 7?",
                 "answer": "14",
                 "options": [
                   "13",
@@ -2393,7 +2393,7 @@
                 "id": "supp-matte-g5-mirror-block-3-d-3"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 9: Vad är 2 × 8?",
+                "question": "Vad är 2 × 8?",
                 "answer": "16",
                 "options": [
                   "26",
@@ -2410,7 +2410,7 @@
                 "id": "supp-matte-g5-mirror-block-3-d-4"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 10: Vad är 2 × 9?",
+                "question": "Vad är 2 × 9?",
                 "answer": "18",
                 "options": [
                   "19",
@@ -2441,7 +2441,7 @@
           "sequence": 303,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 1: Vad är 2 × 10?",
+              "question": "Vad är 2 × 10?",
               "answer": "20",
               "options": [
                 "19",
@@ -2458,7 +2458,7 @@
               "id": "supp-matte-g5-mirror-block-4-p-1"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 2: Vad är 3 × 2?",
+              "question": "Vad är 3 × 2?",
               "answer": "6",
               "options": [
                 "16",
@@ -2475,7 +2475,7 @@
               "id": "supp-matte-g5-mirror-block-4-p-2"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 3: Vad är 3 × 3?",
+              "question": "Vad är 3 × 3?",
               "answer": "9",
               "options": [
                 "9",
@@ -2492,7 +2492,7 @@
               "id": "supp-matte-g5-mirror-block-4-p-3"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 4: Vad är 3 × 4?",
+              "question": "Vad är 3 × 4?",
               "answer": "12",
               "options": [
                 "13",
@@ -2509,7 +2509,7 @@
               "id": "supp-matte-g5-mirror-block-4-p-4"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 5: Vad är 3 × 5?",
+              "question": "Vad är 3 × 5?",
               "answer": "15",
               "options": [
                 "14",
@@ -2529,7 +2529,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 6: Vad är 3 × 6?",
+                "question": "Vad är 3 × 6?",
                 "answer": "18",
                 "options": [
                   "28",
@@ -2546,7 +2546,7 @@
                 "id": "supp-matte-g5-mirror-block-4-d-1"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 7: Vad är 3 × 7?",
+                "question": "Vad är 3 × 7?",
                 "answer": "21",
                 "options": [
                   "21",
@@ -2563,7 +2563,7 @@
                 "id": "supp-matte-g5-mirror-block-4-d-2"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 8: Vad är 3 × 8?",
+                "question": "Vad är 3 × 8?",
                 "answer": "24",
                 "options": [
                   "25",
@@ -2580,7 +2580,7 @@
                 "id": "supp-matte-g5-mirror-block-4-d-3"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 9: Vad är 3 × 9?",
+                "question": "Vad är 3 × 9?",
                 "answer": "27",
                 "options": [
                   "26",
@@ -2597,7 +2597,7 @@
                 "id": "supp-matte-g5-mirror-block-4-d-4"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 10: Vad är 3 × 10?",
+                "question": "Vad är 3 × 10?",
                 "answer": "30",
                 "options": [
                   "29",
@@ -2628,7 +2628,7 @@
           "sequence": 304,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 1: Vad är 4 × 2?",
+              "question": "Vad är 4 × 2?",
               "answer": "8",
               "options": [
                 "9",
@@ -2645,7 +2645,7 @@
               "id": "supp-matte-g5-mirror-block-5-p-1"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 2: Vad är 4 × 3?",
+              "question": "Vad är 4 × 3?",
               "answer": "12",
               "options": [
                 "11",
@@ -2662,7 +2662,7 @@
               "id": "supp-matte-g5-mirror-block-5-p-2"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 3: Vad är 4 × 4?",
+              "question": "Vad är 4 × 4?",
               "answer": "16",
               "options": [
                 "26",
@@ -2679,7 +2679,7 @@
               "id": "supp-matte-g5-mirror-block-5-p-3"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 4: Vad är 4 × 6?",
+              "question": "Vad är 4 × 6?",
               "answer": "24",
               "options": [
                 "24",
@@ -2696,7 +2696,7 @@
               "id": "supp-matte-g5-mirror-block-5-p-4"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 5: Vad är 4 × 7?",
+              "question": "Vad är 4 × 7?",
               "answer": "28",
               "options": [
                 "29",
@@ -2716,7 +2716,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 6: Vad är 4 × 8?",
+                "question": "Vad är 4 × 8?",
                 "answer": "32",
                 "options": [
                   "31",
@@ -2733,7 +2733,7 @@
                 "id": "supp-matte-g5-mirror-block-5-d-1"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 7: Vad är 4 × 9?",
+                "question": "Vad är 4 × 9?",
                 "answer": "36",
                 "options": [
                   "46",
@@ -2750,7 +2750,7 @@
                 "id": "supp-matte-g5-mirror-block-5-d-2"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 8: Vad är 4 × 10?",
+                "question": "Vad är 4 × 10?",
                 "answer": "40",
                 "options": [
                   "40",
@@ -2767,7 +2767,7 @@
                 "id": "supp-matte-g5-mirror-block-5-d-3"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 9: Vad är 5 × 2?",
+                "question": "Vad är 5 × 2?",
                 "answer": "10",
                 "options": [
                   "11",
@@ -2784,7 +2784,7 @@
                 "id": "supp-matte-g5-mirror-block-5-d-4"
               },
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 10: Vad är 5 × 3?",
+                "question": "Vad är 5 × 3?",
                 "answer": "15",
                 "options": [
                   "25",
