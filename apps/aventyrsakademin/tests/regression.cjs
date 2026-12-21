@@ -54,6 +54,22 @@ async function boot(file,stored=null){
  // Locked languages are not mistaken for completed subjects on profile changes.
  r("data.subject='franska';renderAll();showQuestion()");assert.equal(t.node('mode').textContent,'LÅST');assert.equal(t.node('knowledgeTopics').innerHTML,'');assert.equal(t.node('mapTrack').innerHTML,'');
  r("data.subject='matte';renderAll();showQuestion()");
+ // Language UI smoke tests with actual eligible profiles and saved progress.
+ for(const [id,sid] of [['11','tyska'],['12','franska']]){
+  r("data.active='"+id+"';data.subject='"+sid+"';renderAll();showQuestion()");
+  assert.equal(t.node('languageTools').classList.contains('hidden'),false);
+  assert.match(t.node('languageMatch').innerHTML,/Para ihop glosor/);
+  const before=JSON.stringify(t.state());
+  t.node('startMatch').click();
+  assert.match(t.node('languageMatch').innerHTML,/data-match-left/);
+  assert.equal(JSON.stringify(t.state()),before);
+  assert.match(t.node('languageStatus').textContent,/stöds inte/);
+  t.answer();assert.equal(t.node('languageTools').classList.contains('hidden'),true);
+  t.tick();
+  r("data.subject='matte';renderAll();showQuestion()");
+  assert.equal(t.node('languageTools').classList.contains('hidden'),true);
+ }
+ r("data.active='9';data.subject='matte';renderAll();showQuestion()");
  // Profile and subject scroll, order in HTML, guarded auto/manual advance.
  assert.match(require('fs').readFileSync(path.join(appDir,'index.html'),'utf8'),/id="profiles"[\s\S]*id="subjects"[\s\S]*id="blockPanel"[\s\S]*id="worldPanel"/);
  t.click('[data-profile]');assert.equal(t.node('subjects').scrolled.behavior,'smooth');
