@@ -35,6 +35,28 @@ for(const [grade,levelCount,replacementCount,questionCount] of [[3,12,49,123],[5
  for(const q of qs.filter(q=>q.source==='new-authored-draft-2.28'))assert(q.id.endsWith('-r28'));
 }
 
+
+// English 2.29: replace repetitive stems, keep original levels, append one per grade.
+const englishExpansionIds=['engelska-block-29','engelska-block-30','engelska-block-31'];
+const englishExpansion=bank.subjects.engelska.blocks.filter(b=>englishExpansionIds.includes(b.id));
+assert.deepEqual(englishExpansion.map(b=>b.grade),[3,5,6]);
+assert(englishExpansion.every(b=>b.practiceQuestions.length===11 && b.diagnostic.questions.length===0));
+for(const [grade,levelCount,replacementCount,questionCount] of [[3,13,61,135],[5,9,50,87],[6,9,50,88]]){
+ const blocks=bank.subjects.engelska.blocks.filter(b=>b.grade===grade);
+ assert(blocks.length>=levelCount);
+ const qs=blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ assert(qs.length>=questionCount);
+ assert.equal(new Set(qs.map(q=>conceptKey(q.question))).size,qs.length);
+ assert.equal(qs.filter(q=>q.source==='new-authored-draft-2.29').length,replacementCount);
+ for(const q of qs){assert.equal(q.grade,grade);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.trim());}
+ for(const q of qs.filter(q=>q.source==='new-authored-draft-2.29'))assert(q.id.endsWith('-r29'));
+}
+const englishNew=bank.subjects.engelska.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]).filter(q=>['new-authored-draft-2.29','new-authored-draft-2.29-expansion'].includes(q.source));
+assert.equal(englishNew.length,194);
+assert.equal(new Set(englishNew.map(q=>questionKey(q.question))).size,194);
+const restKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].filter(q=>sid!=='engelska'||!['new-authored-draft-2.29','new-authored-draft-2.29-expansion'].includes(q.source)).map(q=>questionKey(q.question)))));
+for(const q of englishNew)assert(!restKeys.has(questionKey(q.question)),q.question);
+
 async function boot(file,stored=null){
  const nodes=new Map(),storage=new Map(stored?[['aventyrsakademin-block-v1',JSON.stringify(stored)]]:[]),timers=new Map();let sequence=0;
  class Node {
