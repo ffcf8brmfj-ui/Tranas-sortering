@@ -33703,87 +33703,87 @@
           "sequence": 14,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: När människor flyttar mellan platser kallas det ….",
-              "answer": "migration",
+              "question": "Vad är ett exempel på migration inom ett land?",
+              "answer": "En familj flyttar från en by till en stad",
               "options": [
-                "erosion",
-                "kretslopp",
-                "migration",
-                "nederbörd"
+                "En familj flyttar från en by till en stad",
+                "En person byter skor",
+                "En flod svämmar över",
+                "En karta får ny titel"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: migration. När människor flyttar mellan platser kallas det …",
+              "correctIndex": 0,
+              "explanation": "Migration kan ske både inom ett land och över landsgränser.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-14-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När människor flyttar mellan platser kallas det … Vilket begrepp menas?",
-              "answer": "migration",
+              "question": "Varför flyttar vissa människor från landsbygd till stad?",
+              "answer": "För arbete, studier eller service",
               "options": [
-                "migration",
-                "erosion",
-                "kretslopp",
-                "nederbörd"
+                "För arbete, studier eller service",
+                "För att städer saknar bostäder överallt",
+                "För att alla måste flytta varje år",
+                "För att väderstrecken ändras"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: migration. När människor flyttar mellan platser kallas det …",
+              "explanation": "Arbete, utbildning och tillgång till service kan påverka flyttbeslut.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-14-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När människor flyttar mellan platser kallas det …",
-              "answer": "migration",
+              "question": "Vad är en möjlig följd av att många flyttar från en landsbygd?",
+              "answer": "Vissa skolor och butiker kan få färre kunder och elever",
               "options": [
-                "nederbörd",
-                "erosion",
-                "migration",
-                "kretslopp"
+                "Vissa skolor och butiker kan få färre kunder och elever",
+                "Alla vägar försvinner direkt",
+                "Jordbruk blir omöjligt överallt",
+                "Klimatet ändras på en dag"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: migration. När människor flyttar mellan platser kallas det …",
+              "correctIndex": 0,
+              "explanation": "Befolkningsförändringar kan påverka service och arbetsliv på olika sätt.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-14-p3"
             },
             {
-              "question": "Välj rätt begrepp. När människor flyttar mellan platser kallas det …",
-              "answer": "migration",
+              "question": "Vad betyder invandring till ett land?",
+              "answer": "Att människor flyttar in i landet från ett annat land",
               "options": [
-                "migration",
-                "nederbörd",
-                "erosion",
-                "kretslopp"
+                "Att människor flyttar in i landet från ett annat land",
+                "Att alla lämnar landet",
+                "Att människor flyttar mellan två kvarter",
+                "Att en stad växer utan inflyttning"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: migration. När människor flyttar mellan platser kallas det …",
+              "explanation": "Invandring beskriver flyttning in i ett land.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-14-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? När människor flyttar mellan platser kallas det …",
-              "answer": "migration",
+              "question": "Vad kan vara en orsak till att människor flyttar till ett annat land?",
+              "answer": "Familj, arbete, studier eller att söka skydd",
               "options": [
-                "kretslopp",
-                "nederbörd",
-                "migration",
-                "erosion"
+                "Familj, arbete, studier eller att söka skydd",
+                "Att alla länder har samma språk",
+                "Att det inte finns några gränser",
+                "Att kartor visar fel"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: migration. När människor flyttar mellan platser kallas det …",
+              "correctIndex": 0,
+              "explanation": "Migration kan ha många orsaker, och människor kan ha flera skäl samtidigt.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-14-p5"
             },
@@ -33927,87 +33927,87 @@
           "sequence": 15,
           "practiceQuestions": [
             {
-              "question": "Varför ligger många stora städer vid kuster eller floder?",
-              "answer": "Transport, handel och tillgång till vatten har varit viktigt",
+              "question": "Vad kan en flod bidra med till en stad?",
+              "answer": "Vatten, transportmöjligheter och bördig mark i närheten",
               "options": [
-                "Där finns aldrig översvämningar",
-                "Det blåser aldrig där",
-                "Jordbruk är omöjligt inlandet",
-                "Transport, handel och tillgång till vatten har varit viktigt"
+                "Vatten, transportmöjligheter och bördig mark i närheten",
+                "Att det aldrig regnar",
+                "Att inga broar behövs",
+                "Att staden inte behöver vägar"
               ],
-              "correctIndex": 3,
-              "explanation": "Vattenvägar har länge underlättat transporter, handel och försörjning.",
+              "correctIndex": 0,
+              "explanation": "Floder har ofta bidragit till vattenförsörjning, transporter och odling.",
               "grade": 5,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-15-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Antal människor i förhållande till en yta är ….",
-              "answer": "befolkningstäthet",
+              "question": "Vad betyder befolkningstäthet?",
+              "answer": "Hur många människor som bor på en viss yta",
               "options": [
-                "befolkningstäthet",
-                "medeltemperatur",
-                "naturresurs",
-                "kartskala"
+                "Hur många människor som bor på en viss yta",
+                "Hur många länder som finns i världen",
+                "Hur långt ett land är",
+                "Hur många floder som finns"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: befolkningstäthet. Antal människor i förhållande till en yta är …",
+              "explanation": "Befolkningstäthet uttrycks ofta som invånare per kvadratkilometer.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-15-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Antal människor i förhållande till en yta är … Vilket begrepp menas?",
-              "answer": "befolkningstäthet",
+              "question": "Varför kan kuststäder växa till viktiga handelsplatser?",
+              "answer": "Hamnar kan underlätta transporter och handel",
               "options": [
-                "kartskala",
-                "medeltemperatur",
-                "befolkningstäthet",
-                "naturresurs"
+                "Hamnar kan underlätta transporter och handel",
+                "Hav gör att varor inte kan transporteras",
+                "Kuster saknar alltid arbetskraft",
+                "Kartor förbjuder handel"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: befolkningstäthet. Antal människor i förhållande till en yta är …",
+              "correctIndex": 0,
+              "explanation": "Hamnar kan koppla samman sjötransporter med vägar och järnvägar.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-15-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Antal människor i förhållande till en yta är …",
-              "answer": "befolkningstäthet",
+              "question": "Varför är befolkningstätheten ofta låg i vissa ökenområden?",
+              "answer": "Vattenbrist och extrema förhållanden kan göra bosättning svårare",
               "options": [
-                "befolkningstäthet",
-                "kartskala",
-                "medeltemperatur",
-                "naturresurs"
+                "Vattenbrist och extrema förhållanden kan göra bosättning svårare",
+                "Det finns inga öknar på kartor",
+                "Alla människor föredrar kyla",
+                "Öknar har alltid för många floder"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: befolkningstäthet. Antal människor i förhållande till en yta är …",
+              "explanation": "Naturförhållanden kan påverka var människor kan bo, även om människor anpassar sig på olika sätt.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-15-p4"
             },
             {
-              "question": "Välj rätt begrepp. Antal människor i förhållande till en yta är …",
-              "answer": "befolkningstäthet",
+              "question": "Vilken faktor kan göra att en stad växer snabbt?",
+              "answer": "Nya arbetstillfällen och inflyttning",
               "options": [
-                "naturresurs",
-                "kartskala",
-                "befolkningstäthet",
-                "medeltemperatur"
+                "Nya arbetstillfällen och inflyttning",
+                "Att alla vägar tas bort",
+                "Att befolkningen slutar flytta",
+                "Att alla hus blir mindre"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: befolkningstäthet. Antal människor i förhållande till en yta är …",
+              "correctIndex": 0,
+              "explanation": "Arbete och service kan locka människor och bidra till stadsutveckling.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-15-p5"
             },
@@ -34151,87 +34151,87 @@
           "sequence": 16,
           "practiceQuestions": [
             {
-              "question": "Varför ligger många städer vid floder eller kuster?",
-              "answer": "Transport, handel och vatten",
+              "question": "Varför är ekvatorn viktig när man beskriver jordens läge?",
+              "answer": "Den är utgångspunkt för breddgrader och delar jorden i två halvklot",
               "options": [
-                "Transport, handel och vatten",
-                "Där blåser det aldrig",
-                "Där finns inga risker",
-                "Där kan inget jordbruk finnas"
+                "Den är utgångspunkt för breddgrader och delar jorden i två halvklot",
+                "Den delar Europa i öst och väst",
+                "Den visar alla landsgränser",
+                "Den mäter höjd över havet"
               ],
               "correctIndex": 0,
-              "explanation": "Vattenvägar har länge underlättat handel och transporter.",
+              "explanation": "Ekvatorn är nollgraders breddgrad och delar norra och södra halvklotet.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-16-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Den tänkta linje som delar jorden i norra och södra halvklotet är ….",
-              "answer": "ekvatorn",
+              "question": "Vad kallas linjen vid 0 graders längdgrad?",
+              "answer": "Nollmeridianen",
               "options": [
-                "datumlinjen",
-                "ekvatorn",
-                "nollmeridianen",
-                "polcirkeln"
+                "Nollmeridianen",
+                "Ekvatorn",
+                "Polcirkeln",
+                "Datumlinjen överallt"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: ekvatorn. Den tänkta linje som delar jorden i norra och södra halvklotet är …",
+              "correctIndex": 0,
+              "explanation": "Nollmeridianen används som utgångspunkt för att mäta längdgrader österut och västerut.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-16-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Den tänkta linje som delar jorden i norra och södra halvklotet är … Vilket begrepp menas?",
-              "answer": "ekvatorn",
+              "question": "Varför används både breddgrad och längdgrad?",
+              "answer": "Tillsammans kan de ange en plats på jordytan",
               "options": [
-                "polcirkeln",
-                "datumlinjen",
-                "nollmeridianen",
-                "ekvatorn"
+                "Tillsammans kan de ange en plats på jordytan",
+                "De visar bara höjden på berg",
+                "De mäter hur många människor som bor där",
+                "De anger alltid väderprognosen"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: ekvatorn. Den tänkta linje som delar jorden i norra och södra halvklotet är …",
+              "correctIndex": 0,
+              "explanation": "Koordinater kombinerar bredd- och längdgrad för att beskriva lägen.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-16-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Den tänkta linje som delar jorden i norra och södra halvklotet är …",
-              "answer": "ekvatorn",
+              "question": "Vilket halvklot ligger Sverige på i förhållande till ekvatorn?",
+              "answer": "Norra halvklotet",
               "options": [
-                "polcirkeln",
-                "ekvatorn",
-                "datumlinjen",
-                "nollmeridianen"
+                "Norra halvklotet",
+                "Södra halvklotet",
+                "Bara västra halvklotet",
+                "Sverige ligger på ekvatorn"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: ekvatorn. Den tänkta linje som delar jorden i norra och södra halvklotet är …",
+              "correctIndex": 0,
+              "explanation": "Sverige ligger norr om ekvatorn.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-16-p4"
             },
             {
-              "question": "Välj rätt begrepp. Den tänkta linje som delar jorden i norra och södra halvklotet är …",
-              "answer": "ekvatorn",
+              "question": "Vad är en koordinat på en karta användbar till?",
+              "answer": "Att ange ett mer exakt läge",
               "options": [
-                "nollmeridianen",
-                "polcirkeln",
-                "datumlinjen",
-                "ekvatorn"
+                "Att ange ett mer exakt läge",
+                "Att beräkna en persons ålder",
+                "Att visa vilken källa som är sann",
+                "Att mäta nederbörd direkt"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: ekvatorn. Den tänkta linje som delar jorden i norra och södra halvklotet är …",
+              "correctIndex": 0,
+              "explanation": "Koordinater gör det lättare att beskriva och hitta en bestämd position.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-16-p5"
             },
@@ -34426,87 +34426,87 @@
           "sequence": 17,
           "practiceQuestions": [
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Regn och snö som faller från atmosfären kallas …",
-              "answer": "nederbörd",
+              "question": "Vad kallas regn, snö och hagel som faller från moln?",
+              "answer": "Nederbörd",
               "options": [
-                "avdunstning",
-                "nederbörd",
-                "avrinning",
-                "lufttryck"
+                "Nederbörd",
+                "Avdunstning",
+                "Lufttryck",
+                "Längdgrad"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: nederbörd. Regn och snö som faller från atmosfären kallas …",
+              "correctIndex": 0,
+              "explanation": "Nederbörd är vatten som faller från atmosfären till marken.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-17-p1"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: När fler människor flyttar till städer kallas det ….",
-              "answer": "urbanisering",
+              "question": "Vad betyder urbanisering?",
+              "answer": "Att en större andel av befolkningen bor i städer",
               "options": [
-                "migration till landsbygd",
-                "kretslopp",
-                "urbanisering",
-                "erosion"
+                "Att en större andel av befolkningen bor i städer",
+                "Att fler människor börjar odla på landsbygden",
+                "Att klimatet blir kallare",
+                "Att kartor visar fler berg"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: urbanisering. När fler människor flyttar till städer kallas det …",
+              "correctIndex": 0,
+              "explanation": "Urbanisering innebär att befolkning och bebyggelse koncentreras till städer.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-17-p2"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När fler människor flyttar till städer kallas det … Vilket begrepp menas?",
-              "answer": "urbanisering",
+              "question": "Vilken följd kan snabb urbanisering få om bostadsbyggandet inte hinner med?",
+              "answer": "Brist på bostäder och ökad trängsel",
               "options": [
-                "urbanisering",
-                "migration till landsbygd",
-                "kretslopp",
-                "erosion"
+                "Brist på bostäder och ökad trängsel",
+                "Att alla transporter försvinner",
+                "Att staden slutar växa helt",
+                "Att naturresurser blir oändliga"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: urbanisering. När fler människor flyttar till städer kallas det …",
+              "explanation": "Snabb befolkningstillväxt kan pressa bostäder, transporter och samhällsservice.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-17-p3"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När fler människor flyttar till städer kallas det …",
-              "answer": "urbanisering",
+              "question": "Varför behöver städer planera grönområden?",
+              "answer": "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
               "options": [
-                "erosion",
-                "migration till landsbygd",
-                "urbanisering",
-                "kretslopp"
+                "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+                "De gör kollektivtrafik omöjlig",
+                "De stoppar all växtlighet",
+                "De behövs bara på kartor"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: urbanisering. När fler människor flyttar till städer kallas det …",
+              "correctIndex": 0,
+              "explanation": "Grönområden kan bidra till hälsa, biologisk mångfald och hantering av skyfall.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-17-p4"
             },
             {
-              "question": "Välj rätt begrepp. När fler människor flyttar till städer kallas det …",
-              "answer": "urbanisering",
+              "question": "Vad kan locka människor att flytta till en större stad?",
+              "answer": "Utbildning, arbete och ett större utbud av service",
               "options": [
-                "urbanisering",
-                "erosion",
-                "migration till landsbygd",
-                "kretslopp"
+                "Utbildning, arbete och ett större utbud av service",
+                "Att det aldrig finns trafik",
+                "Att städer saknar skolor",
+                "Att avstånd slutar spela roll"
               ],
               "correctIndex": 0,
-              "explanation": "Rätt begrepp: urbanisering. När fler människor flyttar till städer kallas det …",
+              "explanation": "Städer kan samla arbeten och service som människor behöver.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-17-p5"
             },
@@ -34976,87 +34976,87 @@
           "sequence": 19,
           "practiceQuestions": [
             {
-              "question": "Vilket begrepp passar beskrivningen: En omständighet som lockar människor till en plats är en ….",
-              "answer": "pullfaktor",
+              "question": "Vad kallas en faktor som får människor att vilja lämna en plats?",
+              "answer": "Pushfaktor",
               "options": [
-                "kontinent",
-                "pullfaktor",
-                "pushfaktor",
-                "erosion"
+                "Pushfaktor",
+                "Pullfaktor",
+                "Väderstreck",
+                "Skala"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: pullfaktor. En omständighet som lockar människor till en plats är en …",
+              "correctIndex": 0,
+              "explanation": "Pushfaktorer, som konflikt eller arbetslöshet, kan bidra till att människor lämnar en plats.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-19-p1"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: En omständighet som lockar människor till en plats är en … Vilket begrepp menas?",
-              "answer": "pullfaktor",
+              "question": "Vilket är ett exempel på en pullfaktor?",
+              "answer": "Goda möjligheter till arbete på en ny plats",
               "options": [
-                "erosion",
-                "kontinent",
-                "pushfaktor",
-                "pullfaktor"
+                "Goda möjligheter till arbete på en ny plats",
+                "Krig där man bor",
+                "Brist på rent vatten hemma",
+                "Förföljelse i hemlandet"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: pullfaktor. En omständighet som lockar människor till en plats är en …",
+              "correctIndex": 0,
+              "explanation": "Pullfaktorer är sådant som lockar människor till en plats.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-19-p2"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? En omständighet som lockar människor till en plats är en …",
-              "answer": "pullfaktor",
+              "question": "Varför kan samma omständighet påverka människors flyttbeslut olika?",
+              "answer": "Människor har olika behov, resurser och familjesituationer",
               "options": [
-                "erosion",
-                "pullfaktor",
-                "kontinent",
-                "pushfaktor"
+                "Människor har olika behov, resurser och familjesituationer",
+                "Alla människor fattar alltid samma beslut",
+                "Flyttbeslut påverkas aldrig av arbete",
+                "Geografi handlar inte om människor"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: pullfaktor. En omständighet som lockar människor till en plats är en …",
+              "correctIndex": 0,
+              "explanation": "Migration är komplex och påverkas av personliga och samhälleliga förutsättningar.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-19-p3"
             },
             {
-              "question": "Välj rätt begrepp. En omständighet som lockar människor till en plats är en …",
-              "answer": "pullfaktor",
+              "question": "Hur kan naturkatastrofer påverka migration?",
+              "answer": "Människor kan behöva flytta tillfälligt eller permanent från drabbade områden",
               "options": [
-                "pushfaktor",
-                "erosion",
-                "kontinent",
-                "pullfaktor"
+                "Människor kan behöva flytta tillfälligt eller permanent från drabbade områden",
+                "De gör alltid alla länder obeboeliga",
+                "De påverkar aldrig bostäder",
+                "De ändrar bara kartans färger"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: pullfaktor. En omständighet som lockar människor till en plats är en …",
+              "correctIndex": 0,
+              "explanation": "Översvämningar, torka och andra katastrofer kan skada bostäder och försörjning.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-19-p4"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? En omständighet som lockar människor till en plats är en …",
-              "answer": "pullfaktor",
+              "question": "Vad är viktigt när man undersöker migration i statistik?",
+              "answer": "Att kontrollera tidsperiod, område och hur flyttning definieras",
               "options": [
-                "pushfaktor",
-                "pullfaktor",
-                "erosion",
-                "kontinent"
+                "Att kontrollera tidsperiod, område och hur flyttning definieras",
+                "Att bara läsa den största siffran",
+                "Att ignorera befolkningsstorlek",
+                "Att anta att siffrorna alltid beskriver orsakerna"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: pullfaktor. En omständighet som lockar människor till en plats är en …",
+              "correctIndex": 0,
+              "explanation": "Statistik beskriver mönster men förklarar inte alltid varför människor flyttar.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-19-p5"
             },
@@ -35475,87 +35475,87 @@
           "sequence": 21,
           "practiceQuestions": [
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett område med vatten omgivet av land är en … Vilket begrepp menas?",
-              "answer": "sjö",
+              "question": "Vad är en sjö?",
+              "answer": "Ett område med vatten omgivet av land",
               "options": [
-                "glaciär",
-                "sjö",
-                "öken",
-                "bergskedja"
+                "Ett område med vatten omgivet av land",
+                "En flod som alltid rinner till havet",
+                "En sorts berg",
+                "Ett väderstreck"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: sjö. Ett område med vatten omgivet av land är en …",
+              "correctIndex": 0,
+              "explanation": "En sjö är en vattenansamling omgiven av land.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-21-p1"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett område med vatten omgivet av land är en …",
-              "answer": "sjö",
+              "question": "Hur skiljer sig en flod från en sjö?",
+              "answer": "En flod är rinnande vatten i ett vattendrag; en sjö är en vattenansamling",
               "options": [
-                "bergskedja",
-                "glaciär",
-                "öken",
-                "sjö"
+                "En flod är rinnande vatten i ett vattendrag; en sjö är en vattenansamling",
+                "En flod finns bara i städer",
+                "En sjö rinner alltid snabbt mot havet",
+                "De är alltid samma sak"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: sjö. Ett område med vatten omgivet av land är en …",
+              "correctIndex": 0,
+              "explanation": "Floder och sjöar är olika typer av ytvatten och kan vara sammankopplade.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-21-p2"
             },
             {
-              "question": "Välj rätt begrepp. Ett område med vatten omgivet av land är en …",
-              "answer": "sjö",
+              "question": "Varför är sjöar och floder viktiga för människor?",
+              "answer": "De kan ge vatten, mat, transporter och rekreation",
               "options": [
-                "bergskedja",
-                "sjö",
-                "glaciär",
-                "öken"
+                "De kan ge vatten, mat, transporter och rekreation",
+                "De påverkar aldrig bosättning",
+                "De innehåller alltid saltvatten",
+                "De gör odling omöjlig"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: sjö. Ett område med vatten omgivet av land är en …",
+              "correctIndex": 0,
+              "explanation": "Vattendrag och sjöar har många funktioner men behöver skyddas mot föroreningar.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-21-p3"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett område med vatten omgivet av land är en …",
-              "answer": "sjö",
+              "question": "Vad kan orsaka att en sjö blir förorenad?",
+              "answer": "Utsläpp från industrier, jordbruk eller avlopp",
               "options": [
-                "öken",
-                "bergskedja",
-                "glaciär",
-                "sjö"
+                "Utsläpp från industrier, jordbruk eller avlopp",
+                "Att den syns på en karta",
+                "Att den har ett namn",
+                "Att solen går upp"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: sjö. Ett område med vatten omgivet av land är en …",
+              "correctIndex": 0,
+              "explanation": "Föroreningar kan komma från flera källor och påverka vattenkvaliteten.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-21-p4"
             },
             {
-              "question": "Vilket begrepp passar beskrivningen: Regn, vind och temperatur just nu beskriver ….",
-              "answer": "väder",
+              "question": "Varför bör man skydda våtmarker?",
+              "answer": "De kan lagra vatten, binda kol och ge livsmiljöer åt många arter",
               "options": [
-                "klimat",
-                "berggrund",
-                "naturresurs",
-                "väder"
+                "De kan lagra vatten, binda kol och ge livsmiljöer åt många arter",
+                "De har ingen betydelse för naturen",
+                "De gör att inget vatten kan samlas",
+                "De är alltid konstgjorda"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: väder. Regn, vind och temperatur just nu beskriver …",
+              "correctIndex": 0,
+              "explanation": "Våtmarker har viktiga funktioner för biologisk mångfald och vattenhushållning.",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "awaiting_teacher_review",
+              "reviewStatus": "reviewed_subject_specific",
               "source": "existing-app-bank",
               "id": "geografi-21-p5"
             },
