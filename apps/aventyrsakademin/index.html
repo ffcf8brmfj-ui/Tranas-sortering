@@ -53,8 +53,8 @@ function questionTextKey(value){return String(value||'').normalize('NFKC').toLow
 function questionConceptKey(value){let text=String(value||'').trim();text=text.replace(/^du ska förklara detta för en klasskamrat:\s*/i,'').replace(/^vilket begrepp passar beskrivningen:\s*/i,'').replace(/^vilket ämnesord beskriver följande\?\s*/i,'').replace(/^välj rätt begrepp[.:]?\s*/i,'').replace(/^vilket ord hör ihop med beskrivningen\?\s*/i,'').replace(/^vilket begrepp beskrivs\?\s*/i,'').replace(/\s+vilket begrepp menas\??\s*$/i,'').replace(/\s*\.{2,}\s*/g,' ').replace(/[.…]+$/g,'').trim();return questionTextKey(text)}
 function normalizeQuestionBank(bank){
  bank.__candidatePools={};bank.__questionTextById={};
- const normText=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[“”‘’]/g,"'").replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();
- const conceptText=value=>normText(String(value||'').replace(/^du ska förklara detta för en klasskamrat:\\s*/i,'').replace(/^vilket begrepp passar beskrivningen:\\s*/i,'').replace(/^vilket ämnesord beskriver följande\\?\\s*/i,'').replace(/^välj rätt begrepp[.:]?\\s*/i,'').replace(/^vilket ord hör ihop med beskrivningen\\?\\s*/i,'').replace(/\\s+vilket begrepp menas\\??\\s*$/i,'').replace(/\\s*\\.{2,}\\s*/g,' ').replace(/[.…]+$/g,''));
+ const normText=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[“”‘’]/g,"'").replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+ const conceptText=value=>normText(String(value||'').replace(/^du ska förklara detta för en klasskamrat:\s*/i,'').replace(/^vilket begrepp passar beskrivningen:\s*/i,'').replace(/^vilket ämnesord beskriver följande\?\s*/i,'').replace(/^välj rätt begrepp[.:]?\s*/i,'').replace(/^vilket ord hör ihop med beskrivningen\?\s*/i,'').replace(/\s+vilket begrepp menas\??\s*$/i,'').replace(/\s*\.{2,}\s*/g,' ').replace(/[.…]+$/g,''));
  for(const [sid,subject] of Object.entries(bank.subjects)){
   const byBlock=new Map(),byGradeTitle=new Map(),byGrade=new Map();
   for(const block of subject.blocks){
@@ -67,10 +67,12 @@ function normalizeQuestionBank(bank){
    byGrade.get(block.grade).push(...records);
    for(const record of records)if(record.q.id)bank.__questionTextById[record.q.id]=record.q.question;
   }
+  if(sid==='matte'){const shared=[...(byGrade.get(3)||[]),...(byGrade.get(5)||[])];byGrade.set(3,shared);byGrade.set(5,shared)}
   bank.__candidatePools[sid]={byBlock,byGradeTitle,byGrade};
   const recentByGrade=new Map();
   for(const block of subject.blocks){
-   const tiers=[byBlock.get(block.id)||[],byGradeTitle.get(block.grade+'||'+block.title)||[],byGrade.get(block.grade)||[]];
+   const sharedMath=sid==='matte'&&(block.grade===3||block.grade===5);
+   const tiers=sharedMath?[byGrade.get(block.grade)||[],byBlock.get(block.id)||[],byGradeTitle.get(block.grade+'||'+block.title)||[]]:[byBlock.get(block.id)||[],byGradeTitle.get(block.grade+'||'+block.title)||[],byGrade.get(block.grade)||[]];
    const chosen=[],selectedTexts=new Set(),selectedConcepts=new Set();
    const recent=recentByGrade.get(block.grade)||[];
    for(let slot=0;slot<10;slot++){
