@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "0.8-draft",
+  "version": "0.9-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär koppling till Lgr22; lärargranskning krävs",
@@ -59462,7 +59462,36 @@
         "practice": 120,
         "diagnostic": 0
       }
-    ]
+    ],
+    "runtimeSmokeTest": {
+      "status": "PASS",
+      "appVersion": "2.15",
+      "serviceWorkerCache": "aventyrsakademin-v34",
+      "subjects": 12,
+      "blocks": 307,
+      "sourceRecords": 3098,
+      "blocksSimulated": 307,
+      "duplicateQuestionsWithinSelectedSet": 0,
+      "duplicateQuestionsBetweenAdjacentBlocks": 0,
+      "invalidSelectedAnswerKeys": 0,
+      "mathSharedPool": {
+        "grade3And5SameArray": true,
+        "uniqueQuestionTexts": 223
+      },
+      "languages": {
+        "franska": {
+          "grade": 6,
+          "practiceQuestions": 120
+        },
+        "tyska": {
+          "grade": 5,
+          "practiceQuestions": 120
+        }
+      }
+    },
+    "gradeMismatchCount": 0,
+    "crossSubjectExactDuplicateGroups": 0,
+    "note": "Smoke tests exercise the question-selection functions with simulated profiles; they are not a real browser/mobile end-to-end test and do not replace teacher review."
   },
   "updated": "2026-12-21",
   "changeNotes": [
@@ -59473,6 +59502,7 @@
     "2026-12-21: Replaced two identical generic German prompts with the actual German phrases, so each question names the sentence being translated.",
     "2026-12-21: Reworked 14 mathematics records with machine-generated long floating-point decimals. Answers now use Swedish decimal commas, clear rounding instructions where needed, plausible option formatting and worked explanations. Grade 3/5 mirrored records were kept identical.",
     "2026-12-21: Rephrased exact cross-subject prompt duplicates in geography/civics, history/civics and French/German so each question better fits its subject.",
-    "2026-12-21: Replaced remaining generic German translation prompts with the actual German phrases."
+    "2026-12-21: Replaced remaining generic German translation prompts with the actual German phrases.",
+    "2026-12-21: Re-ran smoke tests after runtime pool deduplication and math scratchpad changes. All 307 blocks selected 10 valid questions with no exact repeats within a set or between adjacent blocks in the simulation. Grade 3 and grade 5 use the same 223-question unique math pool."
   ]
 }
