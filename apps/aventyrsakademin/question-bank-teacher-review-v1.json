@@ -18893,11 +18893,11 @@
               "options": [
                 "Bara skriva rubriken",
                 "Skriva av varje mening",
-                "Återge det viktigaste kortfattat",
+                "Återge huvudpunkterna kort med egna ord",
                 "Lägga till påhitt"
               ],
-              "correctIndex": -1,
-              "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord.",
+              "correctIndex": 2,
+              "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord, utan att kopiera hela texten.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -19065,12 +19065,12 @@
                 "answer": "Återge huvudpunkterna kort med egna ord",
                 "options": [
                   "Lägga till påhitt",
-                  "Återge det viktigaste kortfattat",
+                  "Återge huvudpunkterna kort med egna ord",
                   "Skriva av varje mening",
                   "Bara skriva rubriken"
                 ],
-                "correctIndex": -1,
-                "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord.",
+                "correctIndex": 1,
+                "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord, utan att kopiera hela texten.",
                 "grade": 5,
                 "difficulty": 3,
                 "reviewStatus": "awaiting_teacher_review",
@@ -20065,7 +20065,7 @@
                 "Bara skriva sista meningen"
               ],
               "correctIndex": 2,
-              "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord.",
+              "explanation": "En sammanfattning tar med det viktigaste kortfattat och med egna ord, utan att kopiera hela texten.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
