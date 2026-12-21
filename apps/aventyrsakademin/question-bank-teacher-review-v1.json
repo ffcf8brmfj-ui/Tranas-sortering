@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "0.7-draft",
+  "version": "0.8-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär koppling till Lgr22; lärargranskning krävs",
@@ -57048,7 +57048,7 @@
               "answerWord": "Wie heißt du?"
             },
             {
-              "question": "Vad betyder meningen?",
+              "question": "Vad betyder ”Ich bin zwölf Jahre alt”?",
               "answer": "Jag är tolv år",
               "options": [
                 "Jag har tolv böcker",
@@ -58967,7 +58967,7 @@
               "answerWord": "Ich möchte…"
             },
             {
-              "question": "Vad betyder meningen?",
+              "question": "Vad betyder ”Ich verstehe nicht”?",
               "answer": "Jag förstår inte",
               "options": [
                 "Jag förstår inte",
@@ -59307,39 +59307,161 @@
   },
   "validation": {
     "automatedResult": "PASS",
+    "lastAutomatedAudit": "2026-12-21",
+    "records": 3098,
+    "subjects": 12,
+    "blocks": 307,
+    "practiceRecords": 2820,
+    "diagnosticRecords": 179,
+    "correctIndexAnswerMismatchCount": 0,
+    "duplicateOptionsCount": 0,
+    "missingExplanationCount": 0,
+    "longFloatingPointOptionCount": 0,
+    "exactDuplicateGroupsWithinSubjectGradeAcrossBlocks": 25,
+    "exactDuplicateGroupsAcrossSubjects": 0,
+    "duplicatePracticeDiagnosticRecordsRemoved": 1196,
+    "teacherReviewStillRequired": true,
     "checks": [
       "Fyra svarsalternativ per fråga",
-      "Inga identiska alternativ i samma fråga",
       "Facitindex matchar angivet svar",
-      "Exakta dubbletter tas bort inom ämnesblock och årskurs",
-      "Varje block har minst sex övningsfrågor",
-      "Varje block har upp till fem diagnosfrågor"
+      "Inga identiska svarsalternativ inom en fråga",
+      "Förklaringar finns för alla registrerade frågor",
+      "Inga långa maskinella flyttalsdecimaltal i svarsalternativ",
+      "Kört syntaxtest på appens JavaScript",
+      "Simulerat urval för samtliga 307 block: inga dubbletter inom frågeset eller mellan angränsande block"
     ],
-    "automatedErrors": [],
-    "automatedErrorCount": 0,
-    "limitations": "Det automatiska testet bevisar inte att faktauppgifter eller pedagogik är korrekta. Lärargranskning krävs innan barn använder frågorna för att tjäna in belöningsstjärnor.",
-    "excludedMalformedItems": 3,
-    "notes": "Automated structural checks only; semantic duplicates, factual correctness, distractor quality, age suitability, language quality and Lgr22 alignment require further review.",
-    "recomputed": {
-      "subjects": 10,
-      "blocks": 269,
-      "practice": 2518,
-      "diagnostic": 1345,
-      "errors": 0
-    },
-    "correctAnswerPositionDistribution": [
-      619,
-      612,
-      648,
-      639
-    ],
-    "lastAutomatedAudit": "2026-12-21",
-    "duplicatePracticeDiagnosticRecordsRemoved": 1196,
-    "diagnosticRecordsRetained": 179,
-    "practiceInternalExactDuplicateGroups": 2,
-    "correctIndexAnswerMismatchCount": 0,
-    "teacherReviewStillRequired": true,
-    "longFloatingPointOptionsRemaining": 0
+    "limitations": "Automatiska tester bevisar inte faktakorrekthet, språklig kvalitet, åldersnivå eller full Lgr22-täckning. Lärargranskning krävs före användning för belöningar.",
+    "notes": "De återstående exakta dubbletterna mellan block är återkommande multiplikationstabellfrågor i matematik för åk 3 och 5. Runtime-poolerna dedupliceras på frågetext och urvalet undviker tidigare använda frågor när det finns alternativ. Franskan och tyskan är nya utkast och kräver särskild språkgranskning.",
+    "subjectCounts": [
+      {
+        "id": "matte",
+        "blocks": 59,
+        "grades": [
+          6,
+          3,
+          5
+        ],
+        "practice": 566,
+        "diagnostic": 6
+      },
+      {
+        "id": "svenska",
+        "blocks": 26,
+        "grades": [
+          3,
+          5,
+          6
+        ],
+        "practice": 246,
+        "diagnostic": 13
+      },
+      {
+        "id": "engelska",
+        "blocks": 28,
+        "grades": [
+          3,
+          5,
+          6
+        ],
+        "practice": 264,
+        "diagnostic": 13
+      },
+      {
+        "id": "geografi",
+        "blocks": 23,
+        "grades": [
+          3,
+          6,
+          5
+        ],
+        "practice": 213,
+        "diagnostic": 65
+      },
+      {
+        "id": "historia",
+        "blocks": 24,
+        "grades": [
+          5,
+          3,
+          6
+        ],
+        "practice": 224,
+        "diagnostic": 76
+      },
+      {
+        "id": "religion",
+        "blocks": 27,
+        "grades": [
+          3,
+          5,
+          6
+        ],
+        "practice": 235,
+        "diagnostic": 5
+      },
+      {
+        "id": "biologi",
+        "blocks": 26,
+        "grades": [
+          3,
+          6,
+          5
+        ],
+        "practice": 260,
+        "diagnostic": 1
+      },
+      {
+        "id": "fysik",
+        "blocks": 23,
+        "grades": [
+          3,
+          5,
+          6
+        ],
+        "practice": 221,
+        "diagnostic": 0
+      },
+      {
+        "id": "kemi",
+        "blocks": 24,
+        "grades": [
+          5,
+          3,
+          6
+        ],
+        "practice": 226,
+        "diagnostic": 0
+      },
+      {
+        "id": "samhallskunskap",
+        "blocks": 23,
+        "grades": [
+          3,
+          5,
+          6
+        ],
+        "practice": 224,
+        "diagnostic": 0
+      },
+      {
+        "id": "franska",
+        "blocks": 12,
+        "grades": [
+          6
+        ],
+        "practice": 120,
+        "diagnostic": 0
+      },
+      {
+        "id": "tyska",
+        "blocks": 12,
+        "grades": [
+          5
+        ],
+        "practice": 120,
+        "diagnostic": 0
+      }
+    ]
   },
   "updated": "2026-12-21",
   "changeNotes": [
@@ -59349,6 +59471,7 @@
     "2026-12-21: Audited correctIndex against options and answer; all retained source records passed this structural check. Remaining duplicate/near-duplicate wording and pedagogical/factual review are still outstanding.",
     "2026-12-21: Replaced two identical generic German prompts with the actual German phrases, so each question names the sentence being translated.",
     "2026-12-21: Reworked 14 mathematics records with machine-generated long floating-point decimals. Answers now use Swedish decimal commas, clear rounding instructions where needed, plausible option formatting and worked explanations. Grade 3/5 mirrored records were kept identical.",
-    "2026-12-21: Rephrased exact cross-subject prompt duplicates in geography/civics, history/civics and French/German so each question better fits its subject."
+    "2026-12-21: Rephrased exact cross-subject prompt duplicates in geography/civics, history/civics and French/German so each question better fits its subject.",
+    "2026-12-21: Replaced remaining generic German translation prompts with the actual German phrases."
   ]
 }
