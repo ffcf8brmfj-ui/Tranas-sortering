@@ -22422,7 +22422,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 1: Vad händer oftast med en vattenpöl en solig dag?",
+              "question": "Vad händer oftast med en vattenpöl en solig dag?",
               "answer": "Vattnet avdunstar snabbare",
               "options": [
                 "Vattnet blir syre direkt",
@@ -22434,12 +22434,12 @@
               "explanation": "Värme kan öka avdunstningen, då vatten övergår till vattenånga.",
               "grade": 3,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b1-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 2: Vad händer med vatten när det fryser?",
+              "question": "Vad händer med vatten när det fryser?",
               "answer": "Det övergår från vätska till fast form",
               "options": [
                 "Det övergår från vätska till fast form",
@@ -22451,12 +22451,12 @@
               "explanation": "När vatten fryser bildas is.",
               "grade": 3,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b1-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 3: Hur kan du få tillbaka salt ur saltvatten?",
+              "question": "Hur kan du få tillbaka salt ur saltvatten?",
               "answer": "Låta vattnet avdunsta",
               "options": [
                 "Låta vattnet avdunsta",
@@ -22468,12 +22468,12 @@
               "explanation": "När vattnet avdunstar kan saltet bli kvar.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b1-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 4: Varför ska man inte blanda rengöringsmedel på måfå?",
+              "question": "Varför ska man inte blanda rengöringsmedel på måfå?",
               "answer": "Farliga ämnen eller reaktioner kan uppstå",
               "options": [
                 "Blandning gör alltid medel ofarliga",
@@ -22485,12 +22485,12 @@
               "explanation": "Vissa kemikalier reagerar farligt när de blandas.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b1-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 5: Vilken metod skiljer ofta sand från vatten?",
+              "question": "Vilken metod skiljer ofta sand från vatten?",
               "answer": "Filtrering",
               "options": [
                 "Ljudvågor",
@@ -22502,15 +22502,15 @@
               "explanation": "Sand fastnar i filtret medan vattnet passerar.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b1-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 6: Vilket begrepp passar beskrivningen: När is blir flytande vatten börjar den att ….",
+                "question": "När is blir flytande vatten börjar den att ….",
                 "answer": "smälta",
                 "options": [
                   "koka bort direkt",
@@ -22522,12 +22522,12 @@
                 "explanation": "Rätt begrepp: smälta. När is blir flytande vatten börjar den att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b1-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 7: Du ska förklara detta för en klasskamrat: När is blir flytande vatten börjar den att … Vilket begrepp menas?",
+                "question": "När is blir flytande vatten börjar den att … Vilket begrepp menas?",
                 "answer": "smälta",
                 "options": [
                   "smälta",
@@ -22539,12 +22539,12 @@
                 "explanation": "Rätt begrepp: smälta. När is blir flytande vatten börjar den att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b1-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 8: Välj rätt begrepp. När is blir flytande vatten börjar den att …",
+                "question": "När is blir flytande vatten börjar den att …",
                 "answer": "smälta",
                 "options": [
                   "rosta",
@@ -22556,12 +22556,12 @@
                 "explanation": "Rätt begrepp: smälta. När is blir flytande vatten börjar den att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b1-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 9: Vilket ord hör ihop med beskrivningen? När is blir flytande vatten börjar den att …",
+                "question": "När is blir flytande vatten börjar den att …",
                 "answer": "smälta",
                 "options": [
                   "koka bort direkt",
@@ -22573,12 +22573,12 @@
                 "explanation": "Rätt begrepp: smälta. När is blir flytande vatten börjar den att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b1-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 1, fråga 10: Vilket begrepp passar beskrivningen: När flytande vatten blir is börjar det att ….",
+                "question": "När flytande vatten blir is börjar det att ….",
                 "answer": "frysa",
                 "options": [
                   "frysa",
@@ -22590,8 +22590,8 @@
                 "explanation": "Rätt begrepp: frysa. När flytande vatten blir is börjar det att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b1-q10"
               }
             ],
@@ -22609,7 +22609,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 1: Du ska förklara detta för en klasskamrat: När flytande vatten blir is börjar det att … Vilket begrepp menas?",
+              "question": "När flytande vatten blir is börjar det att … Vilket begrepp menas?",
               "answer": "frysa",
               "options": [
                 "brinna",
@@ -22621,12 +22621,12 @@
               "explanation": "Rätt begrepp: frysa. När flytande vatten blir is börjar det att …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b2-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 2: Välj rätt begrepp. När flytande vatten blir is börjar det att …",
+              "question": "När flytande vatten blir is börjar det att …",
               "answer": "frysa",
               "options": [
                 "smälta",
@@ -22638,12 +22638,12 @@
               "explanation": "Rätt begrepp: frysa. När flytande vatten blir is börjar det att …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b2-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 3: Vilket ord hör ihop med beskrivningen? När flytande vatten blir is börjar det att …",
+              "question": "När flytande vatten blir is börjar det att …",
               "answer": "frysa",
               "options": [
                 "smälta",
@@ -22655,12 +22655,12 @@
               "explanation": "Rätt begrepp: frysa. När flytande vatten blir is börjar det att …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b2-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 4: Vilket begrepp passar beskrivningen: När socker fördelas i vatten så att det inte syns kallas det att ….",
+              "question": "När socker fördelas i vatten så att det inte syns kallas det att ….",
               "answer": "lösa upp",
               "options": [
                 "frysa",
@@ -22672,12 +22672,12 @@
               "explanation": "Rätt begrepp: lösa upp. När socker fördelas i vatten så att det inte syns kallas det att …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b2-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 5: Du ska förklara detta för en klasskamrat: När socker fördelas i vatten så att det inte syns kallas det att … Vilket begrepp menas?",
+              "question": "När socker fördelas i vatten så att det inte syns kallas det att … Vilket begrepp menas?",
               "answer": "lösa upp",
               "options": [
                 "frysa",
@@ -22689,15 +22689,15 @@
               "explanation": "Rätt begrepp: lösa upp. När socker fördelas i vatten så att det inte syns kallas det att …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b2-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 6: Välj rätt begrepp. När socker fördelas i vatten så att det inte syns kallas det att …",
+                "question": "När socker fördelas i vatten så att det inte syns kallas det att …",
                 "answer": "lösa upp",
                 "options": [
                   "rosta",
@@ -22709,12 +22709,12 @@
                 "explanation": "Rätt begrepp: lösa upp. När socker fördelas i vatten så att det inte syns kallas det att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b2-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 7: Vilket ord hör ihop med beskrivningen? När socker fördelas i vatten så att det inte syns kallas det att …",
+                "question": "När socker fördelas i vatten så att det inte syns kallas det att …",
                 "answer": "lösa upp",
                 "options": [
                   "lösa upp",
@@ -22726,12 +22726,12 @@
                 "explanation": "Rätt begrepp: lösa upp. När socker fördelas i vatten så att det inte syns kallas det att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b2-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 8: Vilket begrepp beskrivs? När is blir flytande vatten börjar den att …",
+                "question": "När is blir flytande vatten börjar den att …",
                 "answer": "smälta",
                 "options": [
                   "frysa",
@@ -22743,12 +22743,12 @@
                 "explanation": "Rätt svar är smälta. Beskrivningen handlar om begreppet smälta.",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b2-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 9: Vilket begrepp beskrivs? När flytande vatten blir is börjar det att …",
+                "question": "När flytande vatten blir is börjar det att …",
                 "answer": "frysa",
                 "options": [
                   "brinna",
@@ -22760,12 +22760,12 @@
                 "explanation": "Rätt svar är frysa. Beskrivningen handlar om begreppet frysa.",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b2-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 2, fråga 10: Vilket begrepp beskrivs? När socker fördelas i vatten så att det inte syns kallas det att …",
+                "question": "När socker fördelas i vatten så att det inte syns kallas det att …",
                 "answer": "lösa upp",
                 "options": [
                   "lösa upp",
@@ -22777,8 +22777,8 @@
                 "explanation": "Rätt svar är lösa upp. Beskrivningen handlar om begreppet lösa upp.",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b2-q10"
               }
             ],
@@ -22796,7 +22796,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 1: Du vill jämföra hur snabbt två isbitar smälter. Vad bör du göra?",
+              "question": "Du vill jämföra hur snabbt två isbitar smälter. Vad bör du göra?",
               "answer": "Använd lika stora isbitar och ändra bara en faktor",
               "options": [
                 "Lägg den ena i solen och den andra i varmt vatten och jämför direkt",
@@ -22808,12 +22808,12 @@
               "explanation": "Liknande villkor gör jämförelsen mer rättvis.",
               "grade": 3,
               "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b3-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 2: Vilket begrepp passar beskrivningen: Vatten i ett glas har ….",
+              "question": "Vatten i ett glas har ….",
               "answer": "flytande form",
               "options": [
                 "gasform",
@@ -22825,12 +22825,12 @@
               "explanation": "Rätt begrepp: flytande form. Vatten i ett glas har …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b3-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 3: Du ska förklara detta för en klasskamrat: Vatten i ett glas har … Vilket begrepp menas?",
+              "question": "Vatten i ett glas har … Vilket begrepp menas?",
               "answer": "flytande form",
               "options": [
                 "flytande form",
@@ -22842,12 +22842,12 @@
               "explanation": "Rätt begrepp: flytande form. Vatten i ett glas har …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b3-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 4: Välj rätt begrepp. Vatten i ett glas har …",
+              "question": "Vatten i ett glas har …",
               "answer": "flytande form",
               "options": [
                 "ingen form alls",
@@ -22859,12 +22859,12 @@
               "explanation": "Rätt begrepp: flytande form. Vatten i ett glas har …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b3-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 5: Vilket ord hör ihop med beskrivningen? Vatten i ett glas har …",
+              "question": "Vatten i ett glas har …",
               "answer": "flytande form",
               "options": [
                 "gasform",
@@ -22876,15 +22876,15 @@
               "explanation": "Rätt begrepp: flytande form. Vatten i ett glas har …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b3-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 6: Vilket begrepp beskrivs? Vatten i ett glas har …",
+                "question": "Vatten i ett glas har …",
                 "answer": "flytande form",
                 "options": [
                   "flytande form",
@@ -22896,12 +22896,12 @@
                 "explanation": "Rätt svar är flytande form. Beskrivningen handlar om begreppet flytande form.",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b3-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 7: Vilket av följande är en gas vid vanlig rumstemperatur?",
+                "question": "Vilket av följande är en gas vid vanlig rumstemperatur?",
                 "answer": "Syre",
                 "options": [
                   "Syre",
@@ -22913,12 +22913,12 @@
                 "explanation": "Syre är en gas vid rumstemperatur.",
                 "grade": 3,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b3-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 8: Vilket av dessa ämnen är en blandning?",
+                "question": "Vilket av dessa ämnen är en blandning?",
                 "answer": "Luft",
                 "options": [
                   "Rent guld",
@@ -22930,12 +22930,12 @@
                 "explanation": "Luft är en blandning av flera gaser.",
                 "grade": 3,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b3-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 9: Vad är ett säkert sätt att undersöka ett okänt ämne i skolan?",
+                "question": "Vad är ett säkert sätt att undersöka ett okänt ämne i skolan?",
                 "answer": "Följa lärarens instruktioner och aldrig smaka på ämnet",
                 "options": [
                   "Blanda det med allt möjligt",
@@ -22947,25 +22947,25 @@
                 "explanation": "Okända ämnen ska hanteras enligt säkerhetsinstruktioner; man ska aldrig smaka på dem.",
                 "grade": 3,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b3-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 3, fråga 10: Vilket ämne är en gas vid vanlig rumstemperatur?",
-                "answer": "Saltkristall",
+                "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
+                "answer": "Syre",
                 "options": [
                   "Syre",
                   "Saltkristall",
                   "Is",
                   "Järnspik"
                 ],
-                "correctIndex": 1,
-                "explanation": "Rätt svar är Saltkristall.",
+                "correctIndex": 0,
+                "explanation": "Syre är en gas vid vanlig rumstemperatur; salt och järn är fasta ämnen.",
                 "grade": 3,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b3-q10"
               }
             ],
@@ -22983,41 +22983,41 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 1: Vilket av dessa är en blandning?",
-              "answer": "En enda sorts atom",
+              "question": "Vilket av dessa är en blandning?",
+              "answer": "Luft",
               "options": [
                 "Luft",
                 "En enda sorts atom",
                 "Rent syre",
                 "Rent guld"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är En enda sorts atom.",
+              "correctIndex": 0,
+              "explanation": "Luft är en blandning av flera gaser, främst kväve och syre.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b4-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 2: Vad är säkrast när du undersöker ett okänt ämne i skolan?",
-              "answer": "Lukta tätt intill behållaren",
+              "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
+              "answer": "Följa instruktionerna och aldrig smaka",
               "options": [
                 "Smaka lite",
                 "Lukta tätt intill behållaren",
                 "Blanda med allt möjligt",
                 "Följa instruktionerna och aldrig smaka"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är Lukta tätt intill behållaren.",
+              "correctIndex": 3,
+              "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt ur behållaren.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b4-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 3: Vad händer när salt löses i vatten?",
+              "question": "Vad händer när salt löses i vatten?",
               "answer": "Saltpartiklar sprids i vattnet och bildar en lösning",
               "options": [
                 "Vattnet blir ett grundämne",
@@ -23029,12 +23029,12 @@
               "explanation": "Saltet finns kvar men är jämnt fördelat i lösningen.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b4-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 4: Vad händer vid en kemisk reaktion?",
+              "question": "Vad händer vid en kemisk reaktion?",
               "answer": "Nya ämnen bildas",
               "options": [
                 "Alla ämnen blir gas",
@@ -23046,12 +23046,12 @@
               "explanation": "Kemiska reaktioner innebär att atomer omgrupperas till nya ämnen.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b4-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 5: Vad visar pH-värdet i en vattenlösning?",
+              "question": "Vad visar pH-värdet i en vattenlösning?",
               "answer": "Hur sur eller basisk lösningen är",
               "options": [
                 "Ljudets hastighet",
@@ -23063,15 +23063,15 @@
               "explanation": "pH beskriver lösningens surhetsgrad.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b4-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 6: Vilket begrepp passar beskrivningen: Is har en ….",
+                "question": "Is har en ….",
                 "answer": "fast form",
                 "options": [
                   "plasmaform",
@@ -23083,12 +23083,12 @@
                 "explanation": "Rätt begrepp: fast form. Is har en …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b4-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 7: Du ska förklara detta för en klasskamrat: Is har en … Vilket begrepp menas?",
+                "question": "Is har en … Vilket begrepp menas?",
                 "answer": "fast form",
                 "options": [
                   "gasform",
@@ -23100,12 +23100,12 @@
                 "explanation": "Rätt begrepp: fast form. Is har en …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b4-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 8: Vilket ämnesord beskriver följande? Is har en …",
+                "question": "Is har en …",
                 "answer": "fast form",
                 "options": [
                   "plasmaform",
@@ -23117,12 +23117,12 @@
                 "explanation": "Rätt begrepp: fast form. Is har en …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b4-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 9: Välj rätt begrepp. Is har en …",
+                "question": "Is har en …",
                 "answer": "fast form",
                 "options": [
                   "plasmaform",
@@ -23134,12 +23134,12 @@
                 "explanation": "Rätt begrepp: fast form. Is har en …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b4-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 4, fråga 10: Vilket ord hör ihop med beskrivningen? Is har en …",
+                "question": "Is har en …",
                 "answer": "fast form",
                 "options": [
                   "flytande form",
@@ -23151,8 +23151,8 @@
                 "explanation": "Rätt begrepp: fast form. Is har en …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b4-q10"
               }
             ],
@@ -23170,7 +23170,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 1: Vilket ämnesord beskriver följande? Vatten i ett glas har …",
+              "question": "Vatten i ett glas har …",
               "answer": "flytande form",
               "options": [
                 "ingen form alls",
@@ -23182,12 +23182,12 @@
               "explanation": "Rätt begrepp: flytande form. Vatten i ett glas har …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b5-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 2: Vilket begrepp passar beskrivningen: Vattenånga är vatten i ….",
+              "question": "Vattenånga är vatten i ….",
               "answer": "gasform",
               "options": [
                 "fast form",
@@ -23199,12 +23199,12 @@
               "explanation": "Rätt begrepp: gasform. Vattenånga är vatten i …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b5-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 3: Du ska förklara detta för en klasskamrat: Vattenånga är vatten i … Vilket begrepp menas?",
+              "question": "Vattenånga är vatten i … Vilket begrepp menas?",
               "answer": "gasform",
               "options": [
                 "fast form",
@@ -23216,12 +23216,12 @@
               "explanation": "Rätt begrepp: gasform. Vattenånga är vatten i …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b5-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 4: Vilket ämnesord beskriver följande? Vattenånga är vatten i …",
+              "question": "Vattenånga är vatten i …",
               "answer": "gasform",
               "options": [
                 "metallform",
@@ -23233,12 +23233,12 @@
               "explanation": "Rätt begrepp: gasform. Vattenånga är vatten i …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b5-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 5: Välj rätt begrepp. Vattenånga är vatten i …",
+              "question": "Vattenånga är vatten i …",
               "answer": "gasform",
               "options": [
                 "metallform",
@@ -23250,15 +23250,15 @@
               "explanation": "Rätt begrepp: gasform. Vattenånga är vatten i …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g3-b5-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 6: Vilket ord hör ihop med beskrivningen? Vattenånga är vatten i …",
+                "question": "Vattenånga är vatten i …",
                 "answer": "gasform",
                 "options": [
                   "metallform",
@@ -23270,12 +23270,12 @@
                 "explanation": "Rätt begrepp: gasform. Vattenånga är vatten i …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b5-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 7: Vilket ämnesord beskriver följande? När is blir flytande vatten börjar den att …",
+                "question": "När is blir flytande vatten börjar den att …",
                 "answer": "smälta",
                 "options": [
                   "frysa",
@@ -23287,12 +23287,12 @@
                 "explanation": "Rätt begrepp: smälta. När is blir flytande vatten börjar den att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b5-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 8: Vilket ämnesord beskriver följande? När flytande vatten blir is börjar det att …",
+                "question": "När flytande vatten blir is börjar det att …",
                 "answer": "frysa",
                 "options": [
                   "frysa",
@@ -23304,12 +23304,12 @@
                 "explanation": "Rätt begrepp: frysa. När flytande vatten blir is börjar det att …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b5-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 9: Vilket begrepp passar beskrivningen: När två ämnen finns tillsammans utan att bli ett nytt ämne har man en ….",
+                "question": "När två ämnen finns tillsammans utan att bli ett nytt ämne har man en ….",
                 "answer": "blandning",
                 "options": [
                   "blandning",
@@ -23321,12 +23321,12 @@
                 "explanation": "Rätt begrepp: blandning. När två ämnen finns tillsammans utan att bli ett nytt ämne har man en …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b5-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Kemi, del 5, fråga 10: Du ska förklara detta för en klasskamrat: När två ämnen finns tillsammans utan att bli ett nytt ämne har man en … Vilket begrepp menas?",
+                "question": "När två ämnen finns tillsammans utan att bli ett nytt ämne har man en … Vilket begrepp menas?",
                 "answer": "blandning",
                 "options": [
                   "reaktion alltid",
@@ -23338,8 +23338,8 @@
                 "explanation": "Rätt begrepp: blandning. När två ämnen finns tillsammans utan att bli ett nytt ämne har man en …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g3-b5-q10"
               }
             ],
@@ -23357,7 +23357,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 1: Vad händer när vatten avdunstar?",
+              "question": "Vad händer när vatten avdunstar?",
               "answer": "Vätska blir gas",
               "options": [
                 "Gas blir vätska",
@@ -23369,12 +23369,12 @@
               "explanation": "Avdunstning innebär att flytande vatten blir vattenånga.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b1-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 2: Vilken metod passar bäst för att skilja sand från vatten?",
+              "question": "Vilken metod passar bäst för att skilja sand från vatten?",
               "answer": "Filtrering",
               "options": [
                 "Magnetism alltid",
@@ -23386,12 +23386,12 @@
               "explanation": "Ett filter kan hålla kvar sanden medan vattnet passerar.",
               "grade": 5,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b1-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 3: Vilken metod kan användas för att få tillbaka salt ur saltvatten?",
+              "question": "Vilken metod kan användas för att få tillbaka salt ur saltvatten?",
               "answer": "Låta vattnet avdunsta",
               "options": [
                 "Lägga i mer vatten för alltid",
@@ -23403,12 +23403,12 @@
               "explanation": "När vattnet avdunstar kan saltet bli kvar som kristaller.",
               "grade": 5,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b1-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 4: Hur kan du få tillbaka salt ur saltvatten?",
+              "question": "Hur kan du få tillbaka salt ur saltvatten?",
               "answer": "Låta vattnet avdunsta",
               "options": [
                 "Använda en magnet på allt salt",
@@ -23420,12 +23420,12 @@
               "explanation": "Rätt svar är Låta vattnet avdunsta.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b1-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 5: Varför ska man inte blanda rengöringsmedel på måfå?",
+              "question": "Varför ska man inte blanda rengöringsmedel på måfå?",
               "answer": "Farliga ämnen eller reaktioner kan uppstå",
               "options": [
                 "Etiketter är bara dekoration",
@@ -23437,15 +23437,15 @@
               "explanation": "Vissa kemikalier reagerar farligt när de blandas.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b1-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 6: Vilken metod skiljer ofta sand från vatten?",
+                "question": "Vilken metod skiljer ofta sand från vatten?",
                 "answer": "Filtrering",
                 "options": [
                   "Smältning av sand i handen",
@@ -23457,12 +23457,12 @@
                 "explanation": "Sand fastnar i filtret medan vattnet passerar.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b1-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 7: Vilket begrepp passar beskrivningen: Metod som kan skilja sand från vatten är ….",
+                "question": "Metod som kan skilja sand från vatten är ….",
                 "answer": "filtrering",
                 "options": [
                   "destillation alltid",
@@ -23474,12 +23474,12 @@
                 "explanation": "Rätt begrepp: filtrering. Metod som kan skilja sand från vatten är …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b1-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 8: Du ska förklara detta för en klasskamrat: Metod som kan skilja sand från vatten är … Vilket begrepp menas?",
+                "question": "Metod som kan skilja sand från vatten är … Vilket begrepp menas?",
                 "answer": "filtrering",
                 "options": [
                   "frysning",
@@ -23491,12 +23491,12 @@
                 "explanation": "Rätt begrepp: filtrering. Metod som kan skilja sand från vatten är …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b1-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 9: Välj rätt begrepp. Metod som kan skilja sand från vatten är …",
+                "question": "Metod som kan skilja sand från vatten är …",
                 "answer": "filtrering",
                 "options": [
                   "filtrering",
@@ -23508,12 +23508,12 @@
                 "explanation": "Rätt begrepp: filtrering. Metod som kan skilja sand från vatten är …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b1-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 1, fråga 10: Vilket ord hör ihop med beskrivningen? Metod som kan skilja sand från vatten är …",
+                "question": "Metod som kan skilja sand från vatten är …",
                 "answer": "filtrering",
                 "options": [
                   "frysning",
@@ -23525,8 +23525,8 @@
                 "explanation": "Rätt begrepp: filtrering. Metod som kan skilja sand från vatten är …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b1-q10"
               }
             ],
@@ -23544,7 +23544,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 1: Varför får en sked av metall ofta samma temperatur som vattnet den ligger i efter en stund?",
+              "question": "Varför får en sked av metall ofta samma temperatur som vattnet den ligger i efter en stund?",
               "answer": "Energi överförs mellan skeden och vattnet tills de närmar sig samma temperatur",
               "options": [
                 "Energi överförs mellan skeden och vattnet tills de närmar sig samma temperatur",
@@ -23556,12 +23556,12 @@
               "explanation": "Värmeenergi överförs mellan föremål med olika temperatur.",
               "grade": 5,
               "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b2-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 2: Vad är skillnaden mellan en fysikalisk förändring och en kemisk reaktion?",
+              "question": "Vad är skillnaden mellan en fysikalisk förändring och en kemisk reaktion?",
               "answer": "En kemisk reaktion bildar nya ämnen",
               "options": [
                 "De är alltid samma sak",
@@ -23573,12 +23573,12 @@
               "explanation": "Vid kemiska reaktioner bildas nya ämnen.",
               "grade": 5,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b2-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 3: Vad händer när salt löses i vatten?",
+              "question": "Vad händer när salt löses i vatten?",
               "answer": "Saltpartiklarna sprids i vattnet och bildar en lösning",
               "options": [
                 "Vattnet blir ett grundämne",
@@ -23590,66 +23590,66 @@
               "explanation": "Salt löser sig och fördelas i vattnet, även om ämnet fortfarande finns där.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b2-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 4: Vilket ämne är en gas vid vanlig rumstemperatur?",
-              "answer": "Saltkristall",
+              "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
+              "answer": "Syre",
               "options": [
                 "Syre",
                 "Saltkristall",
                 "Is",
                 "Järnspik"
               ],
-              "correctIndex": 1,
-              "explanation": "Syre är en gas vid rumstemperatur.",
+              "correctIndex": 0,
+              "explanation": "Syre är en gas vid vanlig rumstemperatur; salt och järn är fasta ämnen.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b2-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 5: Vilket av dessa är en blandning?",
-              "answer": "En enda sorts atom",
+              "question": "Vilket av dessa är en blandning?",
+              "answer": "Luft",
               "options": [
                 "Luft",
                 "Rent guld",
                 "Rent syre",
                 "En enda sorts atom"
               ],
-              "correctIndex": 3,
-              "explanation": "Luft består av flera gaser.",
+              "correctIndex": 0,
+              "explanation": "Luft är en blandning av flera gaser, främst kväve och syre.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b2-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 6: Vad är säkrast när du undersöker ett okänt ämne i skolan?",
-                "answer": "Lukta tätt intill behållaren",
+                "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
+                "answer": "Följa instruktionerna och aldrig smaka",
                 "options": [
                   "Följa instruktionerna och aldrig smaka",
                   "Blanda med allt möjligt",
                   "Lukta tätt intill behållaren",
                   "Smaka lite"
                 ],
-                "correctIndex": 2,
-                "explanation": "Okända ämnen hanteras enligt säkerhetsinstruktioner.",
+                "correctIndex": 0,
+                "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt ur behållaren.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b2-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 7: Vad visar pH-värdet i en vattenlösning?",
+                "question": "Vad visar pH-värdet i en vattenlösning?",
                 "answer": "Hur sur eller basisk lösningen är",
                 "options": [
                   "Behållarens vikt",
@@ -23661,12 +23661,12 @@
                 "explanation": "pH beskriver lösningens surhetsgrad.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b2-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 8: Vilket begrepp passar beskrivningen: Ett ämne med bestämd form och volym är i ….",
+                "question": "Ett ämne med bestämd form och volym är i ….",
                 "answer": "fast form",
                 "options": [
                   "fast form",
@@ -23678,12 +23678,12 @@
                 "explanation": "Rätt begrepp: fast form. Ett ämne med bestämd form och volym är i …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b2-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 9: Du ska förklara detta för en klasskamrat: Ett ämne med bestämd form och volym är i … Vilket begrepp menas?",
+                "question": "Ett ämne med bestämd form och volym är i … Vilket begrepp menas?",
                 "answer": "fast form",
                 "options": [
                   "lösning",
@@ -23695,12 +23695,12 @@
                 "explanation": "Rätt begrepp: fast form. Ett ämne med bestämd form och volym är i …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b2-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 2, fråga 10: Vilket ämnesord beskriver följande? Ett ämne med bestämd form och volym är i …",
+                "question": "Ett ämne med bestämd form och volym är i …",
                 "answer": "fast form",
                 "options": [
                   "flytande form",
@@ -23712,8 +23712,8 @@
                 "explanation": "Rätt begrepp: fast form. Ett ämne med bestämd form och volym är i …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b2-q10"
               }
             ],
@@ -23731,7 +23731,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 1: Välj rätt begrepp. Ett ämne med bestämd form och volym är i …",
+              "question": "Ett ämne med bestämd form och volym är i …",
               "answer": "fast form",
               "options": [
                 "lösning",
@@ -23743,12 +23743,12 @@
               "explanation": "Rätt begrepp: fast form. Ett ämne med bestämd form och volym är i …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b3-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 2: Vilket ord hör ihop med beskrivningen? Ett ämne med bestämd form och volym är i …",
+              "question": "Ett ämne med bestämd form och volym är i …",
               "answer": "fast form",
               "options": [
                 "flytande form",
@@ -23760,12 +23760,12 @@
               "explanation": "Rätt begrepp: fast form. Ett ämne med bestämd form och volym är i …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b3-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 3: Vilket begrepp passar beskrivningen: När vätska övergår till gas från ytan sker ….",
+              "question": "När vätska övergår till gas från ytan sker ….",
               "answer": "avdunstning",
               "options": [
                 "smältning",
@@ -23777,12 +23777,12 @@
               "explanation": "Rätt begrepp: avdunstning. När vätska övergår till gas från ytan sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b3-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 4: Du ska förklara detta för en klasskamrat: När vätska övergår till gas från ytan sker … Vilket begrepp menas?",
+              "question": "När vätska övergår till gas från ytan sker … Vilket begrepp menas?",
               "answer": "avdunstning",
               "options": [
                 "frysning",
@@ -23794,12 +23794,12 @@
               "explanation": "Rätt begrepp: avdunstning. När vätska övergår till gas från ytan sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b3-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 5: Vilket ämnesord beskriver följande? När vätska övergår till gas från ytan sker …",
+              "question": "När vätska övergår till gas från ytan sker …",
               "answer": "avdunstning",
               "options": [
                 "frysning",
@@ -23811,15 +23811,15 @@
               "explanation": "Rätt begrepp: avdunstning. När vätska övergår till gas från ytan sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b3-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 6: Välj rätt begrepp. När vätska övergår till gas från ytan sker …",
+                "question": "När vätska övergår till gas från ytan sker …",
                 "answer": "avdunstning",
                 "options": [
                   "kondensation",
@@ -23831,12 +23831,12 @@
                 "explanation": "Rätt begrepp: avdunstning. När vätska övergår till gas från ytan sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b3-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 7: Vilket ord hör ihop med beskrivningen? När vätska övergår till gas från ytan sker …",
+                "question": "När vätska övergår till gas från ytan sker …",
                 "answer": "avdunstning",
                 "options": [
                   "kondensation",
@@ -23848,12 +23848,12 @@
                 "explanation": "Rätt begrepp: avdunstning. När vätska övergår till gas från ytan sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b3-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 8: Vilket begrepp passar beskrivningen: När gas blir vätska sker ….",
+                "question": "När gas blir vätska sker ….",
                 "answer": "kondensation",
                 "options": [
                   "avdunstning",
@@ -23865,12 +23865,12 @@
                 "explanation": "Rätt begrepp: kondensation. När gas blir vätska sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b3-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 9: Du ska förklara detta för en klasskamrat: När gas blir vätska sker … Vilket begrepp menas?",
+                "question": "När gas blir vätska sker … Vilket begrepp menas?",
                 "answer": "kondensation",
                 "options": [
                   "avdunstning",
@@ -23882,12 +23882,12 @@
                 "explanation": "Rätt begrepp: kondensation. När gas blir vätska sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b3-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 3, fråga 10: Vilket ämnesord beskriver följande? När gas blir vätska sker …",
+                "question": "När gas blir vätska sker …",
                 "answer": "kondensation",
                 "options": [
                   "avdunstning",
@@ -23899,8 +23899,8 @@
                 "explanation": "Rätt begrepp: kondensation. När gas blir vätska sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b3-q10"
               }
             ],
@@ -23918,7 +23918,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 1: Välj rätt begrepp. När gas blir vätska sker …",
+              "question": "När gas blir vätska sker …",
               "answer": "kondensation",
               "options": [
                 "kondensation",
@@ -23930,12 +23930,12 @@
               "explanation": "Rätt begrepp: kondensation. När gas blir vätska sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b4-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 2: Vilket ord hör ihop med beskrivningen? När gas blir vätska sker …",
+              "question": "När gas blir vätska sker …",
               "answer": "kondensation",
               "options": [
                 "förbränning",
@@ -23947,12 +23947,12 @@
               "explanation": "Rätt begrepp: kondensation. När gas blir vätska sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b4-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 3: Vilket begrepp passar beskrivningen: När ett ämne lösts jämnt i en vätska bildas en ….",
+              "question": "När ett ämne lösts jämnt i en vätska bildas en ….",
               "answer": "lösning",
               "options": [
                 "lösning",
@@ -23964,12 +23964,12 @@
               "explanation": "Rätt begrepp: lösning. När ett ämne lösts jämnt i en vätska bildas en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b4-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 4: Du ska förklara detta för en klasskamrat: När ett ämne lösts jämnt i en vätska bildas en … Vilket begrepp menas?",
+              "question": "När ett ämne lösts jämnt i en vätska bildas en … Vilket begrepp menas?",
               "answer": "lösning",
               "options": [
                 "legering alltid",
@@ -23981,12 +23981,12 @@
               "explanation": "Rätt begrepp: lösning. När ett ämne lösts jämnt i en vätska bildas en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b4-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 5: Vilket ämnesord beskriver följande? När ett ämne lösts jämnt i en vätska bildas en …",
+              "question": "När ett ämne lösts jämnt i en vätska bildas en …",
               "answer": "lösning",
               "options": [
                 "lösning",
@@ -23998,15 +23998,15 @@
               "explanation": "Rätt begrepp: lösning. När ett ämne lösts jämnt i en vätska bildas en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b4-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 6: Välj rätt begrepp. När ett ämne lösts jämnt i en vätska bildas en …",
+                "question": "När ett ämne lösts jämnt i en vätska bildas en …",
                 "answer": "lösning",
                 "options": [
                   "cell",
@@ -24018,12 +24018,12 @@
                 "explanation": "Rätt begrepp: lösning. När ett ämne lösts jämnt i en vätska bildas en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b4-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 7: Vilket ord hör ihop med beskrivningen? När ett ämne lösts jämnt i en vätska bildas en …",
+                "question": "När ett ämne lösts jämnt i en vätska bildas en …",
                 "answer": "lösning",
                 "options": [
                   "lösning",
@@ -24035,12 +24035,12 @@
                 "explanation": "Rätt begrepp: lösning. När ett ämne lösts jämnt i en vätska bildas en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b4-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 8: Vilket ämnesord beskriver följande? Metod som kan skilja sand från vatten är …",
+                "question": "Metod som kan skilja sand från vatten är …",
                 "answer": "filtrering",
                 "options": [
                   "filtrering",
@@ -24052,12 +24052,12 @@
                 "explanation": "Rätt begrepp: filtrering. Metod som kan skilja sand från vatten är …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b4-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 9: Vilket ämnesord beskriver följande? Järnspån kan skiljas från sand med …",
+                "question": "Järnspån kan skiljas från sand med …",
                 "answer": "magnetisk separation",
                 "options": [
                   "siktning aldrig",
@@ -24069,12 +24069,12 @@
                 "explanation": "Rätt begrepp: magnetisk separation. Järnspån kan skiljas från sand med …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b4-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 4, fråga 10: Vilket begrepp passar beskrivningen: Ett ämne som består av en enda sorts atomer är ett ….",
+                "question": "Ett ämne som består av en enda sorts atomer är ett ….",
                 "answer": "grundämne",
                 "options": [
                   "blandning",
@@ -24086,8 +24086,8 @@
                 "explanation": "Rätt begrepp: grundämne. Ett ämne som består av en enda sorts atomer är ett …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b4-q10"
               }
             ],
@@ -24105,7 +24105,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 1: Du ska förklara detta för en klasskamrat: Ett ämne som består av en enda sorts atomer är ett … Vilket begrepp menas?",
+              "question": "Ett ämne som består av en enda sorts atomer är ett … Vilket begrepp menas?",
               "answer": "grundämne",
               "options": [
                 "lösning",
@@ -24117,12 +24117,12 @@
               "explanation": "Rätt begrepp: grundämne. Ett ämne som består av en enda sorts atomer är ett …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b5-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 2: Vilket ämnesord beskriver följande? Ett ämne som består av en enda sorts atomer är ett …",
+              "question": "Ett ämne som består av en enda sorts atomer är ett …",
               "answer": "grundämne",
               "options": [
                 "lösning",
@@ -24134,12 +24134,12 @@
               "explanation": "Rätt begrepp: grundämne. Ett ämne som består av en enda sorts atomer är ett …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b5-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 3: Välj rätt begrepp. Ett ämne som består av en enda sorts atomer är ett …",
+              "question": "Ett ämne som består av en enda sorts atomer är ett …",
               "answer": "grundämne",
               "options": [
                 "blandning",
@@ -24151,12 +24151,12 @@
               "explanation": "Rätt begrepp: grundämne. Ett ämne som består av en enda sorts atomer är ett …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b5-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 4: Vilket ord hör ihop med beskrivningen? Ett ämne som består av en enda sorts atomer är ett …",
+              "question": "Ett ämne som består av en enda sorts atomer är ett …",
               "answer": "grundämne",
               "options": [
                 "blandning",
@@ -24168,12 +24168,12 @@
               "explanation": "Rätt begrepp: grundämne. Ett ämne som består av en enda sorts atomer är ett …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b5-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 5: Vilket begrepp passar beskrivningen: Att material tas till vara för att användas igen kallas ….",
+              "question": "Att material tas till vara för att användas igen kallas ….",
               "answer": "återvinning",
               "options": [
                 "avdunstning",
@@ -24185,15 +24185,15 @@
               "explanation": "Rätt begrepp: återvinning. Att material tas till vara för att användas igen kallas …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g5-b5-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 6: Du ska förklara detta för en klasskamrat: Att material tas till vara för att användas igen kallas … Vilket begrepp menas?",
+                "question": "Att material tas till vara för att användas igen kallas … Vilket begrepp menas?",
                 "answer": "återvinning",
                 "options": [
                   "avdunstning",
@@ -24205,12 +24205,12 @@
                 "explanation": "Rätt begrepp: återvinning. Att material tas till vara för att användas igen kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b5-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 7: Vilket ämnesord beskriver följande? Att material tas till vara för att användas igen kallas …",
+                "question": "Att material tas till vara för att användas igen kallas …",
                 "answer": "återvinning",
                 "options": [
                   "korrosion",
@@ -24222,12 +24222,12 @@
                 "explanation": "Rätt begrepp: återvinning. Att material tas till vara för att användas igen kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b5-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 8: Välj rätt begrepp. Att material tas till vara för att användas igen kallas …",
+                "question": "Att material tas till vara för att användas igen kallas …",
                 "answer": "återvinning",
                 "options": [
                   "korrosion",
@@ -24239,12 +24239,12 @@
                 "explanation": "Rätt begrepp: återvinning. Att material tas till vara för att användas igen kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b5-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 9: Vilket ord hör ihop med beskrivningen? Att material tas till vara för att användas igen kallas …",
+                "question": "Att material tas till vara för att användas igen kallas …",
                 "answer": "återvinning",
                 "options": [
                   "förbränning alltid",
@@ -24256,12 +24256,12 @@
                 "explanation": "Rätt begrepp: återvinning. Att material tas till vara för att användas igen kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b5-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Kemi, del 5, fråga 10: Vilket ämnesord beskriver följande? När järn reagerar med omgivningen och rostar sker …",
+                "question": "När järn reagerar med omgivningen och rostar sker …",
                 "answer": "korrosion",
                 "options": [
                   "kondensation",
@@ -24273,8 +24273,8 @@
                 "explanation": "Rätt begrepp: korrosion. När järn reagerar med omgivningen och rostar sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g5-b5-q10"
               }
             ],
@@ -24292,7 +24292,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 1: Vad visar pH-värdet i en vattenlösning?",
+              "question": "Vad visar pH-värdet i en vattenlösning?",
               "answer": "Hur sur eller basisk lösningen är",
               "options": [
                 "Hur fort ljud går",
@@ -24304,12 +24304,12 @@
               "explanation": "pH beskriver lösningens surhetsgrad.",
               "grade": 6,
               "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b1-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 2: Vilken beskrivning av atomer och molekyler är korrekt?",
+              "question": "Vilken beskrivning av atomer och molekyler är korrekt?",
               "answer": "En molekyl består av två eller fler atomer som sitter ihop",
               "options": [
                 "En molekyl består av två eller fler atomer som sitter ihop",
@@ -24321,66 +24321,66 @@
               "explanation": "Molekyler består av bundna atomer; vissa ämnen förekommer också som enskilda atomer.",
               "grade": 6,
               "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b1-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 3: Vilket ämne är en gas vid vanlig rumstemperatur?",
-              "answer": "Saltkristall",
+              "question": "Vilket ämne är en gas vid vanlig rumstemperatur?",
+              "answer": "Syre",
               "options": [
                 "Syre",
                 "Järnspik",
                 "Saltkristall",
                 "Is"
               ],
-              "correctIndex": 2,
-              "explanation": "Syre är en gas vid rumstemperatur.",
+              "correctIndex": 0,
+              "explanation": "Syre är en gas vid vanlig rumstemperatur; salt och järn är fasta ämnen.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b1-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 4: Vilket av dessa är en blandning?",
-              "answer": "En enda sorts atom",
+              "question": "Vilket av dessa är en blandning?",
+              "answer": "Luft",
               "options": [
                 "Luft",
                 "En enda sorts atom",
                 "Rent syre",
                 "Rent guld"
               ],
-              "correctIndex": 1,
-              "explanation": "Luft består av flera gaser.",
+              "correctIndex": 0,
+              "explanation": "Luft är en blandning av flera gaser, främst kväve och syre.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b1-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 5: Vad är säkrast när du undersöker ett okänt ämne i skolan?",
-              "answer": "Lukta tätt intill behållaren",
+              "question": "Vad är säkrast när du undersöker ett okänt ämne i skolan?",
+              "answer": "Följa instruktionerna och aldrig smaka",
               "options": [
                 "Följa instruktionerna och aldrig smaka",
                 "Lukta tätt intill behållaren",
                 "Smaka lite",
                 "Blanda med allt möjligt"
               ],
-              "correctIndex": 1,
-              "explanation": "Okända ämnen hanteras enligt säkerhetsinstruktioner.",
+              "correctIndex": 0,
+              "explanation": "Följ lärarens instruktioner. Smaka aldrig på okända ämnen och lukta inte direkt ur behållaren.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b1-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 6: Vad händer när salt löses i vatten?",
+                "question": "Vad händer när salt löses i vatten?",
                 "answer": "Saltpartiklar sprids i vattnet och bildar en lösning",
                 "options": [
                   "Saltpartiklar sprids i vattnet och bildar en lösning",
@@ -24392,12 +24392,12 @@
                 "explanation": "Saltet finns kvar men är jämnt fördelat i lösningen.",
                 "grade": 6,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b1-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 7: Vad händer vid en kemisk reaktion?",
+                "question": "Vad händer vid en kemisk reaktion?",
                 "answer": "Nya ämnen bildas",
                 "options": [
                   "Alla atomer försvinner",
@@ -24409,12 +24409,12 @@
                 "explanation": "Kemiska reaktioner innebär att atomer omgrupperas till nya ämnen.",
                 "grade": 6,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b1-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 8: Vilket begrepp passar beskrivningen: En mycket liten byggsten som grundämnen består av är en ….",
+                "question": "En mycket liten byggsten som grundämnen består av är en ….",
                 "answer": "atom",
                 "options": [
                   "atom",
@@ -24426,12 +24426,12 @@
                 "explanation": "Rätt begrepp: atom. En mycket liten byggsten som grundämnen består av är en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b1-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 9: Du ska förklara detta för en klasskamrat: En mycket liten byggsten som grundämnen består av är en … Vilket begrepp menas?",
+                "question": "En mycket liten byggsten som grundämnen består av är en … Vilket begrepp menas?",
                 "answer": "atom",
                 "options": [
                   "lösning",
@@ -24443,12 +24443,12 @@
                 "explanation": "Rätt begrepp: atom. En mycket liten byggsten som grundämnen består av är en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b1-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 1, fråga 10: Vilket ämnesord beskriver följande? En mycket liten byggsten som grundämnen består av är en …",
+                "question": "En mycket liten byggsten som grundämnen består av är en …",
                 "answer": "atom",
                 "options": [
                   "lösning",
@@ -24460,8 +24460,8 @@
                 "explanation": "Rätt begrepp: atom. En mycket liten byggsten som grundämnen består av är en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b1-q10"
               }
             ],
@@ -24479,7 +24479,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 1: Välj rätt begrepp. En mycket liten byggsten som grundämnen består av är en …",
+              "question": "En mycket liten byggsten som grundämnen består av är en …",
               "answer": "atom",
               "options": [
                 "lösning",
@@ -24491,12 +24491,12 @@
               "explanation": "Rätt begrepp: atom. En mycket liten byggsten som grundämnen består av är en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b2-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 2: Vilket ord hör ihop med beskrivningen? En mycket liten byggsten som grundämnen består av är en …",
+              "question": "En mycket liten byggsten som grundämnen består av är en …",
               "answer": "atom",
               "options": [
                 "vävnad",
@@ -24508,12 +24508,12 @@
               "explanation": "Rätt begrepp: atom. En mycket liten byggsten som grundämnen består av är en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b2-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 3: Vilket ämnesord beskriver följande? Två eller fler atomer som sitter ihop bildar en …",
+              "question": "Två eller fler atomer som sitter ihop bildar en …",
               "answer": "molekyl",
               "options": [
                 "legering",
@@ -24525,12 +24525,12 @@
               "explanation": "Rätt begrepp: molekyl. Två eller fler atomer som sitter ihop bildar en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b2-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 4: Vilket begrepp passar beskrivningen: När ämnen omvandlas till andra ämnen sker en ….",
+              "question": "När ämnen omvandlas till andra ämnen sker en ….",
               "answer": "kemisk reaktion",
               "options": [
                 "filtrering",
@@ -24542,12 +24542,12 @@
               "explanation": "Rätt begrepp: kemisk reaktion. När ämnen omvandlas till andra ämnen sker en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b2-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 5: Du ska förklara detta för en klasskamrat: När ämnen omvandlas till andra ämnen sker en … Vilket begrepp menas?",
+              "question": "När ämnen omvandlas till andra ämnen sker en … Vilket begrepp menas?",
               "answer": "kemisk reaktion",
               "options": [
                 "filtrering",
@@ -24559,15 +24559,15 @@
               "explanation": "Rätt begrepp: kemisk reaktion. När ämnen omvandlas till andra ämnen sker en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b2-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 6: Vilket ämnesord beskriver följande? När ämnen omvandlas till andra ämnen sker en …",
+                "question": "När ämnen omvandlas till andra ämnen sker en …",
                 "answer": "kemisk reaktion",
                 "options": [
                   "sortering",
@@ -24579,12 +24579,12 @@
                 "explanation": "Rätt begrepp: kemisk reaktion. När ämnen omvandlas till andra ämnen sker en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b2-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 7: Välj rätt begrepp. När ämnen omvandlas till andra ämnen sker en …",
+                "question": "När ämnen omvandlas till andra ämnen sker en …",
                 "answer": "kemisk reaktion",
                 "options": [
                   "sortering",
@@ -24596,12 +24596,12 @@
                 "explanation": "Rätt begrepp: kemisk reaktion. När ämnen omvandlas till andra ämnen sker en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b2-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 8: Vilket ord hör ihop med beskrivningen? När ämnen omvandlas till andra ämnen sker en …",
+                "question": "När ämnen omvandlas till andra ämnen sker en …",
                 "answer": "kemisk reaktion",
                 "options": [
                   "smältning alltid",
@@ -24613,12 +24613,12 @@
                 "explanation": "Rätt begrepp: kemisk reaktion. När ämnen omvandlas till andra ämnen sker en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b2-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 9: Vilket begrepp passar beskrivningen: Ett ämne som bildas i en kemisk reaktion kallas en ….",
+                "question": "Ett ämne som bildas i en kemisk reaktion kallas en ….",
                 "answer": "reaktionsprodukt",
                 "options": [
                   "filter",
@@ -24630,12 +24630,12 @@
                 "explanation": "Rätt begrepp: reaktionsprodukt. Ett ämne som bildas i en kemisk reaktion kallas en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b2-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 2, fråga 10: Du ska förklara detta för en klasskamrat: Ett ämne som bildas i en kemisk reaktion kallas en … Vilket begrepp menas?",
+                "question": "Ett ämne som bildas i en kemisk reaktion kallas en … Vilket begrepp menas?",
                 "answer": "reaktionsprodukt",
                 "options": [
                   "reaktionsprodukt",
@@ -24647,8 +24647,8 @@
                 "explanation": "Rätt begrepp: reaktionsprodukt. Ett ämne som bildas i en kemisk reaktion kallas en …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b2-q10"
               }
             ],
@@ -24666,7 +24666,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 1: Vilket ämnesord beskriver följande? Ett ämne som bildas i en kemisk reaktion kallas en …",
+              "question": "Ett ämne som bildas i en kemisk reaktion kallas en …",
               "answer": "reaktionsprodukt",
               "options": [
                 "reaktionsprodukt",
@@ -24678,12 +24678,12 @@
               "explanation": "Rätt begrepp: reaktionsprodukt. Ett ämne som bildas i en kemisk reaktion kallas en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b3-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 2: Välj rätt begrepp. Ett ämne som bildas i en kemisk reaktion kallas en …",
+              "question": "Ett ämne som bildas i en kemisk reaktion kallas en …",
               "answer": "reaktionsprodukt",
               "options": [
                 "grundämne alltid",
@@ -24695,12 +24695,12 @@
               "explanation": "Rätt begrepp: reaktionsprodukt. Ett ämne som bildas i en kemisk reaktion kallas en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b3-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 3: Vilket ord hör ihop med beskrivningen? Ett ämne som bildas i en kemisk reaktion kallas en …",
+              "question": "Ett ämne som bildas i en kemisk reaktion kallas en …",
               "answer": "reaktionsprodukt",
               "options": [
                 "reaktionsprodukt",
@@ -24712,12 +24712,12 @@
               "explanation": "Rätt begrepp: reaktionsprodukt. Ett ämne som bildas i en kemisk reaktion kallas en …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b3-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 4: Vilket begrepp passar beskrivningen: Måttet som används för att beskriva hur sur eller basisk en lösning är heter ….",
+              "question": "Måttet som används för att beskriva hur sur eller basisk en lösning är heter ….",
               "answer": "pH",
               "options": [
                 "densitet",
@@ -24729,12 +24729,12 @@
               "explanation": "Rätt begrepp: pH. Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b3-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 5: Du ska förklara detta för en klasskamrat: Måttet som används för att beskriva hur sur eller basisk en lösning är heter … Vilket begrepp menas?",
+              "question": "Måttet som används för att beskriva hur sur eller basisk en lösning är heter … Vilket begrepp menas?",
               "answer": "pH",
               "options": [
                 "pH",
@@ -24746,15 +24746,15 @@
               "explanation": "Rätt begrepp: pH. Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b3-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 6: Vilket ämnesord beskriver följande? Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
+                "question": "Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
                 "answer": "pH",
                 "options": [
                   "massa",
@@ -24766,12 +24766,12 @@
                 "explanation": "Rätt begrepp: pH. Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b3-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 7: Välj rätt begrepp. Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
+                "question": "Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
                 "answer": "pH",
                 "options": [
                   "pH",
@@ -24783,12 +24783,12 @@
                 "explanation": "Rätt begrepp: pH. Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b3-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 8: Vilket ord hör ihop med beskrivningen? Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
+                "question": "Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
                 "answer": "pH",
                 "options": [
                   "volym",
@@ -24800,12 +24800,12 @@
                 "explanation": "Rätt begrepp: pH. Måttet som används för att beskriva hur sur eller basisk en lösning är heter …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b3-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 9: Vilket begrepp passar beskrivningen: En vattenlösning med pH under 7 brukar beskrivas som ….",
+                "question": "En vattenlösning med pH under 7 brukar beskrivas som ….",
                 "answer": "sur",
                 "options": [
                   "sur",
@@ -24817,12 +24817,12 @@
                 "explanation": "Rätt begrepp: sur. En vattenlösning med pH under 7 brukar beskrivas som …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b3-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 3, fråga 10: Du ska förklara detta för en klasskamrat: En vattenlösning med pH under 7 brukar beskrivas som … Vilket begrepp menas?",
+                "question": "En vattenlösning med pH under 7 brukar beskrivas som … Vilket begrepp menas?",
                 "answer": "sur",
                 "options": [
                   "neutral",
@@ -24834,8 +24834,8 @@
                 "explanation": "Rätt begrepp: sur. En vattenlösning med pH under 7 brukar beskrivas som …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b3-q10"
               }
             ],
@@ -24853,7 +24853,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 1: Vilket ämnesord beskriver följande? En vattenlösning med pH under 7 brukar beskrivas som …",
+              "question": "En vattenlösning med pH under 7 brukar beskrivas som …",
               "answer": "sur",
               "options": [
                 "metallisk",
@@ -24865,12 +24865,12 @@
               "explanation": "Rätt begrepp: sur. En vattenlösning med pH under 7 brukar beskrivas som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b4-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 2: Välj rätt begrepp. En vattenlösning med pH under 7 brukar beskrivas som …",
+              "question": "En vattenlösning med pH under 7 brukar beskrivas som …",
               "answer": "sur",
               "options": [
                 "metallisk",
@@ -24882,12 +24882,12 @@
               "explanation": "Rätt begrepp: sur. En vattenlösning med pH under 7 brukar beskrivas som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b4-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 3: Vilket ord hör ihop med beskrivningen? En vattenlösning med pH under 7 brukar beskrivas som …",
+              "question": "En vattenlösning med pH under 7 brukar beskrivas som …",
               "answer": "sur",
               "options": [
                 "basisk",
@@ -24899,12 +24899,12 @@
               "explanation": "Rätt begrepp: sur. En vattenlösning med pH under 7 brukar beskrivas som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b4-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 4: Vilket ämnesord beskriver följande? Rent vatten har ungefär pH 7 och beskrivs som …",
+              "question": "Rent vatten har ungefär pH 7 och beskrivs som …",
               "answer": "neutralt",
               "options": [
                 "metalliskt",
@@ -24916,12 +24916,12 @@
               "explanation": "Rätt begrepp: neutralt. Rent vatten har ungefär pH 7 och beskrivs som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b4-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 5: Vilket begrepp passar beskrivningen: Att skilja ämnen i en blandning åt med en metod kallas ….",
+              "question": "Att skilja ämnen i en blandning åt med en metod kallas ….",
               "answer": "separation",
               "options": [
                 "förbränning",
@@ -24933,15 +24933,15 @@
               "explanation": "Rätt begrepp: separation. Att skilja ämnen i en blandning åt med en metod kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b4-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 6: Du ska förklara detta för en klasskamrat: Att skilja ämnen i en blandning åt med en metod kallas … Vilket begrepp menas?",
+                "question": "Att skilja ämnen i en blandning åt med en metod kallas … Vilket begrepp menas?",
                 "answer": "separation",
                 "options": [
                   "förbränning",
@@ -24953,12 +24953,12 @@
                 "explanation": "Rätt begrepp: separation. Att skilja ämnen i en blandning åt med en metod kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b4-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 7: Vilket ämnesord beskriver följande? Att skilja ämnen i en blandning åt med en metod kallas …",
+                "question": "Att skilja ämnen i en blandning åt med en metod kallas …",
                 "answer": "separation",
                 "options": [
                   "fotosyntes",
@@ -24970,12 +24970,12 @@
                 "explanation": "Rätt begrepp: separation. Att skilja ämnen i en blandning åt med en metod kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b4-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 8: Välj rätt begrepp. Att skilja ämnen i en blandning åt med en metod kallas …",
+                "question": "Att skilja ämnen i en blandning åt med en metod kallas …",
                 "answer": "separation",
                 "options": [
                   "fotosyntes",
@@ -24987,12 +24987,12 @@
                 "explanation": "Rätt begrepp: separation. Att skilja ämnen i en blandning åt med en metod kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b4-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 9: Vilket ord hör ihop med beskrivningen? Att skilja ämnen i en blandning åt med en metod kallas …",
+                "question": "Att skilja ämnen i en blandning åt med en metod kallas …",
                 "answer": "separation",
                 "options": [
                   "korrosion",
@@ -25004,12 +25004,12 @@
                 "explanation": "Rätt begrepp: separation. Att skilja ämnen i en blandning åt med en metod kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b4-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 4, fråga 10: Vilket begrepp passar beskrivningen: Kol, olja och naturgas räknas som ….",
+                "question": "Kol, olja och naturgas räknas som ….",
                 "answer": "fossila bränslen",
                 "options": [
                   "metaller",
@@ -25021,8 +25021,8 @@
                 "explanation": "Rätt begrepp: fossila bränslen. Kol, olja och naturgas räknas som …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b4-q10"
               }
             ],
@@ -25040,7 +25040,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 1: Du ska förklara detta för en klasskamrat: Kol, olja och naturgas räknas som … Vilket begrepp menas?",
+              "question": "Kol, olja och naturgas räknas som … Vilket begrepp menas?",
               "answer": "fossila bränslen",
               "options": [
                 "lösningsmedel",
@@ -25052,12 +25052,12 @@
               "explanation": "Rätt begrepp: fossila bränslen. Kol, olja och naturgas räknas som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b5-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 2: Vilket ämnesord beskriver följande? Kol, olja och naturgas räknas som …",
+              "question": "Kol, olja och naturgas räknas som …",
               "answer": "fossila bränslen",
               "options": [
                 "fossila bränslen",
@@ -25069,12 +25069,12 @@
               "explanation": "Rätt begrepp: fossila bränslen. Kol, olja och naturgas räknas som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b5-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 3: Välj rätt begrepp. Kol, olja och naturgas räknas som …",
+              "question": "Kol, olja och naturgas räknas som …",
               "answer": "fossila bränslen",
               "options": [
                 "metaller",
@@ -25086,12 +25086,12 @@
               "explanation": "Rätt begrepp: fossila bränslen. Kol, olja och naturgas räknas som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b5-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 4: Vilket ord hör ihop med beskrivningen? Kol, olja och naturgas räknas som …",
+              "question": "Kol, olja och naturgas räknas som …",
               "answer": "fossila bränslen",
               "options": [
                 "fossila bränslen",
@@ -25103,12 +25103,12 @@
               "explanation": "Rätt begrepp: fossila bränslen. Kol, olja och naturgas räknas som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b5-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 5: Vilket begrepp passar beskrivningen: Att återanvända material kan minska behovet av nya råvaror och stödja ett ….",
+              "question": "Att återanvända material kan minska behovet av nya råvaror och stödja ett ….",
               "answer": "kretslopp",
               "options": [
                 "grundämne",
@@ -25120,15 +25120,15 @@
               "explanation": "Rätt begrepp: kretslopp. Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "chemistry-subject-audit-2026-12",
               "id": "supp-kemi-g6-b5-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 6: Du ska förklara detta för en klasskamrat: Att återanvända material kan minska behovet av nya råvaror och stödja ett … Vilket begrepp menas?",
+                "question": "Att återanvända material kan minska behovet av nya råvaror och stödja ett … Vilket begrepp menas?",
                 "answer": "kretslopp",
                 "options": [
                   "kretslopp",
@@ -25140,12 +25140,12 @@
                 "explanation": "Rätt begrepp: kretslopp. Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b5-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 7: Vilket ämnesord beskriver följande? Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
+                "question": "Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
                 "answer": "kretslopp",
                 "options": [
                   "pH-värde",
@@ -25157,12 +25157,12 @@
                 "explanation": "Rätt begrepp: kretslopp. Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b5-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 8: Välj rätt begrepp. Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
+                "question": "Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
                 "answer": "kretslopp",
                 "options": [
                   "kretslopp",
@@ -25174,12 +25174,12 @@
                 "explanation": "Rätt begrepp: kretslopp. Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b5-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 9: Vilket ord hör ihop med beskrivningen? Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
+                "question": "Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
                 "answer": "kretslopp",
                 "options": [
                   "filter",
@@ -25191,12 +25191,12 @@
                 "explanation": "Rätt begrepp: kretslopp. Att återanvända material kan minska behovet av nya råvaror och stödja ett …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b5-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Kemi, del 5, fråga 10: Vilket begrepp beskrivs? En mycket liten byggsten som grundämnen består av är en …",
+                "question": "En mycket liten byggsten som grundämnen består av är en …",
                 "answer": "atom",
                 "options": [
                   "cell",
@@ -25208,8 +25208,8 @@
                 "explanation": "Rätt svar är atom. Beskrivningen handlar om begreppet atom.",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "chemistry-subject-audit-2026-12",
                 "id": "supp-kemi-g6-b5-q10"
               }
             ],
