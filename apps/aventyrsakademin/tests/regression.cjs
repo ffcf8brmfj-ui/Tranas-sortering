@@ -136,6 +136,33 @@ assert.deepEqual([0,1,2,3].map(i=>religionNew.filter(q=>q.correctIndex===i).leng
 const otherReligionKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].filter(q=>sid!=='religion'||!q.source?.startsWith('new-authored-draft-2.32')).map(q=>questionKey(q.question)))));
 for(const q of religionNew)assert(!otherReligionKeys.has(questionKey(q.question)),q.question);
 
+// Civics 2.33: rebuild recurring templates, preserve level identifiers/order and append a level per grade.
+const civicsOriginalIds=[["samhällskunskap-block-1","samhällskunskap-block-2","samhallskunskap-block-3","samhallskunskap-block-4","samhallskunskap-block-5","samhallskunskap-block-6","samhallskunskap-block-7","samhallskunskap-block-8","samhallskunskap-block-9"],["samhallskunskap-block-10","samhallskunskap-block-11","samhallskunskap-block-12","samhallskunskap-block-13","samhallskunskap-block-14","samhallskunskap-block-15","samhallskunskap-block-16"],["samhallskunskap-block-17","samhallskunskap-block-18","samhallskunskap-block-19","samhallskunskap-block-20","samhallskunskap-block-21","samhallskunskap-block-22","samhallskunskap-block-23"]];
+const civicsOldQuestionIds=new Set(["samhällskunskap-1-p1","samhällskunskap-1-p2","samhällskunskap-1-p3","samhällskunskap-1-p4","samhällskunskap-1-p5","samhällskunskap-1-p6","samhällskunskap-1-p7","samhällskunskap-1-p8","samhällskunskap-2-p1","samhällskunskap-2-p2","samhällskunskap-2-p3","samhällskunskap-2-p4","samhällskunskap-2-p5","samhällskunskap-2-p6","samhällskunskap-2-p7","samhällskunskap-2-p8","samhallskunskap-3-p1","samhallskunskap-3-p2","samhallskunskap-3-p3","samhallskunskap-3-p4","samhallskunskap-3-p5","samhallskunskap-3-p6","samhallskunskap-3-p7","samhallskunskap-3-p8","samhallskunskap-3-p9","samhallskunskap-3-p10","samhallskunskap-4-p1","samhallskunskap-4-p2","samhallskunskap-4-p3","samhallskunskap-4-p4","samhallskunskap-4-p5","samhallskunskap-4-p6","samhallskunskap-4-p7","samhallskunskap-4-p8","samhallskunskap-4-p9","samhallskunskap-4-p10","samhallskunskap-5-p1","samhallskunskap-5-p2","samhallskunskap-5-p3","samhallskunskap-5-p4","samhallskunskap-5-p5","samhallskunskap-5-p6","samhallskunskap-5-p7","samhallskunskap-5-p8","samhallskunskap-5-p9","samhallskunskap-5-p10","samhallskunskap-6-p1","samhallskunskap-6-p2","samhallskunskap-6-p3","samhallskunskap-6-p4","samhallskunskap-6-p5","samhallskunskap-6-p6","samhallskunskap-6-p7","samhallskunskap-6-p8","samhallskunskap-6-p9","samhallskunskap-6-p10","samhallskunskap-7-p1","samhallskunskap-7-p2","samhallskunskap-7-p3","samhallskunskap-7-p4","samhallskunskap-7-p5","samhallskunskap-7-p6","samhallskunskap-7-p7","samhallskunskap-7-p8","samhallskunskap-7-p9","samhallskunskap-7-p10","samhallskunskap-8-p1","samhallskunskap-8-p2","samhallskunskap-8-p3","samhallskunskap-8-p4","samhallskunskap-8-p5","samhallskunskap-8-p6","samhallskunskap-8-p7","samhallskunskap-8-p8","samhallskunskap-8-p9","samhallskunskap-9-p1","samhallskunskap-9-p2","samhallskunskap-9-p3","samhallskunskap-9-p4","samhallskunskap-9-p5","samhallskunskap-9-p6","samhallskunskap-9-p7","samhallskunskap-9-p8","samhallskunskap-9-p9","samhallskunskap-9-p10","samhallskunskap-10-p1","samhallskunskap-10-p2","samhallskunskap-10-p3","samhallskunskap-10-p4","samhallskunskap-10-p5","samhallskunskap-10-p6","samhallskunskap-10-p7","samhallskunskap-10-p8","samhallskunskap-10-p9","samhallskunskap-10-p10","samhallskunskap-11-p1","samhallskunskap-11-p2","samhallskunskap-11-p3","samhallskunskap-11-p4","samhallskunskap-11-p5","samhallskunskap-11-p6","samhallskunskap-11-p7","samhallskunskap-11-p8","samhallskunskap-11-p9","samhallskunskap-11-p10","samhallskunskap-12-p1","samhallskunskap-12-p2","samhallskunskap-12-p3","samhallskunskap-12-p4","samhallskunskap-12-p5","samhallskunskap-12-p6","samhallskunskap-12-p7","samhallskunskap-12-p8","samhallskunskap-12-p9","samhallskunskap-13-p1","samhallskunskap-13-p2","samhallskunskap-13-p3","samhallskunskap-13-p4","samhallskunskap-13-p5","samhallskunskap-13-p6","samhallskunskap-13-p7","samhallskunskap-13-p8","samhallskunskap-13-p9","samhallskunskap-13-p10","samhallskunskap-14-p1","samhallskunskap-14-p2","samhallskunskap-14-p3","samhallskunskap-14-p4","samhallskunskap-14-p5","samhallskunskap-14-p6","samhallskunskap-14-p7","samhallskunskap-14-p8","samhallskunskap-14-p9","samhallskunskap-14-p10","samhallskunskap-15-p1","samhallskunskap-15-p2","samhallskunskap-15-p3","samhallskunskap-15-p4","samhallskunskap-15-p5","samhallskunskap-15-p6","samhallskunskap-15-p7","samhallskunskap-15-p8","samhallskunskap-15-p9","samhallskunskap-15-p10","samhallskunskap-16-p1","samhallskunskap-16-p2","samhallskunskap-16-p3","samhallskunskap-16-p4","samhallskunskap-16-p5","samhallskunskap-16-p6","samhallskunskap-16-p7","samhallskunskap-16-p8","samhallskunskap-16-p9","samhallskunskap-16-p10","samhallskunskap-17-p1","samhallskunskap-17-p2","samhallskunskap-17-p3","samhallskunskap-17-p4","samhallskunskap-17-p5","samhallskunskap-17-p6","samhallskunskap-17-p7","samhallskunskap-17-p8","samhallskunskap-17-p9","samhallskunskap-17-p10","samhallskunskap-18-p1","samhallskunskap-18-p2","samhallskunskap-18-p3","samhallskunskap-18-p4","samhallskunskap-18-p5","samhallskunskap-18-p6","samhallskunskap-18-p7","samhallskunskap-18-p8","samhallskunskap-18-p9","samhallskunskap-18-p10","samhallskunskap-19-p1","samhallskunskap-19-p2","samhallskunskap-19-p3","samhallskunskap-19-p4","samhallskunskap-19-p5","samhallskunskap-19-p6","samhallskunskap-19-p7","samhallskunskap-19-p8","samhallskunskap-19-p9","samhallskunskap-19-p10","samhallskunskap-20-p1","samhallskunskap-20-p2","samhallskunskap-20-p3","samhallskunskap-20-p4","samhallskunskap-20-p5","samhallskunskap-20-p6","samhallskunskap-20-p7","samhallskunskap-20-p8","samhallskunskap-20-p9","samhallskunskap-20-p10","samhallskunskap-21-p1","samhallskunskap-21-p2","samhallskunskap-21-p3","samhallskunskap-21-p4","samhallskunskap-21-p5","samhallskunskap-21-p6","samhallskunskap-21-p7","samhallskunskap-21-p8","samhallskunskap-21-p9","samhallskunskap-21-p10","samhallskunskap-22-p1","samhallskunskap-22-p2","samhallskunskap-22-p3","samhallskunskap-22-p4","samhallskunskap-22-p5","samhallskunskap-22-p6","samhallskunskap-22-p7","samhallskunskap-22-p8","samhallskunskap-22-p9","samhallskunskap-22-p10","samhallskunskap-23-p1","samhallskunskap-23-p2","samhallskunskap-23-p3","samhallskunskap-23-p4","samhallskunskap-23-p5","samhallskunskap-23-p6","samhallskunskap-23-p7","samhallskunskap-23-p8","samhallskunskap-23-p9","samhallskunskap-23-p10"]);
+const civicsExpIds=['samhallskunskap-block-24','samhallskunskap-block-25','samhallskunskap-block-26'];
+const civicsBlocks=bank.subjects.samhallskunskap.blocks;
+const civicsQs=civicsBlocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+for(const [i,[grade,levels,replaced,added,questions]] of [[3,10,85,25,110],[5,8,69,19,88],[6,8,70,18,88]].entries()){
+ const blocks=civicsBlocks.filter(b=>b.grade===grade);
+ assert.deepEqual(blocks.slice(0,civicsOriginalIds[i].length).map(b=>b.id),civicsOriginalIds[i]);
+ assert.equal(blocks[civicsOriginalIds[i].length].id,civicsExpIds[i]);
+ assert.equal(blocks.length,levels);
+ assert.equal(new Set(blocks.map(b=>b.title)).size,levels);
+ const qs=blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ assert.equal(qs.length,questions);
+ assert.equal(new Set(qs.map(q=>conceptKey(q.question))).size,qs.length);
+ assert.equal(qs.filter(q=>q.source==='new-authored-draft-2.33').length,replaced);
+ assert.equal(qs.filter(q=>['new-authored-draft-2.33-addition','new-authored-draft-2.33-expansion'].includes(q.source)).length,added);
+ for(const b of blocks){assert.equal(b.practiceQuestions.length,11);assert.equal(b.diagnostic.questions.length,0);assert.equal(b.lgr22Alignment.syllabusCode,'GRGRSAM01');for(const q of b.practiceQuestions){
+ assert.equal(q.grade,grade);assert.equal(q.options.length,4);assert.equal(new Set(q.options.map(questionKey)).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.trim());assert.equal(q.lgr22ReviewStatus,'provisional_teacher_review_required');assert(!civicsOldQuestionIds.has(q.id));if(q.source==='new-authored-draft-2.33')assert(civicsOldQuestionIds.has(q.id.replace(/-r33$/,'')));}}
+}
+assert.equal(civicsQs.length,286);
+assert.equal(new Set(civicsQs.map(q=>q.id)).size,286);
+assert.equal(new Set(civicsQs.map(q=>questionKey(q.question))).size,286);
+assert.deepEqual([0,1,2,3].map(i=>civicsQs.filter(q=>q.correctIndex===i).length),[72,72,71,71]);
+const otherCivicsKeys=new Set(Object.entries(bank.subjects).filter(([sid])=>sid!=='samhallskunskap').flatMap(([,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].map(q=>questionKey(q.question)))));
+for(const q of civicsQs)assert(!otherCivicsKeys.has(questionKey(q.question)),q.question);
+
 async function boot(file,stored=null){
  const nodes=new Map(),storage=new Map(stored?[['aventyrsakademin-block-v1',JSON.stringify(stored)]]:[]),timers=new Map();let sequence=0;
  class Node {
@@ -221,6 +248,23 @@ async function boot(file,stored=null){
  assert.equal(relReload.run('player().stars'),10);
  assert.deepEqual(relReload.state().profiles['9'].progress.religion.history,relSnapshot.profiles['9'].progress.religion.history);
  assert.deepEqual(relReload.state().profiles['9'].progress.religion.questionSet,relSnapshot.profiles['9'].progress.religion.questionSet);
+
+ // Legacy civics session: the replaced question snapshot and personal learning results survive.
+ const oldCiv=await boot(path.join(appDir,'index.html')),ocr=oldCiv.run;
+ ocr("data.active='9';data.subject='samhallskunskap';renderAll();showQuestion();progress().questionIndex=1;player().stars=15;player().total=20;player().correct=15");
+ const civSnapshot=oldCiv.state();
+ const legacyCiv={"question":"Vilken uppgift har Sveriges riksdag?","answer":"Besluta om lagar och statens budget","options":["Besluta om lagar och statens budget","Leda varje skola direkt","Döma i alla brottmål","Bestämma vädret"],"correctIndex":0,"explanation":"Riksdagen stiftar lagar och beslutar om statsbudgeten.","grade":3,"difficulty":1,"reviewStatus":"awaiting_teacher_review","source":"new-authored-draft","id":"samhällskunskap-1-p2","lgr22Focus":"Beslutsfattande och politiska idéer","lgr22ReviewStatus":"provisional_teacher_review_required"};
+ const civProgress=civSnapshot.profiles['9'].progress.samhallskunskap;
+ civProgress.questionSet.questions[1]=legacyCiv;
+ civProgress.history.push({id:legacyCiv.id,textKey:questionKey(legacyCiv.question),ok:true,answer:legacyCiv.answer,sourceTopic:'Demokrati – beslut och påverkan'});
+ const civReload=await boot(path.join(appDir,'index.html'),civSnapshot);
+ assert.equal(civReload.run('currentQuestion.question'),legacyCiv.question);
+ assert.equal(civReload.run('currentQuestion.answer'),legacyCiv.answer);
+ assert.equal(civReload.run('progress().questionIndex'),1);
+ assert.equal(civReload.run('player().stars'),15);
+ assert.equal(civReload.run('player().total'),20);
+ assert.deepEqual(civReload.state().profiles['9'].progress.samhallskunskap.history,civProgress.history);
+ assert.deepEqual(civReload.state().profiles['9'].progress.samhallskunskap.questionSet,civProgress.questionSet);
 
  // Journey model and knowledge map: actual progress only, no storage mutation.
  const initial=JSON.stringify(t.state());
