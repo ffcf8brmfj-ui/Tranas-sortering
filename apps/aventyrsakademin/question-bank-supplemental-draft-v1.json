@@ -16873,15 +16873,15 @@
             },
             {
               "question": "Extraövning åk 3, ämne Biologi, del 1, fråga 5: Vad behöver de flesta gröna växter för att växa?",
-              "answer": "Enbart syre utan ljus",
+              "answer": "Ljus och vatten samt koldioxid och näringsämnen",
               "options": [
                 "Bara mörker",
-                "Enbart syre utan ljus",
+                "Ljus, vatten och koldioxid samt näringsämnen",
                 "Bara sand utan vatten",
                 "Ljus och vatten samt koldioxid och näringsämnen"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är Enbart syre utan ljus.",
+              "correctIndex": 3,
+              "explanation": "Gröna växter behöver ljus, vatten och koldioxid för fotosyntesen samt mineralämnen för tillväxt.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -16909,7 +16909,7 @@
                 "id": "supp-biologi-g3-b1-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 1, fråga 7: Vilket begrepp passar beskrivningen: Processen där växter använder ljus för att bilda socker kallas ….",
+                "question": "En växt står i solljus och bildar socker. Vilken process pågår?",
                 "answer": "fotosyntes",
                 "options": [
                   "avdunstning",
@@ -16926,7 +16926,7 @@
                 "id": "supp-biologi-g3-b1-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 1, fråga 8: Du ska förklara detta för en klasskamrat: Processen där växter använder ljus för att bilda socker kallas … Vilket begrepp menas?",
+                "question": "Vilken process använder växter för att bilda socker med hjälp av ljus?",
                 "answer": "fotosyntes",
                 "options": [
                   "fotosyntes",
@@ -16943,7 +16943,7 @@
                 "id": "supp-biologi-g3-b1-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 1, fråga 9: Vilket ämnesord beskriver följande? Processen där växter använder ljus för att bilda socker kallas …",
+                "question": "Vad kallas växters process där ljusenergi används för att bilda socker?",
                 "answer": "fotosyntes",
                 "options": [
                   "förbränning",
@@ -16960,7 +16960,7 @@
                 "id": "supp-biologi-g3-b1-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 1, fråga 10: Välj rätt begrepp. Processen där växter använder ljus för att bilda socker kallas …",
+                "question": "En grön växt använder vatten, koldioxid och ljus. Vilken process beskriver det?",
                 "answer": "fotosyntes",
                 "options": [
                   "förbränning",
@@ -16991,7 +16991,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 1: Vilket ord hör ihop med beskrivningen? Processen där växter använder ljus för att bilda socker kallas …",
+              "question": "En växt står i solljus och bildar socker. Vilken process pågår?",
               "answer": "fotosyntes",
               "options": [
                 "förbränning",
@@ -17008,7 +17008,7 @@
               "id": "supp-biologi-g3-b2-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 2: Vilket begrepp passar beskrivningen: När pollen förs till en blommas pistill sker ….",
+              "question": "Ett bi flyttar pollen från en blomma till en annan. Vad kallas processen?",
               "answer": "pollinering",
               "options": [
                 "andning",
@@ -17025,7 +17025,7 @@
               "id": "supp-biologi-g3-b2-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 3: Du ska förklara detta för en klasskamrat: När pollen förs till en blommas pistill sker … Vilket begrepp menas?",
+              "question": "Vilken process hjälper en blomma när pollen förs till pistillens märke?",
               "answer": "pollinering",
               "options": [
                 "pollinering",
@@ -17042,7 +17042,7 @@
               "id": "supp-biologi-g3-b2-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 4: Vilket ämnesord beskriver följande? När pollen förs till en blommas pistill sker …",
+              "question": "Vad heter det när pollen förs till en blommas pistill?",
               "answer": "pollinering",
               "options": [
                 "nedbrytning",
@@ -17059,7 +17059,7 @@
               "id": "supp-biologi-g3-b2-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 5: Välj rätt begrepp. När pollen förs till en blommas pistill sker …",
+              "question": "En insekt besöker blommor och flyttar pollen. Vad hjälper den till med?",
               "answer": "pollinering",
               "options": [
                 "pollinering",
@@ -17079,7 +17079,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 6: Vilket ord hör ihop med beskrivningen? När pollen förs till en blommas pistill sker …",
+                "question": "Ett bi flyttar pollen från en blomma till en annan. Vad kallas processen?",
                 "answer": "pollinering",
                 "options": [
                   "groning",
@@ -17096,7 +17096,7 @@
                 "id": "supp-biologi-g3-b2-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 7: Vilket begrepp passar beskrivningen: Ett djur som jagar och äter andra djur är ett ….",
+                "question": "En räv jagar en hare för att äta den. Vad kallas räven i relationen?",
                 "answer": "rovdjur",
                 "options": [
                   "växtätare",
@@ -17113,7 +17113,7 @@
                 "id": "supp-biologi-g3-b2-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 8: Du ska förklara detta för en klasskamrat: Ett djur som jagar och äter andra djur är ett … Vilket begrepp menas?",
+                "question": "Vilket ord passar ett djur som fångar och äter andra djur?",
                 "answer": "rovdjur",
                 "options": [
                   "växtätare",
@@ -17130,7 +17130,7 @@
                 "id": "supp-biologi-g3-b2-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 9: Vilket ämnesord beskriver följande? Ett djur som jagar och äter andra djur är ett …",
+                "question": "En uggla jagar en mus. Vilken typ av djur är ugglan i detta exempel?",
                 "answer": "rovdjur",
                 "options": [
                   "producent",
@@ -17147,7 +17147,7 @@
                 "id": "supp-biologi-g3-b2-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 2, fråga 10: Välj rätt begrepp. Ett djur som jagar och äter andra djur är ett …",
+                "question": "Vad kallas ett djur som får sin föda genom att jaga andra djur?",
                 "answer": "rovdjur",
                 "options": [
                   "nedbrytare",
@@ -17178,7 +17178,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 1: Vilket ord hör ihop med beskrivningen? Ett djur som jagar och äter andra djur är ett …",
+              "question": "En räv jagar en hare för att äta den. Vad kallas räven i relationen?",
               "answer": "rovdjur",
               "options": [
                 "producent",
@@ -17195,7 +17195,7 @@
               "id": "supp-biologi-g3-b3-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 2: Vilket begrepp passar beskrivningen: Ett djur som främst äter växter är en ….",
+              "question": "En älg äter blad och gräs. Vilken typ av djur är älgen?",
               "answer": "växtätare",
               "options": [
                 "växtätare",
@@ -17212,7 +17212,7 @@
               "id": "supp-biologi-g3-b3-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 3: Du ska förklara detta för en klasskamrat: Ett djur som främst äter växter är en … Vilket begrepp menas?",
+              "question": "Vilket ord beskriver ett djur som främst äter växter?",
               "answer": "växtätare",
               "options": [
                 "nedbrytare",
@@ -17229,7 +17229,7 @@
               "id": "supp-biologi-g3-b3-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 4: Vilket ämnesord beskriver följande? Ett djur som främst äter växter är en …",
+              "question": "En larv äter blad från en växt. Vilken födogrupp hör larven till?",
               "answer": "växtätare",
               "options": [
                 "växtätare",
@@ -17246,7 +17246,7 @@
               "id": "supp-biologi-g3-b3-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 5: Välj rätt begrepp. Ett djur som främst äter växter är en …",
+              "question": "Vad kallas djur som har växter som viktig del av sin föda?",
               "answer": "växtätare",
               "options": [
                 "svamp",
@@ -17266,7 +17266,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 6: Vilket ord hör ihop med beskrivningen? Ett djur som främst äter växter är en …",
+                "question": "En älg äter blad och gräs. Vilken typ av djur är älgen?",
                 "answer": "växtätare",
                 "options": [
                   "växtätare",
@@ -17283,7 +17283,7 @@
                 "id": "supp-biologi-g3-b3-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 7: Vilket begrepp passar beskrivningen: Organismer som hör till samma typ enligt biologisk indelning tillhör en ….",
+                "question": "En grupp organismer har gemensamma kännetecken och kan fortplanta sig med varandra. Vad kallas gruppen?",
                 "answer": "art",
                 "options": [
                   "årstid",
@@ -17300,7 +17300,7 @@
                 "id": "supp-biologi-g3-b3-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 8: Du ska förklara detta för en klasskamrat: Organismer som hör till samma typ enligt biologisk indelning tillhör en … Vilket begrepp menas?",
+                "question": "Vad kallas en biologisk grupp som exempelvis rävar tillhör?",
                 "answer": "art",
                 "options": [
                   "årstid",
@@ -17317,7 +17317,7 @@
                 "id": "supp-biologi-g3-b3-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 9: Vilket ämnesord beskriver följande? Organismer som hör till samma typ enligt biologisk indelning tillhör en …",
+                "question": "Vilket begrepp använder biologer för en sådan grupp som vargar tillhör?",
                 "answer": "art",
                 "options": [
                   "cell",
@@ -17334,7 +17334,7 @@
                 "id": "supp-biologi-g3-b3-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 3, fråga 10: Välj rätt begrepp. Organismer som hör till samma typ enligt biologisk indelning tillhör en …",
+                "question": "Vilket ord beskriver en grupp organismer med många gemensamma biologiska kännetecken?",
                 "answer": "art",
                 "options": [
                   "art",
@@ -17365,7 +17365,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 4, fråga 1: Vilket ord hör ihop med beskrivningen? Organismer som hör till samma typ enligt biologisk indelning tillhör en …",
+              "question": "En grupp organismer har gemensamma kännetecken och kan fortplanta sig med varandra. Vad kallas gruppen?",
               "answer": "art",
               "options": [
                 "cell",
@@ -17382,7 +17382,7 @@
               "id": "supp-biologi-g3-b4-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 4, fråga 2: Vilket begrepp beskrivs? Processen där växter använder ljus för att bilda socker kallas …",
+              "question": "Vilken process använder växter för att bilda socker med hjälp av ljus?",
               "answer": "fotosyntes",
               "options": [
                 "fotosyntes",
@@ -17399,7 +17399,7 @@
               "id": "supp-biologi-g3-b4-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 4, fråga 3: Vilket begrepp beskrivs? När pollen förs till en blommas pistill sker …",
+              "question": "Vilken process hjälper en blomma när pollen förs till pistillens märke?",
               "answer": "pollinering",
               "options": [
                 "groning",
@@ -17416,7 +17416,7 @@
               "id": "supp-biologi-g3-b4-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 4, fråga 4: Vilket begrepp beskrivs? Ett djur som jagar och äter andra djur är ett …",
+              "question": "Vilket ord passar ett djur som fångar och äter andra djur?",
               "answer": "rovdjur",
               "options": [
                 "nedbrytare",
@@ -17433,7 +17433,7 @@
               "id": "supp-biologi-g3-b4-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Biologi, del 4, fråga 5: Vilket begrepp beskrivs? Ett djur som främst äter växter är en …",
+              "question": "Vilket ord beskriver ett djur som främst äter växter?",
               "answer": "växtätare",
               "options": [
                 "växtätare",
@@ -17453,7 +17453,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Biologi, del 4, fråga 6: Vilket begrepp beskrivs? Organismer som hör till samma typ enligt biologisk indelning tillhör en …",
+                "question": "Vad kallas en biologisk grupp som exempelvis rävar tillhör?",
                 "answer": "art",
                 "options": [
                   "årstid",
@@ -17595,7 +17595,7 @@
                 "Bara sand utan vatten"
               ],
               "correctIndex": 1,
-              "explanation": "Växter använder ljus i fotosyntesen och behöver även vatten och näringsämnen.",
+              "explanation": "Gröna växter behöver ljus, vatten och koldioxid för fotosyntesen samt mineralämnen för tillväxt.",
               "grade": 3,
               "difficulty": 3,
               "reviewStatus": "pending_teacher_review",
@@ -17604,15 +17604,15 @@
             },
             {
               "question": "Extraövning åk 3, ämne Biologi, del 5, fråga 4: Vilken kroppsdel pumpar runt blodet?",
-              "answer": "Huden",
+              "answer": "Hjärtat",
               "options": [
                 "Hjärtat",
                 "Huden",
                 "Magsäcken",
                 "Lungan"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt svar är Huden.",
+              "correctIndex": 0,
+              "explanation": "Hjärtat pumpar blod genom blodkärlen.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
@@ -17828,14 +17828,14 @@
             "questions": [
               {
                 "question": "Extraövning åk 5, ämne Biologi, del 1, fråga 6: Vilken kroppsdel pumpar runt blodet?",
-                "answer": "Huden",
+                "answer": "Hjärtat",
                 "options": [
                   "Magsäcken",
                   "Lungan",
                   "Hjärtat",
                   "Huden"
                 ],
-                "correctIndex": 3,
+                "correctIndex": 2,
                 "explanation": "Hjärtat pumpar blod genom blodkärlen.",
                 "grade": 5,
                 "difficulty": null,
@@ -17845,15 +17845,15 @@
               },
               {
                 "question": "Extraövning åk 5, ämne Biologi, del 1, fråga 7: Vad behöver de flesta gröna växter för att växa?",
-                "answer": "Enbart syre utan ljus",
+                "answer": "Ljus och vatten samt koldioxid och näringsämnen",
                 "options": [
                   "Bara mörker",
                   "Bara sand utan vatten",
                   "Ljus och vatten samt koldioxid och näringsämnen",
-                  "Enbart syre utan ljus"
+                  "Ljus, vatten och koldioxid samt näringsämnen"
                 ],
-                "correctIndex": 3,
-                "explanation": "Växter använder ljus i fotosyntesen och behöver vatten och näringsämnen.",
+                "correctIndex": 2,
+                "explanation": "Gröna växter behöver ljus, vatten och koldioxid för fotosyntesen samt mineralämnen för tillväxt.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
@@ -17878,7 +17878,7 @@
                 "id": "supp-biologi-g5-b1-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 1, fråga 9: Vilket begrepp passar beskrivningen: Den minsta levande byggstenen i en organism kallas ….",
+                "question": "Vilken är den minsta levande byggstenen i människokroppen?",
                 "answer": "cell",
                 "options": [
                   "cell",
@@ -17895,7 +17895,7 @@
                 "id": "supp-biologi-g5-b1-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 1, fråga 10: Du ska förklara detta för en klasskamrat: Den minsta levande byggstenen i en organism kallas … Vilket begrepp menas?",
+                "question": "Vad kallas den grundläggande levande byggstenen i växter och djur?",
                 "answer": "cell",
                 "options": [
                   "vävnad alltid",
@@ -17926,7 +17926,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 1: Vilket ämnesord beskriver följande? Den minsta levande byggstenen i en organism kallas …",
+              "question": "Ett organ består av många små levande enheter. Vad heter en sådan enhet?",
               "answer": "cell",
               "options": [
                 "art",
@@ -17943,7 +17943,7 @@
               "id": "supp-biologi-g5-b2-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 2: Välj rätt begrepp. Den minsta levande byggstenen i en organism kallas …",
+              "question": "Vilket begrepp beskriver den minsta levande enheten i en organism?",
               "answer": "cell",
               "options": [
                 "art",
@@ -17960,7 +17960,7 @@
               "id": "supp-biologi-g5-b2-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 3: Vilket ord hör ihop med beskrivningen? Den minsta levande byggstenen i en organism kallas …",
+              "question": "Vilken är den minsta levande byggstenen i människokroppen?",
               "answer": "cell",
               "options": [
                 "organ",
@@ -17977,7 +17977,7 @@
               "id": "supp-biologi-g5-b2-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 4: Vilket begrepp passar beskrivningen: En kroppsdel med en särskild uppgift, som hjärtat, är ett ….",
+              "question": "Hjärtat har en särskild uppgift i kroppen. Vilken biologisk typ av kroppsdel är hjärtat?",
               "answer": "organ",
               "options": [
                 "näringskedja",
@@ -17994,7 +17994,7 @@
               "id": "supp-biologi-g5-b2-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 5: Du ska förklara detta för en klasskamrat: En kroppsdel med en särskild uppgift, som hjärtat, är ett … Vilket begrepp menas?",
+              "question": "Vad kallas en kroppsdel med en bestämd uppgift, exempelvis hjärtat?",
               "answer": "organ",
               "options": [
                 "art",
@@ -18014,7 +18014,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 6: Vilket ämnesord beskriver följande? En kroppsdel med en särskild uppgift, som hjärtat, är ett …",
+                "question": "Hjärta och lungor utför olika uppgifter. Vad kallas var och en av dem biologiskt?",
                 "answer": "organ",
                 "options": [
                   "art",
@@ -18031,7 +18031,7 @@
                 "id": "supp-biologi-g5-b2-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 7: Välj rätt begrepp. En kroppsdel med en särskild uppgift, som hjärtat, är ett …",
+                "question": "Vilket begrepp passar en kroppsdel som består av vävnader och har en särskild funktion?",
                 "answer": "organ",
                 "options": [
                   "cell",
@@ -18048,7 +18048,7 @@
                 "id": "supp-biologi-g5-b2-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 8: Vilket ord hör ihop med beskrivningen? En kroppsdel med en särskild uppgift, som hjärtat, är ett …",
+                "question": "Hjärtat har en särskild uppgift i kroppen. Vilken biologisk typ av kroppsdel är hjärtat?",
                 "answer": "organ",
                 "options": [
                   "cell",
@@ -18065,7 +18065,7 @@
                 "id": "supp-biologi-g5-b2-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 9: Vilket begrepp passar beskrivningen: Svampar och vissa smådjur som bryter ner dött material är ….",
+                "question": "Svampar bryter ner döda löv på marken. Vilken roll har de?",
                 "answer": "nedbrytare",
                 "options": [
                   "rovdjur",
@@ -18082,7 +18082,7 @@
                 "id": "supp-biologi-g5-b2-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 2, fråga 10: Du ska förklara detta för en klasskamrat: Svampar och vissa smådjur som bryter ner dött material är … Vilket begrepp menas?",
+                "question": "Vilka organismer hjälper till att bryta ner dött material i naturen?",
                 "answer": "nedbrytare",
                 "options": [
                   "pollinatörer",
@@ -18113,7 +18113,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 1: Vilket ämnesord beskriver följande? Svampar och vissa smådjur som bryter ner dött material är …",
+              "question": "En svamp växer på en död trädstam och bryter ner den. Vad kallas dess roll?",
               "answer": "nedbrytare",
               "options": [
                 "rovdjur",
@@ -18130,7 +18130,7 @@
               "id": "supp-biologi-g5-b3-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 2: Välj rätt begrepp. Svampar och vissa smådjur som bryter ner dött material är …",
+              "question": "Vad kallas organismer som bryter ner rester av döda växter och djur?",
               "answer": "nedbrytare",
               "options": [
                 "nedbrytare",
@@ -18147,7 +18147,7 @@
               "id": "supp-biologi-g5-b3-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 3: Vilket ord hör ihop med beskrivningen? Svampar och vissa smådjur som bryter ner dött material är …",
+              "question": "Svampar bryter ner döda löv på marken. Vilken roll har de?",
               "answer": "nedbrytare",
               "options": [
                 "pollinatörer",
@@ -18164,7 +18164,7 @@
               "id": "supp-biologi-g5-b3-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 4: Vilket begrepp passar beskrivningen: En egenskap som hjälper en organism att klara sin miljö kan vara en ….",
+              "question": "En isbjörns tjocka päls hjälper den att hålla värmen. Vad kan en sådan egenskap kallas?",
               "answer": "anpassning",
               "options": [
                 "artbildning alltid",
@@ -18181,7 +18181,7 @@
               "id": "supp-biologi-g5-b3-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 5: Du ska förklara detta för en klasskamrat: En egenskap som hjälper en organism att klara sin miljö kan vara en … Vilket begrepp menas?",
+              "question": "Vilket begrepp beskriver en egenskap som kan hjälpa en organism i dess miljö?",
               "answer": "anpassning",
               "options": [
                 "artbildning alltid",
@@ -18201,7 +18201,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 6: Vilket ämnesord beskriver följande? En egenskap som hjälper en organism att klara sin miljö kan vara en …",
+                "question": "En fågels näbb passar bra för att knäcka frön. Vad kan näbbformen vara ett exempel på?",
                 "answer": "anpassning",
                 "options": [
                   "näringskedja",
@@ -18218,7 +18218,7 @@
                 "id": "supp-biologi-g5-b3-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 7: Välj rätt begrepp. En egenskap som hjälper en organism att klara sin miljö kan vara en …",
+                "question": "Vad kallas en egenskap som kan öka chansen att klara sig i en viss miljö?",
                 "answer": "anpassning",
                 "options": [
                   "näringskedja",
@@ -18235,7 +18235,7 @@
                 "id": "supp-biologi-g5-b3-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 8: Vilket ord hör ihop med beskrivningen? En egenskap som hjälper en organism att klara sin miljö kan vara en …",
+                "question": "En isbjörns tjocka päls hjälper den att hålla värmen. Vad kan en sådan egenskap kallas?",
                 "answer": "anpassning",
                 "options": [
                   "cellkärna",
@@ -18252,7 +18252,7 @@
                 "id": "supp-biologi-g5-b3-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 9: Vilket begrepp passar beskrivningen: När maten bryts ner så kroppen kan ta upp näring sker ….",
+                "question": "Vad kallas processen där maten bryts ner så kroppen kan ta upp näring?",
                 "answer": "matsmältning",
                 "options": [
                   "matsmältning",
@@ -18269,7 +18269,7 @@
                 "id": "supp-biologi-g5-b3-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 3, fråga 10: Du ska förklara detta för en klasskamrat: När maten bryts ner så kroppen kan ta upp näring sker … Vilket begrepp menas?",
+                "question": "När maten bearbetas i mage och tarm sker vilken process?",
                 "answer": "matsmältning",
                 "options": [
                   "fotosyntes",
@@ -18300,7 +18300,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 1: Vilket ämnesord beskriver följande? När maten bryts ner så kroppen kan ta upp näring sker …",
+              "question": "Vilken process gör att näringsämnen i maten kan tas upp av kroppen?",
               "answer": "matsmältning",
               "options": [
                 "pollinering",
@@ -18317,7 +18317,7 @@
               "id": "supp-biologi-g5-b4-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 2: Välj rätt begrepp. När maten bryts ner så kroppen kan ta upp näring sker …",
+              "question": "Vad heter kroppens process för att bryta ner mat och ta upp näring?",
               "answer": "matsmältning",
               "options": [
                 "pollinering",
@@ -18334,7 +18334,7 @@
               "id": "supp-biologi-g5-b4-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 3: Vilket ord hör ihop med beskrivningen? När maten bryts ner så kroppen kan ta upp näring sker …",
+              "question": "Vad kallas processen där maten bryts ner så kroppen kan ta upp näring?",
               "answer": "matsmältning",
               "options": [
                 "andning endast",
@@ -18351,7 +18351,7 @@
               "id": "supp-biologi-g5-b4-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 4: Vilket begrepp passar beskrivningen: Systemet som transporterar blod i kroppen kallas ….",
+              "question": "Vilket system transporterar blod genom kroppen?",
               "answer": "blodomloppet",
               "options": [
                 "matspjälkningen",
@@ -18368,7 +18368,7 @@
               "id": "supp-biologi-g5-b4-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 5: Du ska förklara detta för en klasskamrat: Systemet som transporterar blod i kroppen kallas … Vilket begrepp menas?",
+              "question": "Hjärtat och blodkärlen samarbetar för att flytta blod. Vad kallas systemet?",
               "answer": "blodomloppet",
               "options": [
                 "nervsystemet",
@@ -18388,7 +18388,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 6: Vilket ämnesord beskriver följande? Systemet som transporterar blod i kroppen kallas …",
+                "question": "Vilket organsystem för syre och näringsämnen till kroppens celler via blodet?",
                 "answer": "blodomloppet",
                 "options": [
                   "nervsystemet",
@@ -18405,7 +18405,7 @@
                 "id": "supp-biologi-g5-b4-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 7: Välj rätt begrepp. Systemet som transporterar blod i kroppen kallas …",
+                "question": "Vad kallas systemet som cirkulerar blod genom kroppen?",
                 "answer": "blodomloppet",
                 "options": [
                   "skelettet",
@@ -18422,7 +18422,7 @@
                 "id": "supp-biologi-g5-b4-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 8: Vilket ord hör ihop med beskrivningen? Systemet som transporterar blod i kroppen kallas …",
+                "question": "Vilket system transporterar blod genom kroppen?",
                 "answer": "blodomloppet",
                 "options": [
                   "skelettet",
@@ -18439,7 +18439,7 @@
                 "id": "supp-biologi-g5-b4-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 9: Vilket begrepp passar beskrivningen: Systemet som tar emot och skickar signaler i kroppen är ….",
+                "question": "Vilket system förmedlar signaler mellan hjärnan och resten av kroppen?",
                 "answer": "nervsystemet",
                 "options": [
                   "blodomloppet",
@@ -18456,7 +18456,7 @@
                 "id": "supp-biologi-g5-b4-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 4, fråga 10: Du ska förklara detta för en klasskamrat: Systemet som tar emot och skickar signaler i kroppen är … Vilket begrepp menas?",
+                "question": "Du känner värme och drar undan handen. Vilket system hjälper till att skicka signaler?",
                 "answer": "nervsystemet",
                 "options": [
                   "hudlagret",
@@ -18487,7 +18487,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 1: Vilket ämnesord beskriver följande? Systemet som tar emot och skickar signaler i kroppen är …",
+              "question": "Vad kallas systemet som tar emot information och samordnar kroppens reaktioner?",
               "answer": "nervsystemet",
               "options": [
                 "blodomloppet",
@@ -18504,7 +18504,7 @@
               "id": "supp-biologi-g5-b5-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 2: Välj rätt begrepp. Systemet som tar emot och skickar signaler i kroppen är …",
+              "question": "Vilket system använder nerver för att skicka signaler i kroppen?",
               "answer": "nervsystemet",
               "options": [
                 "nervsystemet",
@@ -18521,7 +18521,7 @@
               "id": "supp-biologi-g5-b5-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 3: Vilket ord hör ihop med beskrivningen? Systemet som tar emot och skickar signaler i kroppen är …",
+              "question": "Vilket system förmedlar signaler mellan hjärnan och resten av kroppen?",
               "answer": "nervsystemet",
               "options": [
                 "hudlagret",
@@ -18538,7 +18538,7 @@
               "id": "supp-biologi-g5-b5-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 4: Vilket begrepp beskrivs? Den minsta levande byggstenen i en organism kallas …",
+              "question": "Vad kallas den grundläggande levande byggstenen i växter och djur?",
               "answer": "cell",
               "options": [
                 "art",
@@ -18555,7 +18555,7 @@
               "id": "supp-biologi-g5-b5-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 5: Vilket begrepp beskrivs? En kroppsdel med en särskild uppgift, som hjärtat, är ett …",
+              "question": "Vad kallas en kroppsdel med en bestämd uppgift, exempelvis hjärtat?",
               "answer": "organ",
               "options": [
                 "cell",
@@ -18575,7 +18575,7 @@
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 6: Vilket begrepp beskrivs? Svampar och vissa smådjur som bryter ner dött material är …",
+                "question": "Vilka organismer hjälper till att bryta ner dött material i naturen?",
                 "answer": "nedbrytare",
                 "options": [
                   "pollinatörer",
@@ -18592,7 +18592,7 @@
                 "id": "supp-biologi-g5-b5-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 7: Vilket begrepp beskrivs? En egenskap som hjälper en organism att klara sin miljö kan vara en …",
+                "question": "Vilket begrepp beskriver en egenskap som kan hjälpa en organism i dess miljö?",
                 "answer": "anpassning",
                 "options": [
                   "cellkärna",
@@ -18609,7 +18609,7 @@
                 "id": "supp-biologi-g5-b5-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 8: Vilket begrepp beskrivs? När maten bryts ner så kroppen kan ta upp näring sker …",
+                "question": "När maten bearbetas i mage och tarm sker vilken process?",
                 "answer": "matsmältning",
                 "options": [
                   "fotosyntes",
@@ -18626,7 +18626,7 @@
                 "id": "supp-biologi-g5-b5-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 9: Vilket begrepp beskrivs? Systemet som transporterar blod i kroppen kallas …",
+                "question": "Hjärtat och blodkärlen samarbetar för att flytta blod. Vad kallas systemet?",
                 "answer": "blodomloppet",
                 "options": [
                   "matspjälkningen",
@@ -18643,7 +18643,7 @@
                 "id": "supp-biologi-g5-b5-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Biologi, del 5, fråga 10: Vilket begrepp beskrivs? Systemet som tar emot och skickar signaler i kroppen är …",
+                "question": "Du känner värme och drar undan handen. Vilket system hjälper till att skicka signaler?",
                 "answer": "nervsystemet",
                 "options": [
                   "skelettet",
