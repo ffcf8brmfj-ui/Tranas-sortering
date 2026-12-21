@@ -19613,7 +19613,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 1: Vilken energikälla kommer från solen?",
+              "question": "Vilken energikälla kommer från solen?",
               "answer": "Solenergi",
               "options": [
                 "Solenergi",
@@ -19625,12 +19625,12 @@
               "explanation": "Solceller kan omvandla solens strålning till el.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b1-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 2: Vad gör tyngdkraften med en boll som släpps?",
+              "question": "Vad gör tyngdkraften med en boll som släpps?",
               "answer": "Drar den mot marken",
               "options": [
                 "Gör den osynlig",
@@ -19642,12 +19642,12 @@
               "explanation": "Jordens gravitation drar bollen mot marken.",
               "grade": 3,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b1-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 3: Vilket material leder vanligtvis elektricitet bäst?",
+              "question": "Vilket material leder vanligtvis elektricitet bäst?",
               "answer": "Koppar",
               "options": [
                 "Plast",
@@ -19659,12 +19659,12 @@
               "explanation": "Koppar är en metall som leder elektrisk ström bra.",
               "grade": 3,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b1-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 4: Vad händer med en skugga när ett föremål flyttas närmare en lampa?",
+              "question": "Vad händer med en skugga när ett föremål flyttas närmare en lampa?",
               "answer": "Den blir ofta större",
               "options": [
                 "Den påverkar inte ljuset",
@@ -19676,12 +19676,12 @@
               "explanation": "När föremålet kommer närmare ljuskällan kan skuggan bli större.",
               "grade": 3,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b1-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 5: Vilken energiform har en boll som rullar?",
+              "question": "Vilken energiform har en boll som rullar?",
               "answer": "Rörelseenergi",
               "options": [
                 "Bara kärnenergi",
@@ -19693,15 +19693,15 @@
               "explanation": "Föremål i rörelse har rörelseenergi.",
               "grade": 3,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b1-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 6: Vilken kraft bromsar en cykel när du använder bromsen?",
+                "question": "Vad gör att cykelns bromsar kan sakta ner hjulet?",
                 "answer": "Friktion",
                 "options": [
                   "Tyngdlöshet",
@@ -19713,12 +19713,12 @@
                 "explanation": "Friktion bromsar hjulet och omvandlar energi till värme.",
                 "grade": 3,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b1-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 7: Varför sprids ljud inte genom ett helt tomt vakuum?",
+                "question": "Vad kallas vibrationer som öronen kan uppfatta?",
                 "answer": "Ljud behöver ett material att spridas genom",
                 "options": [
                   "Vakuum förstärker alla ljud",
@@ -19730,12 +19730,12 @@
                 "explanation": "Ljudvågor behöver partiklar att spridas mellan.",
                 "grade": 3,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b1-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 8: Vad beskriver elektrisk effekt?",
+                "question": "Vad beskriver elektrisk effekt?",
                 "answer": "Hur snabbt energi används eller omvandlas",
                 "options": [
                   "Lampans färg",
@@ -19747,12 +19747,12 @@
                 "explanation": "Effekt är energi per tidsenhet och mäts i watt.",
                 "grade": 3,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b1-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 9: Vad händer med trycket om samma kraft fördelas över större yta?",
+                "question": "Vad händer med trycket om samma kraft fördelas över större yta?",
                 "answer": "Trycket minskar",
                 "options": [
                   "Trycket påverkas inte",
@@ -19764,12 +19764,12 @@
                 "explanation": "Tryck är kraft delat med area.",
                 "grade": 3,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b1-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 1, fråga 10: Vad händer med en metallstav när den värms upp?",
+                "question": "Vad händer med en metallstav när den värms upp?",
                 "answer": "Den utvidgas vanligtvis",
                 "options": [
                   "Den försvinner",
@@ -19781,8 +19781,8 @@
                 "explanation": "Många material utvidgas när temperaturen ökar.",
                 "grade": 3,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b1-q10"
               }
             ],
@@ -19800,7 +19800,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 1: Vilket begrepp passar beskrivningen: En påverkan som kan ändra rörelse eller form kallas en ….",
+              "question": "När du knuffar en leksaksbil och den börjar röra sig, vad har du använt?",
               "answer": "kraft",
               "options": [
                 "skugga",
@@ -19812,12 +19812,12 @@
               "explanation": "Rätt begrepp: kraft. En påverkan som kan ändra rörelse eller form kallas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b2-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 2: Du ska förklara detta för en klasskamrat: En påverkan som kan ändra rörelse eller form kallas en … Vilket begrepp menas?",
+              "question": "Vad kallas en påverkan som kan ändra ett föremåls rörelse eller form?",
               "answer": "kraft",
               "options": [
                 "kraft",
@@ -19829,12 +19829,12 @@
               "explanation": "Rätt begrepp: kraft. En påverkan som kan ändra rörelse eller form kallas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b2-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 3: Vilket ämnesord beskriver följande? En påverkan som kan ändra rörelse eller form kallas en …",
+              "question": "Du trycker ihop en mjuk boll. Vilket fysikbegrepp beskriver påverkan?",
               "answer": "kraft",
               "options": [
                 "temperatur",
@@ -19846,12 +19846,12 @@
               "explanation": "Rätt begrepp: kraft. En påverkan som kan ändra rörelse eller form kallas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b2-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 4: Välj rätt begrepp. En påverkan som kan ändra rörelse eller form kallas en …",
+              "question": "Vilket begrepp beskriver en knuff eller ett drag på ett föremål?",
               "answer": "kraft",
               "options": [
                 "kraft",
@@ -19863,12 +19863,12 @@
               "explanation": "Rätt begrepp: kraft. En påverkan som kan ändra rörelse eller form kallas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b2-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 5: Vilket ord hör ihop med beskrivningen? En påverkan som kan ändra rörelse eller form kallas en …",
+              "question": "När en boll ändrar fart efter en spark, vilken påverkan har ändrat rörelsen?",
               "answer": "kraft",
               "options": [
                 "blandning",
@@ -19880,15 +19880,15 @@
               "explanation": "Rätt begrepp: kraft. En påverkan som kan ändra rörelse eller form kallas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b2-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 6: Vilket begrepp passar beskrivningen: Motstånd när ytor glider mot varandra kallas ….",
+                "question": "Vad kallas motståndet när två ytor glider mot varandra?",
                 "answer": "friktion",
                 "options": [
                   "friktion",
@@ -19900,12 +19900,12 @@
                 "explanation": "Rätt begrepp: friktion. Motstånd när ytor glider mot varandra kallas …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b2-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 7: Du ska förklara detta för en klasskamrat: Motstånd när ytor glider mot varandra kallas … Vilket begrepp menas?",
+                "question": "Varför blir det svårare att skjuta en låda över en sträv matta än över is?",
                 "answer": "friktion",
                 "options": [
                   "ljud",
@@ -19917,12 +19917,12 @@
                 "explanation": "Rätt begrepp: friktion. Motstånd när ytor glider mot varandra kallas …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b2-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 8: Vilket ämnesord beskriver följande? Motstånd när ytor glider mot varandra kallas …",
+                "question": "Vilken kraft hjälper skorna att få grepp mot marken?",
                 "answer": "friktion",
                 "options": [
                   "friktion",
@@ -19934,12 +19934,12 @@
                 "explanation": "Rätt begrepp: friktion. Motstånd när ytor glider mot varandra kallas …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b2-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 9: Välj rätt begrepp. Motstånd när ytor glider mot varandra kallas …",
+                "question": "Vad bromsar rörelsen när du gnider händerna mot varandra?",
                 "answer": "friktion",
                 "options": [
                   "avdunstning",
@@ -19951,12 +19951,12 @@
                 "explanation": "Rätt begrepp: friktion. Motstånd när ytor glider mot varandra kallas …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b2-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 2, fråga 10: Vilket ord hör ihop med beskrivningen? Motstånd när ytor glider mot varandra kallas …",
+                "question": "Vad gör att cykelns bromsar kan sakta ner hjulet?",
                 "answer": "friktion",
                 "options": [
                   "avdunstning",
@@ -19968,8 +19968,8 @@
                 "explanation": "Rätt begrepp: friktion. Motstånd när ytor glider mot varandra kallas …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b2-q10"
               }
             ],
@@ -19987,7 +19987,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 1: Vilket begrepp passar beskrivningen: Vibrationer som vi kan höra kallas ….",
+              "question": "När en trumma vibrerar och du hör den, vad färdas till örat?",
               "answer": "ljud",
               "options": [
                 "ljud",
@@ -19999,12 +19999,12 @@
               "explanation": "Rätt begrepp: ljud. Vibrationer som vi kan höra kallas …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b3-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 2: Du ska förklara detta för en klasskamrat: Vibrationer som vi kan höra kallas … Vilket begrepp menas?",
+              "question": "Vilket fenomen uppstår när en gitarrsträng vibrerar och du hör tonen?",
               "answer": "ljud",
               "options": [
                 "ström",
@@ -20016,12 +20016,12 @@
               "explanation": "Rätt begrepp: ljud. Vibrationer som vi kan höra kallas …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b3-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 3: Vilket ämnesord beskriver följande? Vibrationer som vi kan höra kallas …",
+              "question": "Vad kallas det vi hör från en ringande klocka?",
               "answer": "ljud",
               "options": [
                 "ljud",
@@ -20033,12 +20033,12 @@
               "explanation": "Rätt begrepp: ljud. Vibrationer som vi kan höra kallas …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b3-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 4: Välj rätt begrepp. Vibrationer som vi kan höra kallas …",
+              "question": "Vilken sorts vågor gör att vi kan höra tal?",
               "answer": "ljud",
               "options": [
                 "värme",
@@ -20050,12 +20050,12 @@
               "explanation": "Rätt begrepp: ljud. Vibrationer som vi kan höra kallas …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b3-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 5: Vilket ord hör ihop med beskrivningen? Vibrationer som vi kan höra kallas …",
+              "question": "Vad kallas vibrationer som öronen kan uppfatta?",
               "answer": "ljud",
               "options": [
                 "ljud",
@@ -20067,15 +20067,15 @@
               "explanation": "Rätt begrepp: ljud. Vibrationer som vi kan höra kallas …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b3-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 6: Vilket begrepp passar beskrivningen: Det som gör att vi kan se föremål när det når ögat är ….",
+                "question": "Vad behöver nå ögonen för att vi ska kunna se ett föremål?",
                 "answer": "ljus",
                 "options": [
                   "friktion",
@@ -20087,12 +20087,12 @@
                 "explanation": "Rätt begrepp: ljus. Det som gör att vi kan se föremål när det når ögat är …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b3-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 7: Du ska förklara detta för en klasskamrat: Det som gör att vi kan se föremål när det når ögat är … Vilket begrepp menas?",
+                "question": "Vilken energiform kommer från en lampa och gör rummet synligt?",
                 "answer": "ljus",
                 "options": [
                   "ljus",
@@ -20104,12 +20104,12 @@
                 "explanation": "Rätt begrepp: ljus. Det som gör att vi kan se föremål när det når ögat är …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b3-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 8: Vilket ämnesord beskriver följande? Det som gör att vi kan se föremål när det når ögat är …",
+                "question": "Vad reflekteras från en belyst bok så att du kan se den?",
                 "answer": "ljus",
                 "options": [
                   "ljud",
@@ -20121,12 +20121,12 @@
                 "explanation": "Rätt begrepp: ljus. Det som gör att vi kan se föremål när det når ögat är …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b3-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 9: Välj rätt begrepp. Det som gör att vi kan se föremål när det når ögat är …",
+                "question": "Vilket fenomen gör att vi kan se färger och former?",
                 "answer": "ljus",
                 "options": [
                   "ljus",
@@ -20138,12 +20138,12 @@
                 "explanation": "Rätt begrepp: ljus. Det som gör att vi kan se föremål när det når ögat är …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b3-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 3, fråga 10: Vilket ord hör ihop med beskrivningen? Det som gör att vi kan se föremål när det når ögat är …",
+                "question": "Vad färdas från solen till jorden och gör dagen ljus?",
                 "answer": "ljus",
                 "options": [
                   "friktion",
@@ -20155,8 +20155,8 @@
                 "explanation": "Rätt begrepp: ljus. Det som gör att vi kan se föremål när det når ögat är …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b3-q10"
               }
             ],
@@ -20174,7 +20174,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 1: Vilket begrepp passar beskrivningen: Om ljus blockeras av ett föremål kan det bildas en ….",
+              "question": "Vad bildas bakom en boll när den stoppar ljus från en lampa?",
               "answer": "skugga",
               "options": [
                 "regnbåge alltid",
@@ -20186,12 +20186,12 @@
               "explanation": "Rätt begrepp: skugga. Om ljus blockeras av ett föremål kan det bildas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b4-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 2: Du ska förklara detta för en klasskamrat: Om ljus blockeras av ett föremål kan det bildas en … Vilket begrepp menas?",
+              "question": "Vad kallas det mörkare område där ett föremål blockerar ljus?",
               "answer": "skugga",
               "options": [
                 "regnbåge alltid",
@@ -20203,12 +20203,12 @@
               "explanation": "Rätt begrepp: skugga. Om ljus blockeras av ett föremål kan det bildas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b4-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 3: Vilket ämnesord beskriver följande? Om ljus blockeras av ett föremål kan det bildas en …",
+              "question": "Vad kan synas på väggen när du ställer dig framför en lampa?",
               "answer": "skugga",
               "options": [
                 "magnet",
@@ -20220,12 +20220,12 @@
               "explanation": "Rätt begrepp: skugga. Om ljus blockeras av ett föremål kan det bildas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b4-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 4: Välj rätt begrepp. Om ljus blockeras av ett föremål kan det bildas en …",
+              "question": "Vad uppstår när ljus inte når fram till en del av en yta?",
               "answer": "skugga",
               "options": [
                 "magnet",
@@ -20237,12 +20237,12 @@
               "explanation": "Rätt begrepp: skugga. Om ljus blockeras av ett föremål kan det bildas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b4-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 5: Vilket ord hör ihop med beskrivningen? Om ljus blockeras av ett föremål kan det bildas en …",
+              "question": "Vad bildas på marken när din kropp skymmer solljuset?",
               "answer": "skugga",
               "options": [
                 "ström",
@@ -20254,15 +20254,15 @@
               "explanation": "Rätt begrepp: skugga. Om ljus blockeras av ett föremål kan det bildas en …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b4-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 6: Vilket begrepp passar beskrivningen: Hur varmt eller kallt något är mäts som ….",
+                "question": "Vad mäter en termometer?",
                 "answer": "temperatur",
                 "options": [
                   "längd",
@@ -20274,12 +20274,12 @@
                 "explanation": "Rätt begrepp: temperatur. Hur varmt eller kallt något är mäts som …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b4-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 7: Du ska förklara detta för en klasskamrat: Hur varmt eller kallt något är mäts som … Vilket begrepp menas?",
+                "question": "Vilket begrepp beskriver hur varmt eller kallt något är?",
                 "answer": "temperatur",
                 "options": [
                   "ljudstyrka",
@@ -20291,12 +20291,12 @@
                 "explanation": "Rätt begrepp: temperatur. Hur varmt eller kallt något är mäts som …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b4-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 8: Vilket ämnesord beskriver följande? Hur varmt eller kallt något är mäts som …",
+                "question": "Vad tar du reda på när du läser av en termometer?",
                 "answer": "temperatur",
                 "options": [
                   "ljudstyrka",
@@ -20308,12 +20308,12 @@
                 "explanation": "Rätt begrepp: temperatur. Hur varmt eller kallt något är mäts som …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b4-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 9: Välj rätt begrepp. Hur varmt eller kallt något är mäts som …",
+                "question": "Vad jämför du när du säger att vattnet är varmare än luften?",
                 "answer": "temperatur",
                 "options": [
                   "kraft",
@@ -20325,12 +20325,12 @@
                 "explanation": "Rätt begrepp: temperatur. Hur varmt eller kallt något är mäts som …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b4-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 4, fråga 10: Vilket ord hör ihop med beskrivningen? Hur varmt eller kallt något är mäts som …",
+                "question": "Vilken storhet mäts vanligtvis i grader Celsius?",
                 "answer": "temperatur",
                 "options": [
                   "temperatur",
@@ -20342,8 +20342,8 @@
                 "explanation": "Rätt begrepp: temperatur. Hur varmt eller kallt något är mäts som …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b4-q10"
               }
             ],
@@ -20361,7 +20361,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 1: Vilket begrepp passar beskrivningen: Ett material som bromsar värmeöverföring används som ….",
+              "question": "Vilket material kan hjälpa till att hålla drycken varm genom att bromsa värmeöverföring?",
               "answer": "isolering",
               "options": [
                 "magnet",
@@ -20373,12 +20373,12 @@
               "explanation": "Rätt begrepp: isolering. Ett material som bromsar värmeöverföring används som …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b5-q1"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 2: Du ska förklara detta för en klasskamrat: Ett material som bromsar värmeöverföring används som … Vilket begrepp menas?",
+              "question": "Vad kallas material som minskar hur snabbt värme passerar?",
               "answer": "isolering",
               "options": [
                 "isolering",
@@ -20390,12 +20390,12 @@
               "explanation": "Rätt begrepp: isolering. Ett material som bromsar värmeöverföring används som …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b5-q2"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 3: Vilket ämnesord beskriver följande? Ett material som bromsar värmeöverföring används som …",
+              "question": "Varför används isolering i väggar i ett hus?",
               "answer": "isolering",
               "options": [
                 "ledare alltid",
@@ -20407,12 +20407,12 @@
               "explanation": "Rätt begrepp: isolering. Ett material som bromsar värmeöverföring används som …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b5-q3"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 4: Välj rätt begrepp. Ett material som bromsar värmeöverföring används som …",
+              "question": "Vilken funktion har ett isolerande lager runt en termos?",
               "answer": "isolering",
               "options": [
                 "isolering",
@@ -20424,12 +20424,12 @@
               "explanation": "Rätt begrepp: isolering. Ett material som bromsar värmeöverföring används som …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b5-q4"
             },
             {
-              "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 5: Vilket ord hör ihop med beskrivningen? Ett material som bromsar värmeöverföring används som …",
+              "question": "Vad hjälper till att hålla värmen kvar i en vinterjacka?",
               "answer": "isolering",
               "options": [
                 "lins",
@@ -20441,15 +20441,15 @@
               "explanation": "Rätt begrepp: isolering. Ett material som bromsar värmeöverföring används som …",
               "grade": 3,
               "difficulty": 1,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g3-b5-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 6: Vilket begrepp passar beskrivningen: En komponent som kan lagra kemisk energi och ge elektrisk energi är ett ….",
+                "question": "Vilken del kan ge elektrisk energi till en ficklampa utan att vara inkopplad i vägguttaget?",
                 "answer": "batteri",
                 "options": [
                   "batteri",
@@ -20461,12 +20461,12 @@
                 "explanation": "Rätt begrepp: batteri. En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b5-q6"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 7: Du ska förklara detta för en klasskamrat: En komponent som kan lagra kemisk energi och ge elektrisk energi är ett … Vilket begrepp menas?",
+                "question": "Vad kan lagra energi och driva en leksak med elmotor?",
                 "answer": "batteri",
                 "options": [
                   "kompass",
@@ -20478,12 +20478,12 @@
                 "explanation": "Rätt begrepp: batteri. En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b5-q7"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 8: Vilket ämnesord beskriver följande? En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
+                "question": "Vilken komponent ger en liten radio ström när den inte sitter i ett vägguttag?",
                 "answer": "batteri",
                 "options": [
                   "batteri",
@@ -20495,12 +20495,12 @@
                 "explanation": "Rätt begrepp: batteri. En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b5-q8"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 9: Välj rätt begrepp. En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
+                "question": "Vad sätter du i en fjärrkontroll för att den ska fungera?",
                 "answer": "batteri",
                 "options": [
                   "termometer",
@@ -20512,12 +20512,12 @@
                 "explanation": "Rätt begrepp: batteri. En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b5-q9"
               },
               {
-                "question": "Extraövning åk 3, ämne Fysik, del 5, fråga 10: Vilket ord hör ihop med beskrivningen? En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
+                "question": "Vilken komponent kan omvandla lagrad kemisk energi till elektrisk energi?",
                 "answer": "batteri",
                 "options": [
                   "spegel",
@@ -20529,8 +20529,8 @@
                 "explanation": "Rätt begrepp: batteri. En komponent som kan lagra kemisk energi och ge elektrisk energi är ett …",
                 "grade": 3,
                 "difficulty": 1,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g3-b5-q10"
               }
             ],
@@ -20548,7 +20548,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 1: Vilken kraft gör att saker faller mot marken?",
+              "question": "Vilken kraft gör att en tappad boll faller mot marken?",
               "answer": "Tyngdkraft",
               "options": [
                 "Friktion ensam",
@@ -20560,12 +20560,12 @@
               "explanation": "Jordens gravitation drar föremål mot jorden.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b1-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 2: Vilken energiomvandling sker i en tänd ficklampa?",
+              "question": "Vilken energiomvandling sker i en tänd ficklampa?",
               "answer": "Batteriets kemiska energi blir elektrisk energi och ljus/värme",
               "options": [
                 "Ingen energi omvandlas",
@@ -20577,12 +20577,12 @@
               "explanation": "Batteriet levererar elektrisk energi som omvandlas till bland annat ljus och värme.",
               "grade": 5,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b1-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 3: Vilken kraft bromsar en cykel när du använder bromsen?",
+              "question": "Vilken kraft bromsar en cykel när du använder bromsen?",
               "answer": "Friktion",
               "options": [
                 "Friktion",
@@ -20594,12 +20594,12 @@
               "explanation": "Friktion bromsar hjulet och omvandlar rörelseenergi till värme.",
               "grade": 5,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b1-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 4: Vilken energiform har en boll som rullar?",
+              "question": "Vilken energiform har en boll som rullar?",
               "answer": "Rörelseenergi",
               "options": [
                 "Enbart kemisk energi",
@@ -20611,12 +20611,12 @@
               "explanation": "Ett föremål i rörelse har rörelseenergi.",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b1-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 5: Varför hörs ett ljud inte genom ett helt tomt vakuum?",
+              "question": "Varför hörs ett ljud inte genom ett helt tomt vakuum?",
               "answer": "Ljud behöver ett material att spridas genom",
               "options": [
                 "Vakuum förstärker alla ljud",
@@ -20628,15 +20628,15 @@
               "explanation": "Ljud är vibrationer som behöver partiklar att spridas mellan.",
               "grade": 5,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b1-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 6: Varför sprids ljud inte genom ett helt tomt vakuum?",
+                "question": "Varför sprids ljud inte genom ett helt tomt vakuum?",
                 "answer": "Ljud behöver ett material att spridas genom",
                 "options": [
                   "Ljud är samma sak som ljus",
@@ -20648,12 +20648,12 @@
                 "explanation": "Rätt svar är Ljud behöver ett material att spridas genom.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b1-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 7: Vad gör tyngdkraften med en boll som släpps?",
+                "question": "Vad gör tyngdkraften med en boll som släpps?",
                 "answer": "Drar den mot marken",
                 "options": [
                   "Förvandlar den till vatten",
@@ -20665,12 +20665,12 @@
                 "explanation": "Jordens gravitation drar bollen mot marken.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b1-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 8: Vilket material leder vanligtvis elektricitet bäst?",
+                "question": "Vilket material leder vanligtvis elektricitet bäst?",
                 "answer": "Koppar",
                 "options": [
                   "Torrt trä",
@@ -20682,29 +20682,29 @@
                 "explanation": "Koppar är en metall som leder ström bra.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b1-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 9: Vad är en skugga?",
-                "answer": "Värme som rör sig",
+                "question": "Vad är en skugga?",
+                "answer": "Ett område dit ljus blockeras av ett föremål",
                 "options": [
                   "En färg som väger något",
                   "Värme som rör sig",
                   "Ett område dit ljus blockeras av ett föremål",
                   "En sorts ljud"
                 ],
-                "correctIndex": 1,
-                "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
+                "correctIndex": 2,
+                "explanation": "En skugga bildas där ett föremål hindrar ljuset från att nå fram.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b1-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 1, fråga 10: Vad beskriver elektrisk effekt?",
+                "question": "Vad beskriver elektrisk effekt?",
                 "answer": "Hur snabbt energi används eller omvandlas",
                 "options": [
                   "Hur tungt ett batteri är",
@@ -20716,8 +20716,8 @@
                 "explanation": "Effekt är energi per tidsenhet och mäts i watt.",
                 "grade": 5,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b1-q10"
               }
             ],
@@ -20735,7 +20735,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 1: Vad händer med trycket om samma kraft fördelas över större yta?",
+              "question": "Vad händer med trycket om samma kraft fördelas över större yta?",
               "answer": "Trycket minskar",
               "options": [
                 "Trycket minskar",
@@ -20747,12 +20747,12 @@
               "explanation": "Tryck är kraft delat med area.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b2-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 2: Vad händer med en metallstav när den värms upp?",
+              "question": "Vad händer med en metallstav när den värms upp?",
               "answer": "Den utvidgas vanligtvis",
               "options": [
                 "Den slutar bestå av atomer",
@@ -20764,12 +20764,12 @@
               "explanation": "Många material utvidgas när temperaturen ökar.",
               "grade": 5,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b2-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 3: Vilket begrepp passar beskrivningen: När elektrisk energi blir ljus och värme sker en ….",
+              "question": "Vad kallas det när en ficklampa omvandlar batteriets energi till ljus och värme?",
               "answer": "energiomvandling",
               "options": [
                 "energiomvandling",
@@ -20781,12 +20781,12 @@
               "explanation": "Rätt begrepp: energiomvandling. När elektrisk energi blir ljus och värme sker en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b2-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 4: Du ska förklara detta för en klasskamrat: När elektrisk energi blir ljus och värme sker en … Vilket begrepp menas?",
+              "question": "Vilken process sker när elektrisk energi i en lampa blir ljus och värme?",
               "answer": "energiomvandling",
               "options": [
                 "reflektion endast",
@@ -20798,12 +20798,12 @@
               "explanation": "Rätt begrepp: energiomvandling. När elektrisk energi blir ljus och värme sker en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b2-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 5: Vilket ämnesord beskriver följande? När elektrisk energi blir ljus och värme sker en …",
+              "question": "När en motor drivs av el och börjar snurra, vad händer med energin?",
               "answer": "energiomvandling",
               "options": [
                 "energiomvandling",
@@ -20815,15 +20815,15 @@
               "explanation": "Rätt begrepp: energiomvandling. När elektrisk energi blir ljus och värme sker en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b2-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 6: Välj rätt begrepp. När elektrisk energi blir ljus och värme sker en …",
+                "question": "Vad kallas det när energi byter form, exempelvis från elektrisk till ljusenergi?",
                 "answer": "energiomvandling",
                 "options": [
                   "magnetisering alltid",
@@ -20835,12 +20835,12 @@
                 "explanation": "Rätt begrepp: energiomvandling. När elektrisk energi blir ljus och värme sker en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b2-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 7: Vilket ord hör ihop med beskrivningen? När elektrisk energi blir ljus och värme sker en …",
+                "question": "Vilket begrepp beskriver att en apparat omvandlar elektrisk energi till andra energiformer?",
                 "answer": "energiomvandling",
                 "options": [
                   "energiomvandling",
@@ -20852,12 +20852,12 @@
                 "explanation": "Rätt begrepp: energiomvandling. När elektrisk energi blir ljus och värme sker en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b2-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 8: Vilket begrepp passar beskrivningen: En sluten väg som elektrisk ström kan gå i är en ….",
+                "question": "Vad måste vara sluten för att ström ska kunna gå runt mellan batteri och lampa?",
                 "answer": "elektrisk krets",
                 "options": [
                   "vattencykel",
@@ -20869,12 +20869,12 @@
                 "explanation": "Rätt begrepp: elektrisk krets. En sluten väg som elektrisk ström kan gå i är en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b2-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 9: Du ska förklara detta för en klasskamrat: En sluten väg som elektrisk ström kan gå i är en … Vilket begrepp menas?",
+                "question": "Vad kallas en sluten väg som elektrisk ström kan gå i?",
                 "answer": "elektrisk krets",
                 "options": [
                   "elektrisk krets",
@@ -20886,12 +20886,12 @@
                 "explanation": "Rätt begrepp: elektrisk krets. En sluten väg som elektrisk ström kan gå i är en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b2-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 2, fråga 10: Vilket ämnesord beskriver följande? En sluten väg som elektrisk ström kan gå i är en …",
+                "question": "Varför slocknar en lampa om en ledning kopplas loss i kretsen?",
                 "answer": "elektrisk krets",
                 "options": [
                   "vattencykel",
@@ -20903,8 +20903,8 @@
                 "explanation": "Rätt begrepp: elektrisk krets. En sluten väg som elektrisk ström kan gå i är en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b2-q10"
               }
             ],
@@ -20922,7 +20922,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 1: Välj rätt begrepp. En sluten väg som elektrisk ström kan gå i är en …",
+              "question": "Vilken elektrisk väg behöver finnas för att en strömbrytare ska kunna tända en lampa?",
               "answer": "elektrisk krets",
               "options": [
                 "näringskedja",
@@ -20934,12 +20934,12 @@
               "explanation": "Rätt begrepp: elektrisk krets. En sluten väg som elektrisk ström kan gå i är en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b3-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 2: Vilket ord hör ihop med beskrivningen? En sluten väg som elektrisk ström kan gå i är en …",
+              "question": "Vad kallas kopplingen av batteri, ledningar och lampa när de bildar en sluten väg?",
               "answer": "elektrisk krets",
               "options": [
                 "näringskedja",
@@ -20951,12 +20951,12 @@
               "explanation": "Rätt begrepp: elektrisk krets. En sluten väg som elektrisk ström kan gå i är en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b3-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 3: Vilket begrepp passar beskrivningen: Ett material som lätt släpper igenom elektrisk ström är en ….",
+              "question": "Vilket material används ofta i sladdar eftersom det släpper igenom ström bra?",
               "answer": "ledare",
               "options": [
                 "isolator",
@@ -20968,12 +20968,12 @@
               "explanation": "Rätt begrepp: ledare. Ett material som lätt släpper igenom elektrisk ström är en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b3-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 4: Du ska förklara detta för en klasskamrat: Ett material som lätt släpper igenom elektrisk ström är en … Vilket begrepp menas?",
+              "question": "Vad kallas ett material som leder elektrisk ström lätt?",
               "answer": "ledare",
               "options": [
                 "isolator",
@@ -20985,12 +20985,12 @@
               "explanation": "Rätt begrepp: ledare. Ett material som lätt släpper igenom elektrisk ström är en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b3-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 5: Vilket ämnesord beskriver följande? Ett material som lätt släpper igenom elektrisk ström är en …",
+              "question": "Varför används koppar i många elkablar?",
               "answer": "ledare",
               "options": [
                 "magnetpol",
@@ -21002,15 +21002,15 @@
               "explanation": "Rätt begrepp: ledare. Ett material som lätt släpper igenom elektrisk ström är en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b3-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 6: Välj rätt begrepp. Ett material som lätt släpper igenom elektrisk ström är en …",
+                "question": "Vilken typ av material kan låta elektroner röra sig lätt genom det?",
                 "answer": "ledare",
                 "options": [
                   "magnetpol",
@@ -21022,12 +21022,12 @@
                 "explanation": "Rätt begrepp: ledare. Ett material som lätt släpper igenom elektrisk ström är en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b3-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 7: Vilket ord hör ihop med beskrivningen? Ett material som lätt släpper igenom elektrisk ström är en …",
+                "question": "Vad är koppar för slags material i en elektrisk krets?",
                 "answer": "ledare",
                 "options": [
                   "lins",
@@ -21039,12 +21039,12 @@
                 "explanation": "Rätt begrepp: ledare. Ett material som lätt släpper igenom elektrisk ström är en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b3-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 8: Vilket begrepp passar beskrivningen: Ett material som bromsar elektrisk ström kallas ….",
+                "question": "Varför är utsidan på en elkabel ofta gjord av plast?",
                 "answer": "isolator",
                 "options": [
                   "generator",
@@ -21056,12 +21056,12 @@
                 "explanation": "Rätt begrepp: isolator. Ett material som bromsar elektrisk ström kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b3-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 9: Du ska förklara detta för en klasskamrat: Ett material som bromsar elektrisk ström kallas … Vilket begrepp menas?",
+                "question": "Vad kallas ett material som hindrar eller bromsar elektrisk ström?",
                 "answer": "isolator",
                 "options": [
                   "batteri",
@@ -21073,12 +21073,12 @@
                 "explanation": "Rätt begrepp: isolator. Ett material som bromsar elektrisk ström kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b3-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 3, fråga 10: Vilket ämnesord beskriver följande? Ett material som bromsar elektrisk ström kallas …",
+                "question": "Vilket material kan skydda handen från ledaren i en elkabel?",
                 "answer": "isolator",
                 "options": [
                   "ledare",
@@ -21090,8 +21090,8 @@
                 "explanation": "Rätt begrepp: isolator. Ett material som bromsar elektrisk ström kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b3-q10"
               }
             ],
@@ -21109,7 +21109,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 1: Välj rätt begrepp. Ett material som bromsar elektrisk ström kallas …",
+              "question": "Varför används gummi eller plast runt många elektriska ledningar?",
               "answer": "isolator",
               "options": [
                 "generator",
@@ -21121,12 +21121,12 @@
               "explanation": "Rätt begrepp: isolator. Ett material som bromsar elektrisk ström kallas …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b4-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 2: Vilket ord hör ihop med beskrivningen? Ett material som bromsar elektrisk ström kallas …",
+              "question": "Vilken egenskap har ett material som inte leder ström lätt?",
               "answer": "isolator",
               "options": [
                 "batteri",
@@ -21138,12 +21138,12 @@
               "explanation": "Rätt begrepp: isolator. Ett material som bromsar elektrisk ström kallas …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b4-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 3: Vilket begrepp passar beskrivningen: När ljus studsar mot en yta sker ….",
+              "question": "Vad händer med ljuset när det studsar från en spegel?",
               "answer": "reflektion",
               "options": [
                 "förbränning",
@@ -21155,12 +21155,12 @@
               "explanation": "Rätt begrepp: reflektion. När ljus studsar mot en yta sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b4-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 4: Du ska förklara detta för en klasskamrat: När ljus studsar mot en yta sker … Vilket begrepp menas?",
+              "question": "Vilket begrepp beskriver när ljus studsar mot en yta?",
               "answer": "reflektion",
               "options": [
                 "friktion",
@@ -21172,12 +21172,12 @@
               "explanation": "Rätt begrepp: reflektion. När ljus studsar mot en yta sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b4-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 5: Vilket ämnesord beskriver följande? När ljus studsar mot en yta sker …",
+              "question": "Varför kan du se din spegelbild i en blank spegel?",
               "answer": "reflektion",
               "options": [
                 "friktion",
@@ -21189,15 +21189,15 @@
               "explanation": "Rätt begrepp: reflektion. När ljus studsar mot en yta sker …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b4-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 6: Välj rätt begrepp. När ljus studsar mot en yta sker …",
+                "question": "Vad kallas det när ljusstrålar ändrar riktning efter att ha träffat en yta?",
                 "answer": "reflektion",
                 "options": [
                   "avdunstning",
@@ -21209,12 +21209,12 @@
                 "explanation": "Rätt begrepp: reflektion. När ljus studsar mot en yta sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b4-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 7: Vilket ord hör ihop med beskrivningen? När ljus studsar mot en yta sker …",
+                "question": "Vilken ljusprocess gör att en spegel kan visa en bild?",
                 "answer": "reflektion",
                 "options": [
                   "avdunstning",
@@ -21226,12 +21226,12 @@
                 "explanation": "Rätt begrepp: reflektion. När ljus studsar mot en yta sker …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b4-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 8: Vilket begrepp passar beskrivningen: Ljud sprids genom svängningar i ett material som en ….",
+                "question": "Vad sprids genom luften från en högtalare till ditt öra?",
                 "answer": "ljudvåg",
                 "options": [
                   "ljusstråle",
@@ -21243,12 +21243,12 @@
                 "explanation": "Rätt begrepp: ljudvåg. Ljud sprids genom svängningar i ett material som en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b4-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 9: Du ska förklara detta för en klasskamrat: Ljud sprids genom svängningar i ett material som en … Vilket begrepp menas?",
+                "question": "Vad kallas svängningar som för ljudenergi genom ett material?",
                 "answer": "ljudvåg",
                 "options": [
                   "ljusstråle",
@@ -21260,12 +21260,12 @@
                 "explanation": "Rätt begrepp: ljudvåg. Ljud sprids genom svängningar i ett material som en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b4-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 4, fråga 10: Vilket ämnesord beskriver följande? Ljud sprids genom svängningar i ett material som en …",
+                "question": "Hur kan vibrationerna från en trumma ta sig genom luften till dig?",
                 "answer": "ljudvåg",
                 "options": [
                   "ljudvåg",
@@ -21277,8 +21277,8 @@
                 "explanation": "Rätt begrepp: ljudvåg. Ljud sprids genom svängningar i ett material som en …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b4-q10"
               }
             ],
@@ -21296,7 +21296,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 1: Välj rätt begrepp. Ljud sprids genom svängningar i ett material som en …",
+              "question": "Vilken vågtyp hör ihop med ljud från en talande person?",
               "answer": "ljudvåg",
               "options": [
                 "ljudvåg",
@@ -21308,12 +21308,12 @@
               "explanation": "Rätt begrepp: ljudvåg. Ljud sprids genom svängningar i ett material som en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b5-q1"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 2: Vilket ord hör ihop med beskrivningen? Ljud sprids genom svängningar i ett material som en …",
+              "question": "Vad färdas genom luft när någon ropar på avstånd?",
               "answer": "ljudvåg",
               "options": [
                 "magnetlinje",
@@ -21325,12 +21325,12 @@
               "explanation": "Rätt begrepp: ljudvåg. Ljud sprids genom svängningar i ett material som en …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b5-q2"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 3: Vilket begrepp passar beskrivningen: Kraften som drar föremål mot jorden kallas ….",
+              "question": "Vad håller oss kvar på jordens yta?",
               "answer": "tyngdkraft",
               "options": [
                 "tyngdkraft",
@@ -21342,12 +21342,12 @@
               "explanation": "Rätt begrepp: tyngdkraft. Kraften som drar föremål mot jorden kallas …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b5-q3"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 4: Du ska förklara detta för en klasskamrat: Kraften som drar föremål mot jorden kallas … Vilket begrepp menas?",
+              "question": "Vilken kraft drar föremål mot jordens centrum?",
               "answer": "tyngdkraft",
               "options": [
                 "spänning",
@@ -21359,12 +21359,12 @@
               "explanation": "Rätt begrepp: tyngdkraft. Kraften som drar föremål mot jorden kallas …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b5-q4"
             },
             {
-              "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 5: Vilket ämnesord beskriver följande? Kraften som drar föremål mot jorden kallas …",
+              "question": "Varför faller ett äpple från en gren neråt?",
               "answer": "tyngdkraft",
               "options": [
                 "tyngdkraft",
@@ -21376,15 +21376,15 @@
               "explanation": "Rätt begrepp: tyngdkraft. Kraften som drar föremål mot jorden kallas …",
               "grade": 5,
               "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g5-b5-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 6: Välj rätt begrepp. Kraften som drar föremål mot jorden kallas …",
+                "question": "Vilken kraft påverkar både en fallande sten och månen som kretsar kring jorden?",
                 "answer": "tyngdkraft",
                 "options": [
                   "magnetism",
@@ -21396,12 +21396,12 @@
                 "explanation": "Rätt begrepp: tyngdkraft. Kraften som drar föremål mot jorden kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b5-q6"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 7: Vilket ord hör ihop med beskrivningen? Kraften som drar föremål mot jorden kallas …",
+                "question": "Vilken kraft gör att en tappad boll faller mot marken?",
                 "answer": "tyngdkraft",
                 "options": [
                   "tyngdkraft",
@@ -21413,12 +21413,12 @@
                 "explanation": "Rätt begrepp: tyngdkraft. Kraften som drar föremål mot jorden kallas …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b5-q7"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 8: Vilket begrepp passar beskrivningen: Sol, vind och vatten kan ge ….",
+                "question": "Vilken sorts energi kan komma från sol, vind och rinnande vatten?",
                 "answer": "förnybar energi",
                 "options": [
                   "kärnavfall",
@@ -21430,12 +21430,12 @@
                 "explanation": "Rätt begrepp: förnybar energi. Sol, vind och vatten kan ge …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b5-q8"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 9: Du ska förklara detta för en klasskamrat: Sol, vind och vatten kan ge … Vilket begrepp menas?",
+                "question": "Vad kallas energi från källor som fylls på naturligt inom relativt kort tid?",
                 "answer": "förnybar energi",
                 "options": [
                   "förnybar energi",
@@ -21447,12 +21447,12 @@
                 "explanation": "Rätt begrepp: förnybar energi. Sol, vind och vatten kan ge …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b5-q9"
               },
               {
-                "question": "Extraövning åk 5, ämne Fysik, del 5, fråga 10: Vilket ämnesord beskriver följande? Sol, vind och vatten kan ge …",
+                "question": "Vilket energislag kan produceras med vindkraftverk?",
                 "answer": "förnybar energi",
                 "options": [
                   "kärnavfall",
@@ -21464,8 +21464,8 @@
                 "explanation": "Rätt begrepp: förnybar energi. Sol, vind och vatten kan ge …",
                 "grade": 5,
                 "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g5-b5-q10"
               }
             ],
@@ -21483,7 +21483,7 @@
           "sequence": 200,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 1: Vad mäts elektrisk ström i?",
+              "question": "Vilken enhet används för att mäta elektrisk ström?",
               "answer": "Ampere",
               "options": [
                 "Volt",
@@ -21495,12 +21495,12 @@
               "explanation": "Strömstyrka mäts i ampere.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b1-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 2: Varför blir det värme i en elektrisk ledning när stor ström går genom den?",
+              "question": "Varför blir det värme i en elektrisk ledning när stor ström går genom den?",
               "answer": "Elektriskt motstånd omvandlar en del elektrisk energi till värme",
               "options": [
                 "Ström skapar alltid kyla",
@@ -21512,12 +21512,12 @@
               "explanation": "När ström passerar ett motstånd omvandlas elektrisk energi bland annat till värme.",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b1-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 3: Vad beskriver elektrisk effekt?",
+              "question": "Vad beskriver elektrisk effekt?",
               "answer": "Hur snabbt energi används eller omvandlas",
               "options": [
                 "Hur tungt ett batteri är",
@@ -21529,12 +21529,12 @@
               "explanation": "Effekt är energi per tidsenhet och mäts i watt.",
               "grade": 6,
               "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b1-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 4: Vad händer med trycket om samma kraft fördelas över en större yta?",
+              "question": "Vad händer med trycket om samma kraft fördelas över en större yta?",
               "answer": "Trycket minskar",
               "options": [
                 "Trycket påverkas inte",
@@ -21546,12 +21546,12 @@
               "explanation": "Tryck är kraft delat med area; större area ger lägre tryck vid samma kraft.",
               "grade": 6,
               "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b1-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 5: Vad händer med trycket om samma kraft fördelas över större yta?",
+              "question": "Vad händer med trycket om samma kraft fördelas över större yta?",
               "answer": "Trycket minskar",
               "options": [
                 "Trycket minskar",
@@ -21563,15 +21563,15 @@
               "explanation": "Rätt svar är Trycket minskar.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b1-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 6: Vad gör tyngdkraften med en boll som släpps?",
+                "question": "Vad gör tyngdkraften med en boll som släpps?",
                 "answer": "Drar den mot marken",
                 "options": [
                   "Gör den osynlig",
@@ -21583,12 +21583,12 @@
                 "explanation": "Jordens gravitation drar bollen mot marken.",
                 "grade": 6,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b1-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 7: Vilket material leder vanligtvis elektricitet bäst?",
+                "question": "Vilket material leder vanligtvis elektricitet bäst?",
                 "answer": "Koppar",
                 "options": [
                   "Plast",
@@ -21600,29 +21600,29 @@
                 "explanation": "Koppar är en metall som leder ström bra.",
                 "grade": 6,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b1-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 8: Vad är en skugga?",
-                "answer": "Värme som rör sig",
+                "question": "Vad är en skugga?",
+                "answer": "Ett område dit ljus blockeras av ett föremål",
                 "options": [
                   "Värme som rör sig",
                   "En färg som väger något",
                   "En sorts ljud",
                   "Ett område dit ljus blockeras av ett föremål"
                 ],
-                "correctIndex": 0,
-                "explanation": "En skugga uppstår när ett föremål hindrar ljuset.",
+                "correctIndex": 3,
+                "explanation": "En skugga bildas där ett föremål hindrar ljuset från att nå fram.",
                 "grade": 6,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b1-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 9: Vilken energiform har en boll som rullar?",
+                "question": "Vilken sorts energi har en cykel som rullar?",
                 "answer": "Rörelseenergi",
                 "options": [
                   "Bara kärnenergi",
@@ -21634,12 +21634,12 @@
                 "explanation": "Föremål i rörelse har rörelseenergi.",
                 "grade": 6,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b1-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 1, fråga 10: Vilken kraft bromsar en cykel när du använder bromsen?",
+                "question": "Vilken kraft bromsar en cykel när du använder bromsen?",
                 "answer": "Friktion",
                 "options": [
                   "Friktion",
@@ -21651,8 +21651,8 @@
                 "explanation": "Friktion bromsar hjulet och omvandlar energi till värme.",
                 "grade": 6,
                 "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b1-q10"
               }
             ],
@@ -21670,7 +21670,7 @@
           "sequence": 201,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 1: Varför sprids ljud inte genom ett helt tomt vakuum?",
+              "question": "Varför sprids ljud inte genom ett helt tomt vakuum?",
               "answer": "Ljud behöver ett material att spridas genom",
               "options": [
                 "Ljud är samma sak som ljus",
@@ -21682,12 +21682,12 @@
               "explanation": "Ljudvågor behöver partiklar att spridas mellan.",
               "grade": 6,
               "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b2-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 2: Vilket begrepp passar beskrivningen: Den elektriska potentialskillnaden mellan två punkter mäts i ….",
+              "question": "Vilken enhet används för att mäta spänning i en elektrisk krets?",
               "answer": "volt",
               "options": [
                 "ohm",
@@ -21699,12 +21699,12 @@
               "explanation": "Rätt begrepp: volt. Den elektriska potentialskillnaden mellan två punkter mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b2-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 3: Du ska förklara detta för en klasskamrat: Den elektriska potentialskillnaden mellan två punkter mäts i … Vilket begrepp menas?",
+              "question": "Vad mäts elektrisk potentialskillnad i?",
               "answer": "volt",
               "options": [
                 "volt",
@@ -21716,12 +21716,12 @@
               "explanation": "Rätt begrepp: volt. Den elektriska potentialskillnaden mellan två punkter mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b2-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 4: Vilket ämnesord beskriver följande? Den elektriska potentialskillnaden mellan två punkter mäts i …",
+              "question": "En multimeter visar 9 V. Vilken storhet anges i volt?",
               "answer": "volt",
               "options": [
                 "watt",
@@ -21733,12 +21733,12 @@
               "explanation": "Rätt begrepp: volt. Den elektriska potentialskillnaden mellan två punkter mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b2-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 5: Välj rätt begrepp. Den elektriska potentialskillnaden mellan två punkter mäts i …",
+              "question": "Vilken enhet står för symbolen V i elsammanhang?",
               "answer": "volt",
               "options": [
                 "volt",
@@ -21750,15 +21750,15 @@
               "explanation": "Rätt begrepp: volt. Den elektriska potentialskillnaden mellan två punkter mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b2-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 6: Vilket ord hör ihop med beskrivningen? Den elektriska potentialskillnaden mellan två punkter mäts i …",
+                "question": "Vad mäter volt när du undersöker ett batteri?",
                 "answer": "volt",
                 "options": [
                   "joule",
@@ -21770,12 +21770,12 @@
                 "explanation": "Rätt begrepp: volt. Den elektriska potentialskillnaden mellan två punkter mäts i …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b2-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 7: Vilket begrepp passar beskrivningen: Hur mycket elektrisk laddning som passerar per sekund mäts i ….",
+                "question": "Vad mäts i ampere i en elektrisk krets?",
                 "answer": "ampere",
                 "options": [
                   "ampere",
@@ -21787,12 +21787,12 @@
                 "explanation": "Rätt begrepp: ampere. Hur mycket elektrisk laddning som passerar per sekund mäts i …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b2-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 8: Du ska förklara detta för en klasskamrat: Hur mycket elektrisk laddning som passerar per sekund mäts i … Vilket begrepp menas?",
+                "question": "En mätare visar 2 A. Vilken storhet har du mätt?",
                 "answer": "ampere",
                 "options": [
                   "meter",
@@ -21804,12 +21804,12 @@
                 "explanation": "Rätt begrepp: ampere. Hur mycket elektrisk laddning som passerar per sekund mäts i …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b2-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 9: Vilket ämnesord beskriver följande? Hur mycket elektrisk laddning som passerar per sekund mäts i …",
+                "question": "Vilken enhet används för hur mycket laddning som passerar per sekund?",
                 "answer": "ampere",
                 "options": [
                   "ampere",
@@ -21821,12 +21821,12 @@
                 "explanation": "Rätt begrepp: ampere. Hur mycket elektrisk laddning som passerar per sekund mäts i …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b2-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 2, fråga 10: Välj rätt begrepp. Hur mycket elektrisk laddning som passerar per sekund mäts i …",
+                "question": "Vad anger symbolen A på en strömmätare?",
                 "answer": "ampere",
                 "options": [
                   "meter",
@@ -21838,8 +21838,8 @@
                 "explanation": "Rätt begrepp: ampere. Hur mycket elektrisk laddning som passerar per sekund mäts i …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b2-q10"
               }
             ],
@@ -21857,7 +21857,7 @@
           "sequence": 202,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 1: Vilket ord hör ihop med beskrivningen? Hur mycket elektrisk laddning som passerar per sekund mäts i …",
+              "question": "Vilken enhet används för att mäta elektrisk ström?",
               "answer": "ampere",
               "options": [
                 "watt",
@@ -21869,12 +21869,12 @@
               "explanation": "Rätt begrepp: ampere. Hur mycket elektrisk laddning som passerar per sekund mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b3-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 2: Vilket begrepp passar beskrivningen: Motstånd mot elektrisk ström mäts i ….",
+              "question": "Vilken enhet används för elektriskt motstånd?",
               "answer": "ohm",
               "options": [
                 "newton",
@@ -21886,12 +21886,12 @@
               "explanation": "Rätt begrepp: ohm. Motstånd mot elektrisk ström mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b3-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 3: Du ska förklara detta för en klasskamrat: Motstånd mot elektrisk ström mäts i … Vilket begrepp menas?",
+              "question": "Vad mäts i ohm i en krets?",
               "answer": "ohm",
               "options": [
                 "volt",
@@ -21903,12 +21903,12 @@
               "explanation": "Rätt begrepp: ohm. Motstånd mot elektrisk ström mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b3-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 4: Vilket ämnesord beskriver följande? Motstånd mot elektrisk ström mäts i …",
+              "question": "En resistor är märkt 100 Ω. Vilken egenskap anges?",
               "answer": "ohm",
               "options": [
                 "volt",
@@ -21920,12 +21920,12 @@
               "explanation": "Rätt begrepp: ohm. Motstånd mot elektrisk ström mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b3-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 5: Välj rätt begrepp. Motstånd mot elektrisk ström mäts i …",
+              "question": "Vilken enhet använder man för att beskriva hur mycket en komponent bromsar strömmen?",
               "answer": "ohm",
               "options": [
                 "ampere",
@@ -21937,15 +21937,15 @@
               "explanation": "Rätt begrepp: ohm. Motstånd mot elektrisk ström mäts i …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b3-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 6: Vilket ord hör ihop med beskrivningen? Motstånd mot elektrisk ström mäts i …",
+                "question": "Vad står symbolen Ω för när man mäter en elektrisk krets?",
                 "answer": "ohm",
                 "options": [
                   "ampere",
@@ -21957,12 +21957,12 @@
                 "explanation": "Rätt begrepp: ohm. Motstånd mot elektrisk ström mäts i …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b3-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 7: Vilket begrepp passar beskrivningen: Hur snabbt energi omvandlas mäts som ….",
+                "question": "Vilken storhet beskriver hur snabbt energi omvandlas eller används?",
                 "answer": "effekt",
                 "options": [
                   "massa",
@@ -21974,12 +21974,12 @@
                 "explanation": "Rätt begrepp: effekt. Hur snabbt energi omvandlas mäts som …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b3-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 8: Du ska förklara detta för en klasskamrat: Hur snabbt energi omvandlas mäts som … Vilket begrepp menas?",
+                "question": "En apparat har högre watt-tal. Vilken storhet anges då?",
                 "answer": "effekt",
                 "options": [
                   "massa",
@@ -21991,12 +21991,12 @@
                 "explanation": "Rätt begrepp: effekt. Hur snabbt energi omvandlas mäts som …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b3-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 9: Vilket ämnesord beskriver följande? Hur snabbt energi omvandlas mäts som …",
+                "question": "Vad mäts i watt?",
                 "answer": "effekt",
                 "options": [
                   "volym",
@@ -22008,12 +22008,12 @@
                 "explanation": "Rätt begrepp: effekt. Hur snabbt energi omvandlas mäts som …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b3-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 3, fråga 10: Välj rätt begrepp. Hur snabbt energi omvandlas mäts som …",
+                "question": "Vilket begrepp beskriver energiomvandling per tidsenhet?",
                 "answer": "effekt",
                 "options": [
                   "temperatur",
@@ -22025,8 +22025,8 @@
                 "explanation": "Rätt begrepp: effekt. Hur snabbt energi omvandlas mäts som …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b3-q10"
               }
             ],
@@ -22044,7 +22044,7 @@
           "sequence": 203,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 1: Vilket ord hör ihop med beskrivningen? Hur snabbt energi omvandlas mäts som …",
+              "question": "Vad jämför du när du tittar på effekten hos två elektriska apparater?",
               "answer": "effekt",
               "options": [
                 "volym",
@@ -22056,12 +22056,12 @@
               "explanation": "Rätt begrepp: effekt. Hur snabbt energi omvandlas mäts som …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b4-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 2: Vilket begrepp passar beskrivningen: Energi som ett föremål har på grund av sin rörelse kallas ….",
+              "question": "Vad kallas energi som ett föremål har på grund av sin rörelse?",
               "answer": "rörelseenergi",
               "options": [
                 "ljusenergi",
@@ -22073,12 +22073,12 @@
               "explanation": "Rätt begrepp: rörelseenergi. Energi som ett föremål har på grund av sin rörelse kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b4-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 3: Du ska förklara detta för en klasskamrat: Energi som ett föremål har på grund av sin rörelse kallas … Vilket begrepp menas?",
+              "question": "Vilken energiform ökar när en boll rör sig snabbare, om massan är densamma?",
               "answer": "rörelseenergi",
               "options": [
                 "kemisk energi",
@@ -22090,12 +22090,12 @@
               "explanation": "Rätt begrepp: rörelseenergi. Energi som ett föremål har på grund av sin rörelse kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b4-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 4: Vilket ämnesord beskriver följande? Energi som ett föremål har på grund av sin rörelse kallas …",
+              "question": "Vilken energi har en springande person på grund av rörelsen?",
               "answer": "rörelseenergi",
               "options": [
                 "kemisk energi",
@@ -22107,12 +22107,12 @@
               "explanation": "Rätt begrepp: rörelseenergi. Energi som ett föremål har på grund av sin rörelse kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b4-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 5: Välj rätt begrepp. Energi som ett föremål har på grund av sin rörelse kallas …",
+              "question": "Vad kallas energin hos en bil som är i rörelse?",
               "answer": "rörelseenergi",
               "options": [
                 "lägesenergi",
@@ -22124,15 +22124,15 @@
               "explanation": "Rätt begrepp: rörelseenergi. Energi som ett föremål har på grund av sin rörelse kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b4-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 6: Vilket ord hör ihop med beskrivningen? Energi som ett föremål har på grund av sin rörelse kallas …",
+                "question": "Vilken sorts energi har en cykel som rullar?",
                 "answer": "rörelseenergi",
                 "options": [
                   "lägesenergi",
@@ -22144,12 +22144,12 @@
                 "explanation": "Rätt begrepp: rörelseenergi. Energi som ett föremål har på grund av sin rörelse kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b4-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 7: Vilket begrepp passar beskrivningen: Energi som beror på position, exempelvis höjd, kallas ….",
+                "question": "Vilken energi har en bok på en hög hylla på grund av sitt läge?",
                 "answer": "lägesenergi",
                 "options": [
                   "rörelseenergi",
@@ -22161,12 +22161,12 @@
                 "explanation": "Rätt begrepp: lägesenergi. Energi som beror på position, exempelvis höjd, kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b4-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 8: Du ska förklara detta för en klasskamrat: Energi som beror på position, exempelvis höjd, kallas … Vilket begrepp menas?",
+                "question": "Vad kallas energi som beror på ett föremåls position eller höjd?",
                 "answer": "lägesenergi",
                 "options": [
                   "rörelseenergi",
@@ -22178,12 +22178,12 @@
                 "explanation": "Rätt begrepp: lägesenergi. Energi som beror på position, exempelvis höjd, kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b4-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 9: Vilket ämnesord beskriver följande? Energi som beror på position, exempelvis höjd, kallas …",
+                "question": "Vilken energiform kan en sten ha när den ligger högt ovanför marken?",
                 "answer": "lägesenergi",
                 "options": [
                   "friktionskraft",
@@ -22195,12 +22195,12 @@
                 "explanation": "Rätt begrepp: lägesenergi. Energi som beror på position, exempelvis höjd, kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b4-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 4, fråga 10: Välj rätt begrepp. Energi som beror på position, exempelvis höjd, kallas …",
+                "question": "Vad omvandlas när en upplyft boll faller och ökar sin fart?",
                 "answer": "lägesenergi",
                 "options": [
                   "lägesenergi",
@@ -22212,8 +22212,8 @@
                 "explanation": "Rätt begrepp: lägesenergi. Energi som beror på position, exempelvis höjd, kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b4-q10"
               }
             ],
@@ -22231,7 +22231,7 @@
           "sequence": 204,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 1: Vilket ord hör ihop med beskrivningen? Energi som beror på position, exempelvis höjd, kallas …",
+              "question": "Vilken energi har vatten lagrat högt bakom en damm?",
               "answer": "lägesenergi",
               "options": [
                 "friktionskraft",
@@ -22243,12 +22243,12 @@
               "explanation": "Rätt begrepp: lägesenergi. Energi som beror på position, exempelvis höjd, kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b5-q1"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 2: Vilket begrepp passar beskrivningen: Energi som överförs genom elektromagnetiska vågor kan kallas ….",
+              "question": "Hur kan energi från solen färdas genom rymdens vakuum till jorden?",
               "answer": "strålning",
               "options": [
                 "strålning",
@@ -22260,12 +22260,12 @@
               "explanation": "Rätt begrepp: strålning. Energi som överförs genom elektromagnetiska vågor kan kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b5-q2"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 3: Du ska förklara detta för en klasskamrat: Energi som överförs genom elektromagnetiska vågor kan kallas … Vilket begrepp menas?",
+              "question": "Vilken typ av energiöverföring kan ske utan direkt kontakt eller ett material emellan?",
               "answer": "strålning",
               "options": [
                 "konvektion endast",
@@ -22277,12 +22277,12 @@
               "explanation": "Rätt begrepp: strålning. Energi som överförs genom elektromagnetiska vågor kan kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b5-q3"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 4: Vilket ämnesord beskriver följande? Energi som överförs genom elektromagnetiska vågor kan kallas …",
+              "question": "Vad kallas energiöverföring med elektromagnetiska vågor?",
               "answer": "strålning",
               "options": [
                 "strålning",
@@ -22294,12 +22294,12 @@
               "explanation": "Rätt begrepp: strålning. Energi som överförs genom elektromagnetiska vågor kan kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b5-q4"
             },
             {
-              "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 5: Välj rätt begrepp. Energi som överförs genom elektromagnetiska vågor kan kallas …",
+              "question": "Hur överför solen energi till jorden genom rymden?",
               "answer": "strålning",
               "options": [
                 "ledning endast",
@@ -22311,15 +22311,15 @@
               "explanation": "Rätt begrepp: strålning. Energi som överförs genom elektromagnetiska vågor kan kallas …",
               "grade": 6,
               "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
+              "reviewStatus": "reviewed_subject_specific",
+              "source": "physics-subject-audit-2026-12",
               "id": "supp-fysik-g6-b5-q5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 6: Vilket ord hör ihop med beskrivningen? Energi som överförs genom elektromagnetiska vågor kan kallas …",
+                "question": "Vilken värmeöverföring kan ske även genom tomt utrymme?",
                 "answer": "strålning",
                 "options": [
                   "strålning",
@@ -22331,12 +22331,12 @@
                 "explanation": "Rätt begrepp: strålning. Energi som överförs genom elektromagnetiska vågor kan kallas …",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b5-q6"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 7: Vilket begrepp beskrivs? Den elektriska potentialskillnaden mellan två punkter mäts i …",
+                "question": "Vilken enhet används för att mäta spänning i en elektrisk krets?",
                 "answer": "volt",
                 "options": [
                   "volt",
@@ -22348,12 +22348,12 @@
                 "explanation": "Rätt svar är volt. Beskrivningen handlar om begreppet volt.",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b5-q7"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 8: Vilket begrepp beskrivs? Hur mycket elektrisk laddning som passerar per sekund mäts i …",
+                "question": "Vad mäts i ampere i en elektrisk krets?",
                 "answer": "ampere",
                 "options": [
                   "watt",
@@ -22365,12 +22365,12 @@
                 "explanation": "Rätt svar är ampere. Beskrivningen handlar om begreppet ampere.",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b5-q8"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 9: Vilket begrepp beskrivs? Motstånd mot elektrisk ström mäts i …",
+                "question": "Vilken enhet används för elektriskt motstånd?",
                 "answer": "ohm",
                 "options": [
                   "ohm",
@@ -22382,12 +22382,12 @@
                 "explanation": "Rätt svar är ohm. Beskrivningen handlar om begreppet ohm.",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b5-q9"
               },
               {
-                "question": "Extraövning åk 6, ämne Fysik, del 5, fråga 10: Vilket begrepp beskrivs? Hur snabbt energi omvandlas mäts som …",
+                "question": "Vilken storhet beskriver hur snabbt energi omvandlas eller används?",
                 "answer": "effekt",
                 "options": [
                   "massa",
@@ -22399,8 +22399,8 @@
                 "explanation": "Rätt svar är effekt. Beskrivningen handlar om begreppet effekt.",
                 "grade": 6,
                 "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
+                "reviewStatus": "reviewed_subject_specific",
+                "source": "physics-subject-audit-2026-12",
                 "id": "supp-fysik-g6-b5-q10"
               }
             ],
