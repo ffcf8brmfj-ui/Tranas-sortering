@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "0.6-draft",
+  "version": "0.7-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär koppling till Lgr22; lärargranskning krävs",
@@ -50159,16 +50159,16 @@
             },
             {
               "title": "Samhälle, ansvar och gemensamma regler",
-              "question": "Vilken är Sveriges huvudstad?",
+              "question": "I vilken stad ligger Sveriges riksdag?",
               "answer": "Stockholm",
               "options": [
-                "Malmö",
-                "Uppsala",
                 "Stockholm",
-                "Göteborg"
+                "Malmö",
+                "Göteborg",
+                "Umeå"
               ],
-              "correctIndex": 2,
-              "explanation": "Sveriges huvudstad är Stockholm.",
+              "correctIndex": 0,
+              "explanation": "Sveriges riksdag sammanträder i Stockholm.",
               "grade": 3,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -52891,16 +52891,16 @@
           "practiceQuestions": [
             {
               "title": "Samhälle, ansvar och gemensamma regler",
-              "question": "Vad innebär källkritik?",
-              "answer": "Att granska avsändare, syfte och belägg",
+              "question": "Vilka delar granskar du när du bedömer en källa?",
+              "answer": "Avsändare, syfte och belägg",
               "options": [
-                "Att dela allt snabbt",
-                "Att alltid misstro allt",
-                "Att granska avsändare, syfte och belägg",
-                "Att bara läsa rubriken"
+                "Avsändare, syfte och belägg",
+                "Bara textens färg",
+                "Hur många som gillar inlägget",
+                "Om rubriken är rolig"
               ],
-              "correctIndex": 2,
-              "explanation": "Källkritik är att pröva hur trovärdig och användbar information är.",
+              "correctIndex": 0,
+              "explanation": "Bedöm bland annat vem som står bakom informationen, varför den publicerats och vilket stöd som finns för påståendena.",
               "grade": 6,
               "difficulty": null,
               "reviewStatus": "awaiting_teacher_review",
@@ -56435,7 +56435,7 @@
               "answerWord": "J'aime"
             },
             {
-              "question": "Hur börjar du artigt säga ”Jag skulle vilja ha …”?",
+              "question": "Vilken fransk fras motsvarar ”Jag skulle vilja ha …”?",
               "answer": "Je voudrais…",
               "options": [
                 "Je sais…",
@@ -56444,7 +56444,7 @@
                 "Je voudrais…"
               ],
               "correctIndex": 3,
-              "explanation": "Je voudrais används för jag skulle vilja ha.",
+              "explanation": "Je voudrais används artigt för att uttrycka ”jag skulle vilja ha”.",
               "grade": 6,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -58948,7 +58948,7 @@
               "answerWord": "Ich mag"
             },
             {
-              "question": "Hur börjar du artigt säga ”Jag skulle vilja ha …”?",
+              "question": "Vilken tysk fras motsvarar ”Jag skulle vilja ha …”?",
               "answer": "Ich möchte…",
               "options": [
                 "Ich weiß…",
@@ -58957,7 +58957,7 @@
                 "Ich möchte…"
               ],
               "correctIndex": 3,
-              "explanation": "Ich möchte används för jag skulle vilja ha.",
+              "explanation": "Ich möchte används artigt för att uttrycka ”jag skulle vilja ha”.",
               "grade": 5,
               "difficulty": 1,
               "reviewStatus": "awaiting_teacher_review",
@@ -59348,6 +59348,7 @@
     "2026-12-21: Removed redundant diagnostic records whose question text exactly duplicated a practice question in the same block. The app builds the active 5-question practice and 5-question diagnostic set from a de-duplicated runtime selection; source diagnostic duplicates were inflating the candidate pool without adding new question variety.",
     "2026-12-21: Audited correctIndex against options and answer; all retained source records passed this structural check. Remaining duplicate/near-duplicate wording and pedagogical/factual review are still outstanding.",
     "2026-12-21: Replaced two identical generic German prompts with the actual German phrases, so each question names the sentence being translated.",
-    "2026-12-21: Reworked 14 mathematics records with machine-generated long floating-point decimals. Answers now use Swedish decimal commas, clear rounding instructions where needed, plausible option formatting and worked explanations. Grade 3/5 mirrored records were kept identical."
+    "2026-12-21: Reworked 14 mathematics records with machine-generated long floating-point decimals. Answers now use Swedish decimal commas, clear rounding instructions where needed, plausible option formatting and worked explanations. Grade 3/5 mirrored records were kept identical.",
+    "2026-12-21: Rephrased exact cross-subject prompt duplicates in geography/civics, history/civics and French/German so each question better fits its subject."
   ]
 }
