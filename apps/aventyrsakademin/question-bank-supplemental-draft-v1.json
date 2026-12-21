@@ -4,6 +4,941 @@
     "matte": {
       "blocks": [
         {
+          "id": "supp-matte-g6-block-1",
+          "title": "Extraövningar 1 – Matematik",
+          "grade": 6,
+          "sequence": 200,
+          "practiceQuestions": [
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 1: Vad är 25 % av 240?",
+              "answer": "60",
+              "options": [
+                "40",
+                "50",
+                "60",
+                "80"
+              ],
+              "correctIndex": 2,
+              "explanation": "25 % är en fjärdedel. 240 ÷ 4 = 60.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b1-q1"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 2: En tröja kostar 600 kr efter 25 % rabatt. Vad var ordinarie pris?",
+              "answer": "800 kr",
+              "options": [
+                "800 kr",
+                "825 kr",
+                "900 kr",
+                "750 kr"
+              ],
+              "correctIndex": 0,
+              "explanation": "600 kr är 75 % av ordinarie pris. 600 ÷ 0,75 = 800 kr.",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b1-q2"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 3: Efter en höjning med 10 % kostar en vara 330 kr. Vad kostade den före höjningen?",
+              "answer": "300 kr",
+              "options": [
+                "297 kr",
+                "363 kr",
+                "300 kr",
+                "320 kr"
+              ],
+              "correctIndex": 2,
+              "explanation": "330 kr är 110 % av ursprungspriset. 330 ÷ 1,10 = 300 kr.",
+              "grade": 6,
+              "difficulty": 4,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b1-q3"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 4: En resa är 4 km och tar 2 timmar. Vad är medelhastigheten?",
+              "answer": "2",
+              "options": [
+                "7",
+                "8",
+                "2",
+                "1.3333333333333333"
+              ],
+              "correctIndex": 2,
+              "explanation": "Hastighet = sträcka delat med tid.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b1-q4"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 5: En resa är 6 km och tar 3 timmar. Vad är medelhastigheten?",
+              "answer": "2",
+              "options": [
+                "3",
+                "18",
+                "2",
+                "1.5"
+              ],
+              "correctIndex": 2,
+              "explanation": "Hastighet = sträcka delat med tid.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b1-q5"
+            }
+          ],
+          "diagnostic": {
+            "questions": [
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 6: En resa är 8 km och tar 4 timmar. Vad är medelhastigheten?",
+                "answer": "2",
+                "options": [
+                  "32",
+                  "4",
+                  "2",
+                  "1.6"
+                ],
+                "correctIndex": 2,
+                "explanation": "Hastighet = sträcka delat med tid.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b1-q6"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 7: En resa är 10 km och tar 5 timmar. Vad är medelhastigheten?",
+                "answer": "2",
+                "options": [
+                  "5",
+                  "1.6666666666666667",
+                  "2",
+                  "50"
+                ],
+                "correctIndex": 2,
+                "explanation": "Hastighet = sträcka delat med tid.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b1-q7"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 8: En resa är 4 km och tar 6 timmar. Vad är medelhastigheten?",
+                "answer": "0.6666666666666666",
+                "options": [
+                  "0.5714285714285714",
+                  "24",
+                  "0.6666666666666666",
+                  "-2"
+                ],
+                "correctIndex": 2,
+                "explanation": "Hastighet = sträcka delat med tid.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b1-q8"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 9: En resa är 6 km och tar 7 timmar. Vad är medelhastigheten?",
+                "answer": "0.8571428571428571",
+                "options": [
+                  "-1",
+                  "42",
+                  "0.8571428571428571",
+                  "0.75"
+                ],
+                "correctIndex": 2,
+                "explanation": "Hastighet = sträcka delat med tid.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b1-q9"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 10: En resa är 8 km och tar 8 timmar. Vad är medelhastigheten?",
+                "answer": "1",
+                "options": [
+                  "0.8888888888888888",
+                  "64",
+                  "0",
+                  "1"
+                ],
+                "correctIndex": 3,
+                "explanation": "Hastighet = sträcka delat med tid.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b1-q10"
+              }
+            ],
+            "passPercent": 80
+          },
+          "teacherReview": {
+            "status": "pending",
+            "notes": "Utkast för ämnesgranskning före slutlig användning."
+          }
+        },
+        {
+          "id": "supp-matte-g6-block-2",
+          "title": "Extraövningar 2 – Matematik",
+          "grade": 6,
+          "sequence": 201,
+          "practiceQuestions": [
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 1: Vilket tal är lika med 0,6?",
+              "answer": "60/100",
+              "options": [
+                "6/1000",
+                "6 %",
+                "6/100",
+                "60/100"
+              ],
+              "correctIndex": 3,
+              "explanation": "0,6 är sex tiondelar, alltså 60 hundradelar.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b2-q1"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 2: Vad är medelvärdet av 7, 5 och 14?",
+              "answer": "8.666666666666666",
+              "options": [
+                "8.666666666666666",
+                "13",
+                "9.666666666666666",
+                "26"
+              ],
+              "correctIndex": 0,
+              "explanation": "Addera värdena och dela med antalet värden.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b2-q2"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 3: Vilket begrepp passar beskrivningen: När två storheter ökar i samma förhållande talar man om ….",
+              "answer": "proportionalitet",
+              "options": [
+                "medelvärde",
+                "proportionalitet",
+                "symmetri",
+                "omkrets"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b2-q3"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 4: Du ska förklara detta för en klasskamrat: När två storheter ökar i samma förhållande talar man om … Vilket begrepp menas?",
+              "answer": "proportionalitet",
+              "options": [
+                "omkrets",
+                "medelvärde",
+                "symmetri",
+                "proportionalitet"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b2-q4"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 5: Vilket ämnesord beskriver följande? När två storheter ökar i samma förhållande talar man om …",
+              "answer": "proportionalitet",
+              "options": [
+                "omkrets",
+                "proportionalitet",
+                "medelvärde",
+                "symmetri"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b2-q5"
+            }
+          ],
+          "diagnostic": {
+            "questions": [
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 6: Välj rätt begrepp. När två storheter ökar i samma förhållande talar man om …",
+                "answer": "proportionalitet",
+                "options": [
+                  "symmetri",
+                  "omkrets",
+                  "medelvärde",
+                  "proportionalitet"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b2-q6"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 7: Vilket ord hör ihop med beskrivningen? När två storheter ökar i samma förhållande talar man om …",
+                "answer": "proportionalitet",
+                "options": [
+                  "symmetri",
+                  "proportionalitet",
+                  "omkrets",
+                  "medelvärde"
+                ],
+                "correctIndex": 1,
+                "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b2-q7"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 8: Vilket begrepp passar beskrivningen: Ett tal mindre än noll kallas ….",
+                "answer": "negativt tal",
+                "options": [
+                  "bråkform",
+                  "positivt tal",
+                  "negativt tal",
+                  "primtal"
+                ],
+                "correctIndex": 2,
+                "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b2-q8"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 9: Du ska förklara detta för en klasskamrat: Ett tal mindre än noll kallas … Vilket begrepp menas?",
+                "answer": "negativt tal",
+                "options": [
+                  "negativt tal",
+                  "bråkform",
+                  "positivt tal",
+                  "primtal"
+                ],
+                "correctIndex": 0,
+                "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b2-q9"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 10: Vilket ämnesord beskriver följande? Ett tal mindre än noll kallas …",
+                "answer": "negativt tal",
+                "options": [
+                  "bråkform",
+                  "negativt tal",
+                  "positivt tal",
+                  "primtal"
+                ],
+                "correctIndex": 1,
+                "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b2-q10"
+              }
+            ],
+            "passPercent": 80
+          },
+          "teacherReview": {
+            "status": "pending",
+            "notes": "Utkast för ämnesgranskning före slutlig användning."
+          }
+        },
+        {
+          "id": "supp-matte-g6-block-3",
+          "title": "Extraövningar 3 – Matematik",
+          "grade": 6,
+          "sequence": 202,
+          "practiceQuestions": [
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 1: Välj rätt begrepp. Ett tal mindre än noll kallas …",
+              "answer": "negativt tal",
+              "options": [
+                "primtal",
+                "bråkform",
+                "positivt tal",
+                "negativt tal"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b3-q1"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 2: Vilket ord hör ihop med beskrivningen? Ett tal mindre än noll kallas …",
+              "answer": "negativt tal",
+              "options": [
+                "primtal",
+                "negativt tal",
+                "bråkform",
+                "positivt tal"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b3-q2"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 3: Vilket begrepp passar beskrivningen: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett ….",
+              "answer": "primtal",
+              "options": [
+                "kvadrattal",
+                "decimaltal",
+                "sammansatt tal",
+                "primtal"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b3-q3"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 4: Du ska förklara detta för en klasskamrat: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett … Vilket begrepp menas?",
+              "answer": "primtal",
+              "options": [
+                "kvadrattal",
+                "primtal",
+                "decimaltal",
+                "sammansatt tal"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b3-q4"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 5: Vilket ämnesord beskriver följande? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "answer": "primtal",
+              "options": [
+                "sammansatt tal",
+                "kvadrattal",
+                "decimaltal",
+                "primtal"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b3-q5"
+            }
+          ],
+          "diagnostic": {
+            "questions": [
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 6: Välj rätt begrepp. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "answer": "primtal",
+                "options": [
+                  "sammansatt tal",
+                  "primtal",
+                  "kvadrattal",
+                  "decimaltal"
+                ],
+                "correctIndex": 1,
+                "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b3-q6"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 7: Vilket ord hör ihop med beskrivningen? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "answer": "primtal",
+                "options": [
+                  "decimaltal",
+                  "sammansatt tal",
+                  "kvadrattal",
+                  "primtal"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b3-q7"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 8: Vilket begrepp passar beskrivningen: En bokstav som står för ett okänt eller varierande tal är en ….",
+                "answer": "variabel",
+                "options": [
+                  "kvot",
+                  "variabel",
+                  "koefficient",
+                  "vinkel"
+                ],
+                "correctIndex": 1,
+                "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b3-q8"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 9: Du ska förklara detta för en klasskamrat: En bokstav som står för ett okänt eller varierande tal är en … Vilket begrepp menas?",
+                "answer": "variabel",
+                "options": [
+                  "vinkel",
+                  "kvot",
+                  "koefficient",
+                  "variabel"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b3-q9"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 10: Vilket ämnesord beskriver följande? En bokstav som står för ett okänt eller varierande tal är en …",
+                "answer": "variabel",
+                "options": [
+                  "koefficient",
+                  "vinkel",
+                  "variabel",
+                  "kvot"
+                ],
+                "correctIndex": 2,
+                "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b3-q10"
+              }
+            ],
+            "passPercent": 80
+          },
+          "teacherReview": {
+            "status": "pending",
+            "notes": "Utkast för ämnesgranskning före slutlig användning."
+          }
+        },
+        {
+          "id": "supp-matte-g6-block-4",
+          "title": "Extraövningar 4 – Matematik",
+          "grade": 6,
+          "sequence": 203,
+          "practiceQuestions": [
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 1: Välj rätt begrepp. En bokstav som står för ett okänt eller varierande tal är en …",
+              "answer": "variabel",
+              "options": [
+                "koefficient",
+                "vinkel",
+                "kvot",
+                "variabel"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b4-q1"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 2: Vilket ord hör ihop med beskrivningen? En bokstav som står för ett okänt eller varierande tal är en …",
+              "answer": "variabel",
+              "options": [
+                "koefficient",
+                "variabel",
+                "vinkel",
+                "kvot"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b4-q2"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 3: Vilket begrepp passar beskrivningen: Ett påstående med likhet och ett okänt tal kallas ….",
+              "answer": "ekvation",
+              "options": [
+                "tabell",
+                "skala",
+                "diagram",
+                "ekvation"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b4-q3"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 4: Du ska förklara detta för en klasskamrat: Ett påstående med likhet och ett okänt tal kallas … Vilket begrepp menas?",
+              "answer": "ekvation",
+              "options": [
+                "tabell",
+                "ekvation",
+                "skala",
+                "diagram"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b4-q4"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 5: Vilket ämnesord beskriver följande? Ett påstående med likhet och ett okänt tal kallas …",
+              "answer": "ekvation",
+              "options": [
+                "diagram",
+                "tabell",
+                "skala",
+                "ekvation"
+              ],
+              "correctIndex": 3,
+              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+              "grade": 6,
+              "difficulty": 3,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b4-q5"
+            }
+          ],
+          "diagnostic": {
+            "questions": [
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 6: Välj rätt begrepp. Ett påstående med likhet och ett okänt tal kallas …",
+                "answer": "ekvation",
+                "options": [
+                  "diagram",
+                  "ekvation",
+                  "tabell",
+                  "skala"
+                ],
+                "correctIndex": 1,
+                "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b4-q6"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 7: Vilket ord hör ihop med beskrivningen? Ett påstående med likhet och ett okänt tal kallas …",
+                "answer": "ekvation",
+                "options": [
+                  "skala",
+                  "diagram",
+                  "tabell",
+                  "ekvation"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b4-q7"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 8: Vilket begrepp beskrivs? När två storheter ökar i samma förhållande talar man om …",
+                "answer": "proportionalitet",
+                "options": [
+                  "symmetri",
+                  "omkrets",
+                  "medelvärde",
+                  "proportionalitet"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt svar är proportionalitet. Beskrivningen handlar om begreppet proportionalitet.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b4-q8"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 9: Vilket begrepp beskrivs? Ett tal mindre än noll kallas …",
+                "answer": "negativt tal",
+                "options": [
+                  "negativt tal",
+                  "primtal",
+                  "bråkform",
+                  "positivt tal"
+                ],
+                "correctIndex": 0,
+                "explanation": "Rätt svar är negativt tal. Beskrivningen handlar om begreppet negativt tal.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b4-q9"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 10: Vilket begrepp beskrivs? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+                "answer": "primtal",
+                "options": [
+                  "kvadrattal",
+                  "decimaltal",
+                  "sammansatt tal",
+                  "primtal"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt svar är primtal. Beskrivningen handlar om begreppet primtal.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b4-q10"
+              }
+            ],
+            "passPercent": 80
+          },
+          "teacherReview": {
+            "status": "pending",
+            "notes": "Utkast för ämnesgranskning före slutlig användning."
+          }
+        },
+        {
+          "id": "supp-matte-g6-block-5",
+          "title": "Extraövningar 5 – Matematik",
+          "grade": 6,
+          "sequence": 204,
+          "practiceQuestions": [
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 1: En jacka kostar 800 kr och reas med 15 %. Vad blir rabatten?",
+              "answer": "120 kr",
+              "options": [
+                "150 kr",
+                "80 kr",
+                "100 kr",
+                "120 kr"
+              ],
+              "correctIndex": 3,
+              "explanation": "10 % är 80 kr och 5 % är 40 kr; tillsammans 120 kr.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b5-q1"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 2: Lös ekvationen 3x + 5 = 20.",
+              "answer": "x = 5",
+              "options": [
+                "x = 3",
+                "x = 5",
+                "x = 8",
+                "x = 15"
+              ],
+              "correctIndex": 1,
+              "explanation": "3x = 15, alltså x = 5.",
+              "grade": 6,
+              "difficulty": 4,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b5-q2"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 3: Vad är medelvärdet av 3, 10 och 11?",
+              "answer": "8",
+              "options": [
+                "12",
+                "9",
+                "8",
+                "24"
+              ],
+              "correctIndex": 2,
+              "explanation": "Addera talen och dela summan med tre.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b5-q3"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 4: Vad är medelvärdet av 4, 4 och 4?",
+              "answer": "4",
+              "options": [
+                "5",
+                "12",
+                "4",
+                "6"
+              ],
+              "correctIndex": 2,
+              "explanation": "Addera talen och dela summan med tre.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b5-q4"
+            },
+            {
+              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 5: Vad är medelvärdet av 5, 6 och 7?",
+              "answer": "6",
+              "options": [
+                "18",
+                "9",
+                "6",
+                "7"
+              ],
+              "correctIndex": 2,
+              "explanation": "Addera talen och dela summan med tre.",
+              "grade": 6,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g6-b5-q5"
+            }
+          ],
+          "diagnostic": {
+            "questions": [
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 6: Vad är medelvärdet av 6, 8 och 10?",
+                "answer": "8",
+                "options": [
+                  "9",
+                  "12",
+                  "8",
+                  "24"
+                ],
+                "correctIndex": 2,
+                "explanation": "Addera talen och dela summan med tre.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b5-q6"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 7: Vad är medelvärdet av 7, 10 och 13?",
+                "answer": "10",
+                "options": [
+                  "15",
+                  "11",
+                  "10",
+                  "30"
+                ],
+                "correctIndex": 2,
+                "explanation": "Addera talen och dela summan med tre.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b5-q7"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 8: Vad är medelvärdet av 8, 4 och 6?",
+                "answer": "6",
+                "options": [
+                  "7",
+                  "18",
+                  "6",
+                  "9"
+                ],
+                "correctIndex": 2,
+                "explanation": "Addera talen och dela summan med tre.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b5-q8"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 9: Vad är medelvärdet av 9, 6 och 9?",
+                "answer": "8",
+                "options": [
+                  "24",
+                  "12",
+                  "8",
+                  "9"
+                ],
+                "correctIndex": 2,
+                "explanation": "Addera talen och dela summan med tre.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b5-q9"
+              },
+              {
+                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 10: Vad är medelvärdet av 10, 8 och 12?",
+                "answer": "10",
+                "options": [
+                  "15",
+                  "10",
+                  "30",
+                  "11"
+                ],
+                "correctIndex": 1,
+                "explanation": "Addera talen och dela summan med tre.",
+                "grade": 6,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g6-b5-q10"
+              }
+            ],
+            "passPercent": 80
+          },
+          "teacherReview": {
+            "status": "pending",
+            "notes": "Utkast för ämnesgranskning före slutlig användning."
+          }
+        },
+        {
           "id": "supp-matte-g3-block-1",
           "title": "Extraövningar 1 – Matematik",
           "grade": 3,
@@ -939,744 +1874,183 @@
           }
         },
         {
-          "id": "supp-matte-g5-block-1",
+          "id": "supp-matte-g5-mirror-block-1",
           "title": "Extraövningar 1 – Matematik",
           "grade": 5,
-          "sequence": 200,
+          "sequence": 300,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 1: Vad är 2,5 + 1,75?",
-              "answer": "4,25",
+              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 1: Vad är 7 × 8?",
+              "answer": "56",
               "options": [
-                "4,75",
-                "3,75",
-                "3,25",
-                "4,25"
+                "56",
+                "64",
+                "48",
+                "54"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 grupper med 8 blir 56.",
+              "grade": 5,
+              "difficulty": null,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-1-p-1"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 2: En bok kostar 38 kr. Du köper två och betalar med 100 kr. Hur mycket får du tillbaka?",
+              "answer": "24 kr",
+              "options": [
+                "32 kr",
+                "62 kr",
+                "14 kr",
+                "24 kr"
               ],
               "correctIndex": 3,
-              "explanation": "Ställ decimalerna under varandra: summan blir 4,25.",
+              "explanation": "2 × 38 = 76 och 100 − 76 = 24.",
               "grade": 5,
-              "difficulty": null,
+              "difficulty": 2,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b1-q1"
+              "id": "supp-matte-g5-mirror-block-1-p-2"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 2: En rektangel är 8 cm lång och 4 cm bred. Omkrets?",
-              "answer": "24 cm",
+              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 3: En låda rymmer 6 pennor. Hur många pennor ryms i 7 lådor och hur många blir över om du har 50 pennor?",
+              "answer": "42 ryms, 8 över",
               "options": [
-                "16 cm",
-                "12 cm",
-                "24 cm",
-                "32 cm"
-              ],
-              "correctIndex": 2,
-              "explanation": "8 + 4 + 8 + 4 = 24 cm.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b1-q2"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 3: En film börjar 17.35 och är 1 timme och 45 minuter lång. När slutar den?",
-              "answer": "19.20",
-              "options": [
-                "19.10",
-                "19.20",
-                "19.15",
-                "18.80"
+                "36 ryms, 14 över",
+                "42 ryms, 8 över",
+                "42 ryms, 6 över",
+                "48 ryms, 2 över"
               ],
               "correctIndex": 1,
-              "explanation": "17.35 + 1 timme = 18.35; +45 minuter = 19.20.",
+              "explanation": "7 × 6 = 42. 50 − 42 = 8 pennor blir över.",
               "grade": 5,
               "difficulty": 3,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b1-q3"
+              "id": "supp-matte-g5-mirror-block-1-p-3"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 4: Vad är 5 + 5?",
-              "answer": "10",
+              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 4: En samling har 4 påsar med 8 kulor i varje. Du ger bort 9 kulor. Hur många återstår?",
+              "answer": "23",
               "options": [
-                "11",
-                "9",
-                "20",
-                "10"
-              ],
-              "correctIndex": 3,
-              "explanation": "Addera talen.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b1-q4"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 5: En triangel har vinklarna 6° och 5°. Hur stor är den tredje vinkeln?",
-              "answer": "169",
-              "options": [
-                "180",
-                "90",
-                "169",
-                "11"
-              ],
-              "correctIndex": 2,
-              "explanation": "Vinkelsumman i en triangel är 180°.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b1-q5"
-            }
-          ],
-          "diagnostic": {
-            "questions": [
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 6: Vilket begrepp passar beskrivningen: Summan av flera tal delad med antalet tal kallas ….",
-                "answer": "medelvärde",
-                "options": [
-                  "produkt",
-                  "omkrets",
-                  "medelvärde",
-                  "skillnad"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: medelvärde. Summan av flera tal delad med antalet tal kallas …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b1-q6"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 7: Du ska förklara detta för en klasskamrat: Summan av flera tal delad med antalet tal kallas … Vilket begrepp menas?",
-                "answer": "medelvärde",
-                "options": [
-                  "medelvärde",
-                  "produkt",
-                  "omkrets",
-                  "skillnad"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: medelvärde. Summan av flera tal delad med antalet tal kallas …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b1-q7"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 8: Vilket ämnesord beskriver följande? Summan av flera tal delad med antalet tal kallas …",
-                "answer": "medelvärde",
-                "options": [
-                  "skillnad",
-                  "produkt",
-                  "medelvärde",
-                  "omkrets"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: medelvärde. Summan av flera tal delad med antalet tal kallas …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b1-q8"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 9: Välj rätt begrepp. Summan av flera tal delad med antalet tal kallas …",
-                "answer": "medelvärde",
-                "options": [
-                  "medelvärde",
-                  "skillnad",
-                  "produkt",
-                  "omkrets"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: medelvärde. Summan av flera tal delad med antalet tal kallas …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b1-q9"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 10: Vilket ord hör ihop med beskrivningen? Summan av flera tal delad med antalet tal kallas …",
-                "answer": "medelvärde",
-                "options": [
-                  "produkt",
-                  "omkrets",
-                  "skillnad",
-                  "medelvärde"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: medelvärde. Summan av flera tal delad med antalet tal kallas …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b1-q10"
-              }
-            ],
-            "passPercent": 80
-          },
-          "teacherReview": {
-            "status": "pending",
-            "notes": "Utkast för ämnesgranskning före slutlig användning."
-          }
-        },
-        {
-          "id": "supp-matte-g5-block-2",
-          "title": "Extraövningar 2 – Matematik",
-          "grade": 5,
-          "sequence": 201,
-          "practiceQuestions": [
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 1: Vilket begrepp passar beskrivningen: Summan av alla sidors längder i en polygon är dess ….",
-              "answer": "omkrets",
-              "options": [
-                "medelvärde",
-                "omkrets",
-                "area",
-                "volym"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: omkrets. Summan av alla sidors längder i en polygon är dess …",
-              "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b2-q1"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 2: Du ska förklara detta för en klasskamrat: Summan av alla sidors längder i en polygon är dess … Vilket begrepp menas?",
-              "answer": "omkrets",
-              "options": [
-                "volym",
-                "medelvärde",
-                "area",
-                "omkrets"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: omkrets. Summan av alla sidors längder i en polygon är dess …",
-              "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b2-q2"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 3: Vilket ämnesord beskriver följande? Summan av alla sidors längder i en polygon är dess …",
-              "answer": "omkrets",
-              "options": [
-                "volym",
-                "omkrets",
-                "medelvärde",
-                "area"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: omkrets. Summan av alla sidors längder i en polygon är dess …",
-              "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b2-q3"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 4: Välj rätt begrepp. Summan av alla sidors längder i en polygon är dess …",
-              "answer": "omkrets",
-              "options": [
-                "area",
-                "volym",
-                "medelvärde",
-                "omkrets"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: omkrets. Summan av alla sidors längder i en polygon är dess …",
-              "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b2-q4"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 5: Vilket ord hör ihop med beskrivningen? Summan av alla sidors längder i en polygon är dess …",
-              "answer": "omkrets",
-              "options": [
-                "area",
-                "omkrets",
-                "volym",
-                "medelvärde"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: omkrets. Summan av alla sidors längder i en polygon är dess …",
-              "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b2-q5"
-            }
-          ],
-          "diagnostic": {
-            "questions": [
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 6: Vilket begrepp beskrivs? Summan av flera tal delad med antalet tal kallas …",
-                "answer": "medelvärde",
-                "options": [
-                  "omkrets",
-                  "medelvärde",
-                  "skillnad",
-                  "produkt"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt svar är medelvärde. Beskrivningen handlar om begreppet medelvärde.",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b2-q6"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 7: Vilket begrepp beskrivs? Summan av alla sidors längder i en polygon är dess …",
-                "answer": "omkrets",
-                "options": [
-                  "medelvärde",
-                  "omkrets",
-                  "area",
-                  "volym"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt svar är omkrets. Beskrivningen handlar om begreppet omkrets.",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b2-q7"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 8: Vilket tal ska stå i rutan? 4 × (□ + 3) = 28",
-                "answer": "4",
-                "options": [
-                  "10",
-                  "3",
-                  "4",
-                  "7"
-                ],
-                "correctIndex": 2,
-                "explanation": "28 ÷ 4 = 7, alltså är rutan + 3 = 7 och rutan = 4.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b2-q8"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 9: Ett recept för 4 personer kräver 300 g mjöl. Hur mycket behövs för 10 personer?",
-                "answer": "750 g",
-                "options": [
-                  "600 g",
-                  "650 g",
-                  "750 g",
-                  "900 g"
-                ],
-                "correctIndex": 2,
-                "explanation": "10/4 = 2,5 gånger receptet. 300 × 2,5 = 750 g.",
-                "grade": 5,
-                "difficulty": 4,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b2-q9"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 10: Vilket tal är 4 gånger så stort som 8?",
-                "answer": "32",
-                "options": [
-                  "32",
-                  "36",
-                  "4",
-                  "12"
-                ],
-                "correctIndex": 0,
-                "explanation": "Multiplicera faktorerna.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b2-q10"
-              }
-            ],
-            "passPercent": 80
-          },
-          "teacherReview": {
-            "status": "pending",
-            "notes": "Utkast för ämnesgranskning före slutlig användning."
-          }
-        },
-        {
-          "id": "supp-matte-g5-block-3",
-          "title": "Extraövningar 3 – Matematik",
-          "grade": 5,
-          "sequence": 202,
-          "practiceQuestions": [
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 1: Vilket tal är 5 gånger så stort som 10?",
-              "answer": "50",
-              "options": [
-                "50",
-                "5",
-                "55",
-                "15"
+                "23",
+                "27",
+                "32",
+                "17"
               ],
               "correctIndex": 0,
-              "explanation": "Multiplicera faktorerna.",
+              "explanation": "4 × 8 = 32 och 32 − 9 = 23.",
               "grade": 5,
-              "difficulty": null,
+              "difficulty": 4,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b3-q1"
+              "id": "supp-matte-g5-mirror-block-1-p-4"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 2: Vilket tal är 6 gånger så stort som 4?",
+              "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 5: En låda har 6 rader med 4 kulor i varje. Hur många kulor?",
               "answer": "24",
               "options": [
+                "20",
                 "24",
-                "-2",
-                "10",
-                "30"
+                "28",
+                "10"
               ],
-              "correctIndex": 0,
-              "explanation": "Multiplicera faktorerna.",
+              "correctIndex": 1,
+              "explanation": "6 × 4 = 24.",
               "grade": 5,
-              "difficulty": null,
+              "difficulty": 2,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b3-q2"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 3: Vilket tal är 7 gånger så stort som 6?",
-              "answer": "42",
-              "options": [
-                "42",
-                "13",
-                "49",
-                "-1"
-              ],
-              "correctIndex": 0,
-              "explanation": "Multiplicera faktorerna.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b3-q3"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 4: Vilket tal är 8 gånger så stort som 8?",
-              "answer": "64",
-              "options": [
-                "64",
-                "72",
-                "0",
-                "16"
-              ],
-              "correctIndex": 0,
-              "explanation": "Multiplicera faktorerna.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b3-q4"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 5: Vilket tal är 9 gånger så stort som 10?",
-              "answer": "90",
-              "options": [
-                "90",
-                "1",
-                "99",
-                "19"
-              ],
-              "correctIndex": 0,
-              "explanation": "Multiplicera faktorerna.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b3-q5"
+              "id": "supp-matte-g5-mirror-block-1-p-5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 6: Vilket tal är 10 gånger så stort som 4?",
+                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 6: Vad är 4 × 5?",
+                "answer": "20",
+                "options": [
+                  "20",
+                  "9",
+                  "19",
+                  "25"
+                ],
+                "correctIndex": 0,
+                "explanation": "Multiplikation är upprepad addition.",
+                "grade": 5,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-1-d-1"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 7: Vad är 5 × 7?",
+                "answer": "35",
+                "options": [
+                  "35",
+                  "12",
+                  "42",
+                  "34"
+                ],
+                "correctIndex": 0,
+                "explanation": "Multiplikation är upprepad addition.",
+                "grade": 5,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-1-d-2"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 8: Vad är 6 × 9?",
+                "answer": "54",
+                "options": [
+                  "54",
+                  "63",
+                  "53",
+                  "15"
+                ],
+                "correctIndex": 0,
+                "explanation": "Multiplikation är upprepad addition.",
+                "grade": 5,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-1-d-3"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 9: Vad är 7 × 3?",
+                "answer": "21",
+                "options": [
+                  "21",
+                  "20",
+                  "10",
+                  "24"
+                ],
+                "correctIndex": 0,
+                "explanation": "Multiplikation är upprepad addition.",
+                "grade": 5,
+                "difficulty": null,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-1-d-4"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 1, fråga 10: Vad är 8 × 5?",
                 "answer": "40",
                 "options": [
-                  "40",
-                  "-6",
-                  "14",
-                  "50"
-                ],
-                "correctIndex": 0,
-                "explanation": "Multiplicera faktorerna.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b3-q6"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 7: Vilket tal är 11 gånger så stort som 6?",
-                "answer": "66",
-                "options": [
-                  "17",
-                  "77",
-                  "-5",
-                  "66"
-                ],
-                "correctIndex": 3,
-                "explanation": "Multiplicera faktorerna.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b3-q7"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 8: Vilket bråk är lika stort som 0,25?",
-                "answer": "1/4",
-                "options": [
-                  "1/4",
-                  "3/4",
-                  "2/5",
-                  "1/2"
-                ],
-                "correctIndex": 0,
-                "explanation": "0,25 är en fjärdedel.",
-                "grade": 5,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b3-q8"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 9: Vilket bråk är störst?",
-                "answer": "1/2",
-                "options": [
-                  "1/4",
-                  "1/5",
-                  "1/3",
-                  "1/2"
-                ],
-                "correctIndex": 3,
-                "explanation": "En halv är större än en tredjedel, fjärdedel och femtedel.",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b3-q9"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 10: Vad är 2% av 6?",
-                "answer": "0.12",
-                "options": [
-                  "0.12",
-                  "1.12",
-                  "8",
-                  "1.2"
-                ],
-                "correctIndex": 0,
-                "explanation": "Beräkna procenten som hundradelar av talet.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b3-q10"
-              }
-            ],
-            "passPercent": 80
-          },
-          "teacherReview": {
-            "status": "pending",
-            "notes": "Utkast för ämnesgranskning före slutlig användning."
-          }
-        },
-        {
-          "id": "supp-matte-g5-block-4",
-          "title": "Extraövningar 4 – Matematik",
-          "grade": 5,
-          "sequence": 203,
-          "practiceQuestions": [
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 1: Vad är 3% av 8?",
-              "answer": "0.24",
-              "options": [
-                "0.24",
-                "11",
-                "2.4",
-                "1.24"
-              ],
-              "correctIndex": 0,
-              "explanation": "Beräkna procenten som hundradelar av talet.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b4-q1"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 2: Vad är 4% av 10?",
-              "answer": "0.4",
-              "options": [
-                "0.4",
-                "4",
-                "1.4",
-                "14"
-              ],
-              "correctIndex": 0,
-              "explanation": "Beräkna procenten som hundradelar av talet.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b4-q2"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 3: Vad är 5% av 4?",
-              "answer": "0.2",
-              "options": [
-                "0.2",
-                "1.2",
-                "2",
-                "9"
-              ],
-              "correctIndex": 0,
-              "explanation": "Beräkna procenten som hundradelar av talet.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b4-q3"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 4: Vad är 6% av 6?",
-              "answer": "0.36",
-              "options": [
-                "0.36",
-                "1.3599999999999999",
-                "12",
-                "3.6"
-              ],
-              "correctIndex": 0,
-              "explanation": "Beräkna procenten som hundradelar av talet.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b4-q4"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 5: Vad är 7% av 8?",
-              "answer": "0.56",
-              "options": [
-                "0.56",
-                "15",
-                "5.6",
-                "1.56"
-              ],
-              "correctIndex": 0,
-              "explanation": "Beräkna procenten som hundradelar av talet.",
-              "grade": 5,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b4-q5"
-            }
-          ],
-          "diagnostic": {
-            "questions": [
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 6: Vad är 8% av 10?",
-                "answer": "0.8",
-                "options": [
-                  "0.8",
-                  "8",
-                  "1.8",
-                  "18"
-                ],
-                "correctIndex": 0,
-                "explanation": "Beräkna procenten som hundradelar av talet.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b4-q6"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 7: Vad är 9% av 4?",
-                "answer": "0.36",
-                "options": [
-                  "1.3599999999999999",
-                  "3.6",
                   "13",
-                  "0.36"
+                  "39",
+                  "45",
+                  "40"
                 ],
                 "correctIndex": 3,
-                "explanation": "Beräkna procenten som hundradelar av talet.",
+                "explanation": "Multiplikation är upprepad addition.",
                 "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b4-q7"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 8: Vad är 10% av 6?",
-                "answer": "0.6",
-                "options": [
-                  "1.6",
-                  "16",
-                  "6",
-                  "0.6"
-                ],
-                "correctIndex": 3,
-                "explanation": "Beräkna procenten som hundradelar av talet.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b4-q8"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 9: Vad är 11% av 8?",
-                "answer": "0.88",
-                "options": [
-                  "19",
-                  "8.8",
-                  "1.88",
-                  "0.88"
-                ],
-                "correctIndex": 3,
-                "explanation": "Beräkna procenten som hundradelar av talet.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b4-q9"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 10: Vad är medelvärdet av 5, 2 och 10?",
-                "answer": "5.666666666666667",
-                "options": [
-                  "6.666666666666667",
-                  "17",
-                  "5.666666666666667",
-                  "8.5"
-                ],
-                "correctIndex": 2,
-                "explanation": "Addera värdena och dela med antalet värden.",
-                "grade": 5,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b4-q10"
+                "id": "supp-matte-g5-mirror-block-1-d-5"
               }
             ],
             "passPercent": 80
@@ -1687,370 +2061,183 @@
           }
         },
         {
-          "id": "supp-matte-g5-block-5",
-          "title": "Extraövningar 5 – Matematik",
+          "id": "supp-matte-g5-mirror-block-2",
+          "title": "Extraövningar 2 – Matematik",
           "grade": 5,
-          "sequence": 204,
+          "sequence": 301,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 1: Vilket begrepp passar beskrivningen: Talet 0,25 är en fjärdedel skriven i ….",
-              "answer": "decimalform",
+              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 1: Vad är 9 × 7?",
+              "answer": "63",
               "options": [
-                "decimalform",
-                "procentform",
-                "bråkstreck",
-                "omkrets"
+                "16",
+                "70",
+                "62",
+                "63"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: decimalform. Talet 0,25 är en fjärdedel skriven i …",
+              "correctIndex": 3,
+              "explanation": "Multiplikation är upprepad addition.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": null,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b5-q1"
+              "id": "supp-matte-g5-mirror-block-2-p-1"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 2: Du ska förklara detta för en klasskamrat: Talet 0,25 är en fjärdedel skriven i … Vilket begrepp menas?",
-              "answer": "decimalform",
+              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 2: Vad är 10 × 9?",
+              "answer": "90",
               "options": [
-                "omkrets",
-                "procentform",
-                "decimalform",
-                "bråkstreck"
+                "99",
+                "89",
+                "19",
+                "90"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: decimalform. Talet 0,25 är en fjärdedel skriven i …",
+              "correctIndex": 3,
+              "explanation": "Multiplikation är upprepad addition.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": null,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b5-q2"
+              "id": "supp-matte-g5-mirror-block-2-p-2"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 3: Vilket ämnesord beskriver följande? Talet 0,25 är en fjärdedel skriven i …",
-              "answer": "decimalform",
+              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 3: Vad är 11 × 3?",
+              "answer": "33",
               "options": [
-                "decimalform",
-                "omkrets",
-                "procentform",
-                "bråkstreck"
+                "32",
+                "14",
+                "36",
+                "33"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: decimalform. Talet 0,25 är en fjärdedel skriven i …",
+              "correctIndex": 3,
+              "explanation": "Multiplikation är upprepad addition.",
               "grade": 5,
-              "difficulty": 2,
+              "difficulty": null,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b5-q3"
+              "id": "supp-matte-g5-mirror-block-2-p-3"
             },
             {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 4: Välj rätt begrepp. Talet 0,25 är en fjärdedel skriven i …",
-              "answer": "decimalform",
-              "options": [
-                "bråkstreck",
-                "omkrets",
-                "decimalform",
-                "procentform"
-              ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: decimalform. Talet 0,25 är en fjärdedel skriven i …",
-              "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b5-q4"
-            },
-            {
-              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 5: Vilket ord hör ihop med beskrivningen? Talet 0,25 är en fjärdedel skriven i …",
-              "answer": "decimalform",
-              "options": [
-                "decimalform",
-                "bråkstreck",
-                "omkrets",
-                "procentform"
-              ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: decimalform. Talet 0,25 är en fjärdedel skriven i …",
-              "grade": 5,
-              "difficulty": 2,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g5-b5-q5"
-            }
-          ],
-          "diagnostic": {
-            "questions": [
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 6: Vilket begrepp passar beskrivningen: Ordet som betyder hundradelar är ….",
-                "answer": "procent",
-                "options": [
-                  "produkt",
-                  "medelvärde",
-                  "procent",
-                  "kvot"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: procent. Ordet som betyder hundradelar är …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b5-q6"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 7: Du ska förklara detta för en klasskamrat: Ordet som betyder hundradelar är … Vilket begrepp menas?",
-                "answer": "procent",
-                "options": [
-                  "kvot",
-                  "procent",
-                  "produkt",
-                  "medelvärde"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: procent. Ordet som betyder hundradelar är …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b5-q7"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 8: Vilket ämnesord beskriver följande? Ordet som betyder hundradelar är …",
-                "answer": "procent",
-                "options": [
-                  "produkt",
-                  "procent",
-                  "medelvärde",
-                  "kvot"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: procent. Ordet som betyder hundradelar är …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b5-q8"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 9: Välj rätt begrepp. Ordet som betyder hundradelar är …",
-                "answer": "procent",
-                "options": [
-                  "kvot",
-                  "produkt",
-                  "medelvärde",
-                  "procent"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: procent. Ordet som betyder hundradelar är …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b5-q9"
-              },
-              {
-                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 10: Vilket ord hör ihop med beskrivningen? Ordet som betyder hundradelar är …",
-                "answer": "procent",
-                "options": [
-                  "kvot",
-                  "procent",
-                  "produkt",
-                  "medelvärde"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: procent. Ordet som betyder hundradelar är …",
-                "grade": 5,
-                "difficulty": 2,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g5-b5-q10"
-              }
-            ],
-            "passPercent": 80
-          },
-          "teacherReview": {
-            "status": "pending",
-            "notes": "Utkast för ämnesgranskning före slutlig användning."
-          }
-        },
-        {
-          "id": "supp-matte-g6-block-1",
-          "title": "Extraövningar 1 – Matematik",
-          "grade": 6,
-          "sequence": 200,
-          "practiceQuestions": [
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 1: Vad är 25 % av 240?",
+              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 4: Vad är 12 × 5?",
               "answer": "60",
               "options": [
-                "40",
-                "50",
-                "60",
-                "80"
+                "17",
+                "59",
+                "65",
+                "60"
               ],
-              "correctIndex": 2,
-              "explanation": "25 % är en fjärdedel. 240 ÷ 4 = 60.",
-              "grade": 6,
+              "correctIndex": 3,
+              "explanation": "Multiplikation är upprepad addition.",
+              "grade": 5,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b1-q1"
+              "id": "supp-matte-g5-mirror-block-2-p-4"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 2: En tröja kostar 600 kr efter 25 % rabatt. Vad var ordinarie pris?",
-              "answer": "800 kr",
+              "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 5: Vad är 13 × 7?",
+              "answer": "91",
               "options": [
-                "800 kr",
-                "825 kr",
-                "900 kr",
-                "750 kr"
+                "20",
+                "98",
+                "90",
+                "91"
               ],
-              "correctIndex": 0,
-              "explanation": "600 kr är 75 % av ordinarie pris. 600 ÷ 0,75 = 800 kr.",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b1-q2"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 3: Efter en höjning med 10 % kostar en vara 330 kr. Vad kostade den före höjningen?",
-              "answer": "300 kr",
-              "options": [
-                "297 kr",
-                "363 kr",
-                "300 kr",
-                "320 kr"
-              ],
-              "correctIndex": 2,
-              "explanation": "330 kr är 110 % av ursprungspriset. 330 ÷ 1,10 = 300 kr.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b1-q3"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 4: En resa är 4 km och tar 2 timmar. Vad är medelhastigheten?",
-              "answer": "2",
-              "options": [
-                "7",
-                "8",
-                "2",
-                "1.3333333333333333"
-              ],
-              "correctIndex": 2,
-              "explanation": "Hastighet = sträcka delat med tid.",
-              "grade": 6,
+              "correctIndex": 3,
+              "explanation": "Multiplikation är upprepad addition.",
+              "grade": 5,
               "difficulty": null,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b1-q4"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 5: En resa är 6 km och tar 3 timmar. Vad är medelhastigheten?",
-              "answer": "2",
-              "options": [
-                "3",
-                "18",
-                "2",
-                "1.5"
-              ],
-              "correctIndex": 2,
-              "explanation": "Hastighet = sträcka delat med tid.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b1-q5"
+              "id": "supp-matte-g5-mirror-block-2-p-5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 6: En resa är 8 km och tar 4 timmar. Vad är medelhastigheten?",
-                "answer": "2",
+                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 6: En rektangel är 9 cm lång och 2 cm bred. Vad är arean?",
+                "answer": "18",
                 "options": [
-                  "32",
-                  "4",
-                  "2",
-                  "1.6"
-                ],
-                "correctIndex": 2,
-                "explanation": "Hastighet = sträcka delat med tid.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b1-q6"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 7: En resa är 10 km och tar 5 timmar. Vad är medelhastigheten?",
-                "answer": "2",
-                "options": [
-                  "5",
-                  "1.6666666666666667",
-                  "2",
-                  "50"
-                ],
-                "correctIndex": 2,
-                "explanation": "Hastighet = sträcka delat med tid.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b1-q7"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 8: En resa är 4 km och tar 6 timmar. Vad är medelhastigheten?",
-                "answer": "0.6666666666666666",
-                "options": [
-                  "0.5714285714285714",
-                  "24",
-                  "0.6666666666666666",
-                  "-2"
-                ],
-                "correctIndex": 2,
-                "explanation": "Hastighet = sträcka delat med tid.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b1-q8"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 9: En resa är 6 km och tar 7 timmar. Vad är medelhastigheten?",
-                "answer": "0.8571428571428571",
-                "options": [
-                  "-1",
-                  "42",
-                  "0.8571428571428571",
-                  "0.75"
-                ],
-                "correctIndex": 2,
-                "explanation": "Hastighet = sträcka delat med tid.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b1-q9"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 1, fråga 10: En resa är 8 km och tar 8 timmar. Vad är medelhastigheten?",
-                "answer": "1",
-                "options": [
-                  "0.8888888888888888",
-                  "64",
-                  "0",
-                  "1"
+                  "22",
+                  "11",
+                  "20",
+                  "18"
                 ],
                 "correctIndex": 3,
-                "explanation": "Hastighet = sträcka delat med tid.",
-                "grade": 6,
+                "explanation": "Area är längd gånger bredd.",
+                "grade": 5,
                 "difficulty": null,
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b1-q10"
+                "id": "supp-matte-g5-mirror-block-2-d-1"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 7: Vilket begrepp passar beskrivningen: Multiplikation betyder att lika stora grupper läggs ihop..",
+                "answer": "multiplikation",
+                "options": [
+                  "addition",
+                  "division",
+                  "subtraktion",
+                  "multiplikation"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt begrepp: multiplikation. Multiplikation betyder att lika stora grupper läggs ihop.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-2-d-2"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 8: Du ska förklara detta för en klasskamrat: Multiplikation betyder att lika stora grupper läggs ihop. Vilket begrepp menas?",
+                "answer": "multiplikation",
+                "options": [
+                  "addition",
+                  "multiplikation",
+                  "division",
+                  "subtraktion"
+                ],
+                "correctIndex": 1,
+                "explanation": "Rätt begrepp: multiplikation. Multiplikation betyder att lika stora grupper läggs ihop.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-2-d-3"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 9: Vilket ämnesord beskriver följande? Multiplikation betyder att lika stora grupper läggs ihop.",
+                "answer": "multiplikation",
+                "options": [
+                  "subtraktion",
+                  "addition",
+                  "division",
+                  "multiplikation"
+                ],
+                "correctIndex": 3,
+                "explanation": "Rätt begrepp: multiplikation. Multiplikation betyder att lika stora grupper läggs ihop.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-2-d-4"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 2, fråga 10: Välj rätt begrepp. Multiplikation betyder att lika stora grupper läggs ihop.",
+                "answer": "multiplikation",
+                "options": [
+                  "division",
+                  "subtraktion",
+                  "multiplikation",
+                  "addition"
+                ],
+                "correctIndex": 2,
+                "explanation": "Rätt begrepp: multiplikation. Multiplikation betyder att lika stora grupper läggs ihop.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-2-d-5"
               }
             ],
             "passPercent": 80
@@ -2061,744 +2248,557 @@
           }
         },
         {
-          "id": "supp-matte-g6-block-2",
-          "title": "Extraövningar 2 – Matematik",
-          "grade": 6,
-          "sequence": 201,
-          "practiceQuestions": [
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 1: Vilket tal är lika med 0,6?",
-              "answer": "60/100",
-              "options": [
-                "6/1000",
-                "6 %",
-                "6/100",
-                "60/100"
-              ],
-              "correctIndex": 3,
-              "explanation": "0,6 är sex tiondelar, alltså 60 hundradelar.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b2-q1"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 2: Vad är medelvärdet av 7, 5 och 14?",
-              "answer": "8.666666666666666",
-              "options": [
-                "8.666666666666666",
-                "13",
-                "9.666666666666666",
-                "26"
-              ],
-              "correctIndex": 0,
-              "explanation": "Addera värdena och dela med antalet värden.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b2-q2"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 3: Vilket begrepp passar beskrivningen: När två storheter ökar i samma förhållande talar man om ….",
-              "answer": "proportionalitet",
-              "options": [
-                "medelvärde",
-                "proportionalitet",
-                "symmetri",
-                "omkrets"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b2-q3"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 4: Du ska förklara detta för en klasskamrat: När två storheter ökar i samma förhållande talar man om … Vilket begrepp menas?",
-              "answer": "proportionalitet",
-              "options": [
-                "omkrets",
-                "medelvärde",
-                "symmetri",
-                "proportionalitet"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b2-q4"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 5: Vilket ämnesord beskriver följande? När två storheter ökar i samma förhållande talar man om …",
-              "answer": "proportionalitet",
-              "options": [
-                "omkrets",
-                "proportionalitet",
-                "medelvärde",
-                "symmetri"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b2-q5"
-            }
-          ],
-          "diagnostic": {
-            "questions": [
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 6: Välj rätt begrepp. När två storheter ökar i samma förhållande talar man om …",
-                "answer": "proportionalitet",
-                "options": [
-                  "symmetri",
-                  "omkrets",
-                  "medelvärde",
-                  "proportionalitet"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b2-q6"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 7: Vilket ord hör ihop med beskrivningen? När två storheter ökar i samma förhållande talar man om …",
-                "answer": "proportionalitet",
-                "options": [
-                  "symmetri",
-                  "proportionalitet",
-                  "omkrets",
-                  "medelvärde"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b2-q7"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 8: Vilket begrepp passar beskrivningen: Ett tal mindre än noll kallas ….",
-                "answer": "negativt tal",
-                "options": [
-                  "bråkform",
-                  "positivt tal",
-                  "negativt tal",
-                  "primtal"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b2-q8"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 9: Du ska förklara detta för en klasskamrat: Ett tal mindre än noll kallas … Vilket begrepp menas?",
-                "answer": "negativt tal",
-                "options": [
-                  "negativt tal",
-                  "bråkform",
-                  "positivt tal",
-                  "primtal"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b2-q9"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 2, fråga 10: Vilket ämnesord beskriver följande? Ett tal mindre än noll kallas …",
-                "answer": "negativt tal",
-                "options": [
-                  "bråkform",
-                  "negativt tal",
-                  "positivt tal",
-                  "primtal"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b2-q10"
-              }
-            ],
-            "passPercent": 80
-          },
-          "teacherReview": {
-            "status": "pending",
-            "notes": "Utkast för ämnesgranskning före slutlig användning."
-          }
-        },
-        {
-          "id": "supp-matte-g6-block-3",
+          "id": "supp-matte-g5-mirror-block-3",
           "title": "Extraövningar 3 – Matematik",
-          "grade": 6,
-          "sequence": 202,
+          "grade": 5,
+          "sequence": 302,
           "practiceQuestions": [
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 1: Välj rätt begrepp. Ett tal mindre än noll kallas …",
-              "answer": "negativt tal",
+              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 1: Vilket ord hör ihop med beskrivningen? Multiplikation betyder att lika stora grupper läggs ihop.",
+              "answer": "multiplikation",
               "options": [
-                "primtal",
-                "bråkform",
-                "positivt tal",
-                "negativt tal"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b3-q1"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 2: Vilket ord hör ihop med beskrivningen? Ett tal mindre än noll kallas …",
-              "answer": "negativt tal",
-              "options": [
-                "primtal",
-                "negativt tal",
-                "bråkform",
-                "positivt tal"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: negativt tal. Ett tal mindre än noll kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b3-q2"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 3: Vilket begrepp passar beskrivningen: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett ….",
-              "answer": "primtal",
-              "options": [
-                "kvadrattal",
-                "decimaltal",
-                "sammansatt tal",
-                "primtal"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b3-q3"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 4: Du ska förklara detta för en klasskamrat: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett … Vilket begrepp menas?",
-              "answer": "primtal",
-              "options": [
-                "kvadrattal",
-                "primtal",
-                "decimaltal",
-                "sammansatt tal"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b3-q4"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 5: Vilket ämnesord beskriver följande? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-              "answer": "primtal",
-              "options": [
-                "sammansatt tal",
-                "kvadrattal",
-                "decimaltal",
-                "primtal"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b3-q5"
-            }
-          ],
-          "diagnostic": {
-            "questions": [
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 6: Välj rätt begrepp. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-                "answer": "primtal",
-                "options": [
-                  "sammansatt tal",
-                  "primtal",
-                  "kvadrattal",
-                  "decimaltal"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b3-q6"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 7: Vilket ord hör ihop med beskrivningen? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-                "answer": "primtal",
-                "options": [
-                  "decimaltal",
-                  "sammansatt tal",
-                  "kvadrattal",
-                  "primtal"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b3-q7"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 8: Vilket begrepp passar beskrivningen: En bokstav som står för ett okänt eller varierande tal är en ….",
-                "answer": "variabel",
-                "options": [
-                  "kvot",
-                  "variabel",
-                  "koefficient",
-                  "vinkel"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b3-q8"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 9: Du ska förklara detta för en klasskamrat: En bokstav som står för ett okänt eller varierande tal är en … Vilket begrepp menas?",
-                "answer": "variabel",
-                "options": [
-                  "vinkel",
-                  "kvot",
-                  "koefficient",
-                  "variabel"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b3-q9"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 3, fråga 10: Vilket ämnesord beskriver följande? En bokstav som står för ett okänt eller varierande tal är en …",
-                "answer": "variabel",
-                "options": [
-                  "koefficient",
-                  "vinkel",
-                  "variabel",
-                  "kvot"
-                ],
-                "correctIndex": 2,
-                "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b3-q10"
-              }
-            ],
-            "passPercent": 80
-          },
-          "teacherReview": {
-            "status": "pending",
-            "notes": "Utkast för ämnesgranskning före slutlig användning."
-          }
-        },
-        {
-          "id": "supp-matte-g6-block-4",
-          "title": "Extraövningar 4 – Matematik",
-          "grade": 6,
-          "sequence": 203,
-          "practiceQuestions": [
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 1: Välj rätt begrepp. En bokstav som står för ett okänt eller varierande tal är en …",
-              "answer": "variabel",
-              "options": [
-                "koefficient",
-                "vinkel",
-                "kvot",
-                "variabel"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b4-q1"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 2: Vilket ord hör ihop med beskrivningen? En bokstav som står för ett okänt eller varierande tal är en …",
-              "answer": "variabel",
-              "options": [
-                "koefficient",
-                "variabel",
-                "vinkel",
-                "kvot"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: variabel. En bokstav som står för ett okänt eller varierande tal är en …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b4-q2"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 3: Vilket begrepp passar beskrivningen: Ett påstående med likhet och ett okänt tal kallas ….",
-              "answer": "ekvation",
-              "options": [
-                "tabell",
-                "skala",
-                "diagram",
-                "ekvation"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b4-q3"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 4: Du ska förklara detta för en klasskamrat: Ett påstående med likhet och ett okänt tal kallas … Vilket begrepp menas?",
-              "answer": "ekvation",
-              "options": [
-                "tabell",
-                "ekvation",
-                "skala",
-                "diagram"
-              ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b4-q4"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 5: Vilket ämnesord beskriver följande? Ett påstående med likhet och ett okänt tal kallas …",
-              "answer": "ekvation",
-              "options": [
-                "diagram",
-                "tabell",
-                "skala",
-                "ekvation"
-              ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
-              "grade": 6,
-              "difficulty": 3,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b4-q5"
-            }
-          ],
-          "diagnostic": {
-            "questions": [
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 6: Välj rätt begrepp. Ett påstående med likhet och ett okänt tal kallas …",
-                "answer": "ekvation",
-                "options": [
-                  "diagram",
-                  "ekvation",
-                  "tabell",
-                  "skala"
-                ],
-                "correctIndex": 1,
-                "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b4-q6"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 7: Vilket ord hör ihop med beskrivningen? Ett påstående med likhet och ett okänt tal kallas …",
-                "answer": "ekvation",
-                "options": [
-                  "skala",
-                  "diagram",
-                  "tabell",
-                  "ekvation"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b4-q7"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 8: Vilket begrepp beskrivs? När två storheter ökar i samma förhållande talar man om …",
-                "answer": "proportionalitet",
-                "options": [
-                  "symmetri",
-                  "omkrets",
-                  "medelvärde",
-                  "proportionalitet"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt svar är proportionalitet. Beskrivningen handlar om begreppet proportionalitet.",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b4-q8"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 9: Vilket begrepp beskrivs? Ett tal mindre än noll kallas …",
-                "answer": "negativt tal",
-                "options": [
-                  "negativt tal",
-                  "primtal",
-                  "bråkform",
-                  "positivt tal"
-                ],
-                "correctIndex": 0,
-                "explanation": "Rätt svar är negativt tal. Beskrivningen handlar om begreppet negativt tal.",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b4-q9"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 4, fråga 10: Vilket begrepp beskrivs? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-                "answer": "primtal",
-                "options": [
-                  "kvadrattal",
-                  "decimaltal",
-                  "sammansatt tal",
-                  "primtal"
-                ],
-                "correctIndex": 3,
-                "explanation": "Rätt svar är primtal. Beskrivningen handlar om begreppet primtal.",
-                "grade": 6,
-                "difficulty": 3,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b4-q10"
-              }
-            ],
-            "passPercent": 80
-          },
-          "teacherReview": {
-            "status": "pending",
-            "notes": "Utkast för ämnesgranskning före slutlig användning."
-          }
-        },
-        {
-          "id": "supp-matte-g6-block-5",
-          "title": "Extraövningar 5 – Matematik",
-          "grade": 6,
-          "sequence": 204,
-          "practiceQuestions": [
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 1: En jacka kostar 800 kr och reas med 15 %. Vad blir rabatten?",
-              "answer": "120 kr",
-              "options": [
-                "150 kr",
-                "80 kr",
-                "100 kr",
-                "120 kr"
-              ],
-              "correctIndex": 3,
-              "explanation": "10 % är 80 kr och 5 % är 40 kr; tillsammans 120 kr.",
-              "grade": 6,
-              "difficulty": null,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b5-q1"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 2: Lös ekvationen 3x + 5 = 20.",
-              "answer": "x = 5",
-              "options": [
-                "x = 3",
-                "x = 5",
-                "x = 8",
-                "x = 15"
-              ],
-              "correctIndex": 1,
-              "explanation": "3x = 15, alltså x = 5.",
-              "grade": 6,
-              "difficulty": 4,
-              "reviewStatus": "pending_teacher_review",
-              "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b5-q2"
-            },
-            {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 3: Vad är medelvärdet av 3, 10 och 11?",
-              "answer": "8",
-              "options": [
-                "12",
-                "9",
-                "8",
-                "24"
+                "subtraktion",
+                "addition",
+                "multiplikation",
+                "division"
               ],
               "correctIndex": 2,
-              "explanation": "Addera talen och dela summan med tre.",
-              "grade": 6,
-              "difficulty": null,
+              "explanation": "Rätt begrepp: multiplikation. Multiplikation betyder att lika stora grupper läggs ihop.",
+              "grade": 5,
+              "difficulty": 1,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b5-q3"
+              "id": "supp-matte-g5-mirror-block-3-p-1"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 4: Vad är medelvärdet av 4, 4 och 4?",
+              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 2: Vilket begrepp beskrivs? Multiplikation betyder att lika stora grupper läggs ihop.",
+              "answer": "multiplikation",
+              "options": [
+                "subtraktion",
+                "multiplikation",
+                "addition",
+                "division"
+              ],
+              "correctIndex": 1,
+              "explanation": "Rätt svar är multiplikation. Beskrivningen handlar om begreppet multiplikation.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-3-p-2"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 3: Vad är 2 × 2?",
               "answer": "4",
               "options": [
                 "5",
-                "12",
-                "4",
-                "6"
+                "3",
+                "14",
+                "4"
               ],
-              "correctIndex": 2,
-              "explanation": "Addera talen och dela summan med tre.",
-              "grade": 6,
-              "difficulty": null,
+              "correctIndex": 3,
+              "explanation": "2 × 2 = 4.",
+              "grade": 5,
+              "difficulty": 1,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b5-q4"
+              "id": "supp-matte-g5-mirror-block-3-p-3"
             },
             {
-              "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 5: Vad är medelvärdet av 5, 6 och 7?",
+              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 4: Vad är 2 × 3?",
               "answer": "6",
               "options": [
-                "18",
-                "9",
+                "5",
+                "16",
                 "6",
                 "7"
               ],
               "correctIndex": 2,
-              "explanation": "Addera talen och dela summan med tre.",
-              "grade": 6,
-              "difficulty": null,
+              "explanation": "2 × 3 = 6.",
+              "grade": 5,
+              "difficulty": 1,
               "reviewStatus": "pending_teacher_review",
               "source": "supplemental-draft-from-existing-bank",
-              "id": "supp-matte-g6-b5-q5"
+              "id": "supp-matte-g5-mirror-block-3-p-4"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 5: Vad är 2 × 4?",
+              "answer": "8",
+              "options": [
+                "18",
+                "8",
+                "9",
+                "7"
+              ],
+              "correctIndex": 1,
+              "explanation": "2 × 4 = 8.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-3-p-5"
             }
           ],
           "diagnostic": {
             "questions": [
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 6: Vad är medelvärdet av 6, 8 och 10?",
-                "answer": "8",
-                "options": [
-                  "9",
-                  "12",
-                  "8",
-                  "24"
-                ],
-                "correctIndex": 2,
-                "explanation": "Addera talen och dela summan med tre.",
-                "grade": 6,
-                "difficulty": null,
-                "reviewStatus": "pending_teacher_review",
-                "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b5-q6"
-              },
-              {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 7: Vad är medelvärdet av 7, 10 och 13?",
+                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 6: Vad är 2 × 5?",
                 "answer": "10",
                 "options": [
-                  "15",
+                  "10",
                   "11",
-                  "10",
-                  "30"
+                  "9",
+                  "20"
                 ],
-                "correctIndex": 2,
-                "explanation": "Addera talen och dela summan med tre.",
-                "grade": 6,
-                "difficulty": null,
+                "correctIndex": 0,
+                "explanation": "2 × 5 = 10.",
+                "grade": 5,
+                "difficulty": 1,
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b5-q7"
+                "id": "supp-matte-g5-mirror-block-3-d-1"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 8: Vad är medelvärdet av 8, 4 och 6?",
-                "answer": "6",
+                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 7: Vad är 2 × 6?",
+                "answer": "12",
                 "options": [
-                  "7",
-                  "18",
-                  "6",
-                  "9"
+                  "13",
+                  "11",
+                  "22",
+                  "12"
                 ],
-                "correctIndex": 2,
-                "explanation": "Addera talen och dela summan med tre.",
-                "grade": 6,
-                "difficulty": null,
+                "correctIndex": 3,
+                "explanation": "2 × 6 = 12.",
+                "grade": 5,
+                "difficulty": 1,
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b5-q8"
+                "id": "supp-matte-g5-mirror-block-3-d-2"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 9: Vad är medelvärdet av 9, 6 och 9?",
-                "answer": "8",
+                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 8: Vad är 2 × 7?",
+                "answer": "14",
                 "options": [
+                  "13",
                   "24",
-                  "12",
-                  "8",
-                  "9"
+                  "14",
+                  "15"
                 ],
                 "correctIndex": 2,
-                "explanation": "Addera talen och dela summan med tre.",
-                "grade": 6,
-                "difficulty": null,
+                "explanation": "2 × 7 = 14.",
+                "grade": 5,
+                "difficulty": 1,
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b5-q9"
+                "id": "supp-matte-g5-mirror-block-3-d-3"
               },
               {
-                "question": "Extraövning åk 6, ämne Matematik, del 5, fråga 10: Vad är medelvärdet av 10, 8 och 12?",
-                "answer": "10",
+                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 9: Vad är 2 × 8?",
+                "answer": "16",
                 "options": [
-                  "15",
-                  "10",
-                  "30",
-                  "11"
+                  "26",
+                  "16",
+                  "17",
+                  "15"
                 ],
                 "correctIndex": 1,
-                "explanation": "Addera talen och dela summan med tre.",
-                "grade": 6,
-                "difficulty": null,
+                "explanation": "2 × 8 = 16.",
+                "grade": 5,
+                "difficulty": 1,
                 "reviewStatus": "pending_teacher_review",
                 "source": "supplemental-draft-from-existing-bank",
-                "id": "supp-matte-g6-b5-q10"
+                "id": "supp-matte-g5-mirror-block-3-d-4"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 3, fråga 10: Vad är 2 × 9?",
+                "answer": "18",
+                "options": [
+                  "19",
+                  "17",
+                  "28",
+                  "18"
+                ],
+                "correctIndex": 3,
+                "explanation": "2 × 9 = 18.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-3-d-5"
+              }
+            ],
+            "passPercent": 80
+          },
+          "teacherReview": {
+            "status": "pending",
+            "notes": "Utkast för ämnesgranskning före slutlig användning."
+          }
+        },
+        {
+          "id": "supp-matte-g5-mirror-block-4",
+          "title": "Extraövningar 4 – Matematik",
+          "grade": 5,
+          "sequence": 303,
+          "practiceQuestions": [
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 1: Vad är 2 × 10?",
+              "answer": "20",
+              "options": [
+                "19",
+                "30",
+                "20",
+                "21"
+              ],
+              "correctIndex": 2,
+              "explanation": "2 × 10 = 20.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-4-p-1"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 2: Vad är 3 × 2?",
+              "answer": "6",
+              "options": [
+                "16",
+                "6",
+                "7",
+                "5"
+              ],
+              "correctIndex": 1,
+              "explanation": "3 × 2 = 6.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-4-p-2"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 3: Vad är 3 × 3?",
+              "answer": "9",
+              "options": [
+                "9",
+                "10",
+                "8",
+                "19"
+              ],
+              "correctIndex": 0,
+              "explanation": "3 × 3 = 9.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-4-p-3"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 4: Vad är 3 × 4?",
+              "answer": "12",
+              "options": [
+                "13",
+                "11",
+                "22",
+                "12"
+              ],
+              "correctIndex": 3,
+              "explanation": "3 × 4 = 12.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-4-p-4"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 5: Vad är 3 × 5?",
+              "answer": "15",
+              "options": [
+                "14",
+                "25",
+                "15",
+                "16"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 × 5 = 15.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-4-p-5"
+            }
+          ],
+          "diagnostic": {
+            "questions": [
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 6: Vad är 3 × 6?",
+                "answer": "18",
+                "options": [
+                  "28",
+                  "18",
+                  "19",
+                  "17"
+                ],
+                "correctIndex": 1,
+                "explanation": "3 × 6 = 18.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-4-d-1"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 7: Vad är 3 × 7?",
+                "answer": "21",
+                "options": [
+                  "21",
+                  "22",
+                  "20",
+                  "31"
+                ],
+                "correctIndex": 0,
+                "explanation": "3 × 7 = 21.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-4-d-2"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 8: Vad är 3 × 8?",
+                "answer": "24",
+                "options": [
+                  "25",
+                  "23",
+                  "34",
+                  "24"
+                ],
+                "correctIndex": 3,
+                "explanation": "3 × 8 = 24.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-4-d-3"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 9: Vad är 3 × 9?",
+                "answer": "27",
+                "options": [
+                  "26",
+                  "37",
+                  "27",
+                  "28"
+                ],
+                "correctIndex": 2,
+                "explanation": "3 × 9 = 27.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-4-d-4"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 4, fråga 10: Vad är 3 × 10?",
+                "answer": "30",
+                "options": [
+                  "29",
+                  "40",
+                  "30",
+                  "31"
+                ],
+                "correctIndex": 2,
+                "explanation": "3 × 10 = 30.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-4-d-5"
+              }
+            ],
+            "passPercent": 80
+          },
+          "teacherReview": {
+            "status": "pending",
+            "notes": "Utkast för ämnesgranskning före slutlig användning."
+          }
+        },
+        {
+          "id": "supp-matte-g5-mirror-block-5",
+          "title": "Extraövningar 5 – Matematik",
+          "grade": 5,
+          "sequence": 304,
+          "practiceQuestions": [
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 1: Vad är 4 × 2?",
+              "answer": "8",
+              "options": [
+                "9",
+                "7",
+                "18",
+                "8"
+              ],
+              "correctIndex": 3,
+              "explanation": "4 × 2 = 8.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-5-p-1"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 2: Vad är 4 × 3?",
+              "answer": "12",
+              "options": [
+                "11",
+                "22",
+                "12",
+                "13"
+              ],
+              "correctIndex": 2,
+              "explanation": "4 × 3 = 12.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-5-p-2"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 3: Vad är 4 × 4?",
+              "answer": "16",
+              "options": [
+                "26",
+                "16",
+                "17",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 × 4 = 16.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-5-p-3"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 4: Vad är 4 × 6?",
+              "answer": "24",
+              "options": [
+                "24",
+                "25",
+                "23",
+                "34"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 × 6 = 24.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-5-p-4"
+            },
+            {
+              "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 5: Vad är 4 × 7?",
+              "answer": "28",
+              "options": [
+                "29",
+                "27",
+                "38",
+                "28"
+              ],
+              "correctIndex": 3,
+              "explanation": "4 × 7 = 28.",
+              "grade": 5,
+              "difficulty": 1,
+              "reviewStatus": "pending_teacher_review",
+              "source": "supplemental-draft-from-existing-bank",
+              "id": "supp-matte-g5-mirror-block-5-p-5"
+            }
+          ],
+          "diagnostic": {
+            "questions": [
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 6: Vad är 4 × 8?",
+                "answer": "32",
+                "options": [
+                  "31",
+                  "42",
+                  "32",
+                  "33"
+                ],
+                "correctIndex": 2,
+                "explanation": "4 × 8 = 32.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-5-d-1"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 7: Vad är 4 × 9?",
+                "answer": "36",
+                "options": [
+                  "46",
+                  "36",
+                  "37",
+                  "35"
+                ],
+                "correctIndex": 1,
+                "explanation": "4 × 9 = 36.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-5-d-2"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 8: Vad är 4 × 10?",
+                "answer": "40",
+                "options": [
+                  "40",
+                  "41",
+                  "39",
+                  "50"
+                ],
+                "correctIndex": 0,
+                "explanation": "4 × 10 = 40.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-5-d-3"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 9: Vad är 5 × 2?",
+                "answer": "10",
+                "options": [
+                  "11",
+                  "9",
+                  "20",
+                  "10"
+                ],
+                "correctIndex": 3,
+                "explanation": "5 × 2 = 10.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-5-d-4"
+              },
+              {
+                "question": "Extraövning åk 5, ämne Matematik, del 5, fråga 10: Vad är 5 × 3?",
+                "answer": "15",
+                "options": [
+                  "25",
+                  "15",
+                  "16",
+                  "14"
+                ],
+                "correctIndex": 1,
+                "explanation": "5 × 3 = 15.",
+                "grade": 5,
+                "difficulty": 1,
+                "reviewStatus": "pending_teacher_review",
+                "source": "supplemental-draft-from-existing-bank",
+                "id": "supp-matte-g5-mirror-block-5-d-5"
               }
             ],
             "passPercent": 80
