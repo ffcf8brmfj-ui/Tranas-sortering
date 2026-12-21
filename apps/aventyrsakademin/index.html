@@ -29,7 +29,7 @@ const currentBlock=()=>{
  const block=available()[progress().blockIndex]||null;if(!block)return null;
  const p=progress();
  if(!p.questionSet||p.questionSet.blockId!==block.id||!Array.isArray(p.questionSet.questions)||p.questionSet.questions.length<11){
-  let questions=p.questionIndex>0&&p.questionSet?.blockId===block.id?[...(p.questionSet.questions||[]),...block.practiceQuestions,...block.diagnostic.questions]:selectQuestionSetForProfile(block,p);
+  let questions;if(p.questionIndex>0&&p.questionSet?.blockId===block.id)questions=[...(p.questionSet.questions||[])];else if(p.questionIndex>0)questions=[...block.practiceQuestions,...block.diagnostic.questions];else questions=selectQuestionSetForProfile(block,p);
   const used=new Set(questions.map(q=>questionTextKey(q.question)));const pool=bank.__candidatePools?.[data.subject];
   for(const tier of [pool?.byBlock.get(block.id)||[],pool?.byGradeTitle.get(block.grade+'||'+block.title)||[],pool?.byGrade.get(block.grade)||[]]){const extra=tier.find(record=>!used.has(questionTextKey(record.q.question))&&Array.isArray(record.q.options)&&record.q.options.length===4&&record.q.options[record.q.correctIndex]===record.q.answer);if(extra){questions.push({...extra.q,id:'runtime-extra-'+data.subject+'-'+block.id,grade:block.grade});break}}
   if(questions.length>11)questions=questions.slice(0,11);if(questions.length<11)questions=selectQuestionSetForProfile(block,p);
