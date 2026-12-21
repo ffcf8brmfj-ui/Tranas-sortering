@@ -1,6 +1,6 @@
 {
   "title": "Äventyrsakademin – stor ämnes- och blockindelad frågebank",
-  "version": "1.1-draft",
+  "version": "1.2-draft",
   "created": "2026-12-20",
   "status": "DRAFT_FOR_TEACHER_REVIEW",
   "curriculum": "Preliminär block- och frågekartläggning mot Lgr22; officiella kursplanlänkar tillagda, nyckelordsmatchning kräver lärarverifiering.",
@@ -470,6 +470,26 @@
                 "source": "block-diagnostic",
                 "id": "matte-block-18-d5",
                 "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Vad är 15 % av 200 kr?",
+                "answer": "30 kr",
+                "options": [
+                  "15 kr",
+                  "25 kr",
+                  "30 kr",
+                  "35 kr"
+                ],
+                "correctIndex": 2,
+                "explanation": "10 % av 200 kr är 20 kr och 5 % är 10 kr. Tillsammans blir det 30 kr.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-g6-1",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Samband och förändring",
                 "lgr22ReviewStatus": "provisional_teacher_review_required"
               }
             ],
@@ -982,6 +1002,26 @@
                 "source": "block-diagnostic",
                 "id": "matte-block-20-d5",
                 "lgr22Focus": "Taluppfattning och tals användning",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              },
+              {
+                "question": "Ett pris ökar från 80 kr till 100 kr. Hur stor är ökningen i procent?",
+                "answer": "25 %",
+                "options": [
+                  "20 %",
+                  "25 %",
+                  "30 %",
+                  "80 %"
+                ],
+                "correctIndex": 1,
+                "explanation": "Ökningen är 20 kr. 20 ÷ 80 = 0,25 = 25 %.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-g6-3",
+                "topic": "Tal och räknesätt",
+                "lgr22Focus": "Samband och förändring",
                 "lgr22ReviewStatus": "provisional_teacher_review_required"
               }
             ],
@@ -1635,7 +1675,28 @@
             }
           ],
           "diagnostic": {
-            "questions": [],
+            "questions": [
+              {
+                "question": "En rektangel har omkretsen 30 cm och längden 10 cm. Hur bred är den?",
+                "answer": "5 cm",
+                "options": [
+                  "4 cm",
+                  "5 cm",
+                  "10 cm",
+                  "15 cm"
+                ],
+                "correctIndex": 1,
+                "explanation": "Två längder är tillsammans 20 cm. Då återstår 10 cm för de två bredderna, alltså 5 cm vardera.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-g6-5",
+                "topic": "Geometri och mätning",
+                "lgr22Focus": "Geometri",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              }
+            ],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -2031,7 +2092,28 @@
             }
           ],
           "diagnostic": {
-            "questions": [],
+            "questions": [
+              {
+                "question": "Lös ekvationen 4x + 3 = 19. Vad är x?",
+                "answer": "4",
+                "options": [
+                  "3",
+                  "4",
+                  "5",
+                  "6"
+                ],
+                "correctIndex": 1,
+                "explanation": "Dra bort 3 från båda sidor: 4x = 16. Dela med 4: x = 4.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-g6-2",
+                "topic": "Begrepp och problemlösning",
+                "lgr22Focus": "Algebra",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              }
+            ],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -2389,7 +2471,28 @@
             }
           ],
           "diagnostic": {
-            "questions": [],
+            "questions": [
+              {
+                "question": "Vad är medelvärdet av 4, 8, 10 och 14?",
+                "answer": "9",
+                "options": [
+                  "8",
+                  "9",
+                  "10",
+                  "12"
+                ],
+                "correctIndex": 1,
+                "explanation": "4 + 8 + 10 + 14 = 36. 36 ÷ 4 = 9.",
+                "grade": 6,
+                "difficulty": 3,
+                "reviewStatus": "awaiting_teacher_review",
+                "source": "new-authored-draft",
+                "id": "matte-extra-g6-4",
+                "topic": "Statistik och sannolikhet",
+                "lgr22Focus": "Sannolikhet och statistik",
+                "lgr22ReviewStatus": "provisional_teacher_review_required"
+              }
+            ],
             "passPercent": 80,
             "reviewStatus": "awaiting_teacher_review"
           },
@@ -68585,7 +68688,7 @@
       "serviceWorkerCache": "aventyrsakademin-v34",
       "subjects": 12,
       "blocks": 307,
-      "sourceRecords": 3118,
+      "sourceRecords": 3123,
       "blocksSimulated": 307,
       "duplicateQuestionsWithinSelectedSet": 0,
       "duplicateQuestionsBetweenAdjacentBlocks": 0,
@@ -68604,7 +68707,8 @@
           "practiceQuestions": 120
         }
       },
-      "note": "After adding candidates, rerun the smoke test before treating these counts as final."
+      "note": "After adding candidates, rerun the smoke test before treating these counts as final.",
+      "mathGrade6UniqueQuestions": 115
     },
     "gradeMismatchCount": 0,
     "crossSubjectExactDuplicateGroups": 0,
@@ -68613,7 +68717,7 @@
       "status": "PROVISIONAL",
       "officialSyllabusLinks": 12,
       "blocksMapped": 307,
-      "questionsTagged": 3118,
+      "questionsTagged": 3123,
       "method": "Subject-specific official Skolverket syllabus URL + grade band + provisional central-content focus matched from block title/topic.",
       "teacherReviewRequired": true,
       "notes": "Mapping is deliberately marked provisional. Verify each block/question against the applicable central content for the grade band and update any mismatches before using for formal assessment or reward decisions."
@@ -68631,6 +68735,7 @@
     "2026-12-21: Replaced remaining generic German translation prompts with the actual German phrases.",
     "2026-12-21: Re-ran smoke tests after runtime pool deduplication and math scratchpad changes. All 307 blocks selected 10 valid questions with no exact repeats within a set or between adjacent blocks in the simulation. Grade 3 and grade 5 use the same 223-question unique math pool.",
     "2026-12-21: Added provisional Lgr22 syllabus references and central-content focus tags to all 307 blocks and 3,098 source question records. Each tag is explicitly marked for teacher verification.",
-    "2026-12-21: Added 20 unique math candidate questions across number sense, fractions, addition, subtraction and word problems. They are stored as optional source candidates; the app selects the same shared math pool for grades 3 and 5, with progress kept separately."
+    "2026-12-21: Added 20 unique math candidate questions across number sense, fractions, addition, subtraction and word problems. They are stored as optional source candidates; the app selects the same shared math pool for grades 3 and 5, with progress kept separately.",
+    "2026-12-21: Added five distinct grade-6 math candidates in percent, algebra, statistics and geometry so the unique grade-6 pool can cover all 11 blocks without repeating an exact question in the simulated full run."
   ]
 }
