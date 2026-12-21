@@ -57,6 +57,33 @@ assert.equal(new Set(englishNew.map(q=>questionKey(q.question))).size,194);
 const restKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].filter(q=>sid!=='engelska'||!['new-authored-draft-2.29','new-authored-draft-2.29-expansion'].includes(q.source)).map(q=>questionKey(q.question)))));
 for(const q of englishNew)assert(!restKeys.has(questionKey(q.question)),q.question);
 
+// Geography 2.30: preserve original level order, refresh repeated prompts and append one level per grade.
+const geographyOriginalIds=[["geografi-block-1","geografi-block-2","geografi-block-3","geografi-block-4","geografi-block-12","geografi-block-20","geografi-block-21","geografi-block-22","geografi-block-23"],["geografi-block-8","geografi-block-9","geografi-block-13","geografi-block-14","geografi-block-15","geografi-block-16","geografi-block-17"],["geografi-block-5","geografi-block-6","geografi-block-7","geografi-block-10","geografi-block-11","geografi-block-18","geografi-block-19"]];
+const geographyExpIds=['geografi-block-24','geografi-block-25','geografi-block-26'];
+const geographyBlocks=bank.subjects.geografi.blocks;
+const geographyQs=geographyBlocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+for(const [i,[grade,levels,replaced,added,questions]] of [[3,10,68,23,126],[5,8,58,13,102],[6,8,61,15,101]].entries()){
+ const blocks=geographyBlocks.filter(b=>b.grade===grade);
+ assert.deepEqual(blocks.slice(0,geographyOriginalIds[i].length).map(b=>b.id),geographyOriginalIds[i]);
+ assert.equal(blocks[geographyOriginalIds[i].length].id,geographyExpIds[i]);
+ assert(blocks.length>=levels);
+ const qs=blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ assert(qs.length>=questions);
+ assert.equal(new Set(qs.map(q=>conceptKey(q.question))).size,qs.length);
+ assert.equal(qs.filter(q=>q.source==='new-authored-draft-2.30').length,replaced);
+ assert.equal(qs.filter(q=>['new-authored-draft-2.30-addition','new-authored-draft-2.30-expansion'].includes(q.source)).length,added);
+ for(const b of blocks){assert(b.practiceQuestions.length+b.diagnostic.questions.length>=11);for(const q of [...b.practiceQuestions,...b.diagnostic.questions]){
+ assert.equal(q.grade,grade);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.trim());}}
+ for(const q of qs.filter(q=>q.source==='new-authored-draft-2.30'))assert(q.id.endsWith('-r30'));
+}
+const geographyNew=geographyQs.filter(q=>q.source?.startsWith('new-authored-draft-2.30'));
+assert.equal(geographyNew.length,238);
+assert.equal(new Set(geographyNew.map(q=>questionKey(q.question))).size,238);
+assert.deepEqual([0,1,2,3].map(i=>geographyNew.filter(q=>q.correctIndex===i).length),[59,59,60,60]);
+const otherGeographyKeys=new Set(Object.entries(bank.subjects).flatMap(([sid,s])=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions].filter(q=>sid!=='geografi'||!q.source?.startsWith('new-authored-draft-2.30')).map(q=>questionKey(q.question)))));
+for(const q of geographyNew)assert(!otherGeographyKeys.has(questionKey(q.question)),q.question);
+assert(!geographyQs.some(q=>/hitta en gata i en stad/i.test(q.question)&&q.answer==='Berggrundskarta'));
+
 async function boot(file,stored=null){
  const nodes=new Map(),storage=new Map(stored?[['aventyrsakademin-block-v1',JSON.stringify(stored)]]:[]),timers=new Map();let sequence=0;
  class Node {
@@ -95,6 +122,22 @@ async function boot(file,stored=null){
  assert.equal(oldReloaded.run('player().stars'),7);
  assert.deepEqual(oldReloaded.state().profiles['9'].progress.svenska.history,snapshot.profiles['9'].progress.svenska.history);
  assert.deepEqual(oldReloaded.state().profiles['9'].progress.svenska.questionSet,snapshot.profiles['9'].progress.svenska.questionSet);
+
+
+// Legacy geography session survives the refresh without losing stars, history or snapshot.
+ const oldGeo=await boot(path.join(appDir,'index.html')),ogr=oldGeo.run;
+ ogr("data.active='9';data.subject='geografi';renderAll();showQuestion();progress().questionIndex=1;player().stars=8;player().total=10;player().correct=8");
+ const geoSnapshot=oldGeo.state();
+ const legacyGeo={"question":"Vilket ämnesord beskriver följande? En förenklad bild av ett område uppifrån är en …","answer":"karta","options":["kalender","tabell","karta","berättelse"],"correctIndex":2,"explanation":"Rätt begrepp: karta. En förenklad bild av ett område uppifrån är en …","grade":3,"difficulty":1,"reviewStatus":"awaiting_teacher_review","source":"existing-app-bank","id":"geografi-2-p7","lgr22Focus":"Kartor, geografiska objekt och rumsliga samband","lgr22ReviewStatus":"provisional_teacher_review_required"};
+ geoSnapshot.profiles['9'].progress.geografi.questionSet.questions[1]=legacyGeo;
+ geoSnapshot.profiles['9'].progress.geografi.history.push({id:legacyGeo.id,textKey:questionKey(legacyGeo.question),ok:true,answer:legacyGeo.answer,sourceTopic:'Kartor och rumsliga samband'});
+ const geoReload=await boot(path.join(appDir,'index.html'),geoSnapshot);
+ assert.equal(geoReload.run('currentQuestion.question'),legacyGeo.question);
+ assert.equal(geoReload.run('currentQuestion.answer'),legacyGeo.answer);
+ assert.equal(geoReload.run('progress().questionIndex'),1);
+ assert.equal(geoReload.run('player().stars'),8);
+ assert.deepEqual(geoReload.state().profiles['9'].progress.geografi.history,geoSnapshot.profiles['9'].progress.geografi.history);
+ assert.deepEqual(geoReload.state().profiles['9'].progress.geografi.questionSet,geoSnapshot.profiles['9'].progress.geografi.questionSet);
 
  // Journey model and knowledge map: actual progress only, no storage mutation.
  const initial=JSON.stringify(t.state());
