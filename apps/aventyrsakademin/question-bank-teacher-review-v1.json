@@ -350,16 +350,16 @@
               "id": "matte-18-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: När två storheter ökar i samma förhållande talar man om … Vilket begrepp menas?",
-              "answer": "proportionalitet",
+              "question": "En butik säljer 3 pennor för 12 kr. Om priset per penna är lika stort, vad kostar 5 pennor?",
+              "answer": "20 kr",
               "options": [
-                "omkrets",
-                "medelvärde",
-                "symmetri",
-                "proportionalitet"
+                "15 kr",
+                "18 kr",
+                "20 kr",
+                "24 kr"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+              "correctIndex": 2,
+              "explanation": "En penna kostar 12 ÷ 3 = 4 kr. Fem pennor kostar 5 × 4 = 20 kr.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -367,16 +367,16 @@
               "id": "matte-18-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? När två storheter ökar i samma förhållande talar man om …",
-              "answer": "proportionalitet",
+              "question": "Ett recept för 4 personer kräver 300 g pasta. Hur mycket behövs till 8 personer om portionerna är lika stora?",
+              "answer": "600 g",
               "options": [
-                "omkrets",
-                "proportionalitet",
-                "medelvärde",
-                "symmetri"
+                "450 g",
+                "600 g",
+                "750 g",
+                "1 200 g"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+              "explanation": "Antalet personer fördubblas från 4 till 8, så mängden pasta fördubblas också: 300 × 2 = 600 g.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -384,16 +384,16 @@
               "id": "matte-18-p5"
             },
             {
-              "question": "Välj rätt begrepp. När två storheter ökar i samma förhållande talar man om …",
-              "answer": "proportionalitet",
+              "question": "En bil kör 150 km på 2 timmar i jämn fart. Hur långt kör den på 4 timmar i samma fart?",
+              "answer": "300 km",
               "options": [
-                "symmetri",
-                "omkrets",
-                "medelvärde",
-                "proportionalitet"
+                "225 km",
+                "250 km",
+                "300 km",
+                "600 km"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+              "correctIndex": 2,
+              "explanation": "Fyra timmar är dubbelt så lång tid som två timmar. Vid samma fart blir sträckan 150 × 2 = 300 km.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -401,16 +401,16 @@
               "id": "matte-18-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? När två storheter ökar i samma förhållande talar man om …",
-              "answer": "proportionalitet",
+              "question": "Vilket tal saknas: 2/5 = ?/20",
+              "answer": "8",
               "options": [
-                "symmetri",
-                "proportionalitet",
-                "omkrets",
-                "medelvärde"
+                "4",
+                "6",
+                "8",
+                "10"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: proportionalitet. När två storheter ökar i samma förhållande talar man om …",
+              "correctIndex": 2,
+              "explanation": "Nämnaren 5 multipliceras med 4 för att bli 20. Multiplicera även täljaren 2 med 4: 2/5 = 8/20.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -625,16 +625,16 @@
               "id": "matte-19-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett … Vilket begrepp menas?",
-              "answer": "primtal",
+              "question": "Vilket av talen är ett primtal?",
+              "answer": "29",
               "options": [
-                "kvadrattal",
-                "primtal",
-                "decimaltal",
-                "sammansatt tal"
+                "21",
+                "27",
+                "29",
+                "33"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "correctIndex": 2,
+              "explanation": "29 är bara delbart med 1 och 29. De andra talen kan delas jämnt med 3 eller 7.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -642,16 +642,16 @@
               "id": "matte-19-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-              "answer": "primtal",
+              "question": "Vilket tal är inte ett primtal?",
+              "answer": "35",
               "options": [
-                "sammansatt tal",
-                "kvadrattal",
-                "decimaltal",
-                "primtal"
+                "17",
+                "23",
+                "31",
+                "35"
               ],
               "correctIndex": 3,
-              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "explanation": "35 = 5 × 7 och har därför fler delare än 1 och sig självt.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -659,16 +659,16 @@
               "id": "matte-19-p5"
             },
             {
-              "question": "Välj rätt begrepp. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-              "answer": "primtal",
+              "question": "Hur många primtal finns bland talen 11, 15, 17 och 21?",
+              "answer": "2",
               "options": [
-                "sammansatt tal",
-                "primtal",
-                "kvadrattal",
-                "decimaltal"
+                "1",
+                "2",
+                "3",
+                "4"
               ],
               "correctIndex": 1,
-              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "explanation": "11 och 17 är primtal. 15 är delbart med 3 och 5, och 21 är delbart med 3 och 7.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -676,16 +676,16 @@
               "id": "matte-19-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
-              "answer": "primtal",
+              "question": "Vilket är nästa primtal efter 13?",
+              "answer": "17",
               "options": [
-                "decimaltal",
-                "sammansatt tal",
-                "kvadrattal",
-                "primtal"
+                "14",
+                "15",
+                "16",
+                "17"
               ],
               "correctIndex": 3,
-              "explanation": "Rätt begrepp: primtal. Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+              "explanation": "14, 15 och 16 är sammansatta tal. Nästa tal som bara har delarna 1 och sig självt är 17.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -900,16 +900,16 @@
               "id": "matte-20-p3"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Ett påstående med likhet och ett okänt tal kallas … Vilket begrepp menas?",
-              "answer": "ekvation",
+              "question": "Lös ekvationen x + 7 = 19.",
+              "answer": "12",
               "options": [
-                "tabell",
-                "ekvation",
-                "skala",
-                "diagram"
+                "10",
+                "11",
+                "12",
+                "26"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+              "correctIndex": 2,
+              "explanation": "Subtrahera 7 från båda sidor: x = 19 − 7 = 12.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -917,16 +917,16 @@
               "id": "matte-20-p4"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Ett påstående med likhet och ett okänt tal kallas …",
-              "answer": "ekvation",
+              "question": "Vilket värde på x gör 3x = 24 sant?",
+              "answer": "8",
               "options": [
-                "diagram",
-                "tabell",
-                "skala",
-                "ekvation"
+                "6",
+                "7",
+                "8",
+                "21"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+              "correctIndex": 2,
+              "explanation": "Dela båda sidor med 3: x = 24 ÷ 3 = 8.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -934,16 +934,16 @@
               "id": "matte-20-p5"
             },
             {
-              "question": "Välj rätt begrepp. Ett påstående med likhet och ett okänt tal kallas …",
-              "answer": "ekvation",
+              "question": "Lös ekvationen 2x − 5 = 13.",
+              "answer": "9",
               "options": [
-                "diagram",
-                "ekvation",
-                "tabell",
-                "skala"
+                "4",
+                "8",
+                "9",
+                "18"
               ],
-              "correctIndex": 1,
-              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+              "correctIndex": 2,
+              "explanation": "Lägg till 5 på båda sidor: 2x = 18. Dela sedan med 2: x = 9.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -951,16 +951,16 @@
               "id": "matte-20-p6"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Ett påstående med likhet och ett okänt tal kallas …",
-              "answer": "ekvation",
+              "question": "En biobiljett kostar x kronor. Två biljetter kostar 240 kr. Vilken ekvation beskriver situationen?",
+              "answer": "2x = 240",
               "options": [
-                "skala",
-                "diagram",
-                "tabell",
-                "ekvation"
+                "x + 2 = 240",
+                "2x = 240",
+                "x − 2 = 240",
+                "x/2 = 240"
               ],
-              "correctIndex": 3,
-              "explanation": "Rätt begrepp: ekvation. Ett påstående med likhet och ett okänt tal kallas …",
+              "correctIndex": 1,
+              "explanation": "Två biljetter à x kronor kostar tillsammans 2x kronor, vilket är 240 kr.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -1484,16 +1484,16 @@
               "id": "matte-22-p5"
             },
             {
-              "question": "Du ska förklara detta för en klasskamrat: Summan av observationerna dividerad med antalet observationer är … Vilket begrepp menas?",
-              "answer": "medelvärde",
+              "question": "Medelvärdet av 4, 8 och 12 är hur mycket?",
+              "answer": "8",
               "options": [
-                "medelvärde",
-                "skillnad",
-                "procent",
-                "typvärde"
+                "6",
+                "8",
+                "10",
+                "24"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: medelvärde. Summan av observationerna dividerad med antalet observationer är …",
+              "correctIndex": 1,
+              "explanation": "(4 + 8 + 12) ÷ 3 = 24 ÷ 3 = 8.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -1501,16 +1501,16 @@
               "id": "matte-22-p6"
             },
             {
-              "question": "Vilket ämnesord beskriver följande? Summan av observationerna dividerad med antalet observationer är …",
-              "answer": "medelvärde",
+              "question": "Fem provresultat har medelvärdet 10. Vad är summan av resultaten?",
+              "answer": "50",
               "options": [
-                "typvärde",
-                "skillnad",
-                "medelvärde",
-                "procent"
+                "15",
+                "25",
+                "40",
+                "50"
               ],
-              "correctIndex": 2,
-              "explanation": "Rätt begrepp: medelvärde. Summan av observationerna dividerad med antalet observationer är …",
+              "correctIndex": 3,
+              "explanation": "Summan är medelvärdet multiplicerat med antalet resultat: 10 × 5 = 50.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -1518,16 +1518,16 @@
               "id": "matte-22-p7"
             },
             {
-              "question": "Välj rätt begrepp. Summan av observationerna dividerad med antalet observationer är …",
-              "answer": "medelvärde",
+              "question": "Talen 6, 8 och 10 har vilket medelvärde?",
+              "answer": "8",
               "options": [
-                "medelvärde",
-                "typvärde",
-                "skillnad",
-                "procent"
+                "6",
+                "7",
+                "8",
+                "10"
               ],
-              "correctIndex": 0,
-              "explanation": "Rätt begrepp: medelvärde. Summan av observationerna dividerad med antalet observationer är …",
+              "correctIndex": 2,
+              "explanation": "Summan är 6 + 8 + 10 = 24. Dividera med 3: 24 ÷ 3 = 8.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -1535,16 +1535,16 @@
               "id": "matte-22-p8"
             },
             {
-              "question": "Vilket ord hör ihop med beskrivningen? Summan av observationerna dividerad med antalet observationer är …",
-              "answer": "medelvärde",
+              "question": "Medelvärdet av fyra tal är 7. Tre av talen är 5, 6 och 8. Vilket är det fjärde talet?",
+              "answer": "9",
               "options": [
-                "procent",
-                "typvärde",
-                "medelvärde",
-                "skillnad"
+                "7",
+                "8",
+                "9",
+                "10"
               ],
               "correctIndex": 2,
-              "explanation": "Rätt begrepp: medelvärde. Summan av observationerna dividerad med antalet observationer är …",
+              "explanation": "Fyra tal med medelvärde 7 har summan 4 × 7 = 28. De kända talen summerar till 19, så det fjärde är 28 − 19 = 9.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
@@ -1552,16 +1552,16 @@
               "id": "matte-22-p9"
             },
             {
-              "question": "Vilket begrepp beskrivs? Summan av observationerna dividerad med antalet observationer är …",
-              "answer": "medelvärde",
+              "question": "En elev fick 12, 14 och 16 poäng på tre uppgifter. Vad blev medelvärdet?",
+              "answer": "14",
               "options": [
-                "skillnad",
-                "procent",
-                "medelvärde",
-                "typvärde"
+                "12",
+                "13",
+                "14",
+                "16"
               ],
               "correctIndex": 2,
-              "explanation": "Rätt svar är medelvärde. Beskrivningen handlar om begreppet medelvärde.",
+              "explanation": "(12 + 14 + 16) ÷ 3 = 42 ÷ 3 = 14.",
               "grade": 6,
               "difficulty": 3,
               "reviewStatus": "awaiting_teacher_review",
