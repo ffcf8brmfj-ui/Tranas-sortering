@@ -68528,11 +68528,11 @@
   "validation": {
     "automatedResult": "PASS",
     "lastAutomatedAudit": "2026-12-21",
-    "records": 3098,
+    "records": 3123,
     "subjects": 12,
     "blocks": 307,
     "practiceRecords": 2919,
-    "diagnosticRecords": 179,
+    "diagnosticRecords": 204,
     "correctIndexAnswerMismatchCount": 0,
     "duplicateOptionsCount": 0,
     "missingExplanationCount": 0,
@@ -68707,7 +68707,7 @@
           "practiceQuestions": 120
         }
       },
-      "note": "After adding candidates, rerun the smoke test before treating these counts as final.",
+      "note": "Latest full simulation was run after adding the 25 math candidates: all 307 blocks passed structural selection, no duplicate questions within a selected set or between adjacent blocks, no invalid answer keys, and no math question repeats across the complete simulated run for grades 3, 5 or 6. Other subjects still have some repeats over a full run and need additional candidate questions.",
       "mathGrade6UniqueQuestions": 115
     },
     "gradeMismatchCount": 0,
