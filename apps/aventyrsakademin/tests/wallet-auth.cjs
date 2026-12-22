@@ -12,7 +12,7 @@ function mock(){let user=null,hasFamily=false,paired=false,revoked=false,anonCal
  getSession:async()=>ok({session:user?{user}:null}),
  getUser:async()=>failNetwork?err('Failed to fetch','NETWORK'):ok({user}),
  signInWithPassword:async ({email,password})=>{logs.push('parent-login');if(!email||password!=='valid')return err('Invalid login credentials','auth');user=parent;return ok({user})},
- signInAnonymously:async()=>{anonCalls++;user=child;return ok({user})},
+ signInAnonymously:async args=>{anonCalls++;if(args?.options?.data?.aa_pairing_code!==code)return err('Invalid pairing','auth');user=child;return ok({user})},
  signOut:async opts=>{assert.equal(opts.scope,'local');user=null;return ok({})}};
  const rpc=async(name,args)=>{logs.push(name);switch(name){
  case 'aa_wallet_snapshot': if(user===parent){if(!hasFamily)return err('Family not found');return ok({role:'parent',profiles:[{id:p}],devices:paired?[{id:d,profile_id:p,revoked_at:revoked?'2026-12-22':null}]:[]})}
@@ -40,8 +40,8 @@ function mock(){let user=null,hasFamily=false,paired=false,revoked=false,anonCal
  await assert.rejects(a.signInParent('x@example.invalid','valid'),/Logga ut/);check();
  assert.equal((await a.signOut()).role,'signed-out');check();
  const wrong='11111111-2222-3333-4444-555555555555';
- await assert.rejects(a.pair(wrong),e=>e.message==='Invalid pairing');assert.equal(m.anonCalls,1);assert.equal((await a.inspect()).role,'unpaired');check();
- const child=await a.pair(code);assert.equal(child.role,'child');assert.equal(child.snapshot.profiles[0].id,p);assert.equal(m.anonCalls,1);check();
+ await assert.rejects(a.pair(wrong),e=>e.message==='Invalid pairing');assert.equal(m.anonCalls,1);assert.equal((await a.inspect()).role,'signed-out');check();
+ const child=await a.pair(code);assert.equal(child.role,'child');assert.equal(child.snapshot.profiles[0].id,p);assert.equal(m.anonCalls,2);check();
  await assert.rejects(a.pair(code),/redan kopplad/);check();
  await assert.rejects(a.invite(p),/hör inte/);await assert.rejects(a.revoke(d),/hör inte/);check();
  m.setNetwork(true);await assert.rejects(a.inspect(),e=>e.message==='Failed to fetch');m.setNetwork(false);check();
