@@ -64,3 +64,9 @@ Se `../LEARNING-OVERVIEW.md`. Två nya privata RLS-tabeller, opt-in per
 vanlig familj, endast minimerade per-enhetssammanfattningar. Föräldern
 aktiverar delning på familjens kontosida; avstängning raderar molnrapporter
 utan att röra lokala framsteg. Inga nya betaltjänster.
+
+## Version 2.44 – Veckans utmaning
+Se `../WEEKLY-CHALLENGE.md`. Tre separata RLS-tabeller i aa_league;
+serverstyrd Stockholmsvecka, fryst 2.40-pool med 1100 källfrågor,
+poäng från ett försök per medlem och vecka. Befintliga ligapoäng och
+spargris påverkas inte. Inga nya betaltjänster.

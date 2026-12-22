@@ -1,0 +1,81 @@
+begin;
+do $test$
+declare u1 uuid:=gen_random_uuid();u2 uuid:=gen_random_uuid();u3 uuid:=gen_random_uuid();u4 uuid:=gen_random_uuid();u5 uuid:=gen_random_uuid();u6 uuid:=gen_random_uuid();u7 uuid:=gen_random_uuid();
+ s1 uuid:=gen_random_uuid();s2 uuid:=gen_random_uuid();s3 uuid:=gen_random_uuid();s4 uuid:=gen_random_uuid();s5 uuid:=gen_random_uuid();s6 uuid:=gen_random_uuid();s7 uuid:=gen_random_uuid();
+ secret1 text:=replace(gen_random_uuid()::text,'-',''); secret2 text:=replace(gen_random_uuid()::text,'-',''); secret3 text:=replace(gen_random_uuid()::text,'-',''); invite1 text:=replace(gen_random_uuid()::text,'-','');invite2 text:=replace(gen_random_uuid()::text,'-',''); m1 uuid;m2 uuid;m3 uuid;s jsonb;a jsonb;w date:=aa_league.weekly_week(now());ids text[];q text; sel text;secret text; i int;n int:=0;oldscore int; denied boolean;
+begin
+ assert aa_league.weekly_week('2026-12-20 22:59:59+00')='2026-12-14'::date;
+ assert aa_league.weekly_week('2026-12-20 23:00:00+00')='2026-12-21'::date;
+ assert aa_league.weekly_week('2026-06-07 21:59:59+00')='2026-06-01'::date;
+ assert aa_league.weekly_week('2026-06-07 22:00:00+00')='2026-06-08'::date;n:=n+4;
+ ids:=aa_league.weekly_question_ids(w);assert cardinality(ids)=10;
+ assert (select count(distinct subject) from aa_league.weekly_pool where id=any(ids))=10;
+ assert not ids && aa_league.weekly_question_ids(w+7);n:=n+3;
+ assert (select count(distinct uq.qid) from generate_series(0,51) gs(k) cross join lateral unnest(aa_league.weekly_question_ids(w+7*gs.k)) uq(qid))=520;n:=n+1;
+ insert into auth.users(id,is_anonymous) values(u1,true),(u2,true),(u3,true),(u4,true),(u5,false),(u6,true),(u7,true);
+ insert into auth.sessions(id,user_id) values(s1,u1),(s2,u2),(s3,u3),(s4,u4),(s5,u5),(s6,u6),(s7,u7);
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u1,'session_id',s1,'role','authenticated','is_anonymous',true)::text,true);
+ s:=public.aa_league('create',jsonb_build_object('name','Spelare A','avatar','🦁','group','Veckotest A','secret',secret1,'invite',invite1));m1:=(s->'member'->>'id')::uuid;
+ a:=jsonb_build_object('member',m1,'week',w::text);
+ s:=public.aa_weekly_challenge('status',a);assert s->>'started'='false';assert s->'question'='null';assert jsonb_array_length(s->'board')=1;n:=n+1;
+ begin perform public.aa_weekly_challenge('answer',a||jsonb_build_object('index',0,'question',ids[1],'selected','x'));raise exception 'unstarted answer';exception when invalid_parameter_value then n:=n+1;end;
+ s:=public.aa_weekly_challenge('start',a);assert s->>'started'='true' and s->>'answered'='0' and s->'question'->>'id'=ids[1];assert not (s->'question'?'answer');n:=n+1;
+ assert public.aa_weekly_challenge('start',a)->>'answered'='0';n:=n+1;
+ begin perform public.aa_weekly_challenge('answer',a||jsonb_build_object('index',1,'question',ids[2],'selected','x'));raise exception 'skip';exception when invalid_parameter_value then n:=n+1;end;
+ begin perform public.aa_weekly_challenge('answer',a||jsonb_build_object('index',0,'question',ids[2],'selected','x'));raise exception 'wrong question';exception when invalid_parameter_value then n:=n+1;end;
+ begin perform public.aa_weekly_challenge('answer',a||jsonb_build_object('index',0,'question',ids[1],'selected','x-not-an-option'));raise exception 'bad answer';exception when invalid_parameter_value then n:=n+1;end;
+ s:=public.aa_weekly_challenge('answer',a||jsonb_build_object('week',(w-7)::text,'index',0,'question',ids[1],'selected','x'));assert s->>'expired'='true' and s->>'answered'='0';n:=n+1;
+ select answer into sel from aa_league.weekly_pool where id=ids[1];
+ s:=public.aa_weekly_challenge('answer',a||jsonb_build_object('index',0,'question',ids[1],'selected',sel));assert s->>'answered'='1' and s->>'score'='1' and s->'last'->>'correct'='true';n:=n+1;
+ s:=public.aa_weekly_challenge('answer',a||jsonb_build_object('index',0,'question',ids[1],'selected',sel));assert s->>'stale'='true' and s->>'score'='1';n:=n+1;
+ -- Same player on another device resumes; a competing submission cannot regrade.
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u4,'session_id',s4,'role','authenticated','is_anonymous',true)::text,true);
+ s:=public.aa_league('connect',jsonb_build_object('secret',secret1));assert s->'member'->>'id'=m1::text;
+ s:=public.aa_weekly_challenge('status',a);assert s->>'answered'='1' and s->'question'->>'id'=ids[2];n:=n+1;
+ for i in 1..9 loop
+  select case when i=1 then (select o from unnest(p.options) o where o<>p.answer limit 1) else p.answer end into sel from aa_league.weekly_pool p where p.id=ids[i+1];
+  s:=public.aa_weekly_challenge('answer',a||jsonb_build_object('index',i,'question',ids[i+1],'selected',sel));
+  assert (s->>'answered')::int=i+1;
+ end loop;
+ assert s->>'score'='9' and s->'question'='null' and s->'board'->0->>'score'='9';n:=n+1;
+ s:=public.aa_weekly_challenge('start',a);assert s->>'answered'='10' and s->>'score'='9';n:=n+1;
+ assert (select state from aa_league.members where id=m1)='{}'::jsonb;
+ assert (select count(*) from aa_league.points where member_id=m1)=0;n:=n+2;
+ -- Previous week results stay separate and do not inflate the current week.
+ insert into aa_league.weekly_rounds(week,question_ids) values(w-7,aa_league.weekly_question_ids(w-7)) on conflict(week) do nothing;
+ insert into aa_league.weekly_attempts(member_id,week,results,completed_at) values(m1,w-7,array[true,true,true,true,true,true,true,true,true,true],now()-interval '7 days');
+ s:=public.aa_weekly_challenge('status',a);assert s->>'score'='9' and s->'previous_board'->0->>'score'='10';n:=n+1;
+ execute 'set local role authenticated';
+ s:=public.aa_weekly_challenge('status',a);assert s->>'score'='9';n:=n+1;
+ begin perform * from aa_league.weekly_attempts;raise exception 'direct read';exception when insufficient_privilege then n:=n+1;end;
+ execute 'reset role';
+
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u2,'session_id',s2,'role','authenticated','is_anonymous',true)::text,true);
+ s:=public.aa_league('join',jsonb_build_object('name','Spelare B','avatar','🦅','invite',invite1,'secret',secret2));m2:=(s->'member'->>'id')::uuid;
+ s:=public.aa_weekly_challenge('start',jsonb_build_object('member',m2,'week',w::text));assert s->'question'->>'id'=ids[1] and s->>'score'='0' and jsonb_array_length(s->'board')=2;n:=n+1;
+ begin perform public.aa_weekly_challenge('status',a);raise exception 'cross-player';exception when insufficient_privilege then n:=n+1;end;
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u3,'session_id',s3,'role','authenticated','is_anonymous',true)::text,true);
+ s:=public.aa_league('create',jsonb_build_object('name','Spelare C','avatar','🐻','group','Veckotest B','secret',secret3,'invite',invite2));m3:=(s->'member'->>'id')::uuid;
+ s:=public.aa_weekly_challenge('start',jsonb_build_object('member',m3,'week',w::text));assert s->'question'->>'id'=ids[1] and jsonb_array_length(s->'board')=1 and s->'previous_board'->0->'score'='null'::jsonb;n:=n+1;
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u5,'session_id',s5,'role','authenticated','is_anonymous',false)::text,true);
+ begin perform public.aa_weekly_challenge('status',a);raise exception 'parent';exception when insufficient_privilege then n:=n+1;end;
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u6,'session_id',s6,'role','authenticated','is_anonymous',true)::text,true);
+ begin perform public.aa_weekly_challenge('status',a);raise exception 'unlinked';exception when insufficient_privilege then n:=n+1;end;
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u1,'session_id',gen_random_uuid(),'role','authenticated','is_anonymous',true)::text,true);
+ begin perform public.aa_weekly_challenge('status',a);raise exception 'invalid session';exception when insufficient_privilege then n:=n+1;end;
+ -- Pair a real-scope synthetic child and ensure even an accidental league mapping is denied.
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u5,'session_id',s5,'role','authenticated','is_anonymous',false)::text,true);
+ perform public.aa_create_family();q:=(public.aa_new_pairing((public.aa_wallet_snapshot()->'profiles'->0->>'id')::uuid)->>'code');
+ perform set_config('request.jwt.claims',jsonb_build_object('sub',u7,'session_id',s7,'role','authenticated','is_anonymous',true)::text,true);
+ perform public.aa_pair_device(q::uuid);
+ insert into aa_league.devices(uid,member_id) values(u7,m1);
+ begin perform public.aa_weekly_challenge('status',a);raise exception 'paired child';exception when insufficient_privilege then n:=n+1;end;
+ assert not has_table_privilege('authenticated','aa_league.weekly_attempts','select');
+ assert not has_table_privilege('authenticated','aa_league.weekly_pool','select');
+ assert not has_table_privilege('authenticated','aa_league.weekly_rounds','insert');
+ assert not has_function_privilege('anon','public.aa_weekly_challenge(text,jsonb)','execute');n:=n+4;
+ if n<>37 then raise exception 'Unexpected test count %',n;end if;
+ raise notice 'Weekly challenge checks: %',n;
+end $test$;
+select '37 weekly challenge SQL checks passed' as result;
+rollback;
