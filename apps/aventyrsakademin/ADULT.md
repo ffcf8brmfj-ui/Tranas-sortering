@@ -64,3 +64,8 @@ utfört i rollback, separat autentiserad RPC verifierad. Testbranch 51075353597
 och main 51075539466 godkända. Första Pages-körningen 51075539379 misslyckades
 med att hitta uppladdad artefakt direkt efter uppladdning; ny publicering
 utlöses utan ändring av app eller databas.
+
+## 2.44 – Veckans utmaning
+Se `WEEKLY-CHALLENGE.md`. Gemensamma tio frågor per vecka och separat
+utmaningstopplista, serverrättade svar, paus/återupptagning. Vanlig
+ligapoäng och progression ändras inte. Frågebanken är fortfarande 2.40.
