@@ -1,0 +1,864 @@
+@geografi|Europa – platser och gränser
+Vilket land gränsar till både Spanien och Frankrike i Pyrenéerna?|Andorra|Andorra är en liten stat mellan Spanien och Frankrike.
+Vilket sund skiljer Danmark från Skåne?|Öresund|Öresund förbinder Kattegatt med Östersjön.
+Vilken stats huvudstad är Ljubljana?|Slovenien|Ljubljana är huvudstad i Slovenien.
+Vilken europeisk huvudstad ligger vid floden Tibern?|Rom|Tibern rinner genom Rom.
+Vilken bergskedja utgör en stor del av gränsen mellan Europa och Asien?|Uralbergen|Ural används ofta som en del av den geografiska gränsdragningen.
+Vilket land har Azorerna som en autonom region?|Portugal|Azorerna tillhör Portugal och ligger i Atlanten.
+Vilket europeiskt land har Bergen som en stor kuststad?|Norge|Bergen ligger på Norges västkust.
+Vilket hav ligger mellan Italien och Balkanhalvön?|Adriatiska havet|Adriatiska havet är en del av Medelhavet.
+Vilken stat har Tallinn som huvudstad?|Estland|Tallinn ligger vid Finska viken.
+Vilken flod rinner genom Budapest?|Donau|Donau skiljer Buda från Pest.
+Vilken ö delas mellan republiken Irland och Förenade kungariket (UK)?|Irland|Nordirland är del av Förenade kungariket; republiken Irland upptar större delen av ön.
+@geografi|Afrika och Mellanöstern
+Vilken flod rinner genom Kairo?|Nilen|Egyptens huvudstad ligger vid Nilen.
+Vilken afrikansk stat har Addis Abeba som huvudstad?|Etiopien|Addis Abeba är huvudstad i Etiopien.
+Vilken östat ligger öster om Moçambique?|Madagaskar|Moçambiquekanalen skiljer Madagaskar från fastlandet.
+Vad heter den stora halvtorra regionen söder om Sahara?|Sahel|Sahel är övergångszonen från Sahara till savannområden.
+I vilken stat ligger staden Casablanca?|Marocko|Casablanca är en kuststad vid Atlanten i Marocko.
+Vilken del av Afrika domineras av bergskedjan Atlas?|Nordvästra Afrika|Atlasbergen sträcker sig genom Marocko, Algeriet och Tunisien.
+Vilken vik ligger mellan Iran och Arabiska halvön?|Persiska viken|Persiska viken ansluter till Omanbukten genom Hormuzsundet.
+Vilket land ligger geografiskt mellan Togo och Nigeria?|Benin|Benin har Togo i väst och Nigeria i öst.
+I vilket land ligger Kapstaden?|Sydafrika|Kapstaden ligger nära kontinentens sydspets.
+Vilken stad är Jordaniens huvudstad?|Amman|Amman ligger i nordvästra Jordanien.
+Vilken sjö delas framför allt mellan Tanzania, Uganda och Kenya?|Victoriasjön|Victoriasjön ligger i östra Afrika.
+@geografi|Asien och Oceanien
+Vilken flod rinner genom Bagdad?|Tigris|Bagdad ligger vid Tigris, en av Mesopotamiens två stora floder.
+Vilket land har Thimphu som huvudstad?|Bhutan|Bhutan ligger i Himalaya.
+Vilken ögrupp ligger öster om Australien och har Wellington som huvudstad?|Nya Zeeland|Wellington ligger på Nordön.
+Vilken av Japans större öar ligger huvudstaden Tokyo på?|Honshu|Honshu är Japans största ö.
+Vilket land har Hanoi som huvudstad?|Vietnam|Hanoi ligger i norra Vietnam.
+I vilket land ligger staden Busan?|Sydkorea|Busan är en viktig hamnstad i Sydkorea.
+Vilken havsvik ligger mellan Indien och Myanmar?|Bengaliska viken|Viken ingår i Indiska oceanen.
+Vilket land har Ulaanbaatar som huvudstad?|Mongoliet|Mongoliet ligger mellan Kina och Ryssland.
+Vilken ö delas av Indonesien, Malaysia och Brunei?|Borneo|Ön är uppdelad mellan dessa tre stater.
+Vilken australisk stad är landets huvudstad?|Canberra|Canberra byggdes som federal huvudstad.
+Vilken bergskedja skiljer den tibetanska högplatån från delar av Sydasien?|Himalaya|Himalaya bildades när den indiska plattan kolliderade med Eurasien.
+@geografi|Amerika
+Vilken bergskedja följer Sydamerikas västkust?|Anderna|Anderna löper längs kontinentens västra kant.
+Vilket land har Montevideo som huvudstad?|Uruguay|Montevideo ligger vid Río de la Plata.
+Vilken kanal förbinder Atlanten och Stilla havet i Centralamerika?|Panamakanalen|Kanalen går genom Panamas näs.
+Vilken stor ö ligger öster om Mexikanska golfen, söder om Florida?|Kuba|Kuba är Karibiens största ö.
+Vilket land har Ottawa som huvudstad?|Kanada|Ottawa ligger i Ontario vid gränsen till Québec.
+Vilken flod ligger huvudsakligen i Brasilien och Peru och dränerar en enorm regnskog?|Amazonfloden|Amazonas avrinningsområde omfattar stora delar av tropiska Sydamerika.
+Vilken sydamerikansk stat är långsmal längs Andernas västsida?|Chile|Chile sträcker sig längs Stilla havet från öken till subantarktiska områden.
+Vilken stad ligger vid Michigansjöns sydvästra strand?|Chicago|Chicago ligger i delstaten Illinois.
+Vilken bergsregion finns i västra Nordamerika?|Klippiga bergen|Rocky Mountains sträcker sig genom Kanada och USA.
+Vilket land har Quito som huvudstad?|Ecuador|Quito ligger högt i Anderna.
+Vilken halvö i Mexiko gränsar till Karibiska havet och Mexikanska golfen?|Yucatán|Halvön sträcker sig mot Kuba och Karibien.
+@geografi|Klimat och jordens system
+Varför påverkar havet kustklimatet mer än inlandsklimatet?|Hög värmekapacitet i vatten|Hav värms och kyls långsammare än land och jämnar ut temperaturer.
+Vilken process styr huvudsakligen årstidernas växling?|Jordaxelns lutning|Lutningen ändrar solhöjd och dygnslängd under året.
+Varför är läsidan av ett högt berg ofta torrare?|Regnskugga|Luft som stiger på lovartsidan kyls och fäller nederbörd.
+Vilken process gör att vattenånga blir molndroppar?|Kondensation|När fuktig luft kyls kan vattenånga övergå i flytande vatten.
+Vad kan varmt ytvatten vid ekvatorn i östra Stilla havet under El Niño ändra?|Atmosfärens cirkulation|Förändrad havstemperatur påverkar vindar och nederbörd på stora avstånd.
+Varför är vissa subtropiska ökenområden torra?|Sjunkande luftmassor|Sjunkande luft värms och den relativa luftfuktigheten minskar.
+Vilket begrepp beskriver hur stor andel strålning en yta reflekterar?|Albedo|Ljusa ytor som snö har ofta högre albedo än mörka ytor.
+Vad bildas ofta när varma och kalla luftmassor möts?|En väderfront|En front är en gränszon mellan luftmassor med olika egenskaper.
+Varför skiftar monsunens dominerande vindriktning med årstiden?|Temperaturskillnad mellan land och hav|Årstidsberoende uppvärmning skapar förändrade tryckskillnader.
+Vad är mark som hålls frusen minst två år i följd?|Permafrost|Definitionen gäller marktemperatur, inte att marken alltid är snötäckt.
+Vilken term beskriver flytande vattens förlust från växter till luften?|Transpiration|Växter avger vattenånga främst genom klyvöppningar.
+@geografi|Kartor och analys
+Vilken egenskap bevaras lokalt i Mercatorprojektionen?|Vinklar|Mercator är konform men förvränger ytors storlek kraftigt mot polerna.
+Vad betyder en kartskala på 1:50 000?|1 cm motsvarar 500 m|50 000 cm är 500 meter.
+Vad visar täta höjdkurvor på en topografisk karta?|Brant terräng|Stor höjdskillnad över liten horisontell sträcka innebär brant lutning.
+Vilka koordinater beskriver avståndet norr eller söder om ekvatorn?|Latitud|Latitud mäts från ekvatorn mot polerna.
+Vad anger nollmeridianen?|0° longitud|Greenwichmeridianen används som referens för longitud.
+Vad kan ett GIS användas till som en papperskarta inte enkelt gör?|Överlagra flera datalager|Geografiska informationssystem kombinerar data som vägar, höjd och befolkning.
+Vilken geografisk metod mäter jordytan utan direkt markkontakt?|Fjärranalys|Satelliter och flygburna sensorer samlar in information på avstånd.
+Vad innebär det att en kartprojektion är ytriktig?|Relativa arealer bevaras|Former eller vinklar kan ändå vara förvrängda.
+Vad kallas en linje mellan platser med samma lufttryck?|Isobar|Isobarer används på väderkartor.
+Vilket mönster visar en karta med befolkning per kvadratkilometer?|Befolkningstäthet|Täthet mäter antal personer i relation till ytan.
+Vad är det huvudsakliga felet med att jämföra antal invånare i kommuner bara genom ytfärg?|Stora ytor kan dominera intrycket|En ytkarta visar utbredning; symboler eller täthet kan vara lämpligare.
+@geografi|Naturkrafter och landformer
+Vad sker när en oceanplatta pressas ned under en annan platta?|Subduktion|En tätare platta kan sjunka ned i manteln och ge jordskalv och vulkanism.
+Vilken landform uppstår när en flod delar upp sig vid utlopp och avsätter sediment?|Delta|Minskad strömhastighet gör att sediment avsätts.
+Vad kallas ett djup med branta sidor skapat av en glaciär och fyllt av havsvatten?|Fjord|Glaciärer kan erodera dalar under havsnivån.
+Vilken process transporterar bergmaterial från en plats till en annan?|Erosion|Vatten, vind, is och gravitation kan transportera material.
+Vad heter ett område där två jordplattor glider horisontellt förbi varandra?|Transform gräns|Rörelser längs transformförkastningar orsakar ofta jordskalv.
+Vilken bergartstyp bildas när magma stelnar?|Magmatisk bergart|Magma kristalliserar till magmatisk bergart.
+Vilken process bryter ned berg på plats utan transport?|Vittring|Fysikalisk och kemisk vittring förändrar bergmaterialet.
+Vad är ett avrinningsområde?|Mark som dräneras till samma utlopp|Vattendelare avgränsar områden som rinner åt olika håll.
+Vilken landform avsätts ofta av isälvar som grusiga långsträckta ryggar?|Rullstensås|Isälvar förde med sig och sorterade grus och sand.
+Hur bildas vanligtvis stalaktiter i en kalkstensgrotta?|Utfällning från droppande vatten|Kalciumkarbonat kan fällas ut när vatten förlorar koldioxid.
+Vad är höjdskillnaden mellan hög- och lågvatten ett uttryck för?|Tidvatten|Månens och solens gravitation påverkar havets nivåer.
+@geografi|Befolkning, resurser och samband
+Vad betyder urbanisering?|Ökad andel av befolkningen i städer|Det är en relativ förändring, inte bara att en enskild stad växer.
+Vilken faktor gör floddalar ofta lämpliga för jordbruk?|Tillgång till vatten och bördiga sediment|Floder kan tillföra bevattningsvatten och näringsrika avlagringar.
+Vad beskriver en befolkningspyramid?|Ålders- och könsfördelning|Den visualiserar befolkningens demografiska struktur.
+Vad är en råvara som bildas snabbare än den används ett exempel på?|Förnybar resurs|Förnybarhet förutsätter att nyttjandet inte överstiger återbildningen.
+Vilken process innebär att jordbruksmark förlorar produktivitet i torra områden?|Ökenspridning|Markförstöring kan bero på bland annat klimatvariation och ohållbar markanvändning.
+Vad visar nettoinflyttning?|Inflyttade minus utflyttade|Positivt netto betyder att fler flyttar in än ut.
+Vad är en fördel med att stora godsmängder transporteras med fartyg?|Låg energiåtgång per tonkilometer|Storskalig sjötransport kan vara effektiv per transporterad mängd.
+Vilken konsekvens kan överpumpning av grundvatten i kustzonen få?|Saltvatteninträngning|Sänkt grundvattennivå kan göra att saltvatten tränger in.
+Vad är ett ekologiskt fotavtryck avsett att uppskatta?|Användning av biologiskt produktiv yta|Måttet relaterar konsumtion och vissa utsläpp till mark- och vattenbehov.
+Vad betyder lokaliseringsekonomi inom geografi?|Fördelar av närhet till liknande företag|Gemensam arbetsmarknad och leverantörer kan ge agglomerationsfördelar.
+Vad kan ett högt försörjningsförhållande indikera?|Många yngre och äldre per person i arbetsför ålder|Det påverkar bland annat planeringen av pensioner och utbildning.
+@historia|Antiken och tidiga civilisationer
+Vilket skriftsystem förknippas med sumererna i Mesopotamien?|Kilskrift|Tecken trycktes ofta i lertavlor.
+Vilket rike använde faraoner som härskartitel?|Forntida Egypten|Faraoner hade politisk och religiös makt i Egypten.
+Vilken stad förknippas med den antika atenska demokratin?|Aten|Fria manliga medborgare kunde delta, men många grupper uteslöts.
+Vilken stad var centrum för det romerska imperiet under dess tidiga historia?|Rom|Rom växte från stadsstat till imperiets centrum.
+Vilken härskare erövrade Perserriket från Makedonien på 300-talet f.Kr.?|Alexander den store|Hans erövringar spred hellenistisk kultur vida omkring.
+Vilket folk byggde stadsstater som Tikal i Centralamerika?|Maya|Mayacivilisationen utvecklade skriftsystem, astronomi och komplexa städer.
+Vilken stad begravdes vid Vesuvius utbrott år 79?|Pompeji|Aska och vulkaniskt material bevarade delar av staden.
+Vilken civilisation använde staden Mohenjo-daro?|Induskulturen|Staden hade tidigt planerade gator och avloppssystem.
+Vad kallades den feniciska bosättningen som blev Roms stora rival i västra Medelhavet?|Karthago|Karthago och Rom utkämpade de puniska krigen.
+Vilken reformator förknippas med omfattande lagstiftning i Babylon?|Hammurabi|Hans lagstele vittnar om rättsregler och samhällsgrupper.
+Vilken kinesisk dynasti förenade Kina år 221 f.Kr.?|Qin|Qin Shi Huang blev den förste kejsaren av ett enat Kina.
+@historia|Medeltid och handel
+Vad kallas det handelsnätverk som knöt samman Östersjön och Nordsjöns handelsstäder?|Hansan|Handelsstäder samarbetade om ekonomiska privilegier och säkerhet.
+Vilken stad var länge det östromerska rikets huvudstad?|Konstantinopel|Staden var strategisk vid Bosporen.
+Vilken pestepidemi drabbade Europa hårt på 1300-talet?|Digerdöden|Den stora pestepidemin förändrade demografi och ekonomi.
+Vilken medeltida union förenade Danmark, Norge och Sverige under en gemensam monark?|Kalmarunionen|Unionen upprättades 1397.
+Vad kallades den centrala handelsvägen mellan östra Asien och västliga marknader?|Sidenvägen|Sidenvägen var ett nätverk av flera land- och sjövägar.
+Vilket rike styrdes av Mansa Musa på 1300-talet?|Maliriket|Rikedom från handel bland annat med guld präglade riket.
+Vilket dokument från 1215 begränsade kungamakten i England?|Magna Carta|Det fastslog vissa begränsningar och rättigheter för fria män.
+Vilken karolingisk härskare kröntes till kejsare år 800?|Karl den store|Kröningen befäste en ny västeuropeisk kejsarmakt.
+Vilket folk byggde ett stort sammanhängande imperium på 1200-talet i Eurasien?|Mongolerna|Djengis khan och hans efterföljare erövrade stora områden.
+Vilket rike hade staden Granada som ett viktigt centrum i det medeltida Iberien?|Emiratet Granada|Det var det sista muslimska riket på Iberiska halvön före 1492.
+Vilken stad var ett stort religiöst och politiskt centrum för abbasiderna?|Bagdad|Bagdad blev ett betydande kunskaps- och handelscentrum.
+@historia|Renässans, reformation och världshandel
+Vem brukar förknippas med boktryckarkonstens genombrott i Europa på 1400-talet?|Johannes Gutenberg|Rörliga metalltyper gjorde massproduktion av böcker lättare.
+Vilken reformator publicerade sina 95 teser år 1517?|Martin Luther|Kritik mot avlaten bidrog till reformationen.
+Vilket land finansierade Columbus första Atlantresa år 1492?|Spanien|De katolska monarkerna stödde resan.
+Vilken stat grundades som självständig republik efter en lång konflikt med Spanien på 1500- och 1600-talen?|Nederländerna|De nordliga provinserna bröt sig loss från det spanska väldet.
+Vilken upptäcktsresande ledde den första expeditionen som fullbordade en världsomsegling, men dog före återkomsten?|Ferdinand Magellan|Expeditionen fullbordades under Juan Sebastián Elcano.
+Vilken italiensk stadsstat var ett centrum för renässansens konst och bankhandel?|Florens|Familjer som Medici understödde konstnärer och lärda.
+Vilket avtal från 1494 delade hypotetiska utomeuropeiska intressesfärer mellan Spanien och Portugal?|Tordesillasfördraget|Avtalet drog en tänkt linje över Atlanten.
+Vilket rike hade Tenochtitlan som huvudstad?|Aztekriket|Staden låg där dagens Mexico City ligger.
+Vilket rike styrdes från Cusco före den spanska erövringen?|Inkariket|Inka byggde ett omfattande vägnät i Anderna.
+Vilken svensk kung valdes 1523 efter kampen mot Kalmarunionen?|Gustav Vasa|Valet markerade en ny svensk dynasti.
+Vad var den centrala frågan i heliocentrisk astronomi?|Solen som planetsystemets centrum|Kopernikus placerade jorden bland planeterna som kretsar kring solen.
+@historia|Revolutioner och industrialisering
+Vilket år antog de amerikanska kolonierna sin självständighetsförklaring?|1776|Deklarationen förklarade de tretton koloniernas självständighet.
+Vilket år inleddes franska revolutionen?|1789|Riksständerna och stormningen av Bastiljen blev centrala händelser detta år.
+Vilket land blev tidigt centrum för den industriella revolutionen?|Storbritannien|Kol, kapital, handel och tekniska innovationer bidrog.
+Vilken maskin förknippas särskilt med James Watts förbättringar?|Ångmaskinen|Effektivare kondensering minskade energiförbrukningen.
+Vilken social struktur växte när fler lönearbetare samlades i fabriksstäder?|Industriproletariatet|Industrialiseringen skapade en stor grupp löneberoende arbetare.
+Vilken konferens efter Napoleonkrigen omorganiserade Europas politiska karta?|Wienkongressen|Stormakterna förhandlade fram en ny maktbalans 1814–1815.
+Vilket år avskaffades slaveriet i USA genom det trettonde författningstillägget?|1865|Efter inbördeskriget antogs tillägget.
+Vilken statsman förknippas med Tysklands enande 1871?|Otto von Bismarck|Preussen ledde enandet under hans tid som regeringschef.
+Vilken revolution i Frankrike 1848 bidrog till en våg av uppror i Europa?|Februarirevolutionen|Monarkin föll och den andra republiken utropades.
+Vilket land inledde Meijirestaurationen 1868?|Japan|Perioden innebar omfattande modernisering och förändring av staten.
+Vilken revolution ledde till världens första självständiga svarta republik 1804?|Haitiska revolutionen|Förslavade människor och fria grupper kämpade mot kolonialmakten.
+@historia|Svensk samhällsutveckling
+Vilket år öppnades riksdagen i en ny tvåkammarmodell efter representationsreformen?|1867|Ståndsriksdagen ersattes av tvåkammarriksdagen efter reformen 1866.
+Vilken konstitutionell förändring följde efter Gustav IV Adolfs avsättning 1809?|Ny regeringsform|1809 års regeringsform fördelade makt mellan kung och riksdag.
+Vilket avtal förknippas med samförstånd på svensk arbetsmarknad från 1938?|Saltsjöbadsavtalet|SAF och LO reglerade förhandlingsordning och konfliktlösning.
+Vilket år genomfördes det första svenska riksdagsvalet där kvinnor kunde rösta på samma villkor som män?|1921|Beslut om rösträtt föregick valet.
+Vilken reform under 1800-talet föreskrev att socknar skulle ordna folkundervisning?|1842 års folkskolestadga|Den krävde en organiserad folkskola.
+Vilket år upplöstes unionen mellan Sverige och Norge?|1905|Norge blev självständigt genom unionsupplösningen.
+Vilken rörelse organiserade nykterhetsarbetet i stor skala på 1800-talet?|Nykterhetsrörelsen|Folkrörelsen bidrog även till föreningsdemokrati.
+Vilken samhällsförändring förknippas med laga skifte?|Omfördelning av jordbruksmark|Ägor samlades i större sammanhängande skiften.
+Vilket program byggde ett stort antal svenska bostäder 1965–1974?|Miljonprogrammet|Syftet var att möta bostadsbrist och höja bostadsstandarden.
+Vilket år blev Sverige medlem i Europeiska unionen?|1995|Medlemskapet följde på en folkomröstning 1994.
+Vilket begrepp förknippas med visionen om ett samhälle som ett gemensamt hem?|Folkhemmet|Begreppet blev särskilt centralt i svensk 1900-talspolitik.
+@historia|1900-talets internationella historia
+Vilket fördrag 1919 reglerade fredsvillkoren mellan Tyskland och flera segrarmakter efter första världskriget?|Versaillesfreden|Fördraget innehöll bland annat territoriella och ekonomiska villkor.
+Vilken organisation bildades efter första världskriget för att främja fredligt samarbete?|Nationernas förbund|Organisationen fick svårt att hindra internationella konflikter.
+Vilket land blev självständigt från Storbritannien tillsammans med Pakistan vid delningen 1947?|Indien|Brittiska Indien delades i två dominier; gränsdragningen orsakade stora flyktingströmmar.
+Vilket samarbete bildades genom Romfördragen 1957?|Europeiska ekonomiska gemenskapen|EEG var en föregångare till EU.
+Vilken politisk ordning byggde på rasåtskillnad i Sydafrika?|Apartheid|Systemet lagfäste diskriminering och politisk utestängning.
+Vilket land blev återförenat 1990?|Tyskland|DDR anslöts till Förbundsrepubliken Tyskland.
+Vilken organisation grundades 1945 för internationell fred och säkerhet?|Förenta nationerna|FN bildades efter andra världskriget.
+Vilket ekonomiskt stödsystem bidrog till Europas återuppbyggnad efter andra världskriget?|Marshallplanen|USA:s stödprogram finansierade bland annat återuppbyggnad och import.
+Vilken konflikt beskriver den långvariga geopolitiska motsättningen mellan USA och Sovjetunionen?|Kalla kriget|De konkurrerade politiskt, ekonomiskt och ideologiskt utan ett direkt storkrig sinsemellan.
+Vilket år föll Berlinmuren?|1989|Gränsöppningen i november föregick Tysklands återförening.
+Vilken process blev särskilt omfattande i Afrika efter 1945?|Avkolonisering|Kolonier övergick till självständiga stater.
+@historia|Historisk metod och tolkning
+Vad är en samtida dagbok från en historisk händelse ett exempel på?|Primärkälla|Den skrevs i direkt tidsmässig relation till händelsen.
+Vad är en läroboks sammanfattning av en historisk händelse ett exempel på?|Sekundärkälla|Den bygger på och tolkar tidigare källor.
+Vad kontrollerar man när man bedömer om ett brev verkligen är från den angivna tiden?|Äkthet|Datering och ursprung hjälper till att avgöra om källan är autentisk.
+Vad måste bedömas när en krönika beställts av en härskare för att hylla dennes styre?|Tendens|Avsändarens intressen kan påverka urval och tolkning.
+Vad kallas det när två rapporter bygger på samma ursprungliga vittne?|Källberoende|Två återberättelser är inte nödvändigtvis oberoende bekräftelser.
+Vilken metod uppskattar åldern på organiskt arkeologiskt material genom radioaktivt sönderfall?|Kol-14-datering|Metoden mäter återstående radioaktivt kol.
+Vad är en anakronism?|Något som placerats i fel historisk tid|En anakronism kan exempelvis vara en senare uppfinning i en äldre skildring.
+Vilket begrepp beskriver indelningen av historien i tidsavsnitt?|Periodisering|Gränser för epoker är analytiska verktyg och varierar mellan sammanhang.
+Vad undersöker en historiker som jämför olika samhällsgruppers villkor över tid?|Socialhistoria|Perspektivet fokuserar på människors livsvillkor och sociala relationer.
+Vad betyder kontinuitet i historisk analys?|Förhållanden som består över tid|Det är ett komplement till analys av förändring.
+Vad är risken med att anta att historiska aktörer kände till dagens framtida utfall?|Efterklokhet|Aktörer hade bara sin tids information.
+@historia|Makt, ekonomi och historiska samband
+Vad innebär merkantilism i historisk ekonomisk politik?|Staten försöker stärka sin ekonomi genom kontrollerad handel|Export och handelsöverskott betonades ofta i tidigmodern politik.
+Vad innebär ståndssamhälle?|Rättigheter och skyldigheter knyts till samhällsgrupp|Adel, präster, borgare och bönder kunde ha skilda privilegier.
+Vilket begrepp beskriver att en stat utvidgar kontrollen över andra territorier?|Imperialism|Kontroll kan vara politisk, ekonomisk eller territoriell.
+Vad var en viktig mekanism bakom industrialiseringens produktivitetsökning?|Mekanisering|Maskiner ersatte eller förstärkte handarbete.
+Vad betyder nationalism som politisk idé?|Nationen bör utgöra en grund för politisk gemenskap|Idén har kunnat motivera både självständighet och utestängning.
+Vilken strukturell förändring skapade ofta arbetskraft till växande fabriksstäder?|Jordbrukets omvandling|Effektivisering och ändrade ägoförhållanden bidrog till migration.
+Vad är ett protektorat i kolonial historia?|Territorium med begränsad självständighet under en annan makt|Inre styre kunde finnas kvar medan utrikespolitik kontrollerades.
+Varför kunde billigare tryckt information förändra politiken?|Idéer spreds till fler människor|Ökad tillgång till skrifter bidrog till debatt och organisering.
+Vilken historisk förändring hör samman med gradvis lägre dödlighet följd av lägre födelsetal?|Demografisk transition|Befolkningen växer ofta snabbt mellan förändringarna.
+Vad innebär sekularisering?|Religionens samhälleliga inflytande minskar|Processen kan se olika ut i politik, vardagsliv och institutioner.
+Varför är flera samverkande orsaker oftast en bättre historisk förklaring än en ensam?|Samhällen påverkas av strukturer och aktörer samtidigt|Orsaker kan förstärka varandra och verka på olika tidsskalor.
+@fysik|Rörelse och krafter
+Vad anger en hastighetsvektors riktning?|Rörelsens riktning|Hastighet som vektor har både belopp och riktning.
+Vad har en kropp som rör sig i en cirkel med konstant fart?|Centripetalacceleration|Hastighetsriktningen förändras även om farten är konstant.
+Vilken storhet är produkten av massa och hastighet?|Rörelsemängd|Rörelsemängd p = mv är en vektor.
+Vad beskriver Newtons första lag i ett inertialsystem?|Tröghet|Utan resulterande kraft förändras inte hastigheten.
+Vad är ett vanligt uttryck för kinetisk energi?|mv²/2|Rörelseenergin växer med kvadraten på farten.
+Vilket uttryck beskriver kraftmomentets belopp vid vinkelrät kraft?|Kraft × hävarm|Momentet ökar med avståndet till vridpunkten.
+Vad förklarar varför en tung och en lätt kropp faller lika snabbt i vakuum?|Samma tyngdacceleration|Gravitationskraften är proportionell mot massan.
+Vad beskriver impuls inom mekanik?|Ändring av rörelsemängd|En krafts tidsintegral är dess impuls.
+Vilken kraft verkar mot glidning mellan två ytor?|Friktion|Friktionen motverkar relativ rörelse eller dess början.
+Vad är den totala mekaniska energin i ideal fri fallrörelse utan luftmotstånd?|Konstant|Potentiell energi omvandlas till kinetisk energi.
+Vad är en newton uttryckt i SI-grundenheter?|kg m/s²|Kraft = massa × acceleration.
+@fysik|Värme och energi
+Vilken energitransport kan ske genom vakuum?|Strålning|Elektromagnetiska vågor behöver inget materiellt medium.
+Vad beskriver specifik värmekapacitet?|Energi per kg och kelvin|Den anger hur stor energimängd som krävs för en temperaturändring.
+Vad sker med temperaturen under smältning av ett rent ämne vid konstant tryck?|Den är konstant|Tillförd energi går till fasövergången.
+Vilken process transporterar värme genom att en vätska eller gas rör sig?|Konvektion|Värmen följer med det rörliga materialet.
+Vad anger verkningsgrad?|Nyttig energi delad med tillförd energi|Förluster gör att verkningsgraden är mindre än eller lika med ett.
+Vad beskriver termisk jämvikt mellan två föremål?|Ingen nettovärmeöverföring|Vid samma temperatur upphör nettoflödet av värme.
+Varför kyler avdunstning en yta?|Molekyler med högre rörelseenergi lämnar vätskan|Den återstående vätskans genomsnittliga rörelseenergi minskar.
+Vilken process flyttar värme genom kontakt i ett stillastående material?|Värmeledning|Partiklar överför energi utan makroskopisk förflyttning.
+Vad förändras hos en ideal gas vid konstant volym om temperaturen ökar?|Trycket stiger|Partiklarna kolliderar oftare och häftigare med väggarna.
+Vad innebär första huvudsatsen i termodynamiken?|Energins bevarande|Förändring av inre energi beror på tillförd värme och arbete.
+Vilken storhet beskriver hur snabbt energi omvandlas?|Effekt|Effekt är energi per tid, med enheten watt.
+@fysik|Elektricitet och kretsar
+Vad mäts i ampere?|Elektrisk ström|Ström anger laddning som passerar per tidsenhet.
+Vad är Ohms lag för en ohmsk resistor?|U = RI|Spänning är produkten av resistans och ström.
+Vad blir gemensamt för serieanslutna komponenter i en sluten enkel krets?|Strömstyrkan|Samma ström passerar varje komponent.
+Vad är gemensamt för ideal parallellanslutna grenar?|Spänningen|Grenarna är anslutna mellan samma två potentialer.
+Vad omvandlar en kondensators elektriska fält till lagrad energi?|Separation av elektrisk laddning|Motsatta laddningar på plattor bygger upp ett fält.
+Vilken komponent motverkar snabba förändringar av strömmen genom induktion?|Spole|Spolens induktans ger en motverkande spänning.
+Vad är elektrisk effekt vid likström?|Spänning × ström|P = UI; volt multiplicerat med ampere ger watt.
+Vad händer med resistansen hos två identiska resistorer om de kopplas parallellt?|Den halveras|Ledningsvägarna delar strömmen vid samma spänning.
+Vad mäter en voltmeter i en krets?|Potentialskillnad|Instrumentet kopplas över två punkter.
+Vad producerar en generator genom elektromagnetisk induktion?|Elektrisk spänning|Förändrat magnetiskt flöde inducerar spänning.
+Vilken storhet anger hur många hela perioder en sinusformad växelström har per sekund?|Frekvens|Frekvens mäts i hertz.
+@fysik|Ljud, ljus och vågor
+Vad är våglängd?|Avstånd mellan motsvarande faser|Till exempel avståndet mellan två intilliggande vågtoppar.
+Vilket samband kopplar vågors fart, frekvens och våglängd?|v = fλ|Farten är frekvens gånger våglängd.
+Vilken observation förklaras av Dopplereffekten?|Ändrad upplevd frekvens vid relativ rörelse|Vågtoppar når observatören tätare eller glesare.
+Vad händer med ljusets frekvens när det bryts mellan två stationära medier?|Den är oförändrad|Farten och våglängden ändras, men inte frekvensen.
+Vad kallas överlagring av vågor?|Interferens|Vågornas utslag adderas och kan förstärka eller försvaga varandra.
+Vilket fenomen gör att vågor sprids runt hinder?|Diffraktion|Effekten märks särskilt när hinderstorleken liknar våglängden.
+Vilken spegeltyp kan samla parallella ljusstrålar i en brännpunkt?|Konkav spegel|En buktig spegel inåt kan fokusera ljuset.
+Vilken storhet hos en ljudvåg förknippas främst med tonhöjd?|Frekvens|Högre frekvens uppfattas i regel som högre ton.
+Vad betyder resonans i ett oscillerande system?|Stor svängning nära egenfrekvens|En periodisk påverkan kan effektivt tillföra energi.
+Vad beskriver polarisering av ljus?|Elektriska fältets svängningsriktning|Ett polariseringsfilter släpper igenom bestämda riktningar.
+Vad är totalreflektion?|Full reflektion vid tillräckligt stor infallsvinkel|Det kan ske från optiskt tätare till optiskt tunnare medium.
+@fysik|Tryck och vätskor
+Vad definieras som kraft vinkelrätt mot en yta delad med arean?|Tryck|Enheten pascal motsvarar newton per kvadratmeter.
+Hur förändras hydrostatiskt tryck med djupet i en homogen vätska?|Ökar linjärt|Tryckskillnaden är ρgh.
+Vilken princip säger att en uppåtriktad kraft motsvarar undanträngd vätskas tyngd?|Arkimedes princip|Lyftkraften beror på den undanträngda volymen och vätskans densitet.
+Vad mäter densitet?|Massa per volym|SI-enheten är kg/m³.
+Vad gör en hydraulisk lyft effektiv?|Trycket fortplantas i vätskan|En större kolvarea kan ge större kraft vid samma tryck.
+Vilken egenskap gör att vattendroppar tenderar att bli runda?|Ytspänning|Vätskeytan strävar efter liten area.
+Varför sjunker en massiv järnbit i vatten?|Den har högre densitet|Dess tyngd överstiger lyftkraften när den är helt nedsänkt.
+Vad beskriver viskositet?|Motstånd mot flöde|Hög viskositet innebär större inre friktion.
+Vad händer med volymen hos en ideal gas vid konstant temperatur om trycket fördubblas?|Volymen halveras|Boyles lag ger pV = konstant.
+Vad är atmosfärstrycket orsakat av?|Luftpelarens tyngd|Luftens massa utövar tryck på jordytan.
+Vilket begrepp beskriver vätskors stigande i ett smalt rör genom ytspänning och vidhäftning?|Kapillärverkan|Effekten beror på samspelet mellan vätska, yta och gravitation.
+@fysik|Atomfysik och modern fysik
+Vad beskriver Comptoneffekten?|Spridning av fotoner där våglängden förändras|Energi och rörelsemängd överförs mellan fotonen och elektronen.
+Vad är en foton?|Ett kvantum elektromagnetisk strålning|Fotonens energi är hf.
+Vad skiljer isotoper av samma grundämne?|Antalet neutroner|Protonantalet är detsamma, masstalet skiljer sig.
+Vilket fenomen visar att ljus kan överföra energi i diskreta kvanta till elektroner?|Fotoelektriska effekten|Fotonenergi kan frigöra elektroner ur material.
+Vad innebär en radioaktiv halveringstid?|Tid för hälften av ett stort antal kärnor att sönderfalla|En enskild kärnas sönderfallstid är inte förutsägbar.
+Vilken process förenar lätta atomkärnor till tyngre?|Kärnfusion|Energi kan frigöras när bindningsenergin per nukleon ökar.
+Vad sker vid vanlig alfapartikelemission?|En heliumkärna avges|Alfapartikeln innehåller två protoner och två neutroner.
+Vad beskriver E = mc²?|Samband mellan massa och energi|Viloenergin för en kropp beror på dess massa.
+Vad innebär superposition i kvantmekanik?|Ett tillstånd kan vara en kombination av möjliga tillstånd|Mätresultat beskrivs med sannolikheter.
+Vad innebär joniserande strålning?|Strålning med energi att jonisera materia|Elektroner kan slås loss från atomer eller molekyler.
+Vad är det centrala i osäkerhetsrelationen mellan position och rörelsemängd?|Båda kan inte ha godtyckligt små osäkerheter samtidigt|Relationen är en egenskap hos kvanttillstånd, inte bara mätfel.
+@fysik|Astronomi
+Vad får planeter att kretsa kring solen?|Gravitation|Gravitationen ger den acceleration som böjer deras banor.
+Varför har månen faser?|Vi ser olika delar av dess solbelysta sida|Jordens skugga förklarar månförmörkelser, inte normala faser.
+Vad är ett ljusår?|En avståndsenhet|Det är sträckan ljuset färdas i vakuum på ett år.
+Vad är en huvudseriestjärnas huvudsakliga energikälla?|Fusion av väte till helium|Kärnreaktioner omvandlar massa till energi.
+Vad beskriver en galax?|Ett gravitationellt bundet system av stjärnor och annan materia|Vintergatan är en galax.
+Vad är en exoplanet?|En planet utanför vårt solsystem|Den kretsar vanligen kring en annan stjärna.
+Vad innebär kosmologisk rödförskjutning?|Våglängden ökar genom universums expansion|Ljus sträcks när rymden expanderar.
+Vad definierar ett svart håls händelsehorisont?|Gräns bortom vilken ljus inte kan nå en avlägsen observatör|Det är inte en fast yta.
+Vad orsakar en solförmörkelse?|Månen passerar mellan jorden och solen|Månens skugga träffar delar av jordytan.
+Vad är en neutronstjärna?|En mycket kompakt stjärnrest|Den kan bildas efter kollaps av en massiv stjärnas kärna.
+Vad möjliggör parallaxmätning av närbelägna stjärnor?|Ändrad skenbar position från olika observationspunkter|Jordens omloppsbana ger en känd baslinje.
+@fysik|Modeller och mätningar
+Vilken mätstorhet beskriver slumpmässig spridning i upprepade mätningar?|Standardavvikelse|Den anger hur värden varierar kring medelvärdet.
+Vad minskar främst när oberoende mätningar upprepas och medelvärdesbildas?|Slumpmässig osäkerhet|Systematiska fel behöver inte minska.
+Vad är en systematisk mätavvikelse?|En återkommande förskjutning i mätresultatet|Till exempel ett instrument som visar för högt.
+Varför krävs dimensionskontroll i en fysikalisk formel?|För att ledens enheter ska vara förenliga|En korrekt formel måste ha konsistenta dimensioner.
+Vad visar lutningen i en sträcka–tid-graf?|Hastighet|Förändring i position per tidsenhet är hastighet.
+Vad visar arean under en kraft–tids-graf?|Impuls|Integralen av kraft över tid motsvarar ändring av rörelsemängd.
+Vad beskriver en idealiserad modell?|En avsiktligt förenklad verklighet|Förenklingen väljs för att fånga väsentliga samband.
+Vad krävs för att ett mätpåstående ska vara reproducerbart?|Att en oberoende undersökning kan ge förenliga resultat|Metod och villkor behöver vara tillräckligt tydliga.
+Varför används kontrollvariabler?|För att isolera effekten av den undersökta variabeln|Annars kan flera samtidiga förändringar förklara utfallet.
+Vad innebär linjär proportionalitet genom origo?|En konstant kvot mellan storheterna|När x fördubblas fördubblas y.
+Vad är en stor fördel med att ange felgränser?|Resultat kan jämföras med hänsyn till osäkerhet|Ett ensamt mätvärde berättar inte hur säkert det är.
+@kemi|Atomer och periodiska systemet
+Vad anger atomnumret i periodiska systemet?|Protonantal|Protonantalet bestämmer grundämnet.
+Vad består masstalet av?|Protoner och neutroner|Elektroner ingår inte i masstalet.
+Vilken partikel överförs när en vanlig metallatom bildar en positiv jon?|Elektron|Atomen förlorar en eller flera elektroner.
+Vad har grundämnen i samma huvudgrupp ofta gemensamt?|Antal valenselektroner|Det bidrar till liknande kemiska egenskaper.
+Varför är ädelgaser ofta svagt reaktiva?|Deras yttre elektronskal är fyllt|Det ger en stabil elektronkonfiguration.
+Vilket ämne betecknas med Fe?|Järn|Fe kommer från latinets ferrum.
+Vilket ämne betecknas med Cu?|Koppar|Cu kommer från latinets cuprum.
+Vad betyder formeln O₂?|Två syreatomer i en molekyl|Indexet anger antalet atomer av grundämnet.
+Vad anger koefficienten 3 före H₂O?|Tre vattenmolekyler eller tre mol vatten|Koefficienten multiplicerar hela formeln.
+Vad beskriver elektronegativitet?|En atoms förmåga att attrahera bindningselektroner|Skillnaden påverkar bindningens polaritet.
+Vad är en allotrop?|Olika strukturform av samma grundämne|Grafit och diamant är allotroper av kol.
+@kemi|Kemiska bindningar och struktur
+Vad håller joner samman i en saltkristall?|Elektrostatisk attraktion|Motsatt laddade joner attraherar varandra.
+Vad kännetecknar en kovalent bindning?|Delat elektronpar|Atomer delar en eller flera elektronpar.
+Vad möjliggör metallers elektriska ledningsförmåga?|Delokaliserade elektroner|Rörliga elektroner kan transportera laddning.
+Vilken intermolekylär växelverkan är viktig mellan vattenmolekyler?|Vätebindning|Polära O–H-bindningar möjliggör vätebindningar.
+Vad är en polär molekyl?|En molekyl med ojämn laddningsfördelning och nettodipol|Bindningarnas polaritet och molekylens form avgör.
+Vilken faktor gör grafit elektriskt ledande längs sina skikt?|Delokaliserade pi-elektroner|Kolatomernas bindningsstruktur ger rörliga elektroner.|Fria protoner|Vätebindningar mellan kolskikten|Rörliga grafitjoner
+Varför är diamant hård?|Tredimensionellt nätverk av kovalenta bindningar|Starka bindningar genom kristallen motstår deformation.
+Vad påverkar kokpunkten hos jämförbara molekylära ämnen?|Styrkan hos intermolekylära krafter|Starkare krafter kräver mer energi för separation.
+Varför löser vatten ofta jonföreningar?|Vattenmolekyler kan hydratisera joner|Vattnets dipoler stabiliserar laddade partiklar.
+Vilket begrepp beskriver två molekyler med samma molekylformel men olika struktur?|Isomeri|Samma atomsammansättning kan ge olika egenskaper.
+Vad avgör en molekyls rymdform enligt VSEPR-modellen?|Elektronparens repulsion|Elektronpar ordnar sig så att repulsionen blir liten.
+@kemi|Reaktioner och stökiometri
+Vilken lag motiverar balansering av en kemisk reaktionsformel?|Massans bevarande|Vid vanliga kemiska reaktioner omordnas atomerna.
+Vad betyder en mol?|En bestämd mängd partiklar|En mol motsvarar exakt 6,02214076 × 10²³ specificerade entiteter.
+Vad är molmassa?|Massa per mol|Enheten g/mol är vanlig inom kemi.
+Vilket ämne förbrukas först och begränsar maximal produktmängd?|Begränsande reaktant|När det ämnet tagit slut kan reaktionen inte fortsätta som skriven.
+Vad beskriver reaktionsutbyte?|Erhållen produkt i förhållande till teoretisk produkt|Utbyte kan anges i procent.
+Vad bildas vid fullständig förbränning av kolväte i syrgas?|Koldioxid och vatten|Kol oxideras till CO₂ och väte till H₂O.
+Vilken reaktionstyp gör om två reaktanter till en förening?|Syntesreaktion|En mer komplex produkt bildas.
+Vad sker vid en sönderdelningsreaktion?|En förening bildar flera produkter|Energi kan behöva tillföras.
+Vad betyder en koncentration på 1 mol/dm³?|En mol löst ämne per liter lösning|Volymen av hela lösningen används.
+Varför måste koefficienter ändras snarare än index vid balansering?|Indexändring byter kemiskt ämne|Koefficienten anger mängden av oförändrad kemisk formel.
+Vilket villkor gäller för atomslag i en balanserad formel?|Samma antal på båda sidor|Antal atomer av varje grundämne bevaras.
+@kemi|Syror, baser och jämvikt
+Vad betecknar pH ungefär i en utspädd vattenlösning?|Negativa tiologaritmen av vätejonaktiviteten|Lägre pH betyder högre vätejonaktivitet.
+Vad är en Brønsted-syra?|Protongivare|Den kan avge en proton till en bas.
+Vad är en Brønsted-bas?|Protonmottagare|Den kan ta upp en proton från en syra.
+Vad händer när en stark syra neutraliseras av motsvarande mängd stark hydroxidbas?|Vatten och lösta saltjoner bildas|H₃O⁺ och OH⁻ bildar vatten.
+Vad beskriver en syras pKa?|Syrastyrka i ett angivet medium|Lägre pKa innebär större benägenhet att avge proton.
+Vad gör en buffertlösning?|Motstår små pH-förändringar|En syra och dess korresponderande bas kan reagera med tillsatt syra eller bas.
+Vad innebär dynamisk kemisk jämvikt?|Framåt- och bakåtreaktion sker lika snabbt|Koncentrationerna är konstanta men reaktioner pågår.
+Vad kan en väntad jämviktsförskjutning vid ändrad koncentration förklaras med?|Le Chateliers princip|Systemet tenderar att motverka en yttre förändring.
+Vad händer med pH om vätejonaktiviteten blir tio gånger större?|pH sjunker en enhet|pH är en logaritmisk skala.
+Vad kallas ett ämne som kan uppträda som både syra och bas?|Amfolyt|Vatten kan exempelvis ta upp eller avge en proton.
+Hur påverkar en katalysator jämviktsläget i ett slutet system vid fast temperatur?|Det förändras inte|Katalysatorn ökar hastigheten för både framåt- och bakåtreaktionen.
+@kemi|Redox och elektrokemi
+Vad innebär oxidation i modern elektrokemi?|Avgivande av elektroner|Oxidationstalet ökar.
+Vad innebär reduktion?|Upptagande av elektroner|Oxidationstalet minskar.
+Vilken elektrod sker oxidation alltid vid?|Anoden|Regeln gäller både galvaniska celler och elektrolys.
+Vilken elektrod sker reduktion alltid vid?|Katoden|Katoden tar emot elektroner i reduktionsreaktionen.
+Vad är en elektrolyt?|Medium med rörliga joner|Joner transporterar laddning.
+Vad gör en galvanisk cell?|Omvandlar spontan kemisk energi till elektrisk energi|Redoxprocesserna driver laddning genom en yttre krets.
+Vad innebär elektrolys?|Elektrisk energi driver en icke-spontan kemisk reaktion|En yttre spänningskälla används.
+Varför kan en metallbeläggning skydda en annan metall?|Den minskar kontakt med korrosiv miljö|En beläggning kan fungera som barriär eller ge elektrokemiskt skydd.
+Vad är oxidationstalet ett bokföringsmått på?|Formell elektronfördelning|Det är inte alltid lika med partikelns faktiska laddning.
+Vilken negativ jon innehåller en kloratom med en extra elektron?|Kloridjon|Cl⁻ bildas när kloratomens elektronantal ökar med ett.
+Vad är en offeranod avsedd att göra?|Oxideras i stället för metallen som skyddas|En mer oädel metall korroderar före den skyddade.
+@kemi|Organisk kemi
+Vilken funktionell grupp kännetecknar alkoholer?|Hydroxylgrupp|En typisk alkohol har OH bundet till en mättad kolatom.
+Vilken funktionell grupp innefattar karboxylsyror?|Karboxylgrupp|Gruppen skrivs COOH.
+Vad är en enkel alken utmärkande för?|Minst en kol–kol-dubbelbindning|Alkener är omättade kolväten.
+Vilken reaktion kan bilda en ester från en karboxylsyra och en alkohol?|Esterifiering|Reaktionen ger ofta ester och vatten.
+Vad betyder polymer?|Makromolekyl uppbyggd av upprepade enheter|Monomerer länkas till längre kedjor eller nätverk.
+Vilken funktionell grupp innehåller aminer?|Aminogrupp|Kväve är bundet till kol och/eller väte.
+Vad kallas en kolatom med fyra olika substituenter som kan ge spegelbildsisomerer?|Stereocentrum|Molekylerna kan vara kirala.
+Vad skiljer aldehyder från ketoner i enkel struktur?|Karbonylkolets bindning till minst ett väte|En aldehyd har minst ett väte direkt bundet till karbonylkolet.
+Vad är en mättad kolväteklass med endast enkelbindningar och öppna kedjor?|Alkaner|Alkaner har inga dubbel- eller trippelbindningar mellan kolatomer.
+Vilken reaktion bryter en esterbindning med hjälp av vatten?|Hydrolys|Hydrolys är klyvning genom reaktion med vatten.
+Vilket fenomen förklarar bensenringens särskilda elektronstabilitet?|Aromaticitet|Delokaliserade pi-elektroner uppfyller ett särskilt stabilitetskriterium.
+@kemi|Analys och material
+Vad är kromatografi särskilt användbart för?|Separera en blandnings komponenter|Komponenterna fördelas olika mellan mobil och stationär fas.
+Vad skiljer destillation ämnen efter?|Skillnader i flyktighet|Ångans sammansättning kan skilja sig från vätskans.
+Vad fungerar filtrering främst för att separera?|Fasta olösliga partiklar från vätska|Partiklar hålls tillbaka av filtermaterialet.
+Vad mäter spektrofotometri typiskt?|Absorption av ljus vid våglängder|Absorbans kan relateras till koncentration.
+Vad kan en titrering bestämma?|Okänd koncentration med en standardlösning|Volym och stökiometri används för beräkning.
+Vad kännetecknar en termoplast?|Kan mjukna vid uppvärmning och formas igen|Kedjorna är inte permanent sammanlänkade i ett starkt nätverk.
+Vad är en legering?|En blandning med minst en metall som huvudkomponent|Legeringar kan ge andra egenskaper än rena metaller.
+Vad är en katalysators funktion?|Minska aktiveringsenergin längs en alternativ reaktionsväg|Reaktionen kan då gå snabbare.
+Vad består kolnanorör huvudsakligen av?|Kol i rörformad grafenliknande struktur|Strukturen ger särskilda mekaniska och elektroniska egenskaper.
+Vad anger glasets struktur som amorft material?|Ingen långväga regelbunden kristallordning|Lokala strukturer kan ändå vara ordnade.
+Vad innebär en blankprovsmätning?|Mätning utan analyten för att bedöma bakgrund|Bakgrundssignalen kan användas som korrektion.
+@kemi|Energi, kinetik och miljö
+Vad innebär att en reaktion är exoterm vid konstant tryck?|Negativ entalpiändring|Systemet avger värme till omgivningen.
+Vad innebär att en reaktion är endoterm?|Positiv entalpiändring|Systemet tar upp värme.
+Vad beskriver aktiveringsenergi?|Energibarriär för en reaktionsväg|Barriären påverkar hur snabbt reaktionen sker.
+Varför kan högre temperatur öka reaktionshastigheten?|Större andel kollisioner har tillräcklig energi|Temperaturen påverkar partiklarnas energifördelning.
+Vad gör finfördelning ofta med en reaktion mellan fast ämne och lösning?|Ökar kontaktytan|Större tillgänglig yta kan öka hastigheten.
+Vad innebär bioackumulering?|Ett ämne ansamlas i en organism över tid|Upptag kan överstiga nedbrytning och utsöndring.
+Vad innebär biomagnifikation?|Koncentrationen ökar mellan trofinivåer|Vissa svårnedbrytbara ämnen kan anrikas i näringskedjan.
+Vilken process ger ofta försurning i samband med svaveloxidutsläpp?|Bildning av sura föreningar i atmosfären|Svaveloxider kan omvandlas till svavelsyra.
+Vilket mått anger hur väl reaktanters atomer ingår i önskad produkt?|Atomekonomi|Hög atomekonomi kan minska oönskade biprodukter.
+Varför kan en snabb reaktion ändå ha ogynnsam jämvikt?|Kinetik och termodynamik beskriver olika saker|Hastighet säger inget direkt om jämviktskoncentrationer.
+Vad är en livscykelanalys av ett kemiskt material?|Bedömning av miljöpåverkan genom materialets olika livsfaser|Råvaror, tillverkning, användning och avfall kan ingå.
+@biologi|Cellen och dess funktioner
+Vilken cellstruktur producerar mycket av ATP vid aerob cellandning?|Mitokondrie|Mitokondrier använder bland annat en protongradient för ATP-syntes.
+Vilken struktur innehåller huvuddelen av DNA i en typisk mänsklig cell?|Cellkärna|Kärnan omsluts av kärnmembran.
+Vilken struktur bygger proteiner enligt mRNA:s kod?|Ribosom|Ribosomer kopplar samman aminosyror.
+Vad bildar den selektiva gränsen mellan cellens inre och yttre?|Cellmembran|Ett fosfolipiddubbelskikt med proteiner reglerar transport.
+Vilken struktur utför fotosyntes i gröna växtceller?|Kloroplast|Klorofyll och andra komponenter omvandlar ljusenergi.
+Vilken organell modifierar och sorterar många proteiner för vidare transport?|Golgiapparat|Proteiner kan bland annat få kolhydratgrupper.
+Vad bryter ned många upptagna ämnen i djurceller?|Lysosom|Lysosomer innehåller nedbrytande enzymer.
+Vad ger växtceller mekaniskt stöd utanför cellmembranet?|Cellvägg|Cellulosa är en viktig komponent i växters cellväggar.
+Vad kallas vattnets passiva förflyttning över ett selektivt permeabelt membran?|Osmos|Vatten rör sig i riktning mot lägre vattenpotential.
+Vilken mekanism flyttar vissa ämnen genom cellmembranet mot deras koncentrationsgradient?|Aktiv transport|Transporten kräver energi direkt eller indirekt.
+Vilken process delar en eukaryot cells kärna så dottercellerna normalt får samma kromosomantal?|Mitos|Kopierade kromosomer separeras till två kärnor.
+@biologi|Genetik och ärftlighet
+Vad är en allel?|En variant av en gen|Olika alleler kan ge olika egenskaper.
+Vad är genotyp?|En individs genetiska sammansättning vid ett eller flera loci|Fenotypen påverkas ofta också av miljön.
+Vad är fenotyp?|En observerbar egenskap|Fenotyp uppstår genom genetiska och miljömässiga faktorer.
+Vilken process ger könsceller med halverat kromosomantal?|Meios|Två celldelningar följer på en DNA-replikation.
+Vilken process kan skapa nya sekvensvarianter i DNA?|Mutation|Mutationer är förändringar i DNA-sekvensen.
+Vad sker vid transkription?|RNA bildas med DNA som mall|RNA-polymeras läser DNA-mallen.
+Vad sker vid translation?|Protein bildas utifrån mRNA|Ribosomen läser kodon och kopplar aminosyror.
+Vilket begrepp beskriver en individ med två olika alleler vid ett locus?|Heterozygot|En homozygot har lika alleler.
+Vad innebär recessiv nedärvning i en enkel diploid modell?|Egenskapen uttrycks typiskt med två recessiva alleler|Dominanta alleler kan maskera den recessiva varianten.
+Vad innebär överkorsning under meios?|Homologa kromosomer utbyter DNA-segment|Det kan skapa nya kombinationer av alleler.
+Vad är epigenetisk reglering?|Förändrad genaktivitet utan ändrad DNA-sekvens|Exempel är modifiering av histoner och DNA-metylering.
+@biologi|Evolution och släktskap
+Vad är naturligt urval?|Skillnader i reproduktiv framgång kopplade till ärftliga egenskaper|Varianter som gynnas kan öka i frekvens.
+Vad är genetisk drift?|Slumpmässig ändring av allelfrekvenser|Effekten är särskilt stor i små populationer.
+Vad innebär genflöde?|Alleler överförs mellan populationer|Migration och fortplantning kan föra med nya varianter.
+Vad är en flaskhalseffekt?|Minskad genetisk variation efter kraftig populationsminskning|Slumpen påverkar vilka alleler som blir kvar.
+Vad innebär grundareffekt?|En ny population startas av ett litet urval|Den kan ha andra allelfrekvenser än ursprungspopulationen.
+Vad beskriver konvergent evolution?|Likartade egenskaper uppstår oberoende|Liknande selektionstryck kan ge liknande anpassningar.
+Vad är homolog struktur?|Struktur med gemensamt evolutionärt ursprung|Funktionerna kan ha förändrats över tid.
+Vilket begrepp beskriver att populationer utvecklas till skilda arter?|Artbildning|Reproduktiv isolering kan bidra.
+Vad visar en fylogenetisk förgrening?|Gemensam förfader och divergens|Grenar visar hypotetiska släktskapsförhållanden.
+Varför är resistens mot antibiotika ett exempel på urval hos bakterier?|Resistenta varianter överlever och reproducerar sig relativt bättre|Selektion kan öka resistensallelernas frekvens.
+Vad betyder fitness i evolutionär mening?|Relativ fortplantningsframgång|Det handlar om genetiskt bidrag till senare generationer.
+@biologi|Ekologi och näringsvävar
+Vilket begrepp beskriver den funktion en art har och dess resursanvändning i miljön?|Ekologisk nisch|Nischen omfattar bland annat resurser och livsvillkor.
+Vilken organismgrupp bygger organisk materia från oorganiska ämnen med ljus eller kemisk energi?|Producenter|Autotrofer utgör basen i många näringsvävar.
+Vad gör nedbrytare i ett ekosystem?|Återför näringsämnen från död biomassa|Organiskt material bryts ned till mindre föreningar.
+Vad betyder mutualism?|Båda arterna gynnas|Det är ett ekologiskt samspel.
+Vad betyder parasitism?|En art gynnas på värdens bekostnad|Parasiten använder resurser från värden.
+Vad är bärförmåga?|Populationsstorlek som miljön långsiktigt kan försörja under givna förhållanden|Resurser och begränsningar kan förändras.
+Vad innebär ekologisk succession?|Förändring av artsamhället över tid|Arter och miljö kan förändras efter störning eller kolonisering.
+Varför minskar tillgänglig energi upp genom trofinivåer?|Energi går bland annat till metabolism och värme|Bara en del av födan blir ny biomassa.
+Vad är en invasiv art i ekologisk mening?|Främmande art som sprids och orsakar skada|Alla introducerade arter blir inte invasiva.
+Vad innebär eutrofiering?|Näringsberikning som kan ge algtillväxt och syrebrist|Kväve och fosfor är vanliga begränsande näringsämnen.
+Vad är en nyckelart?|Art med oproportionerligt stor ekologisk påverkan|Effekten är större än dess relativa mängd antyder.
+@biologi|Människokroppens system
+Vilken struktur står för det huvudsakliga gasutbytet i lungorna?|Alveoler|Tunna väggar och blodkärl underlättar diffusion.
+Vilket blodprotein transporterar huvuddelen av syret?|Hemoglobin|Syre binder reversibelt till hemgrupper.
+Vilken del av njuren är dess grundläggande funktionella enhet?|Nefron|Nefron filtrerar blod och justerar urinens sammansättning.
+Vilken celltyp leder signaler med aktionspotentialer och synapser?|Neuron|Nervceller förmedlar och bearbetar information.
+Vilken struktur förbinder de två hjärnhalvorna med en stor nervfiberbana?|Hjärnbalken|Corpus callosum möjliggör kommunikation mellan hemisfärerna.
+Vilken vävnad förbinder skelettmuskel med ben?|Sena|Senor överför muskelkraft.
+Vilket hormon sänker normalt blodsockret genom att påverka upptag och lagring?|Insulin|Insulin utsöndras av pankreas betaceller.
+Vilken hjärtkammare pumpar blod till systemkretsloppet?|Vänster kammare|Den driver blod ut i aorta.
+Vilken organfunktion är viktig för omvandling av ammoniak till urea?|Lever|Ureacykeln gör kväveavfall lättare att utsöndra.
+Vilken rörelse transporterar föda längs mag-tarmkanalen?|Peristaltik|Samordnade muskelsammandragningar för materialet framåt.
+Vad beskriver homeostas?|Reglering av den inre miljön|Negativ återkoppling kan hålla storheter inom fungerande intervall.
+@biologi|Mikrobiologi och immunförsvar
+Vad skiljer bakterier från typiska eukaryota celler?|Bakterier saknar membranomsluten cellkärna|Deras DNA finns i cytoplasmans nukleoid.
+Vad kräver ett virus för att kunna föröka sig?|En värdcell|Virus använder cellens molekylära maskineri.
+Vilken struktur skyddar vissa bakterier med ett yttre slemlager?|Kapsel|Kapseln kan bland annat bidra till vidhäftning.
+Vad gör antikroppar?|Binder specifika antigener|Bindningen kan bidra till neutralisering eller märkning för immunförsvaret.
+Vilka celler kan differentiera till antikroppsproducerande plasmaceller?|B-celler|B-lymfocyter deltar i det adaptiva immunförsvaret.
+Vilka vita blodkroppar kan ofta döda virusinfekterade kroppsceller genom specifik igenkänning?|Cytotoxiska T-celler|De känner igen antigenfragment presenterade på infekterade celler.
+Vad är fagocytos?|Upptag av partiklar genom cellens membran|Fagocyter kan omsluta och bryta ned mikroorganismer.
+Vad innebär immunologiskt minne?|Snabbare eller starkare svar vid förnyad kontakt|Minnesceller kan bevaras efter exponering.
+Vilken grupp av mikroorganismer omfattar jäst och mögel?|Svampar|Svampar är eukaryoter.
+Vad beskriver normalfloran eller mikrobiotan?|Mikroorganismer som normalt finns i en miljö|Många mikrober lever i och på kroppen.
+Vilken process använder jäst för att bilda etanol under syrefattiga förhållanden?|Alkoholjäsning|Pyruvat omvandlas och NAD⁺ återbildas.
+@biologi|Växtfysiologi och biokemi
+Vilken process binder koldioxid i fotosyntesens Calvin-cykel?|Kolfixering|Rubisco katalyserar ett centralt steg.
+Vilken vävnad transporterar huvudsakligen vatten från rötter upp i växten?|Xylem|Transporten drivs delvis av transpiration.
+Vilken vävnad transporterar bland annat socker från källor till förbrukande vävnader?|Floem|Socker transporteras mellan källor och sänkor.
+Vilka porer reglerar växters gasutbyte?|Klyvöppningar|Slutceller kan ändra porernas öppning.
+Vilken tillväxtrespons riktar en växt mot ljus?|Fototropism|Ojämn tillväxt kan böja skottet mot ljuset.
+Vilken molekyl är en vanlig kortvarig energibärare i cellen?|ATP|Hydrolys kopplas till energikrävande processer.
+Vilken process bryter ned glukos till pyruvat i cytoplasman?|Glykolys|Den ger bland annat ATP och NADH.
+Vilken polysackarid utgör ett viktigt energilager i växter?|Stärkelse|Stärkelse är uppbyggd av glukosenheter.
+Vilken polysackarid fungerar främst som energilager hos djur?|Glykogen|Den lagras bland annat i lever och muskler.
+Vad beskriver proteindenaturering?|Ändrad tredimensionell proteinstruktur|Funktionen kan försämras när strukturen förändras.
+Varför är fosfolipider amfifila?|De har både hydrofil och hydrofob del|Det möjliggör spontana membranstrukturer.
+@biologi|Forskningsmetod och biologiska data
+Vilken grupp får en behandling utan den aktiva komponenten i en placebokontrollerad undersökning?|Placebogrupp|Gruppen används som jämförelse.
+Varför fördelas deltagare slumpmässigt till försöksgrupper?|Randomisering minskar systematiska skillnader|Det kan balansera kända och okända bakgrundsfaktorer.
+Vad betyder dubbelblind undersökning i vanlig användning?|Varken deltagare eller berörda försöksledare vet gruppen|Det kan minska förväntanseffekter.
+Vad visar korrelation?|Samvariation mellan variabler|Korrelation bevisar inte orsakssamband.
+Vad är en confounder?|En bakomliggande faktor som kan förvränga sambandet|Den kan vara kopplad till både exponering och utfall.
+Vad kallas en prövbar förutsägelse som härleds ur en förklaring?|Hypotes|Den ska kunna prövas med observationer.
+Vad är biologiska replikat?|Oberoende biologiska prov|De fångar biologisk variation.
+Vad anger en kontroll i ett experiment?|Referensvillkor för jämförelse|Kontrollen hjälper till att isolera en effekt.
+Vad gör PCR i molekylärbiologi?|Kopierar ett avgränsat DNA-område många gånger|Polymeras och primers används.
+Vilken metod separerar ofta DNA-fragment efter storlek?|Gelelektrofores|Laddade fragment vandrar genom en gel i ett elektriskt fält.
+Vad är en viktig begränsning med små stickprov?|Stor slumpmässig osäkerhet|Enstaka avvikelser kan påverka resultatet mycket.
+@samhallskunskap|Demokrati och politiska institutioner
+Vilken princip innebär att även staten är bunden av lag och rättsliga regler?|Rättsstat|Makten får inte utövas godtyckligt.
+Vad kännetecknar representativ demokrati?|Medborgarna väljer företrädare|Företrädarna fattar sedan politiska beslut.
+Vad kallas maktdelning där flera institutioner kontrollerar varandra?|Kontroll och balans|Syftet är att begränsa maktkoncentration.
+Vilket begrepp innebär att regeringen behöver parlamentets tolerans eller förtroende?|Parlamentarism|Förhållandet mellan regering och parlament är centralt.
+Vad är en koalitionsregering?|Regering bestående av flera partier|Partier samarbetar för att kunna regera.
+Vad ska en oberoende domstol kunna göra?|Döma utan politiska direktiv i enskilda fall|Oberoende rättskipning skyddar rättssäkerheten.
+Vad innebär allmän rösträtt?|Rösträtt enligt allmänna regler, inte privilegier för vissa samhällsgrupper|Vissa villkor som ålder och medborgarskap kan fortfarande gälla.
+Vad mäter valdeltagande?|Andel röstberättigade som röstar|Det visar deltagande, inte i sig hur människor röstar.
+Vad betyder minoritetsskydd?|Skydd för grupper även när majoriteten beslutar|Demokrati omfattar även rättigheter och rättssäkerhet.
+Vad är en folkomröstning?|Medborgarna röstar direkt i en sakfråga|Den kan vara bindande eller rådgivande beroende på reglerna.
+Vad innebär politisk pluralism?|Flera konkurrerande idéer och aktörer får verka|Det gör politiska alternativ möjliga.
+@samhallskunskap|Sveriges samhällsnivåer
+Vilket organ beslutar om statens budget i Sverige?|Riksdagen|Riksdagen fattar budgetbeslut och stiftar lagar.
+Vilken institution leder rikets verkställande politiska arbete?|Regeringen|Regeringen styr riket inom rättsordningens ramar.
+Vad är en kommunfullmäktiges huvudsakliga demokratiska roll?|Kommunens folkvalda beslutande församling|Fullmäktige beslutar bland annat om budget och övergripande mål.
+Vilken nivå ansvarar huvudsakligen för svensk hälso- och sjukvård?|Regionerna|Regionerna organiserar huvuddelen av vården.
+Vilken nivå ansvarar bland annat för kommunal grundskola?|Kommunerna|Kommunen är huvudman för kommunala skolor.
+Vad gör en statlig förvaltningsmyndighet?|Genomför offentliga uppgifter enligt regler och uppdrag|Myndigheter omsätter beslut i verksamhet.
+Vilken funktion har Riksrevisionen?|Granskning av statlig verksamhet|Den granskar bland annat effektivitet och redovisning.
+Vad kan offentlighetsprincipen underlätta?|Insyn i offentliga handlingar|Sekretessregler kan begränsa insynen.
+Vad innebär kommunalt självstyre?|Lokala folkvalda organ beslutar inom lagens ramar|Kommuner och regioner har ansvar för egna angelägenheter.
+Vad innebär ett remissförfarande?|Berörda aktörer får lämna synpunkter på förslag|Remisser kan belysa konsekvenser och problem.
+Vad beskriver ett riksdagsutskotts centrala uppgift?|Bereda ärenden före riksdagens beslut|Utskottet granskar förslag och lämnar betänkanden.
+@samhallskunskap|Ekonomiska grundbegrepp
+Vad beskriver alternativkostnad?|Värdet av det bästa alternativ man avstår från|Att välja en resursanvändning innebär att välja bort en annan.
+Vad är inflation?|En allmän ökning av prisnivån|En enskild vara som blir dyrare är inte tillräckligt.
+Vad är deflation?|En allmän minskning av prisnivån|Pengarnas köpkraft ökar om inkomster är oförändrade.
+Vad mäter BNP?|Värdet av slutlig produktion inom ett land under en period|Det mäter ekonomisk aktivitet, inte direkt välbefinnande.
+Vad betyder real inkomst?|Inkomst justerad för prisnivån|Den beskriver köpkraft.
+Vad händer normalt med efterfrågad kvantitet när ett pris stiger, allt annat lika?|Den minskar|Konsumenter köper ofta mindre vid högre pris.
+Vad är produktivitet?|Produktion per insatt resursenhet|Arbetsproduktivitet mäts exempelvis per arbetstimme.
+Vad beskriver ränta ur låntagarens perspektiv?|Kostnad för att låna kapital|Räntan uttrycks ofta som andel av lånebeloppet per tidsperiod.
+Vad innebär budgetunderskott?|Utgifter överstiger intäkter under perioden|Underskott är ett flöde, skuld ett ackumulerat stockmått.
+Vad är en extern effekt?|Påverkan på tredje part utanför marknadstransaktionen|Effekten kan vara positiv eller negativ.
+Vad kännetecknar en kollektiv nyttighet i ekonomisk mening?|Icke-rivalitet och svår exkludering|En persons konsumtion behöver inte minska andras.
+@samhallskunskap|Medier, källkritik och påverkan
+Vad innebär ett representativt urval?|Urvalet speglar den population man vill uttala sig om|Snedrekrytering kan ge missvisande resultat.
+Vad betyder desinformation?|Medvetet vilseledande information|Avsikt skiljer begreppet från oavsiktlig felinformation.
+Vad är bekräftelsebias?|Tendens att gynna information som stöder tidigare uppfattningar|Även kritiska läsare kan påverkas.
+Vad är en ekokammare?|Miljö där liknande åsikter förstärker varandra|Motstående perspektiv kan bli mindre synliga.
+Vad är en primär statistikkälla?|Den som ursprungligen samlat in eller publicerat datan|Metod och definitioner kan granskas direkt.
+Vad innebär en vilseledande skala i ett diagram?|Visuell representation överdriver eller döljer skillnader|Axlar och enheter behöver kontrolleras.
+Varför räcker inte en stor följarskara för att bedöma källans saklighet?|Popularitet är inte ett kvalitetsmått|Belägg och metod är viktigare.
+Vad betyder metodtransparens?|Att datainsamling och analys redovisas tydligt|Det gör oberoende granskning möjlig.
+Vad är en opinionsmätning?|Undersökning av attityder i en population|Resultatet påverkas av urval, frågor och tidpunkt.
+Vad bör en läsare kontrollera när två nyhetssajter citerar identiskt påstående?|Om de bygger på samma ursprungskälla|Återpublicering är inte oberoende verifiering.
+Vad beskriver agenda-setting inom medieforskning?|Medier påverkar vilka frågor som uppmärksammas|Det innebär inte automatiskt att de bestämmer människors åsikter.
+@samhallskunskap|Internationellt samarbete
+Vilket FN-organ har huvudansvaret för internationell fred och säkerhet?|Säkerhetsrådet|Rådet kan fatta bindande beslut inom vissa ramar.
+Vilket EU-organ består av medlemsstaternas ministrar inom olika sakområden?|Europeiska unionens råd|Sammansättningen beror på politikområdet.
+Vilket EU-organ väljs direkt av unionens väljare?|Europaparlamentet|Ledamöter väljs i medlemsstaterna.
+Vilket EU-organ föreslår i regel ny unionslagstiftning?|Europeiska kommissionen|Kommissionen har normalt initiativrätt.
+Vad är ett internationellt fördrag?|Avtal mellan folkrättsliga aktörer|Fördrag skapar förpliktelser enligt sina villkor.
+Vad betyder suveränitet?|Statens självständiga politiska och rättsliga befogenhet|Den är en central folkrättslig princip.
+Vad innebär diplomati?|Förhandling och representation mellan aktörer|Kommunikation kan användas för att hantera konflikter.
+Vad är multilateralt samarbete?|Samarbete mellan flera stater eller aktörer|Exempel är förhandlingar i internationella organisationer.
+Vad gör Internationella domstolen i Haag huvudsakligen?|Avgör vissa rättstvister mellan stater|Den har även rådgivande funktioner.
+Vad är en tull?|Avgift vid handel över en gräns enligt gällande regler|Tullar påverkar importpris och handel.
+Vad innebär principen om komparativa fördelar?|Specialisering efter relativa alternativkostnader|Handel kan gynna parter även när en är mer produktiv totalt.
+@samhallskunskap|Arbete och fördelning
+Vad är ett kollektivavtal?|Avtal mellan arbetsgivarpart och arbetstagarorganisation|Det kan reglera anställningsvillkor.
+Vad är arbetskraftsdeltagande?|Andel av en referensbefolkning i arbetskraften|Arbetskraften omfattar sysselsatta och arbetssökande enligt statistiska definitioner.
+Vad beskriver strukturell arbetslöshet?|Missmatchning mellan arbetskraftens egenskaper och lediga jobb|Kompetens eller geografisk plats kan skilja sig.
+Vad beskriver friktionsarbetslöshet?|Tillfällig arbetslöshet under sökande och matchning|Det tar ofta tid att byta jobb.
+Vad är humankapital?|Kunskaper, färdigheter och erfarenheter|Utbildning kan bidra till humankapital.
+Vad är progressiv beskattning?|Skatteandelen eller marginalskatten kan öka med inkomst|Systemets exakta utformning varierar.
+Vad gör en omfördelande transferering?|Förändrar disponibel inkomst mellan grupper|Bidrag och ersättningar kan omfördela resurser.
+Vad mäter en Gini-koefficient?|Ojämlikhet i en fördelning|Ett högre värde anger större ojämlikhet enligt måttet.
+Vad är real löneökning?|Löneökning justerad för prisutvecklingen|Köpkraft kan minska trots nominell löneökning.
+Vad är specialiseringens möjliga produktivitetsvinst?|Ökad skicklighet och effektiv resursanvändning|Uppgifter kan fördelas efter erfarenhet och förmåga.
+Vad beskriver arbetsmiljöarbete på organisationsnivå?|Systematiskt förebyggande av risker och ohälsa|Riskbedömning och uppföljning är centrala metoder.
+@samhallskunskap|Samhällsanalys och incitament
+Vad är ett incitament?|En omständighet som påverkar beteendets förväntade nytta eller kostnad|Ekonomiska och sociala incitament kan skilja sig.
+Vad innebär informationsasymmetri?|Parter har olika mycket relevant information|Det kan påverka förhandlingar och marknader.
+Vad är ett naturligt monopol?|Marknad där stordriftsfördelar kan göra en producent effektivare|Höga fasta kostnader är vanliga.
+Vad är ett oligopol?|Marknad med få betydande säljare|Företagen påverkas av varandras beteende.
+Vad beskriver priselasticitet i efterfrågan?|Procentuell kvantitetsändring relativt procentuell prisändring|Måttet beskriver känslighet för priset.
+Vad innebär marginalnytta?|Extra nytta av ytterligare en enhet|Den kan minska när konsumtionen ökar.
+Vad är principal–agent-problem?|Uppdragsgivare och utförare har olika information eller intressen|Kontroll och incitament kan minska konflikten.
+Vad är en allmänningens tragedi?|Individuell överanvändning av en gemensam begränsad resurs|Privat nytta kan skapa kollektiv kostnad.
+Vad beskriver en offentlig budget som kontracyklisk?|Politiken motverkar konjunkturens svängningar|Den kan stimulera vid lågkonjunktur och hålla igen vid högkonjunktur.
+Vad innebär undanträngning i ekonomisk diskussion?|En aktivitet tränger undan annan aktivitet eller investering|Resursbegränsningar kan göra effekten möjlig.
+Vad är ett marknadsmisslyckande?|Marknadens utfall avviker från ett effektivt resursutnyttjande|Externa effekter och informationsproblem är möjliga orsaker.
+@samhallskunskap|Statistik och samhällsbeslut
+Vad är skillnaden mellan procent och procentenheter?|Procentenheter är den absoluta skillnaden mellan procenttal|Från 10 % till 15 % är fem procentenheter, men 50 % relativ ökning.
+Vad kan median beskriva bättre än medelvärde vid mycket ojämna inkomster?|Typisk mittposition i fördelningen|Extremvärden påverkar medelvärdet mer.
+Vad betyder standardisering i statistiska jämförelser?|Justering för olika sammansättning eller mått|Man kan till exempel jämföra åldersstandardiserade nivåer.
+Vad visar en tidsserie?|Observationer ordnade över tid|Den kan visa trender och variationer.
+Vad är ett konfidensintervall avsett att uttrycka?|Osäkerhet i en skattning under en statistisk modell|Intervallmetoden har en bestämd långsiktig täckningsgrad.
+Vad är survivorship bias?|Slutsats baserad bara på de fall som finns kvar eller observeras|Bortfallna exempel kan innehålla viktig information.
+Vad är en regressionsmodell användbar för?|Uppskatta samband mellan variabler|Kausal tolkning kräver ytterligare antaganden.
+Vad innebär motfaktiskt resonemang?|Jämförelse med vad som skulle ha hänt utan åtgärden|Det motfaktiska utfallet är normalt inte direkt observerbart.
+Vad är ett basår vid indexberäkning?|Referensperiod med ett bestämt indexvärde|Förändringar jämförs med basperioden.
+Vad innebär Simpsonparadoxen?|Ett samband kan vända när grupper slås samman|Olika gruppsammansättning kan förklara paradoxen.
+Vad är skillnaden mellan en normativ och en deskriptiv utsaga?|Den förra uttrycker värdering, den senare beskriver|Normativa slutsatser kräver värdepremisser.
+@allmanbildning|Konst och bild
+Vem målade Mona Lisa?|Leonardo da Vinci|Porträttet finns i Louvren.
+Vem målade Skriet i flera versioner?|Edvard Munch|Motivet förknippas med existentiell ångest.
+Vem målade Guernica som en reaktion på förstörelsen av staden?|Pablo Picasso|Den monumentala målningen utfördes 1937.
+Vem skapade målningen Stjärnenatt från 1889?|Vincent van Gogh|Målningen har en intensivt virvlande natthimmel.
+Vilken konstnär målade Nattvakten?|Rembrandt|Gruppporträttet målades 1642.
+Vem är främst förknippad med takmålningarna i Sixtinska kapellet?|Michelangelo|Han målade bland annat skapelsescenerna.
+Vem målade Impression, soleil levant som gav en konstriktning dess namn?|Claude Monet|Målningen bidrog till namnet impressionism.
+Vilken svensk konstnär är känd för målningar av livet i Sundborn?|Carl Larsson|Hemmet i Dalarna blev ett återkommande motiv.
+Vem målade de surrealistiska smältande klockorna i Minnets envishet?|Salvador Dalí|Förvrängda former är typiska för målningens drömlika uttryck.
+Vilken konstnär förknippas med målningar av Campbell's soppburkar?|Andy Warhol|Motivet anknyter till populärkultur och massproduktion.
+Vem skapade självporträtt och motiv med mexikansk identitet, bland annat De två Fridorna?|Frida Kahlo|Hennes verk utforskar ofta identitet, kropp och erfarenhet.
+@allmanbildning|Litteratur
+Vem skrev romanen Brott och straff?|Fjodor Dostojevskij|Romanen skildrar Raskolnikovs skuld och moraliska konflikt.
+Vem skrev Stolthet och fördom?|Jane Austen|Romanen utforskar klass, ekonomi och relationer.
+Vem författade den episka romanen Hundra år av ensamhet?|Gabriel García Márquez|Romanen är förknippad med magisk realism.
+Vilken författare skrev romanen 1984?|George Orwell|Romanen skildrar övervakning och auktoritär makt.
+Vem skrev Gösta Berlings saga?|Selma Lagerlöf|Romanen var hennes debut.
+Vem skrev Den gamle och havet?|Ernest Hemingway|Kortromanen handlar om fiskaren Santiago.
+Vem skrev romanen Processen?|Franz Kafka|Josef K. möter ett obegripligt rättssystem.
+Vem skrev Don Quijote?|Miguel de Cervantes|Romanen driver bland annat med riddarromaner.
+Vem är författaren till dramat Hamlet?|William Shakespeare|Tragedin utspelas kring det danska hovet.
+Vem skrev romanen Främlingen?|Albert Camus|Meursault är romanens huvudperson.
+Vem skrev romanen Doktor Glas?|Hjalmar Söderberg|Romanen är utformad som huvudpersonens dagbok.
+@allmanbildning|Musik och scenkonst
+Vilken tonsättare skrev operan Trollflöjten?|Wolfgang Amadeus Mozart|Operan hade premiär 1791.
+Vilken kompositör skrev De fyra årstiderna?|Antonio Vivaldi|Det är fyra violinkonserter.
+Vem komponerade den nionde symfonin med körfinalen till An die Freude?|Ludwig van Beethoven|Finalen använder text av Friedrich Schiller.
+Vem komponerade baletten Svansjön?|Pjotr Tjajkovskij|Musiken blev en av den klassiska balettens centrala repertoarer.
+Vilken tysk tonsättare skrev orkestersviterna Brandenburgkonserterna?|Johann Sebastian Bach|Verken är exempel på barockens konsertstil.
+Vem komponerade operan Aida?|Giuseppe Verdi|Operan hade premiär i Kairo 1871.
+Vem skrev musiken till baletten Våroffer?|Igor Stravinskij|Verket förknippas med rytmisk och harmonisk modernism.
+Vilken finsk kompositör skrev Finlandia?|Jean Sibelius|Tondikten blev en finländsk kulturell symbol.
+Vem är känd som svensk visdiktare bakom Epistel nr 81?|Carl Michael Bellman|Episteln börjar med orden Märk hur vår skugga.
+Vem komponerade den symfoniska dikten Till Eulenspiegel?|Richard Strauss|Verket gestaltar en upptågsmakare.
+Vem komponerade operan Madama Butterfly?|Giacomo Puccini|Operan bygger på berättelsen om Cio-Cio-San.
+@allmanbildning|Uppfinningar och teknik
+Vilken person patenterade ett tidigt praktiskt telefonkoncept 1876?|Alexander Graham Bell|Bell förknippas med telefonens tidiga kommersiella utveckling.
+Vilken matematiker förknippas med algoritmiska beskrivningar för Charles Babbages analytiska maskin?|Ada Lovelace|Hennes kommentarer beskriver hur maskinen kunde beräkna bland annat Bernoullital.
+Vilken forskare upptäckte penicillinets antibakteriella effekt 1928?|Alexander Fleming|Penicillin utvecklades senare till ett läkemedel av andra forskare.
+Vilken ingenjör förknippas med det tidiga praktiska växelströmssystemet med flerfasöverföring?|Nikola Tesla|Han utvecklade bland annat induktionsmotorer och flerfassystem.
+Vem lanserade den allmänna relativitetsteorin?|Albert Einstein|Teorin beskriver gravitation som rumtidens geometri.
+Vilken vetenskapsman upptäckte elektromagnetisk induktion 1831?|Michael Faraday|Förändrat magnetiskt flöde kan skapa spänning.
+Vilken forskare formulerade en elektromagnetisk fältteori med ekvationer som förenar elektricitet och magnetism?|James Clerk Maxwell|Maxwells teori beskrev elektromagnetiska vågor.
+Vem utvecklade den mekaniska säkerhetständstickan ytterligare genom en effektiv tillverkningsmaskin i Sverige?|Alexander Lagerman|Han utvecklade maskiner för storskalig tändsticksproduktion.
+Vilken forskare utvecklade en tidig mekanisk räknemaskin kallad Pascaline?|Blaise Pascal|Maskinen kunde addera och subtrahera.
+Vem lade fram en modell med naturligt urval i Om arternas uppkomst?|Charles Darwin|Boken publicerades 1859.
+Vilken vetenskapskvinna forskade om radioaktivitet och fick Nobelpris i både fysik och kemi?|Marie Curie|Hon var med och upptäckte polonium och radium.
+@allmanbildning|Arkitektur och byggnadskonst
+Vilken stil förknippas med spetsbågar, ribbvalv och strävpelare?|Gotik|Stilen möjliggjorde höga kyrkor med stora fönster.
+Vilken stil präglas ofta av rundbågar och massiva murar i medeltida kyrkor?|Romansk stil|Tjocka murar bar upp valven.
+Vilket byggnadselement bär last genom tryck längs en böjd form?|Båge|Krafterna förs mot sidostöden.
+Vad kallas en konstruktion där bjälkar bildar triangulära lastbärande mönster?|Fackverk|Trianglar ger en stabil konstruktion.
+Vilken stil förknippas med rik dekor, rörelse och dramatik under 1600- och 1700-talen?|Barock|Stilen använde ornamentik och starka visuella effekter.
+Vilken arkitekturrörelse sökte förena konst, hantverk och industriell formgivning i Weimar från 1919?|Bauhaus|Skolan satte stor prägel på modernismen.
+Vad kallas en kupas högsta centrala punkt i en bågliknande konstruktion?|Hjässa|Hjässan är den översta delen av valvet.
+Vilken arkitekturstil förknippas med växtliknande former och dekorativa linjer runt sekelskiftet 1900?|Jugend|Stilen kallas även Art Nouveau.
+Vad är syftet med en dilatationsfog?|Möjliggöra rörelser orsakade av exempelvis temperaturväxling|Fogen kan minska oönskade påkänningar.
+Vad betyder bärande vägg?|Vägg som leder byggnadslaster vidare|Den har en konstruktiv funktion utöver rumsavskiljning.
+Vad kännetecknar en pelarkonstruktion med post-and-lintel-princip?|Horisontella balkar på vertikala stöd|Lasterna förs ned genom pelarna.
+@allmanbildning|Språk och begrepp
+Vad kallas ett ord som har samma eller liknande betydelse som ett annat?|Synonym|Synonymer kan skilja sig i nyans.
+Vad kallas ett uttryck som har motsatt betydelse?|Antonym|Varm och kall är ett exempel.
+Vad beskriver etymologi?|Ords historiska ursprung|Ords form och betydelse har ofta förändrats.
+Vad är ett idiom?|Fast uttryck vars betydelse inte alltid följer av orden|Att kasta in handduken kan betyda att ge upp.
+Vad är en metafor?|Bildligt uttryck utan uttalad jämförelse|Ett kunskapsberg är en överförd betydelse.
+Vad är en paradox i språklig mening?|Skenbart motsägelsefullt påstående|Det kan uttrycka en tankeväckande sanning.
+Vad är allitteration?|Upprepning av inledande ljud|Exempelvis ”vinden viner”.
+Vad kallas språkets minsta betydelsebärande enhet?|Morfem|Ett morfem kan vara en rot eller ändelse.
+Vad är syntax?|Regler för hur ord kombineras till fraser och satser|Syntax skiljer sig från enbart ordbetydelse.
+Vad kallas det när ett ord har flera närbesläktade betydelser?|Polysemi|Ordet fot kan syfta på kroppsdelen eller en möbels stöd.
+Vad betyder intertextualitet?|En texts relation till andra texter|Referenser kan skapa nya betydelser.
+@allmanbildning|Matkultur och processer
+Vad händer huvudsakligen i Maillardreaktionen vid stekning?|Aminogrupper reagerar med reducerande sockerarter|Reaktionerna ger brun färg och aromer.
+Vad är en emulsion?|Blandning av små droppar av en vätska i annan vätska|Olja och vatten kan stabiliseras med emulgeringsmedel.
+Vilken process får surdegsbröd att utveckla syra?|Mjölksyrajäsning|Mjölksyrabakterier producerar organiska syror.
+Vad är karamellisering?|Värmeorsakade reaktioner i socker|Processen skiljer sig från Maillardreaktionen.
+Vad händer när stärkelse sväller och gelatiniseras i varm vätska?|Blandningen kan bli tjockare|Stärkelsegranuler tar upp vatten.
+Vad kallas en italiensk riskokningsmetod där vätska tillsätts successivt?|Risotto|Omrörning och stärkelse bidrar till krämig konsistens.
+Vilken smak förknippas särskilt med glutamat?|Umami|Umami är en av de grundläggande smakkvaliteterna.
+Vad innebär temperering av choklad?|Kontrollerad kristallisation av kakaosmör|Rätt kristallstruktur ger glans och fast brytning.
+Vad är blanchering?|Kort upphettning följd av snabb avkylning|Metoden används bland annat för grönsaker.
+Vilket begrepp beskriver växtproteinernas nätverk i en vetedeg?|Gluten|Gliadin och glutenin bidrar till nätverkets egenskaper.
+Varför är luftbubblor viktiga i en vispad maräng?|De skapar skumstruktur|Protein stabiliserar gränsytan mellan luft och vätska.
+@allmanbildning|Digital vardag och data
+Vad är en bit?|En binär informationsenhet|Den kan representera två tillstånd.
+Vad är en byte i modern standardanvändning?|Åtta bitar|En byte kan representera 256 olika bitmönster.
+Vad gör en komprimeringsalgoritm?|Minskar mängden data som behövs för representation|Komprimering kan vara förlustfri eller förstörande.
+Vad är ett databasindex huvudsakliga funktion?|Snabbare sökning och åtkomst|Ett index kan minska behovet av att läsa alla rader.
+Vad är en IP-adress?|En adress för ett nätverksgränssnitt|Den används för att dirigera IP-paket.
+Vad är ett domännamnssystem främst avsett för?|Översätta namn till nätverksrelaterade poster|DNS kan bland annat hitta IP-adresser.
+Vad är en kontrollsumma?|Ett värde beräknat från data för att upptäcka vissa fel|Ändrad data kan ge en annan kontrollsumma.
+Vad är en krypterad datas huvudsakliga egenskap?|Innehållet görs oläsbart utan lämplig nyckel|Kryptering skyddar konfidentialitet.
+Vad betyder öppen källkod principiellt?|Källkod tillgänglig med licensvillkor för användning och modifiering|Licensen avgör vilka rättigheter som ges.
+Vad är versionshantering användbar för?|Spåra ändringar och återgå till tidigare tillstånd|Flera utvecklare kan samarbeta.
+Vad innebär ett API?|Definierat gränssnitt för program att kommunicera|Det beskriver tillgängliga anrop och dataformat.
+@allmanbildning|Filosofi och argumentation
+Vilken filosof förknippas med metoden att undersöka begrepp genom frågor och dialog?|Sokrates|Den sokratiska metoden prövar antaganden.
+Vilken filosof skrev Staten och använde grottliknelsen?|Platon|Liknelsen belyser kunskap och uppfattning.
+Vilken filosof förknippas med uttrycket Cogito, ergo sum?|René Descartes|Tvivlet leder till ett grundläggande påstående om den tänkandes existens.
+Vilket etiskt perspektiv bedömer handlingar efter deras samlade konsekvenser för välbefinnande?|Utilitarism|Handlingsalternativ jämförs efter följder.
+Vilket etiskt perspektiv betonar plikter och principer?|Pliktetik|En handling kan bedömas oberoende av dess fördelaktiga konsekvenser.
+Vad kallas ett argument som angriper personen snarare än sakfrågan?|Ad hominem|Angreppet bemöter inte påståendets belägg.
+Vad är en falsk dikotomi?|Att ge bara två alternativ när fler är möjliga|Det gör resonemanget konstlat begränsat.
+Vad är ett cirkelargument?|Slutsatsen antas redan i premisserna|Argumentet ger inte oberoende stöd.
+Vad beskriver epistemologi?|Filosofisk kunskapsteori|Omfattar bland annat rättfärdigande av tro och vad kunskap är.
+Vad innebär falsifierbarhet?|Ett påstående kan i princip motbevisas empiriskt|Det finns tänkbara observationer som skulle strida mot det.
+Vad är en deduktivt giltig slutledning?|Om premisserna är sanna måste slutsatsen vara sann|Giltighet skiljer sig från att premisserna faktiskt är sanna.
+@allmanbildning|Ekonomi och privatekonomiska begrepp
+Vad är amortering?|Återbetalning av kapitalbelopp|Amortering minskar skulden.
+Vad är en nominell ränta?|Räntesats utan inflationsjustering|Real ränta tar hänsyn till prisutvecklingen.
+Vad är likviditet?|Förmåga att betala när betalningar förfaller|Tillgångar kan vara värdefulla utan att vara snabbt tillgängliga.
+Vad är en balansräkning?|Sammanställning av tillgångar, skulder och eget kapital vid en tidpunkt|Balansräkningen skiljer sig från periodens resultat.
+Vad är en resultaträkning?|Sammanställning av intäkter och kostnader under en period|Skillnaden ger resultatet.
+Vad innebär diversifiering?|Sprida exponering över flera placeringar eller riskkällor|Det kan minska koncentrationsrisk.
+Vad är en kapitalvinst?|Värdestegring som realiseras vid avyttring|Skillnaden mellan försäljningspris och anskaffningsvärde är central.
+Vad betyder kassaflöde?|Netto av inbetalningar och utbetalningar under en period|Kassaflöde och bokföringsmässigt resultat kan skilja sig.
+Vad är ett index i finansiell statistik?|Sammansatt mått på utvecklingen i en grupp|Index används för jämförelser över tid.
+Vad är fast kostnad i en enkel kalkylmodell?|Kostnad som inte förändras med volymen inom ett relevant intervall|Den beror på modellens tidsperspektiv.
+Vad är täckningsbidrag?|Intäkt minus rörliga kostnader för en produkt eller aktivitet|Bidraget täcker fasta kostnader och eventuellt överskott.
+@allmanbildning|Sverige, kultur och institutioner
+Vilket landskap har Siljan som en central del av sin kulturgeografi?|Dalarna|Siljan ligger i Dalarna.
+Vilken stad förknippas med Göta älvs mynning?|Göteborg|Staden växte vid älvens utlopp mot Kattegatt.
+Vilket svenskt världsarv förknippas med en välbevarad medeltida ringmur?|Hansestaden Visby|Ringmuren är ett välkänt inslag i staden.
+Vilken svensk stad är känd för Falu Gruva?|Falun|Kopparbrytningen präglade staden och omgivningen.
+Vilket landskap ligger Tranås i?|Småland|Tranås ligger i norra Småland.
+Vilken institution delar ut Nobelpriset i litteratur?|Svenska Akademien|Akademien utser litteraturpristagaren.
+Vilken svensk nationalpark inrättades tillsammans med åtta andra 1909 och ligger i Lapplands fjällvärld?|Sarek|Sarek har stora fjällområden och glaciärer.
+Vilket havsområde ligger mellan Västerbotten och Finland?|Bottniska viken|Kvarken är den smalare passagen mellan Bottenhavet och Bottenviken.
+I vilken stad ligger universitetsbibliotekets byggnad Carolina Rediviva?|Uppsala|Byggnaden tillhör Uppsala universitetsbibliotek.
+Vilken svensk arkitekt är känd för Stockholms stadshus?|Ragnar Östberg|Stadshuset invigdes 1923.
+Vilket landskap förknippas med Kivik, Ale stenar och Österlen?|Skåne|Österlen ligger i sydöstra Skåne.
+@allmanbildning|Material, hantverk och tillverkning
+Vilken process avverkar material med ett roterande flerskärigt verktyg?|Fräsning|Skären avverkar material under verktygets relativa rörelse.
+Vilken process formar ofta ett arbetsstycke genom att det roterar mot ett skärverktyg?|Svarvning|Svarvning används ofta för rotationssymmetriska detaljer.
+Vad beskriver tolerans i ritningssammanhang?|Tillåten variation från ett angivet mått|Toleranser gör att delar kan tillverkas och passa ihop.
+Vad beskriver ytjämnhetens Ra-värde?|Aritmetiskt medelvärde av profilavvikelsernas absoluta värden|Ra är ett mått på en ytas profilstruktur.
+Vad innebär härdning av stål i metallurgisk mening?|Värmebehandling som kan höja hårdheten genom förändrad mikrostruktur|Processen påverkar materialegenskaperna.
+Vad är syftet med anlöpning efter härdning?|Minska sprödhet och anpassa egenskaper|Avvägning görs mellan hårdhet och seghet.
+Vad innebär galvanisering av vanligt stål?|Beläggning med zink|Zink kan ge korrosionsskydd.
+Vad är ett skjutmått främst avsett för?|Mätning av bland annat yttre, inre och djupmått|Verktyget har käftar och ofta en djupmätare.
+Vad betyder CNC?|Computer Numerical Control|Bearbetning styrs genom numeriska program.
+Vad innebär additiv tillverkning?|Bygga upp material lager för lager|Metoden skiljer sig från subtraktiv bearbetning.
+Vad beskriver draghållfasthet i ett vanligt dragprov?|Högsta nominella dragspänning under provet|Den beräknas som högsta kraft delad med ursprunglig tvärsnittsarea.
+@engelska|Vocabulary – work and meetings
+What is the best English word for a planned list of topics to discuss at a meeting?|agenda|An agenda lists the subjects to be discussed.
+Which term means a person who works in the same organisation as you?|colleague|A colleague is a fellow worker.
+What do you call a fixed date or time by which work must be completed?|deadline|The deadline is the latest time for completion.|milestone|timetable|duration
+Which word means the ability to do a task well, based on knowledge and practice?|competence|Competence is practical ability.
+What is a meeting's official written record called?|minutes|Minutes record decisions and discussion points.
+Which noun means permission or power to make decisions?|authority|Authority permits or empowers someone to act.
+What do you call a person or group with an interest in a project's outcome?|stakeholder|A stakeholder may be affected by the decisions.
+Which word refers to an estimate of future income or expenditure?|forecast|A forecast predicts a future outcome.
+What is a discussion aimed at reaching an agreement?|negotiation|Negotiation involves exchanging proposals.
+What means the practical possibility that a plan can be achieved?|feasibility|A feasibility study assesses whether something can work.
+What word refers to being answerable for your decisions and actions?|accountability|Accountability involves explaining and taking responsibility.
+@engelska|Vocabulary – precision and nuance
+Which adjective means clear and easy to understand without ambiguity?|explicit|Explicit statements are expressed directly.
+Which adjective means something is likely or believable but not yet proven?|plausible|A plausible claim is reasonable, not necessarily true.
+Which adjective describes an outcome that cannot be avoided?|inevitable|An inevitable event is unavoidable.
+Which adjective means impartial and free of obvious personal preference?|objective|Objective judgement aims to rely on evidence.
+Which adjective describes a temporary measure until something permanent is ready?|interim|Interim arrangements cover a transitional period.
+Which adjective means very careful and thorough?|meticulous|A meticulous person pays attention to detail.
+Which adjective means meaning can be interpreted in more than one way?|ambiguous|An ambiguous expression has multiple possible meanings.
+Which adjective means appearing harmless or unimportant?|innocuous|An innocuous remark is unlikely to cause harm.
+Which adjective means contradictory because parts do not fit together?|inconsistent|Inconsistent claims may conflict with one another.
+Which adjective means working well with minimal wasted effort or resources?|efficient|Efficiency concerns output relative to resources.
+Which adjective means unwilling or hesitant to do something?|reluctant|A reluctant person does not readily agree.
+@engelska|False friends and word choice
+Translate: Jag ska faktiskt göra det. Choose the most natural word for faktiskt.|actually|Actually means in fact.|eventually|currently|usually
+What does the English noun fabric normally mean?|textile material|Fabric is cloth or textile material, not normally a factory.|factory|furniture|framework
+Translate: Hon är känslig för kritik. Choose the best adjective.|sensitive|Sensitive means easily affected or responsive.|sensible|sensational|sentient
+What does eventually mean in English?|in the end|Eventually means after some time, not possibly.|possibly|immediately|temporarily
+Choose the English noun for ett bibliotek.|library|A library is a place that lends or provides books.|bookshop|laboratory|librarian
+What does sympathetic mean when describing a listener?|understanding and compassionate|A sympathetic listener understands another person's feelings.|pleasant-looking|physically strong|strictly neutral
+Translate: Jag känner igen honom.|I recognise him.|Recognise means identify someone known before.|I remember on him.|I recognise to him.|I know again him.
+What does a receipt prove in a shop context?|that payment was made|A receipt records payment.|that a recipe is needed|that a reservation was made|that goods are guaranteed forever
+Translate: en eventuell försening.|a possible delay|Possible describes a delay that might happen.|an eventual delay|an effective delay|an actual delay
+In a kitchen, what is a recipe?|instructions for preparing food|A recipe gives ingredients and method.|proof of payment|a dining table|a grocery discount
+Choose the adjective meaning förnuftig.|sensible|Sensible means showing sound practical judgement.|sensitive|sensuous|sentimental
+@engelska|Tenses – past and present
+Choose the correct completion: I ___ that film yesterday.|watched|A finished time such as yesterday normally takes the past simple.|have watched|watch|had watch
+Choose the correct completion: She ___ here since 2018 and still lives here.|has lived|Present perfect connects a past starting point to the present.|lived|is live|will live
+Choose the correct completion: While I was cooking, the phone ___.|rang|The past simple describes an event interrupting an ongoing action.|has rang|ring|was ring
+Choose the correct completion: By the time we arrived, the train ___.|had left|Past perfect marks an earlier past event.|has left|will leave|leave
+Choose the correct completion: Water ___ at 100°C at standard atmospheric pressure.|boils|Present simple states a general fact under the stated condition.|is boil|boiled|will have boiled
+Choose the correct completion: I ___ my keys; I cannot find them anywhere.|have lost|Present perfect highlights a past action with a present result.|lose|had lose|am lost
+Choose the correct completion: At eight last night, they ___ dinner.|were eating|Past continuous describes an action in progress at a past time.|have eaten|are eat|will eat
+Choose the correct completion: He normally ___ to work, but today he's taking the bus.|cycles|Present simple expresses a regular habit.|is cycling|cycled|has cycling
+Choose the correct completion: Before she moved, she ___ in Oslo for five years.|had worked|Past perfect connects an earlier period to a later past event.|has worked|work|has working
+Choose the correct completion: We ___ the report just now.|finished|Just now indicates a recently completed past time.|finish tomorrow|have finishing|were finish
+Choose the correct completion: I'm tired because I ___ all morning.|have been studying|Present perfect continuous emphasises a continuing or recently finished activity.|study yesterday|had study|will studying
+@engelska|Conditionals and modals
+If it rains tomorrow, we ___ indoors.|will stay|The first conditional uses present simple in the if-clause and will in the result.|would stayed|stayed|had stay
+If I had more free time, I ___ another language.|would learn|The second conditional describes a hypothetical present situation.|will learned|learned|would have learn
+If we had left earlier, we ___ the train.|would have caught|The third conditional imagines a different past result.|will catch|would catch|had catch
+You ___ use a dictionary during this test; the rules prohibit it.|must not|Must not expresses prohibition.|need not|might|should be
+You ___ bring lunch; food will be provided.|do not need to|There is no necessity, which is not the same as prohibition.|must not ever|could not have|need bringing
+She ___ be at the office; I just saw her car there, but I am not certain.|might|Might expresses possibility rather than certainty.|must not|had|needs
+He ___ have left already; his jacket is gone, but we are not sure.|may|May have expresses a possible past event.|must not|is|does
+We ___ finish before noon, but the deadline makes it compulsory.|must|Must expresses obligation.|could maybe|might|would rather
+I ___ prefer tea to coffee, given the choice.|would|Would is used for polite or hypothetical preference.|had|must to|am
+When ice melts, it ___ into liquid water.|turns|The zero conditional expresses a general relationship.|would turned|had turned|were turning
+If you ___ the password, you can reset it instead.|forget|The present simple in the if-clause describes a possible condition.|will forgot|had forgetting|are forget
+@engelska|Prepositions and collocations
+Choose: She is interested ___ astronomy.|in|Interested in is the usual collocation.|at|on|for
+Choose: We depend ___ reliable information.|on|Depend on means rely on.|of|at|by
+Choose: He apologised ___ arriving late.|for|Apologise for an action.|about to|with|at
+Choose: The team is responsible ___ the final report.|for|Responsible for introduces the duty.|at|by|with
+Choose: I am familiar ___ this system.|with|Familiar with means acquainted with.|for|to|on
+Choose: There is a significant difference ___ the two methods.|between|Between is used for the two specified methods.|across|through|upon
+Choose: They carved the sculpture ___ wood.|out of|Out of describes the original material.|above|towards|inside of
+Choose: We're looking forward ___ seeing you.|to|Forward to is followed by a noun or gerund.|for|at|with
+Choose: She succeeded ___ solving the problem.|in|Succeed in doing something is idiomatic.|at to|from|on to
+Choose: The findings are consistent ___ earlier research.|with|Consistent with means in agreement with.|from|by|to
+Choose: He abstained ___ voting.|from|Abstain from means choose not to participate.|to|on|at
+@engelska|Professional verbs
+Which verb means to make something less severe or harmful?|mitigate|Mitigate means reduce the impact or severity.
+Which verb means to examine something closely and critically?|scrutinise|To scrutinise is to inspect in detail.
+Which verb means to provide a clear reason or evidence for a claim?|substantiate|Substantiate means support with evidence.
+Which verb means to distribute resources for particular purposes?|allocate|Allocate means assign or set aside.
+Which verb means to change a plan so it fits new conditions?|adapt|Adapt means modify to fit.
+Which verb means to combine several things into a coherent whole?|consolidate|Consolidate means bring together or strengthen.
+Which verb means to anticipate and prevent a problem?|pre-empt|Pre-emptive action happens before the expected event.
+Which verb means to make an unclear issue easier to understand?|clarify|Clarify means make clear.
+Which verb means to follow through on a policy or plan by putting it into effect?|implement|Implement means put into practice.
+Which verb means to estimate something by drawing a reasoned conclusion from available information?|infer|Infer means reach a conclusion from evidence.
+Which verb means to check that a process or claim meets required conditions?|verify|Verify means confirm against evidence or requirements.
+@engelska|Phrasal verbs
+The team decided to put off the meeting. What does put off mean here?|postpone|Put off means delay until later.
+We need to look into the complaint. What does look into mean?|investigate|Look into means examine.
+She backed out of the agreement. What did she do?|withdrew|Back out means withdraw from a commitment.
+He ran into an old friend. What does ran into mean?|met unexpectedly|Run into can mean encounter by chance.
+The manager turned down the proposal. What does turned down mean?|rejected|Turn down means refuse.
+The company took over a competitor. What does took over mean?|gained control of|Taking over means assuming control.
+We have run out of coffee. What does run out of mean?|used up the supply of|Run out indicates none is left.
+Please carry on with the task. What does carry on mean?|continue|Carry on means proceed.
+She came up with a solution. What does came up with mean?|devised|Come up with means think of or invent.
+The guests showed up early. What does showed up mean?|arrived|Show up means appear or arrive.
+They worked out a compromise. What does worked out mean here?|developed through effort|Work out can mean find a solution.
+@engelska|Connectives and logical relationships
+Choose: It was raining; ___, we went for a walk.|nevertheless|Nevertheless introduces an unexpected contrast.|therefore|furthermore|because
+Choose: The evidence was weak; ___, the conclusion was not justified.|therefore|Therefore introduces a result.|nevertheless|whereas|despite
+Choose: The job requires experience and, ___, excellent communication skills.|in addition|In addition introduces more information.|instead|otherwise|yet to
+Choose: ___ the delay, the team completed the project.|Despite|Despite takes a noun or gerund and shows contrast.|Although|Because|Whereas
+Choose: I'll send the document now ___ you can review it.|so that|So that expresses purpose.|even though|unless|whereas
+Choose: She likes detailed plans, ___ he prefers flexibility.|whereas|Whereas contrasts two clauses.|thus|in order to|because of
+Choose: Take an umbrella; ___, you may get wet.|otherwise|Otherwise describes what may happen if the advice is not followed.|furthermore|indeed|in contrast to
+Choose the causal connector: The meeting was cancelled ___ the organiser was ill.|because|Because introduces the reason for cancellation.|despite|therefore|however
+Choose: You may enter ___ you have a ticket.|provided that|Provided that expresses a condition.|in spite of|therefore|even
+Choose: The first method is cheaper. ___, the second is faster.|By contrast|By contrast compares differing features.|As a result|For instance|In other words
+Choose: The report is incomplete, ___ we cannot yet draw a conclusion.|so|So connects to the consequence.|although|unless|whereas
+@engelska|Formal correspondence
+Which opening is most appropriate in a formal email when asking for details?|I am writing to enquire about…|This is a conventional polite formal opening.|Yo, tell me…|Gimme details…|What do you want?
+Which phrase clearly requests a response without sounding demanding?|I would appreciate your response.|The conditional makes the request polite.|Reply right now.|You answer me.|You should respond immediately, obviously.
+Choose an appropriate formal way to mention a file.|Please find the report attached.|Attached identifies the included file.|Find report on.|Here's the report, duh.|I am attaching of report.
+Which phrase politely acknowledges assistance?|Thank you for your assistance.|This is standard professional gratitude.|Thanks whatever.|I thank of you.|Assist me back.
+Which expression signals that you are providing clarification?|To clarify, …|To clarify introduces a more precise explanation.|In spite that…|To kidding…|By yesterday…
+What is a polite way to disagree in a discussion?|I see your point, but I have a different view.|It acknowledges the other person's perspective.|That is stupid.|You know nothing.|Obviously you are wrong.
+Which closing is conventionally suitable for a formal British English letter beginning Dear Sir or Madam?|Yours faithfully|This is the conventional pairing when the recipient's name is unknown.|Yours sincerely|Cheers mate|See you
+Which phrase politely asks the recipient to confirm receipt?|Could you please confirm receipt?|It requests acknowledgment succinctly.|Where's my answer?|Do receipt.|Confirm of please.
+Which phrase signals a subject change within a formal message?|Regarding the second issue, …|Regarding introduces a topic.|Whatever then…|So yeah…|To regarding…
+Which phrase offers further help in a professional manner?|Please let me know if you require further information.|It leaves the recipient a clear option.|Don't bother asking.|Information is not.|You must call my boss.
+Which sentence is the most concise professional way to request an extension?|Could we agree on a revised deadline?|It requests renegotiation without unnecessary detail.|Deadline bad, change it.|We finished never.|You can extend for me it.
+@engelska|Advanced grammar – voice and clauses
+Choose the correct passive form: The results ___ yesterday.|were published|Past simple passive uses were and the past participle.|have publish|were publishing by|is published yesterday
+Choose: The woman ___ car was damaged contacted the company.|whose|Whose expresses possession.|who|which|whom
+Choose: The proposal, ___ was submitted on Monday, was accepted.|which|Which introduces a non-restrictive relative clause about the proposal.|that|whose|where
+Choose: Not only ___ the deadline, but she also improved the report.|did she meet|Initial not only often triggers subject–auxiliary inversion.|she met|she did met|met she did
+Choose: Had I known, I ___ differently.|would have acted|Had I known is an inverted third conditional.|will act|have acted|would acting
+Choose: The document needs ___ before publication.|to be edited|Needs to be edited is a passive infinitive.|to editing|be edit|edit it
+Choose: I suggest that he ___ the figures again.|check|The mandative subjunctive uses the base form.|checks it yesterday|checked to|checking
+Choose: Rarely ___ such a clear explanation.|have I heard|Fronted rarely can trigger inversion.|I have heard|heard have I|I heard have
+Choose: The findings are said ___ reliable.|to be|Said to be is a reporting structure.|being of|be to|which is
+Choose: The report would have been shorter ___ the extra section been removed.|had|Had introduces inverted hypothetical condition.|would|has|was
+Choose: Having ___ the data, the researcher wrote the report.|analysed|Having plus past participle marks an earlier completed action.|analyse|analysing|analyses
+@engelska|Reading inference and idiomatic nuance
+A report says that a result is preliminary. What does that imply?|It may change after further analysis.|Preliminary results are not final.|It is legally binding.|It is impossible to revise.|It is deliberately false.
+A colleague says, “That is beside the point.” What does she mean?|It is not relevant to the main issue.|Beside the point indicates irrelevance.|It proves everything.|It is an exact quotation.|It is on the other side of a page.
+A policy mentions a “trade-off”. What does that mean?|Gaining one benefit may involve losing another.|A trade-off involves competing goals.|Every goal is maximised.|A sale always takes place.|The policy is illegal.
+A speaker says a claim “does not hold water”. What is the implication?|It is not convincing or logically sound.|The idiom criticises the reasoning.|The claim describes a liquid.|It is true without evidence.|It is extremely popular.
+A manager says, “Let's not jump the gun.” What is the advice?|Do not act before the appropriate time.|The idiom comes from starting too early in a race.|Move physically faster.|Stop every future project.|Make an immediate decision.
+The phrase “subject to approval” means what?|Not final unless approval is given.|It describes a condition that has not necessarily been satisfied.|Approved permanently.|Unrelated to permissions.|Always rejected.
+An author calls a finding “counterintuitive”. What does this suggest?|It goes against usual expectations.|A counterintuitive result conflicts with what seems obvious.|It is necessarily wrong.|It exactly repeats common knowledge.|It cannot be understood.
+What does “a rule of thumb” mean?|A practical general guideline.|It is not an exact universal rule.|A law about fingers.|An obligatory mathematical proof.|A medical measurement.
+What does “at face value” mean in reading?|According to the apparent meaning, without further scrutiny.|Taking something at face value means accepting the surface meaning.|Calculating its numerical value.|Reading it before anyone else.|Measuring its page size.
+An email says the decision is “at your discretion”. What does that imply?|You may decide according to your judgement.|Discretion grants latitude to make a decision.|You must conceal the answer.|The decision is predetermined.|No one may decide.
+What does “in hindsight” mean?|Looking back with knowledge gained afterward.|Hindsight is retrospective understanding.|Predicting with certainty.|Reading without context.|Acting before getting information.

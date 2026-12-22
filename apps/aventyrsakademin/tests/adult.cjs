@@ -1,0 +1,71 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const appDir=path.resolve(__dirname,'..'),file=path.join(appDir,'index.html');
+const bank=JSON.parse(fs.readFileSync(path.join(appDir,'adult-question-bank-v1.json'),'utf8'));
+const CHILD_SENTINEL=JSON.stringify({active:'11',profiles:{'11':{stars:918}}}),AUTH_SENTINEL='no adult auth access',SYNC_SENTINEL='no adult wallet access';
+const questionKey=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const ids=new Set(),texts=new Set();
+let count=0,levels=0;
+assert.equal(Object.keys(bank.subjects).length,10);
+for(const [sid,subject] of Object.entries(bank.subjects)){
+ let last=0;
+ for(const b of subject.blocks){levels++;assert.equal(b.grade,20);assert(b.id.startsWith('adult-'+sid+'-'));assert.equal(b.practiceQuestions.length,6);assert.equal(b.diagnostic.questions.length,5);
+  for(const q of [...b.practiceQuestions,...b.diagnostic.questions]){assert(!ids.has(q.id));ids.add(q.id);assert(!texts.has(questionKey(q.question)),q.question);texts.add(questionKey(q.question));assert.equal(q.grade,20);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.length>=15);assert(q.difficulty>=last);count++;}
+  last=b.practiceQuestions[0].difficulty;
+ }
+}
+assert.equal(count,1100);assert.equal(levels,100);
+async function boot(file,stored=null){
+ const nodes=new Map(),storage=new Map([['aventyrsakademin-block-v1',CHILD_SENTINEL],['aventyrsakademin-wallet-auth-v1',AUTH_SENTINEL],['aventyrsakademin-wallet-sync-v1',SYNC_SENTINEL],...(stored?[['aventyrsakademin-adult-v1',JSON.stringify(stored)]]:[])]),timers=new Map();let sequence=0;
+ class Node {
+  constructor(id){this.id=id;this.className='';this.textContent='';this.style={};this.value='';this.disabled=false;this.children=[];this.classList={contains:c=>this.className.split(/\s+/).includes(c),toggle:(c,force)=>{const on=force??!this.classList.contains(c);this.classList[on?'add':'remove'](c);return on},add:c=>{if(!this.classList.contains(c))this.className+=' '+c},remove:c=>{this.className=this.className.split(/\s+/).filter(x=>x!==c).join(' ')}}}
+  set innerHTML(html){this.html=html;this.children=[...html.matchAll(/<button\b([^>]*)>/g)].map(([,attrs])=>{let n=new Node('button');n.className=attrs.match(/class="([^"]*)"/)?.[1]||'';n.dataset={};for(const [,k,v] of attrs.matchAll(/data-([\w-]+)="([^"]*)"/g))n.dataset[k]=v;n.disabled=/\bdisabled\b/.test(attrs);return n})}
+  get innerHTML(){return this.html||''}
+  scrollIntoView(opts){this.scrolled=opts}
+  click(){if(!this.disabled)this.onclick?.()}
+ }
+ const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
+ const context=vm.createContext({location:{search:'?mode=adult'},document,localStorage:{getItem:k=>{assert.equal(k,"aventyrsakademin-adult-v1");return storage.get(k)||null},setItem:(k,v)=>{assert.equal(k,"aventyrsakademin-adult-v1");storage.set(k,v)}},fetch:async url=>{assert.equal(url,'./adult-question-bank-v1.json?rev=2.40');return {ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}},navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
+ vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();'),context);await context.ready;
+ const run=code=>vm.runInContext(code,context);
+ assert.equal(run("!!currentQuestion"),true,document.getElementById('feedback').textContent);
+ return {run,nodes,storage,timers,click:(selector)=>document.querySelectorAll(selector)[0]?.click(),answer:(ok=true)=>run('gradeAnswer('+(ok?'currentQuestion.correctIndex':'(currentQuestion.correctIndex+1)%4')+',diagMode)'),node:id=>document.getElementById(id),tick:()=>{const pending=[...timers.values()];timers.clear();for(const t of pending)t.fn()},state:()=>JSON.parse(run('JSON.stringify(data)'))};
+}
+(async()=>{
+ const t=await boot(file),r=t.run;
+ const isolated=()=>{assert.equal(t.storage.get('aventyrsakademin-block-v1'),CHILD_SENTINEL);assert.equal(t.storage.get('aventyrsakademin-wallet-auth-v1'),AUTH_SENTINEL);assert.equal(t.storage.get('aventyrsakademin-wallet-sync-v1'),SYNC_SENTINEL)};
+ assert.equal(r("adultMode"),true);assert.equal(r("data.active"),'adult');assert.equal(r("wallet"),null);assert(t.node('walletPanel').classList.contains('hidden'));assert.equal(r("subjectInfo.length"),10);assert.equal(r("children.length"),1);assert.equal(r("available().length"),14);
+ // Real practice, checkpoint and grade paths in the same engine as the children.
+ let passed=0,rejected=0,questions=0;
+ for(const sid of Object.keys(bank.subjects)){
+  r("data.subject="+JSON.stringify(sid)+";renderAll();showQuestion()");
+  const len=bank.subjects[sid].blocks.length;
+  for(let i=0;i<len;i++){
+   assert.equal(r("progress().blockIndex"),i);
+   const set=JSON.parse(r("JSON.stringify(progress().questionSet.questions)"));
+   assert.equal(set.length,11);assert.equal(new Set(set.map(q=>q.sourceQuestionId)).size,11);
+   const allowed=bank.subjects[sid].blocks.slice(0,i+1).flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]).map(q=>q.id);
+   assert(set.every(q=>allowed.includes(q.sourceQuestionId)),sid+" future question at "+i);
+   for(let j=0;j<6;j++){t.answer(true);t.tick();questions++}
+   if(r("isDiagnosticMilestone(progress().blockIndex)")){
+    t.node('diagnostic').click();assert.equal(r("diagMode"),true);
+    if(rejected===0){
+     for(let j=0;j<5;j++){t.answer(j<3);if(j<4)t.tick();else t.node('next').click();questions++}
+     assert.equal(r("progress().lastDiagnostic.passed"),false);assert.equal(r("progress().blockIndex"),i);rejected++;
+     t.node('next').click();
+     for(let j=0;j<6;j++){t.answer(true);t.tick();questions++}
+     t.node('diagnostic').click();
+    }
+    for(let j=0;j<5;j++){t.answer(j!==0);if(j<4)t.tick();else t.node('next').click();questions++}
+    assert.equal(r("progress().lastDiagnostic.passed"),true);assert.equal(r("progress().lastDiagnostic.correct"),4);passed++;
+    t.node('next').click();
+   }else t.node('next').click();
+  }
+  assert.equal(r("progress().blockIndex"),len);isolated();
+ }
+ assert.equal(r("player().stars"),r("player().correct"));assert.equal(t.node('worldCompletion').textContent,'100/100 nivåer');assert(passed>=20);assert.equal(rejected,1);
+ const mid=await boot(file);mid.answer(true);mid.tick();const snapshot=mid.state(),reloaded=await boot(file,snapshot);assert.equal(reloaded.run('player().stars'),1);assert.equal(reloaded.run('progress().questionIndex'),1);assert.equal(reloaded.run('wallet'),null);assert.equal(reloaded.storage.get('aventyrsakademin-block-v1'),CHILD_SENTINEL);reloaded.node('reset').click();assert.equal(reloaded.run('player().stars'),0);assert.equal(reloaded.storage.get('aventyrsakademin-block-v1'),CHILD_SENTINEL);
+ const diag=await boot(file);diag.run('progress().blockIndex=4;progress().questionIndex=6;progress().questionSet=null;renderAll();showQuestion();startDiagnostic()');diag.answer(true);diag.tick();const diagSave=diag.state(),diagReload=await boot(file,diagSave);assert.equal(diagReload.run('diagMode'),true);assert.equal(diagReload.run('diagIndex'),1);assert.equal(diagReload.run('diagCorrect'),1);
+ console.log({count,levels,passed,rejected,questions});
+})().catch(e=>{console.error(e);process.exitCode=1});
