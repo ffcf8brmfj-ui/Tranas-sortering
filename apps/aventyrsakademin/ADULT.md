@@ -69,3 +69,50 @@ utlöses utan ändring av app eller databas.
 Se `WEEKLY-CHALLENGE.md`. Gemensamma tio frågor per vecka och separat
 utmaningstopplista, serverrättade svar, paus/återupptagning. Vanlig
 ligapoäng och progression ändras inte. Frågebanken är fortfarande 2.40.
+
+## 2.47 – Vuxenbanken, första utökningsetappen
+
+1 196 aktiva frågeposter (tidigare 1 100), fortfarande 100 nivåer och
+24 diagnospunkter. Geografi, historia, fysik, kemi, biologi och samhällskunskap
+har vardera 104 poster (tidigare 88): två nya, uttryckligen placerade
+övningsvarianter per nivå. 96 nya variationsfrågor och nio ersättningsfrågor.
+1 091 tidigare poster är byteinnehållsmässigt oförändrade i den nya banken.
+Fler räkneexempel, scenarier och tillämpningar, inte bara rena definitioner.
+Rätt svar för de nya frågorna balanseras per ämne.
+
+Inget nivå-ID, ordning, antal övnings-/diagnosfrågor eller checkpointvillkor
+ändras. En ny fråga har suffix -a47 (variant) eller -r47 (ersättning) och
+`variantOf` pekar på den ursprungliga källfrågan. Vid nyskapad övningsuppsättning
+väljs den minst nyligen övade av tillgängliga frågor för samma plats, med
+prioritet för den nya frågan vid lika historik. Äldre ämnesrepetition kan
+fortfarande ersätta två övningsplatser; samma bas-ID används aldrig två
+gånger i en ny uppsättning. Pågående questionSet och diagnoser ändras inte.
+Repetition behåller befintliga poster och signaturer; ersatta gamla frågor
+erbjuds inte på nytt, men sparad historik nollställs inte.
+
+Generatorn kör den ursprungliga, byteidentiska 2.40-genereringen och lägger
+därefter på filen `tools/adult-review-247.txt`. Git-blob-SHA för originalet
+kontrolleras innan överlägget. Frågor, facit, förklaringar och distraktorer
+för 2.47 finns där; genererad JSON ska vara reproducerbar.
+
+Liga: serverkatalogen behåller alla 1 100 äldre ID:n, facit och svarsalternativ
+för tidigare snapshots och osynkade kvitton. Nya rader har explicit bas-ID
+och typ. Kvitton kontrolleras mot respektive frågas eget facit och bas-ID
+för den tillåtna platsen i sparad nivåregel. Samma bas-ID kan inte ge dubbel
+poäng i ett kvitto. Gamla kvitton, poäng, molnversioner, märken och progress
+påverkas inte. 100 nivåer och 24 checkpoints gör att gamla ämnesmärken
+behåller sin innebörd. Ingen ny lagringsnyckel eller betaltjänst.
+
+Veckoutmaning: separat serverpool innehåller både ursprungliga och nya rader
+(1 205 totalt); den aktiva framtida poolen har 1 196. Pågående och redan
+skapade veckor och deras resultat förblir frysta. Se WEEKLY-CHALLENGE.md.
+
+Migration: `20261222192336_aventyrsakademin_adult_review_247.sql`.
+SQL-test: `supabase/tests/adult-review.sql`, gamla master-league,
+weekly-challenge och achievements. Samtliga fyra körda tillsammans i rollback
+före och även var för sig efter migrationen. Cache v72.
+
+Det här är en avgränsad, kompatibel första etapp – inte en fullständig
+professionell granskning av alla 1 100 gamla frågor eller det slutliga
+målet 2 200. Nästa etapp bör bredda och granska återstående innehåll ämnesvis
+(inklusive systematisk semantisk dubblettkontroll och distraktorer).

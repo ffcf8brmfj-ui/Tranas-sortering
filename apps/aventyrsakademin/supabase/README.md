@@ -79,3 +79,14 @@ Se `../ACHIEVEMENTS.md`. Skrivskyddad RPC `aa_achievements` härleder spelarens 
 ## Språkverkstaden 2.46
 
 Migration `20261222184905_aventyrsakademin_language_review_246.sql` adds language-only revision 2.46 (473 questions, six checkpoints, 473 scoped rules) without modifying the old 2.36 catalog. Old receipts remain replayable; the existing unique checkpoint constraint prevents duplicate credit across revisions. Rollback test `tests/language-review.sql`: 14 scenarios. See `../LANGUAGE-REVIEW.md`.
+
+## 2.47 – första vuxenbanksutökningen
+
+Migration `20261222192336_aventyrsakademin_adult_review_247.sql` lägger
+till två katalogfält och 105 nya rader i vardera questions och weekly_pool.
+Nivåtabellen och verkliga användardata ändras inte. Samtliga 1 100 tidigare
+frågor, facit och alternativ är kvar. Kvitton accepterar exakt fråge-ID eller
+explicit variant av rätt bas-ID; gamla ID:n förblir giltiga. Från 28 december
+väljs nya veckor ur den utökade aktiva poolen, medan lagrade veckor aldrig
+omräknas. RLS och RPC-privilegier är oförändrade. Regression i rollback:
+adult-review, master-league, weekly-challenge och achievements.

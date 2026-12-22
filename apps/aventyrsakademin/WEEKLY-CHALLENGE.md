@@ -38,3 +38,14 @@ separat lista visar föregående veckas slutförda resultat.
   Cache v69. Tester: `tests/weekly-challenge.cjs`,
   `supabase/tests/weekly-challenge.sql` (syntetiska konton, rollback).
   Skarp spelning på familjens fysiska enheter återstår.
+
+## 2.47 – Reviderad pool från måndag 28 december 2026
+
+Originalpoolen från 2.40 bevaras oförändrad. 105 nya källposter läggs till;
+nio ersatta originalposter utesluts från ny rotation. Efter brytdatum
+används 1 196 aktiva poster. Rotationens första föregående veckas frågor
+(21 december) sorteras sist i respektive ämne för att undvika omedelbar
+upprepning. Den gamla rotationen används före brytdatumet. En redan skapad
+veckoomgång har alltid företräde (dess fråga-ID:n och facit bevaras).
+Första 52 veckorna kontrollerade i SQL: 520 distinkta frågor.
+Ingen ändring av befintliga veckoförsök, resultat eller regelverk.
