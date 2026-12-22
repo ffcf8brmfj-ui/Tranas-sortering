@@ -57,3 +57,10 @@ ligaläget kräver internet; sololäget fungerar offline. Koden måste sparas f�
 att kunna återansluta om alla sessioner förloras. Ingen sammanslagning av
 konflikter, ingen återställning av ligapoäng i UI. Cache v66. Oförändrade
 frågebanksrevisioner 2.36 och 2.40. Inga betaltjänster.
+
+Verifiering: 100 simulerade ligakvitton och full vuxenregression, synktest för
+kontoseparation, återupptagning, förlorat svar och versionskonflikt. SQL-test
+utfört i rollback, separat autentiserad RPC verifierad. Testbranch 51075353597
+och main 51075539466 godkända. Första Pages-körningen 51075539379 misslyckades
+med att hitta uppladdad artefakt direkt efter uppladdning; ny publicering
+utlöses utan ändring av app eller databas.
