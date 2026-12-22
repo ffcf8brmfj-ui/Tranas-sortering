@@ -41,3 +41,11 @@ The previous `wallet-foundation.draft.sql` is superseded; use recorded migration
 - Service worker v63; frågebankens revision ligger kvar på 2.36. Test- och kontosidorna får inte falla tillbaka till lärandeappen offline. Verkligt testkonto startas genom inloggad föräldersession; skarp fysisk mobilkontroll återstår.
 
 Publiceringsnotering: regressionen godkändes på testbranch och main. Första Pages-körningen och omkörningen stoppades av artefaktmetadata (ingen respektive två `github-pages`-artefakter). Denna dokumentationsändring triggar en helt ny publiceringskörning utan ändring av appkod eller databas.
+
+## Version 2.39 – belöningsbutiken
+
+- Barn och föräldrar använder befintlig kontosida, med direktlänk från spargrisen. Barnets saldo, aktiva belöningar och alla egna begäranden visas. Föräldern skapar, ändrar och aktiverar/avaktiverar, beslutar om begäranden och kan läsa stjärntransaktioner 50 per sida.
+- Migration `20261222114936_aventyrsakademin_reward_shop` återanvänder transaktionslås och befintlig bokföring. `aa_shop_request` kontrollerar att visat pris och namn fortfarande gäller, `aa_parent_history` är föräldraspecifik. Ordinarie/test-RPC för begäran har uttrycklig scope-kontroll. Ingen ny tabell eller offentligt direktåtkomst.
+- Barnets väntande belöningskvitto i `aventyrsakademin-reward-pending-v1:` är bundet till auth-UID och profil, skickas med samma UUID igen vid ett osäkert nätverkssvar. Nya köp blockeras tills tidigare begäran bekräftats. Inga köp köas automatiskt offline. Förälderns skapande använder befintligt API; vid osäkert svar måste listan kontrolleras innan nytt skapande.
+- 21 riktiga SQL-scenarier och 30 isolerade testmiljöscenarier godkända i rollback. Verkliga data oförändrade: 1 familj, 3 profiler, 1 kopplad mobil, 0 verkliga transaktioner/begäranden. 23 nya klientkontroller och simulerade DOM-flöden för båda roller godkända lokalt. Lokal Chromium saknade själva binären; fysisk iPhone och inloggad skarp UI-kontroll återstår.
+- Cache v64, fråga/revision 2.36 oförändrad. Säkerhetsrådgivaren har inga nya varningar; befintlig rekommendation om skydd mot läckta lösenord kvarstår. Ingen betaltjänst aktiverad.
