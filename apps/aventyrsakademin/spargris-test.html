@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#172554"><title>Äventyrsakademin – isolerat testkonto</title>
+<style>
+:root{color-scheme:dark;--bg:#202124;--panel:#292b30;--line:#526074;--text:#f4f6fb;--muted:#a9b9d1;--accent:#f6cb73}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.45 system-ui,-apple-system,sans-serif}main{max-width:680px;margin:auto;padding:16px 14px 40px}.hero{background:linear-gradient(130deg,#263a60,#3b4e74);border-radius:24px;padding:22px;margin:10px 0 16px}.hero h1{font-size:clamp(1.8rem,8vw,2.6rem);line-height:1.12;margin:8px 0}.hero p{margin:6px 0;color:#e3eaff}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0}.panel h2,.panel h3{margin:0 0 8px}.tag{color:var(--accent);font-weight:850;font-size:.86em;letter-spacing:.04em}.muted{color:var(--muted);font-size:.92em}.btn{display:block;width:100%;margin-top:8px;padding:13px;border:1px solid var(--line);border-radius:13px;min-height:48px;color:var(--text);background:#202124;font:inherit;font-weight:720;cursor:pointer;text-align:center;text-decoration:none}.btn.primary{background:#2456d8;border-color:#6290ff}.btn:disabled{opacity:.55;cursor:not-allowed}.btn.danger{border-color:#a15c5c;color:#ffcaca}.btn:focus-visible,a:focus-visible{outline:3px solid #7da3ff;outline-offset:3px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{border:1px solid var(--line);border-radius:12px;padding:10px;background:#202124}.metric b{display:block;color:var(--accent);font-size:1.5rem}.metric small{color:var(--muted)}.status{border:1px solid #51678e;background:#26344f;border-radius:12px;padding:12px;margin:10px 0;overflow-wrap:anywhere}.error{background:#50272b;border-color:#ae5962}.back{display:inline-block;color:#c5d5ff;padding:10px 2px;text-decoration:none}.request{border-top:1px solid var(--line);padding:10px 0}.request p{margin:0 0 6px}.hide,[hidden]{display:none!important}@media(max-width:360px){.hero,.panel{padding:14px}.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<a class="back" href="./spargris-konto.html">← Familjens konto</a>
+<header class="hero"><div class="tag">🧪 ENDAST TEST</div><h1>Testaren 20+</h1><p>Prova spargrisen, en verklig serverkontrollerad diagnos och belöningskedjan utan att påverka barnens stjärnor.</p></header>
+<p id="status" class="status" aria-live="polite" role="status">Kontrollerar testmiljön…</p>
+<section class="panel" id="login" hidden><h2>Föräldrainloggning behövs</h2><p class="muted">Använd ditt befintliga föräldrakonto. Inget nytt lösenord behövs.</p><a class="btn primary" href="./spargris-konto.html">Öppna Familjens konto</a></section>
+<section class="panel" id="setup" hidden><h2>Starta testkontot</h2><p class="muted">En separat testfamilj och en anonym testsession skapas automatiskt. Din vanliga föräldersession lämnas kvar.</p><button id="start" class="btn primary">Starta testkonto</button></section>
+<section class="panel" id="wallet" hidden><h2>🐷 Testspargris</h2><div class="grid" id="metrics"></div><button id="refresh" class="btn">Uppdatera saldo</button></section>
+<section class="panel" id="diagnosis" hidden><h2>Testdiagnos</h2><p class="muted">Fem riktiga fysikfrågor ur åk 6. Knapparna simulerar svar och verifieras av samma serverregler som barnens diagnoser. Vuxenfrågor kommer senare.</p><button id="fail" class="btn">Simulera 3 av 5 rätt (underkänt)</button><button id="pass" class="btn primary">Simulera 5 av 5 rätt (+5 ⭐)</button></section>
+<section class="panel" id="shop" hidden><h2>Testbutik</h2><p class="muted">Använd endast teststjärnor. Alla belöningar och begäranden tillhör testfamiljen.</p><button class="btn" id="createReward">Skapa testbelöning (3 ⭐)</button><div id="rewards"></div></section>
+<section class="panel" id="requests" hidden><h2>Förälderns testgodkännande</h2><div id="requestList"></div></section>
+<section class="panel" id="resetPanel" hidden><h2>Nollställ testmiljön</h2><p class="muted">Tar bort enbart teststjärnor, testdiagnoser, testbelöningar och testbegäranden. Din testkoppling sparas och barnens framsteg påverkas inte.</p><button id="reset" class="btn danger">Nollställ testdata</button></section>
+</main><script src="./test-lab.js?rev=2.38"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1"></script><script>
+(function(){
+'use strict';
+const URL='https://llxsqbvbrocjexrdxhqk.supabase.co',KEY='sb_publishable_EZo68_Ix-mScmb9iwcqlHg_qDuxDoHv';
+const $=id=>document.getElementById(id);let controller=null,state=null,busy=false;
+function status(msg,bad=false){$('status').textContent=msg;$('status').className='status'+(bad?' error':'')}
+function node(tag,text){const el=document.createElement(tag);el.textContent=text;return el}
+function button(label,fn,primary=false){const el=node('button',label);el.className='btn'+(primary?' primary':'');el.type='button';el.onclick=fn;return el}
+function render(s){state=s;for(const id of ['login','setup','wallet','diagnosis','shop','requests','resetPanel'])$(id).hidden=true;
+ if(s.role==='signed-out'){$('login').hidden=false;status('Logga in med ditt redan skapade föräldrakonto.');return}
+ if(s.role!=='ready'){$('setup').hidden=false;status('Testkontot är ännu inte kopplat på den här mobilen.');return}
+ for(const id of ['wallet','diagnosis','shop','requests','resetPanel'])$(id).hidden=false;
+ const p=s.child.profiles[0];$('metrics').replaceChildren();for(const [title,key] of [['Tillgängliga','available'],['Reserverade','reserved'],['Använda','spent'],['Intjänade','earned']]){const box=node('div','');box.className='metric';box.append(node('b',p[key]+' ⭐'),node('small',title));$('metrics').append(box)}
+ $('rewards').replaceChildren();for(const r of s.child.rewards.filter(r=>r.active)){const b=button(r.title+' · '+r.price+' ⭐ – begär',()=>run(()=>controller.request(r.id),'Testbegäran skapad.'));b.disabled=p.available<r.price;$('rewards').append(b)}
+ $('requestList').replaceChildren();if(!s.parent.requests.length)$('requestList').append(node('p','Inga testbegäranden ännu.'));
+ for(const r of s.parent.requests){const box=node('div','');box.className='request';box.append(node('strong',r.title+' · '+r.price+' ⭐'),node('p',({pending:'Väntar på beslut',approved:'Godkänd',rejected:'Avslagen'})[r.status]||r.status));if(r.status==='pending'){box.append(button('Godkänn testbegäran',()=>run(()=>controller.decide(r.id,true),'Testbelöningen godkänd.'),true),button('Avslå testbegäran',()=>run(()=>controller.decide(r.id,false),'Testbelöningen avslagen.')))}$('requestList').append(box)}
+ status('Ansluten till din isolerade testfamilj.');
+}
+async function run(fn,success){if(busy)return;busy=true;const old=new Map([...document.querySelectorAll('button')].map(b=>[b,b.disabled]));old.forEach((v,b)=>b.disabled=true);
+ try{const res=await fn();render(res.state||res);if(res.result){status(({credited:'Godkänt på servern – fem teststjärnor bokförda!',already_credited:'Diagnosen redan belönad: inga extra teststjärnor.',not_passed:'Underkänt på servern: inga teststjärnor.'})[res.result.status]);}else if(success)status(success)}
+ catch(e){status(String(e?.message||'Något gick fel. Försök igen.'),true)}finally{busy=false;old.forEach((v,b)=>{if(b.isConnected)b.disabled=v})}}
+async function init(){try{if(!window.supabase?.createClient||!window.AATestLab)throw Error('Testmiljön behöver internet.');
+ // Two clients, distinct storage keys. Existing parent sign-in is reused; child never writes parent auth.
+ const parent=window.supabase.createClient(URL,KEY,{auth:{storageKey:AATestLab.AUTH_PARENT,persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});
+ const child=window.supabase.createClient(URL,KEY,{auth:{storageKey:AATestLab.AUTH_TEST,persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});
+ const r=await fetch('./test-lab-sample.json?rev=2.38');if(!r.ok)throw Error('Testunderlaget kunde inte läsas.');
+ controller=AATestLab.createLabController(parent,child,await r.json(),()=>crypto.randomUUID());
+ $('start').onclick=()=>run(()=>controller.start(),'Testkontot är anslutet.');$('refresh').onclick=()=>run(()=>controller.inspect());$('fail').onclick=()=>run(()=>controller.claim(3));$('pass').onclick=()=>run(()=>controller.claim(5));$('createReward').onclick=()=>run(()=>controller.createReward(),'Testbelöningen finns i testbutiken.');$('reset').onclick=()=>{if(confirm('Nollställa enbart testfamiljens spargris och belöningar? Barnens konton påverkas inte.'))run(()=>controller.reset(),'Testdata nollställda.')};await run(()=>controller.inspect());
+ }catch(e){status(e.message,true)}}
+init();
+})();
+</script></body></html>

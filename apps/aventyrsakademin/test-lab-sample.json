@@ -1,0 +1,62 @@
+{
+  "revision": "2.36",
+  "subject": "fysik",
+  "checkpoint": "fysik-block-18",
+  "questions": [
+    {
+      "id": "fysik-14-p3",
+      "question": "Vad beskriver elektrisk effekt?",
+      "options": [
+        "Hur mycket elektrisk laddning som passerar per sekund",
+        "Hur stor potentialskillnaden är",
+        "Hur stor den totala energianvändningen är utan tidsangivelse",
+        "Hur snabbt energi används eller omvandlas"
+      ],
+      "answer": "Hur snabbt energi används eller omvandlas"
+    },
+    {
+      "id": "fysik-14-p1-r35",
+      "question": "Två likadana vagnar rullar med olika fart. Vilken har störst rörelseenergi?",
+      "options": [
+        "Den som rullar långsammast",
+        "Den som rullar snabbast",
+        "Båda alltid lika mycket",
+        "Den vars färg är mörkast"
+      ],
+      "answer": "Den som rullar snabbast"
+    },
+    {
+      "id": "fysik-14-p2-r35",
+      "question": "En boll faller fritt före markkontakten. Hur ändras främst bollens energi?",
+      "options": [
+        "All energi omvandlas till el",
+        "Lägesenergi omvandlas till rörelseenergi",
+        "Rörelseenergi omvandlas till bara kemisk energi",
+        "Energin upphör helt"
+      ],
+      "answer": "Lägesenergi omvandlas till rörelseenergi"
+    },
+    {
+      "id": "fysik-14-p4-r35",
+      "question": "En lampa använder 10 watt och en annan 40 watt under samma tid. Vilken använder mest elektrisk energi?",
+      "options": [
+        "40-wattslampan",
+        "Det beror enbart på färgen",
+        "Båda lika mycket",
+        "10-wattslampan"
+      ],
+      "answer": "40-wattslampan"
+    },
+    {
+      "id": "fysik-14-p5-r35",
+      "question": "Vilken energiomvandling sker i en generator som drivs av en turbin?",
+      "options": [
+        "Ljusenergi till lägesenergi",
+        "Elektrisk energi till ljud uteslutande",
+        "Kemisk energi till massa",
+        "Rörelseenergi till elektrisk energi"
+      ],
+      "answer": "Rörelseenergi till elektrisk energi"
+    }
+  ]
+}
