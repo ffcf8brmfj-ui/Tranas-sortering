@@ -17,3 +17,4 @@ jobs:
         with:
           node-version: '22'
       - run: node apps/aventyrsakademin/tests/regression.cjs
+      - run: node apps/aventyrsakademin/tests/wallet-auth.cjs
