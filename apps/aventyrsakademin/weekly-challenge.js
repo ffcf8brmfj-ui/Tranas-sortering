@@ -55,7 +55,8 @@ function createController({rpc,member,onChange=()=>{}}){
  function destroy(){destroyed=true;state=null;open=false;feedback=false;}
  return {refresh,begin,answer,next,pause,destroy,view};
 }
-function mount({rpc,member,document}){
+function mount({rpc,member,document,onCompleted=()=>{}}){
+ let completedKey=null;
  const $=id=>document.getElementById(id);
  const control=createController({rpc,member:member.id,onChange:draw});
  const date=week=>new Date(week+'T12:00:00Z').toLocaleDateString('sv-SE',{day:'numeric',month:'short',timeZone:'Europe/Stockholm'});
@@ -74,6 +75,7 @@ function mount({rpc,member,document}){
   $('weeklyPause').disabled=v.busy;
   $('weeklyNext').disabled=v.busy||v.blocked;
   if(!s){$('weeklyPeriod').textContent='';$('weeklySummary').textContent='';$('weeklyBoard').innerHTML='';$('weeklyPrevious').innerHTML='';return}
+  if(s.answered===10&&completedKey!==s.week+':'+s.score){completedKey=s.week+':'+s.score;onCompleted()}
   $('weeklyPeriod').textContent=date(s.week)+' – '+new Date(Date.parse(s.ends_at)-1000).toLocaleDateString('sv-SE',{day:'numeric',month:'short',timeZone:'Europe/Stockholm'})+' · ny omgång på måndag';
   $('weeklySummary').textContent=s.answered===10?s.score+'/10 rätt · klart':s.started?s.answered+'/10 besvarade · '+s.score+' rätt':'10 frågor · max 10 poäng';
   $('weeklyBar').style.width=(s.answered*10)+'%';

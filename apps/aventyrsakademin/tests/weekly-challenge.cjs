@@ -45,12 +45,12 @@ const tick=async()=>{for(let i=0;i<20;i++)await new Promise(r=>setImmediate(r))}
  const doc={getElementById(id){if(!nodes.has(id))nodes.set(id,new El());return nodes.get(id)},querySelectorAll:()=>[],hidden:false};
  const win={addEventListener(){},setInterval(){},location:{reload(){}}};
  const snap={member:{id:member,name:'A',avatar:'🦊',owner:true},group:'Familj',revision:0,state:{},board:[{id:member,name:'A',avatar:'🦊',levels:0,stars:0,weekly:0}]};
- let called=[];const session={user:{id:'uid',is_anonymous:true}},sdk={createClient:()=>({auth:{getSession:async()=>({data:{session}}),getUser:async()=>({data:{user:session.user}})},rpc:async(name,p)=>{called.push(name);if(name==='aa_league')return{data:snap};assert.equal(name,'aa_weekly_challenge');return {data:await rpc(p.p_action,p.p_payload)}}})};
+ let called=[];const session={user:{id:'uid',is_anonymous:true}},sdk={createClient:()=>({auth:{getSession:async()=>({data:{session}}),getUser:async()=>({data:{user:session.user}})},rpc:async(name,p)=>{called.push(name);if(name==='aa_league')return{data:snap};if(name==='aa_achievements'){assert.equal(p.p_member,member);return{data:{member,levels:0,diagnoses:0,perfect:0,bestCheckpoint:null,subjects:0,completedSubjects:0,totalSubjects:10,weeklyCompleted:0,weeklyBest:null,weeklyImproved:0}}}assert.equal(name,'aa_weekly_challenge');return {data:await rpc(p.p_action,p.p_payload)}}})};
  const storageMap=new Map(),storage={getItem:k=>storageMap.get(k)||null,setItem:(k,v)=>{assert(k.startsWith(L.PREFIX));storageMap.set(k,v)}};
- global.AAWeeklyChallenge=W;
- let activate=0;L.mount({loadSdk:async()=>sdk,start:()=>activate++,storage,document:doc,window:win});await tick();assert.equal(activate,1);assert(called.includes('aa_weekly_challenge'));
+ global.AAWeeklyChallenge=W;global.AAAchievements=require('../achievements');
+ let activate=0;L.mount({loadSdk:async()=>sdk,start:()=>activate++,storage,document:doc,window:win});await tick();assert.equal(activate,1);assert(called.includes('aa_weekly_challenge'));assert(called.includes('aa_achievements'));assert.equal(doc.getElementById('leagueAchievementCount').textContent,'0/9');
  assert.match(doc.getElementById('weeklySummary').textContent,/10 frågor/);
  doc.getElementById('weeklyStart').onclick();await tick();assert.match(doc.getElementById('weeklyQuestion').textContent,/./);assert.match(doc.getElementById('weeklyAnswers').innerHTML,/data-weekly-answer/);assert.doesNotMatch(doc.getElementById('weeklyAnswers').innerHTML,/class="answer"/);
- assert.equal(storageMap.size,1);delete global.AAWeeklyChallenge;
+ assert.equal(storageMap.size,1);delete global.AAWeeklyChallenge;delete global.AAAchievements;
  console.log('Weekly challenge: resume, ten subjects, network recovery, idempotency, multi-device, rollover, ties, validation and real league mount passed');
 })().catch(e=>{console.error(e);process.exitCode=1});

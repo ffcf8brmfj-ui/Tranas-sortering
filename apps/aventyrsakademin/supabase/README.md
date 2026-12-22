@@ -70,3 +70,7 @@ Se `../WEEKLY-CHALLENGE.md`. Tre separata RLS-tabeller i aa_league;
 serverstyrd Stockholmsvecka, fryst 2.40-pool med 1100 källfrågor,
 poäng från ett försök per medlem och vecka. Befintliga ligapoäng och
 spargris påverkas inte. Inga nya betaltjänster.
+
+
+## Version 2.45 – Prestationsmärken och rekord
+Se `../ACHIEVEMENTS.md`. Skrivskyddad RPC `aa_achievements` härleder spelarens verifierade prestationer från befintliga ligakvitton och slutförda veckoutmaningar. Ingen ny tabell eller poängbokföring. Migration `20261222182722_aventyrsakademin_achievements`. Inga nya betaltjänster.
