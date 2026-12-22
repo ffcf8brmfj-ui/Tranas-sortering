@@ -14,6 +14,15 @@ for(const name of fs.readdirSync(path.join(appDir,'supabase/migrations')).filter
 }
 assert.equal(Object.keys(checkpointRules).length,83);
 assert.equal(Object.values(checkpointRules).reduce((n,s)=>n+s.size,0),5608);
+const languageRulesSql=fs.readFileSync(path.join(appDir,'supabase/migrations','20261222184905_aventyrsakademin_language_review_246.sql'),'utf8');
+const revisedRules={};
+for(const [,sid,grade,checkpoint,id] of languageRulesSql.matchAll(/\('2\.46','([^']+)',(\d+),'([^']+)','([^']+)'\)/g)){
+ const key=sid+'|'+grade+'|'+checkpoint;(revisedRules[key]??=new Set()).add(id);
+}
+assert.equal(Object.keys(revisedRules).length,6);
+assert.equal(Object.values(revisedRules).reduce((n,s)=>n+s.size,0),473);
+Object.assign(checkpointRules,revisedRules);
+
 
 
 // New Swedish levels: source records are unique even across the prior bank.
@@ -482,6 +491,20 @@ async function boot(file,stored=null){
   langTest.tick();
   lr("data.subject='matte';renderAll();showQuestion()");
   assert.equal(langTest.node('languageTools').classList.contains('hidden'),true);
+ }
+ // Revision follows the actual stored question snapshot, not the current app version.
+ assert.equal(lr("diagnosticRevision('franska',[{bankRevision:'2.46'},{bankRevision:'2.46'}])"),'2.46');
+ assert.equal(lr("diagnosticRevision('franska',[{},{}])"),'2.36');
+ assert.equal(lr("diagnosticRevision('franska',[{}, {bankRevision:'2.46'}])"),null);
+ assert.equal(lr("diagnosticRevision('matte',[{bankRevision:'2.46'}])"),null);
+ assert.equal(lr("languageText('L’ami !')"),"l'ami");
+ assert.notEqual(lr("languageText('schule',true)"),lr("languageText('Schule',true)"));
+ for(const [id,sid] of [['11','tyska'],['12','franska']]){
+  lr("data.active='"+id+"';data.subject='"+sid+"';progress().blockIndex=4;progress().questionIndex=0;progress().questionSet=null;renderAll();showQuestion();progress().questionIndex=6;showQuestion();startDiagnostic();globalThis.languageProofs=[];wallet={view:()=>null,enqueue:proof=>{languageProofs.push(JSON.parse(JSON.stringify(proof)));return 'queued'}}");
+  assert.equal(lr("diagMode"),true);assert.equal(lr("diagnosticRevision(data.subject,diagQuestions)"),'2.46');
+  for(let n=0;n<5;n++){langTest.answer();langTest.node('next').click()}
+  assert.equal(lr("languageProofs[0]?.revision"),'2.46');
+  assert.equal(lr("languageProofs[0]?.answers.length"),5);
  }
  lr("data.active='9';data.subject='matte';renderAll();showQuestion()");
  // Profile and subject scroll, order in HTML, guarded auto/manual advance.

@@ -37,6 +37,14 @@ const proof=(checkpoint='c1',localKey='11')=>({localKey,subject:'matte',checkpoi
  invalid=false;pass=false;check(w.enqueue(proof('c4'))==='queued','enqueue local pass');await w.sync();check(w.view('11').notice.status==='not_passed'&&amount===10,'server fail no reward');pass=true;
  session({id:parent,is_anonymous:false});await w.sync();check(w.view('11').role==='parent'&&w.view('11').profile.available===10,'parent sees confirmed balance');check(w.enqueue(proof('c5'))==='unpaired','parent cannot claim as child');
  session({id:uid,is_anonymous:true});await w.sync();unpaired=true;await w.sync();check(!w.view('11').canEarn&&w.view('11').mode==='unpaired','revoked denied');check(w.enqueue(proof('c6'))==='unpaired','revoked no proof');unpaired=false;await w.sync();
+ network=false;await w.sync();const langProof={...proof('tyska-block-5'),subject:'tyska',revision:'2.46'};
+ check(w.enqueue({...langProof,revision:null})==='missing-proof','mixed snapshot refused');
+ check(w.enqueue({...langProof,revision:'2.47'})==='missing-proof','unknown revision refused');
+ check(w.enqueue({...langProof,subject:'matte'})==='missing-proof','language revision not used for other subject');
+ check(w.enqueue(langProof)==='queued','language revision queued offline');
+ check(w.enqueue({...langProof,revision:'2.36'})==='queued','checkpoint dedup across revision');
+ check(JSON.parse(storage.getItem(STATE)).items.find(x=>x.subject==='tyska').revision==='2.46','retains original queued revision');
+ w=create();network=true;await w.sync();check(calls.some(c=>c.args.p_subject==='tyska'&&c.args.p_revision==='2.46'),'new revision sent after reload');
  session(null);await w.sync();check(!w.view('11').profile&&!w.view('11').canEarn,'logout clears cached binding');
  check(!JSON.stringify(JSON.parse(storage.getItem(STATE))).includes('access_token'),'no copied auth tokens');
  console.log('PASS '+count+' wallet sync scenarios');

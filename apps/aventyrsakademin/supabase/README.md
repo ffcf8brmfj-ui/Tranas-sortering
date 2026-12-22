@@ -74,3 +74,8 @@ spargris påverkas inte. Inga nya betaltjänster.
 
 ## Version 2.45 – Prestationsmärken och rekord
 Se `../ACHIEVEMENTS.md`. Skrivskyddad RPC `aa_achievements` härleder spelarens verifierade prestationer från befintliga ligakvitton och slutförda veckoutmaningar. Ingen ny tabell eller poängbokföring. Migration `20261222182722_aventyrsakademin_achievements`. Inga nya betaltjänster.
+
+
+## Språkverkstaden 2.46
+
+Migration `20261222184905_aventyrsakademin_language_review_246.sql` adds language-only revision 2.46 (473 questions, six checkpoints, 473 scoped rules) without modifying the old 2.36 catalog. Old receipts remain replayable; the existing unique checkpoint constraint prevents duplicate credit across revisions. Rollback test `tests/language-review.sql`: 14 scenarios. See `../LANGUAGE-REVIEW.md`.

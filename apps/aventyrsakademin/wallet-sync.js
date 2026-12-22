@@ -24,14 +24,14 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
  }
  function emit(){try{onChange()}catch{}}
  function clearBinding(){const r=read();r.binding=null;try{write(r)}catch{}}
- function enqueue({localKey,subject,checkpoint,answers}){
+ function enqueue({localKey,subject,checkpoint,answers,revision=REVISION}){
   const b=binding();
   if(!b||b.profile.local_key!==localKey)return 'unpaired';
-  if(!validAnswers(answers)||typeof subject!=='string'||typeof checkpoint!=='string')return 'missing-proof';
+  if(!validAnswers(answers)||typeof subject!=='string'||typeof checkpoint!=='string'||(revision!==REVISION&&!(revision==='2.46'&&['franska','tyska'].includes(subject))))return 'missing-proof';
   const r=read(),key=subject+'|'+checkpoint;
   if(r.items.some(i=>matches(i,b)&&i.key===key&&i.status==='pending'))return 'queued';
   // Rejected records may be replaced by a new complete attempt, never by a different account.
-  const item={key,uid:b.uid,profileId:b.profile.id,localKey,revision:REVISION,subject,checkpoint,answers:answers.map(a=>({id:a.id,selected:a.selected})),status:'pending'};
+  const item={key,uid:b.uid,profileId:b.profile.id,localKey,revision,subject,checkpoint,answers:answers.map(a=>({id:a.id,selected:a.selected})),status:'pending'};
   r.items=r.items.filter(i=>!(matches(i,b)&&i.key===key));r.items.push(item);
   try{write(r)}catch{return 'storage-error'}
   emit();void sync();return 'queued';
