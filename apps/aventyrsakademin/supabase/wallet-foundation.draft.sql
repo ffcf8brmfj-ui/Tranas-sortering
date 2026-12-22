@@ -130,7 +130,7 @@ language plpgsql security definer set search_path='' as $$
 declare f uuid; c uuid; expires timestamptz;
 begin
   f:=public.aa_parent_family();
-  perform 1 from public.aa_profiles where id=p_profile and family_id=f for update;
+  perform 1 from public.aa_profiles where id=p_profile and family_id=f for no key update;
   if not found then raise exception 'Profile not owned' using errcode='42501'; end if;
   update public.aa_pairings set cancelled_at=now() where profile_id=p_profile and redeemed_at is null and cancelled_at is null;
   insert into public.aa_pairings(profile_id) values(p_profile) returning code,expires_at into c,expires;
@@ -166,11 +166,13 @@ end $$;
 
 create function public.aa_revoke_device(p_device uuid) returns void
 language plpgsql security definer set search_path='' as $$
-declare f uuid;
+declare f uuid; p uuid;
 begin
   f:=public.aa_parent_family();
-  update public.aa_devices d set revoked_at=coalesce(d.revoked_at,now())
-  from public.aa_profiles p where d.user_id=p_device and d.profile_id=p.id and p.family_id=f;
+  select d.profile_id into p from public.aa_devices d join public.aa_profiles pr on pr.id=d.profile_id where d.user_id=p_device and pr.family_id=f;
+  if p is null then raise exception 'Device not owned' using errcode='42501'; end if;
+  perform 1 from public.aa_profiles where id=p for no key update;
+  update public.aa_devices set revoked_at=coalesce(revoked_at,now()) where user_id=p_device and profile_id=p;
   if not found then raise exception 'Device not owned' using errcode='42501'; end if;
 end $$;
 
@@ -196,7 +198,7 @@ language plpgsql security definer set search_path='' as $$
 declare f uuid; e public.aa_star_transactions%rowtype; r uuid;
 begin
   f:=public.aa_parent_family();
-  perform 1 from public.aa_profiles where id=p_profile and family_id=f for update;
+  perform 1 from public.aa_profiles where id=p_profile and family_id=f for no key update;
   if not found then raise exception 'Profile not owned' using errcode='42501'; end if;
   select * into e from public.aa_star_transactions where profile_id=p_profile and kind='opening';
   if found then
@@ -215,7 +217,7 @@ language plpgsql security definer set search_path='' as $$
 declare f uuid; e public.aa_star_transactions%rowtype; r uuid;
 begin
   f:=public.aa_parent_family();
-  perform 1 from public.aa_profiles where id=p_profile and family_id=f for update;
+  perform 1 from public.aa_profiles where id=p_profile and family_id=f for no key update;
   if not found then raise exception 'Profile not owned' using errcode='42501'; end if;
   select * into e from public.aa_star_transactions where profile_id=p_profile and kind='parent_credit' and client_key=p_key;
   if found then
@@ -234,9 +236,10 @@ language plpgsql security definer set search_path='' as $$
 declare p uuid; f uuid; r public.aa_rewards%rowtype; existing public.aa_reward_requests%rowtype; balance bigint; requestid uuid;
 begin
   p:=public.aa_paired_profile();
-  select family_id into f from public.aa_profiles where id=p for update;
+  select family_id into f from public.aa_profiles where id=p for no key update;
   -- Recheck revocation after taking the shared profile lock.
-  if p<>public.aa_paired_profile() then raise exception 'Device not paired' using errcode='42501'; end if;
+  perform 1 from public.aa_devices where user_id=auth.uid() and profile_id=p and revoked_at is null for share;
+  if not found then raise exception 'Device not paired' using errcode='42501'; end if;
   select * into existing from public.aa_reward_requests where profile_id=p and client_key=p_key;
   if found then
     if existing.reward_id<>p_reward then raise exception 'Request key already used'; end if;
@@ -263,7 +266,7 @@ begin
   select r.profile_id into p from public.aa_reward_requests r join public.aa_profiles pr on pr.id=r.profile_id
     where r.id=p_request and pr.family_id=f;
   if p is null then raise exception 'Request not owned' using errcode='42501'; end if;
-  perform 1 from public.aa_profiles where id=p for update;
+  perform 1 from public.aa_profiles where id=p for no key update;
   select * into req from public.aa_reward_requests where id=p_request for update;
   if req.status=next_status then return req.status; end if;
   if req.status<>'pending' then raise exception 'Request already decided'; end if;
