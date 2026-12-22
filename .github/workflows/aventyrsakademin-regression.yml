@@ -30,3 +30,4 @@ jobs:
       - run: node apps/aventyrsakademin/tests/learning-overview.cjs
       - run: node apps/aventyrsakademin/tests/weekly-challenge.cjs
       - run: node apps/aventyrsakademin/tests/achievements.cjs
+      - run: node apps/aventyrsakademin/tests/language-review.cjs

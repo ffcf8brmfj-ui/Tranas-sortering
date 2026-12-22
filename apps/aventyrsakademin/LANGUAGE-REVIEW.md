@@ -1,0 +1,11 @@
+# Språkverkstaden 2.46 – franska och tyska
+
+Fördjupad innehålls- och funktionsgranskning av alla 471 tidigare språkposter. Franska (åk 6): 236 poster. Tyska (åk 5): 237 poster. I vardera språket ersattes 70 semantiskt överlappande eller otydliga poster med nya ID:n, och en fråga om noll tillkom. 331 tidigare ID:n behölls. Totalt 473 språkposter, 4146 barnposter, 359 nivåer. Nivå-ID:n, titlar, ordning, övriga ämnen och vuxenbanken är oförändrade.
+
+- Fler vardagsdialoger, meningar, talord, verbböjning och prepositioner, med återkoppling och gradvis svårare tillämpning. Korrigerad artighetsfras i franska och tydligare tyska betydelser. Rätt svar är balanserade per källnivå.
+- Språkfrågorna har explicita språkroller och frågerevision. Glosmatchning använder aktuell och tidigare nivå, utan att ge stjärnor. Vid nyskapad tysk skrivövning kontrolleras även stora/små bokstäver; accenttecken bevaras. Gamla pågående övningar behåller tidigare regler. Lyssningsläge använder bara målspråksröst; texten kan återställas och frånvaro av röst ger tydligt besked.
+- Sex övningar och fem diagnosfrågor vid checkpoint, precis som tidigare. Nya språkdiagnoser skickar revision 2.46, äldre snapshots 2.36. Saknade/motstridiga revisionsmarkörer leder inte till fabricerade kvitton. Spargrisen, belöningar och XP har oförändrade regler. Äldre köade kvitton bevaras.
+- Serverkatalogen lägger till sex checkpointregler med 473 källfrågor i revision 2.46, utan att ta bort gamla. Övriga ämnen och rapportkatalogen använder 2.36. Samma unika checkpoint över revisioner förhindrar dubbel kreditering. SQL-regression körs med rollback.
+- Lgr22: vardagliga situationer, enkla dialoger, reception och produktion, språkliga uttryck. [Skolverkets kursplaner](https://www.skolverket.se/undervisning/grundskolan/laroplan-och-kursplaner-for-grundskolan). [Larousse: plaire](https://www.larousse.fr/dictionnaires/francais/plaire/61124). Granskningen är inte en fullständig professionell lärargranskning. Praktisk talsyntes med riktiga röster och fysisk iPhone/Android-test återstår.
+
+Migration: `20261222184905_aventyrsakademin_language_review_246.sql`. Test: `supabase/tests/language-review.sql`, `tests/language-review.cjs`, ordinarie klientregression och wallet sync.
