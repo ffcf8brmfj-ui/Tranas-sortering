@@ -116,3 +116,8 @@ Det här är en avgränsad, kompatibel första etapp – inte en fullständig
 professionell granskning av alla 1 100 gamla frågor eller det slutliga
 målet 2 200. Nästa etapp bör bredda och granska återstående innehåll ämnesvis
 (inklusive systematisk semantisk dubblettkontroll och distraktorer).
+
+
+## 2.47.1 – Ligainloggning
+
+Auth-hooken tillät tidigare bara anonyma barnregistreringar med reserverad engångskod. Nu har Mästarligan en uttrycklig separat registreringsväg. Skapa liga använder markören `aa_league_signup`; gå med och återanslut kontrollerar även SHA-256-digest av inbjudnings- respektive personlig spelkod. Råa koder sparas inte i Auth-metadata. Markören ger ingen rättighet till spargris eller ligamedlemmar; serverns befintliga RPC-kontroller av session, medlemskap och faktisk kod gäller fortfarande. Barnens kopplingsregler och föräldrars inloggning är oförändrade. Nya klient- och SQL-regressioner testar skapande, anslutning och återanslutning samt avvisade anonyma registreringar. Inga lagringsnycklar eller frågebanksrevisioner ändras.

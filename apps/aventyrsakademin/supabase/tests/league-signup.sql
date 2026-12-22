@@ -1,0 +1,31 @@
+begin;
+do $test$
+declare u1 uuid:=gen_random_uuid(); u2 uuid:=gen_random_uuid(); secret text:=replace(gen_random_uuid()::text,'-',''); invite text:=replace(gen_random_uuid()::text,'-',''); g uuid; m uuid; pairing uuid:=gen_random_uuid(); pairing_profile uuid; event jsonb; 
+begin
+ event:=jsonb_build_object('user',jsonb_build_object('id',u1,'is_anonymous',true,'user_metadata','{}'::jsonb));
+ assert aa_private.aa_before_user_created(event) ? 'error';
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,is_anonymous}','false'))='{}'::jsonb;
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}','{"aa_league_signup":"create"}'))='{}'::jsonb;
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}','{"aa_league_signup":"other"}')) ? 'error';
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}','{"aa_league_signup":"join"}')) ? 'error';
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}','{"aa_league_signup":"create","aa_pairing_code":null}')) ? 'error';
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}','{"aa_league_signup":"create","aa_league_code_hash":"invalid"}')) ? 'error';
+ insert into aa_league.groups(name,invite_hash) values('Isolerad testliga',aa_league.code_hash(invite)) returning id into g;
+ insert into aa_league.members(group_id,name,avatar,access_hash) values(g,'Testspelare','👑',aa_league.code_hash(secret)) returning id into m;
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}',jsonb_build_object('aa_league_signup','join','aa_league_code_hash',encode(aa_league.code_hash(invite),'hex'))))='{}'::jsonb;
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}',jsonb_build_object('aa_league_signup','connect','aa_league_code_hash',encode(aa_league.code_hash(secret),'hex'))))='{}'::jsonb;
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}',jsonb_build_object('aa_league_signup','connect','aa_league_code_hash',encode(aa_league.code_hash(invite),'hex')))) ? 'error';
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}',jsonb_build_object('aa_league_signup','join','aa_league_code_hash',encode(aa_league.code_hash(secret),'hex')))) ? 'error';
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}',jsonb_build_object('aa_pairing_code',pairing))) ? 'error';
+ select id into pairing_profile from aa_private.aa_profiles limit 1;
+ assert pairing_profile is not null;
+ insert into aa_private.aa_pairings(code,profile_id) values(pairing,pairing_profile);
+ assert aa_private.aa_before_user_created(jsonb_set(event,'{user,user_metadata}',jsonb_build_object('aa_pairing_code',pairing)))='{}'::jsonb;
+ assert (select signup_user_id from aa_private.aa_pairings where code=pairing)=u1;
+ assert aa_private.aa_before_user_created(jsonb_set(jsonb_set(event,'{user,id}',to_jsonb(u2)),'{user,user_metadata}',jsonb_build_object('aa_pairing_code',pairing))) ? 'error';
+ assert not has_function_privilege('authenticated','aa_private.aa_before_user_created(jsonb)','execute');
+ assert not has_function_privilege('anon','aa_private.aa_before_user_created(jsonb)','execute');
+ assert has_function_privilege('supabase_auth_admin','aa_private.aa_before_user_created(jsonb)','execute');
+end $test$;
+select '18 registration hook checks passed' as result;
+rollback;
