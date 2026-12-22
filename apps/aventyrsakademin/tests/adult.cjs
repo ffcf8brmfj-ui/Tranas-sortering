@@ -15,7 +15,7 @@ for(const [sid,subject] of Object.entries(bank.subjects)){
  }
 }
 assert.equal(count,1100);assert.equal(levels,100);
-async function boot(file,stored=null){
+async function boot(file,stored=null,league=false){
  const nodes=new Map(),storage=new Map([['aventyrsakademin-block-v1',CHILD_SENTINEL],['aventyrsakademin-wallet-auth-v1',AUTH_SENTINEL],['aventyrsakademin-wallet-sync-v1',SYNC_SENTINEL],...(stored?[['aventyrsakademin-adult-v1',JSON.stringify(stored)]]:[])]),timers=new Map();let sequence=0;
  class Node {
   constructor(id){this.id=id;this.className='';this.textContent='';this.style={};this.value='';this.disabled=false;this.children=[];this.classList={contains:c=>this.className.split(/\s+/).includes(c),toggle:(c,force)=>{const on=force??!this.classList.contains(c);this.classList[on?'add':'remove'](c);return on},add:c=>{if(!this.classList.contains(c))this.className+=' '+c},remove:c=>{this.className=this.className.split(/\s+/).filter(x=>x!==c).join(' ')}}}
@@ -25,9 +25,9 @@ async function boot(file,stored=null){
   click(){if(!this.disabled)this.onclick?.()}
  }
  const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
- const context=vm.createContext({location:{search:'?mode=adult'},document,localStorage:{getItem:k=>{assert.equal(k,"aventyrsakademin-adult-v1");return storage.get(k)||null},setItem:(k,v)=>{assert.equal(k,"aventyrsakademin-adult-v1");storage.set(k,v)}},fetch:async url=>{assert.equal(url,'./adult-question-bank-v1.json?rev=2.40');return {ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}},navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const context=vm.createContext({location:{search:league?'?mode=adult&league=1':'?mode=adult'},AALeague:league?{...require('../league.js'),mount:({start})=>start(stored||require('../league.js').initial(),{name:'Ligatest',avatar:'🦁'},{stage(){},isConflict:()=>false})}:undefined,document,localStorage:{getItem:k=>{assert(!league,'League read solo storage');assert.equal(k,"aventyrsakademin-adult-v1");return storage.get(k)||null},setItem:(k,v)=>{assert(!league,'League wrote solo storage');assert.equal(k,"aventyrsakademin-adult-v1");storage.set(k,v)}},fetch:async url=>{assert.equal(url,'./adult-question-bank-v1.json?rev=2.40');return {ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}},navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
  const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
- vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();'),context);await context.ready;
+ vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();').replace('void init();','this.ready=init();'),context);await context.ready;
  const run=code=>vm.runInContext(code,context);
  assert.equal(run("!!currentQuestion"),true,document.getElementById('feedback').textContent);
  return {run,nodes,storage,timers,click:(selector)=>document.querySelectorAll(selector)[0]?.click(),answer:(ok=true)=>run('gradeAnswer('+(ok?'currentQuestion.correctIndex':'(currentQuestion.correctIndex+1)%4')+',diagMode)'),node:id=>document.getElementById(id),tick:()=>{const pending=[...timers.values()];timers.clear();for(const t of pending)t.fn()},state:()=>JSON.parse(run('JSON.stringify(data)'))};
@@ -67,5 +67,21 @@ async function boot(file,stored=null){
  assert.equal(r("player().stars"),r("player().correct"));assert.equal(t.node('worldCompletion').textContent,'100/100 nivåer');assert(passed>=20);assert.equal(rejected,1);
  const mid=await boot(file);mid.answer(true);mid.tick();const snapshot=mid.state(),reloaded=await boot(file,snapshot);assert.equal(reloaded.run('player().stars'),1);assert.equal(reloaded.run('progress().questionIndex'),1);assert.equal(reloaded.run('wallet'),null);assert.equal(reloaded.storage.get('aventyrsakademin-block-v1'),CHILD_SENTINEL);reloaded.node('reset').click();assert.equal(reloaded.run('player().stars'),0);assert.equal(reloaded.storage.get('aventyrsakademin-block-v1'),CHILD_SENTINEL);
  const diag=await boot(file);diag.run('progress().blockIndex=4;progress().questionIndex=6;progress().questionSet=null;renderAll();showQuestion();startDiagnostic()');diag.answer(true);diag.tick();const diagSave=diag.state(),diagReload=await boot(file,diagSave);assert.equal(diagReload.run('diagMode'),true);assert.equal(diagReload.run('diagIndex'),1);assert.equal(diagReload.run('diagCorrect'),1);
- console.log({count,levels,passed,rejected,questions});
+ const l=await boot(file,null,true);assert(l.run('leagueMode'));assert.equal(l.run('child().name'),'Ligatest');
+ let receipts=0;
+ for(const sid of Object.keys(bank.subjects)){
+ l.run('data.subject='+JSON.stringify(sid)+';renderAll();showQuestion()');
+ const bs=bank.subjects[sid].blocks;
+ for(let j=0;j<bs.length;j++){
+  const b=bs[j];for(let i=0;i<6;i++){l.answer(i!==0);l.tick()}
+  const check=(j+1)%5===0||j===bs.length-1;
+  if(check){l.node('diagnostic').click();for(let i=0;i<5;i++){l.answer(i!==0);if(i<4)l.tick();else l.node('next').click()}l.node('next').click()}else l.node('next').click();
+  const r=l.state().leagueReceipts.at(-1);assert.equal(r.level,b.id);assert.equal(r.answers.length,check?11:6);assert.equal(new Set(r.answers.map(x=>x.id)).size,r.answers.length);
+  for(let i=0;i<6;i++){const source=r.answers[i].id;assert(source===b.practiceQuestions[i].id||([2,4].includes(i)&&bs.slice(0,j).some(z=>[...z.practiceQuestions,...z.diagnostic.questions].some(q=>q.id===source))))}
+  if(check){const stage=bs.slice(Math.floor(j/5)*5,j+1);for(let i=0;i<5;i++)assert.equal(r.answers[i+6].id,stage[i%stage.length].diagnostic.questions[Math.floor(i/stage.length)].id)}
+  receipts++;
+ }
+ }
+ assert.equal(receipts,100);assert.equal(l.state().leagueReceipts.length,100);assert.equal(l.storage.get('aventyrsakademin-block-v1'),CHILD_SENTINEL);
+ console.log({count,levels,passed,rejected,questions,leagueReceipts:receipts});
 })().catch(e=>{console.error(e);process.exitCode=1});

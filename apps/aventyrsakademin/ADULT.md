@@ -28,3 +28,32 @@ svar, sparning, återupptagning samt isolerad nollställning. Testen nekar varje
 försök att läsa eller skriva andra lagringsnycklar i vuxenläget.
 Barnens frågebank ligger kvar på revision 2.36. Service worker-cache v65.
 Ingen ny kostnad/databasändring.
+
+## 2.41 – Mästarligan
+
+`?mode=adult&league=1` använder samma vuxenfrågebank, separat molnlagrad
+spelare och privat liga. Soloprofilen från 2.40 och barnens lokala data bevaras.
+En vuxen skapar liga, väljer namn/avatar och delar en 128-bitars inbjudningskod.
+Varje deltagare får egen 128-bitars slumpmässig personlig spelkod, som fungerar
+på nya enheter. Koderna hash-lagras på servern; den personliga koden motsvarar
+ett lösenord och måste sparas privat. Separat anonym Supabase-session, inga
+barn-/föräldra- eller testkonton återanvänds. Ligans skapare kan rotera inbjudan.
+
+Total-, vecko- (Stockholms tid) och ämneslistor är serverberäknade. En nivå ger
+antal rätt på de 6 övningsfrågorna och, vid checkpoint, 5 diagnosfrågor först när
+nivån klarats. En bokföring per spelare/nivå; servern kontrollerar källfråge-ID,
+svarsalternativ, nivåordning och 4/5 för diagnos. Lärandestjärnor får fortfarande
+samlas via repetition, men dessa är inte ligastjärnor. Tidigare soloframsteg
+importeras inte. Eftersom frågebankens facit är offentligt är detta ett
+familjespel, inte en manipulationssäker tävling. Veckoutmaning återstår.
+
+Ny privat schema `aa_league` och `aa_league` RPC, migration
+`20261222135007_aventyrsakademin_master_league`. Inga direkta tabellrättigheter.
+Synk sparar ett versionskontrollerat komplett spelögonblick och poängkvitton.
+Vid nätfel sparas en väntande kopia lokalt per spelare, som synkas igen online.
+Vid konflikt pausas spelet, och ett uttryckligt val att hämta molnversionen
+arkiverar den osynkade kopian på enheten. Första anslutning/återöppning av
+ligaläget kräver internet; sololäget fungerar offline. Koden måste sparas för
+att kunna återansluta om alla sessioner förloras. Ingen sammanslagning av
+konflikter, ingen återställning av ligapoäng i UI. Cache v66. Oförändrade
+frågebanksrevisioner 2.36 och 2.40. Inga betaltjänster.

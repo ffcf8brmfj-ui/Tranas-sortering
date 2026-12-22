@@ -49,3 +49,12 @@ Publiceringsnotering: regressionen godkändes på testbranch och main. Första P
 - Barnets väntande belöningskvitto i `aventyrsakademin-reward-pending-v1:` är bundet till auth-UID och profil, skickas med samma UUID igen vid ett osäkert nätverkssvar. Nya köp blockeras tills tidigare begäran bekräftats. Inga köp köas automatiskt offline. Förälderns skapande använder befintligt API; vid osäkert svar måste listan kontrolleras innan nytt skapande.
 - 21 riktiga SQL-scenarier och 30 isolerade testmiljöscenarier godkända i rollback. Verkliga data oförändrade: 1 familj, 3 profiler, 1 kopplad mobil, 0 verkliga transaktioner/begäranden. 23 nya klientkontroller och simulerade DOM-flöden för båda roller godkända lokalt. Lokal Chromium saknade själva binären; fysisk iPhone och inloggad skarp UI-kontroll återstår.
 - Cache v64, fråga/revision 2.36 oförändrad. Säkerhetsrådgivaren har inga nya varningar; befintlig rekommendation om skydd mot läckta lösenord kvarstår. Ingen betaltjänst aktiverad.
+
+## Version 2.41 – Mästarligan
+
+Separat privat `aa_league`-schema (6 RLS-aktiverade tabeller), autentiserad
+RPC med intern kontroll av separat anonym session, medlemskap och åtkomstkod.
+100 nivåregler och 1100 frågor från vuxenbanken 2.40. Poäng bokförs atomärt
+med versionskontrollerad progress och unik nyckel per spelare/nivå. Inga
+ändringar av spargrisens data, funktioner, sessioner eller frågebank. Se
+`../ADULT.md` och `tests/master-league.sql` för regler och verifiering.

@@ -25,3 +25,4 @@ jobs:
       - run: python apps/aventyrsakademin/tools/build-adult-bank.py
       - run: git diff --exit-code -- apps/aventyrsakademin/adult-question-bank-v1.json
       - run: node apps/aventyrsakademin/tests/adult.cjs
+      - run: node apps/aventyrsakademin/tests/league.cjs
