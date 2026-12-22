@@ -27,3 +27,4 @@ jobs:
       - run: node apps/aventyrsakademin/tests/adult.cjs
       - run: node apps/aventyrsakademin/tests/league.cjs
       - run: node apps/aventyrsakademin/tests/repetition.cjs
+      - run: node apps/aventyrsakademin/tests/learning-overview.cjs

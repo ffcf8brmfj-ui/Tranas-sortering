@@ -3,14 +3,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#172554"><meta name="referrer" content="no-referrer">
 <title>Äventyrsakademin – Spargrisens konto</title>
-<style>
+<link rel="stylesheet" href="./learning-overview.css?rev=2.43"><style>
 :root{color-scheme:dark;--bg:#202124;--panel:#2b2b2b;--line:#49515f;--blue:#2456d8;--text:#f4f6fb;--muted:#a9b9d1}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.45 system-ui,-apple-system,sans-serif}main{max-width:680px;margin:auto;padding:16px 14px 40px}.hero{background:linear-gradient(130deg,#172554,#2456d8);border-radius:26px;padding:24px;margin:10px 0 16px}.hero h1{font-size:clamp(1.9rem,8vw,2.7rem);line-height:1.1;margin:.6rem 0}.hero p{margin:0;color:#e3eaff}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px;margin:12px 0}.panel h2,.panel h3{margin:0 0 12px}.muted{color:var(--muted);font-size:.92em}.btn,input{font:inherit;border:1px solid var(--line);border-radius:14px;min-height:48px;color:var(--text);padding:11px 14px;background:#202124;width:100%}.btn{font-weight:750;cursor:pointer;margin-top:8px}.btn.primary{background:#2456d8;border-color:#6290ff}.btn:disabled{opacity:.55;cursor:not-allowed}.btn:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #7da3ff;outline-offset:3px}.btn.danger{border-color:#9c4a4a;color:#ffcaca}.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.label{display:block;font-weight:650;margin-top:12px;margin-bottom:5px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.profile{border:1px solid var(--line);border-radius:16px;padding:14px;margin:9px 0;background:#202124}.small{font-size:.85em}.status{border:1px solid #51678e;background:#26344f;border-radius:12px;padding:12px;margin:10px 0;overflow-wrap:anywhere}.status.error{background:#50272b;border-color:#ae5962}.code{font:14px/1.5 ui-monospace,monospace;overflow-wrap:anywhere;user-select:all;display:block;padding:10px;border:1px dashed #7da3ff;border-radius:10px;color:#c5d5ff}.hidden,[hidden]{display:none!important}.back{display:inline-block;color:#c5d5ff;padding:12px 2px;text-decoration:none}.tag{font-weight:800;color:#ffe0a6}.device{border-top:1px solid var(--line);padding:10px 0}.device .btn{width:auto}.help{font-size:.88em;color:var(--muted)}@media(max-width:380px){.hero,.panel{padding:14px}.grid{grid-template-columns:1fr}}
 
 .shop-balance{font-size:2rem;color:#ffe0a6;font-weight:850;margin:.25rem 0}.shop-metrics{font-size:.92em;color:var(--muted);margin:0}.shop-card{border:1px solid var(--line);border-radius:16px;background:#202124;padding:14px;margin:10px 0;overflow-wrap:anywhere}.shop-card p{margin:6px 0}.shop-card h3{margin:0}.shop-price{color:#ffe0a6;font-weight:800;white-space:nowrap}.shop-state{font-size:.85em;font-weight:700;color:#c5d5ff}.shop-state.approved{color:#a7f3b1}.shop-state.rejected{color:#ffcaca}.shop-state.pending{color:#ffe0a6}details{margin-top:16px}summary{cursor:pointer;font-weight:700;padding:10px 0}input[type=checkbox]{min-height:24px;width:24px;vertical-align:middle;accent-color:#6290ff}#reward-form{margin:12px 0}#reward-form .label{margin-top:8px}.shop-jump{display:block;color:#c5d5ff;padding:10px 0} 
 </style>
 </head><body><main>
 <a class="back" href="./">← Till Äventyrsakademin</a>
-<header class="hero"><div class="tag">🐷 SPARGRISEN</div><h1>Familjens konto</h1><p>Belöningar, spargrisstjärnor och barnens mobiler.</p></header>
+<header class="hero"><div class="tag">🐷 SPARGRISEN</div><h1>Familjens konto</h1><p>Lärandeframsteg, belöningar och barnens mobiler.</p></header>
 <p id="notice" class="status" role="status" aria-live="polite">Kontrollerar anslutningen…</p><button id="retry-connection" class="btn" hidden>Försök ansluta igen</button>
 <section class="panel" id="signed-out" hidden>
 <h2>Förälder</h2><p class="muted">Logga in med ditt separata föräldrakonto för Äventyrsakademin. Använd inte ditt ChatGPT-lösenord.</p>
@@ -21,6 +21,13 @@
 <form id="pair-form"><label class="label" for="pair-code">Engångskod</label><input id="pair-code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="64" required placeholder="Klistra in koden"><button class="btn primary" type="submit">Koppla mobilen</button></form>
 </section>
 <section class="panel" id="setup" hidden><h2>Välkommen, förälder!</h2><p>Skapa familjen med de tre befintliga äventyrarprofilerna. Spargrisen börjar på 0. Inga lärandestjärnor ändras.</p><button class="btn primary" id="create-family">Skapa familjen</button></section>
+<section class="panel" id="learning-parent" hidden>
+<h2>📘 Barnens lärande</h2><p class="muted">Kunskaper och övningsresultat – separat från spargrisen. Sammanfattningar visas per kopplad mobil, inte som en sammanslagen historik.</p>
+<p id="learning-message" class="status" role="status">Kontrollerar delningen…</p>
+<button type="button" class="btn primary" id="learning-toggle" hidden>Aktivera delning</button><button type="button" class="btn" id="learning-refresh">Uppdatera lärandeframsteg</button>
+<div id="learning-results"></div>
+<p class="help">Vid aktivering skickar barnens kopplade mobiler en sammanfattning av nivåer, diagnoser, svarspoäng, kunskapsområden och repetition när appen är öppen online. Inga enskilda frågor, svar eller anteckningar skickas. Berätta för barnen. Du kan stänga av och ta bort sammanfattningarna här. Lokala framsteg påverkas inte.</p>
+</section>
 <section class="panel" id="parent-shop" hidden>
 <h2>🎁 Belöningsbutiken</h2><p class="muted">Skapa belöningar och hantera barnens önskemål.</p>
 <h3>Barnens saldon</h3><div id="parent-balances"></div>
@@ -38,7 +45,7 @@
 <a class="shop-jump" href="#parent">Hantera barnens enheter ↓</a>
 </section>
 <section class="panel" id="parent" hidden><h2>Familjens äventyrare</h2><a class="back" href="./spargris-test.html">🧪 Öppna Testaren 20+ (separat testmiljö)</a><p class="muted">Välj barnet som ska få en egen kopplingskod. Koden gäller i 15 minuter och kan bara användas på en enhet.</p><div id="profiles"></div><div id="invite" hidden class="profile"><h3 id="invite-label"></h3><span class="code" id="invite-code"></span><p class="small muted" id="invite-expiry"></p><button class="btn primary" id="copy-code">Kopiera kod</button><button class="btn" id="share-code" hidden>Dela kod till barnets mobil</button><p class="help">Dela bara koden privat med rätt barn. En ny kod gör tidigare oanvänd kod för samma barn ogiltig.</p></div><h2 style="margin-top:20px">Kopplade enheter</h2><div id="devices"></div><button class="btn" id="refresh-parent">Uppdatera enheter</button></section>
-<section class="panel" id="child" hidden><h2>🎁 Belöningsbutiken</h2><p id="child-label" class="muted"></p><div id="child-balance"></div>
+<section class="panel" id="child" hidden><h2>🎁 Belöningsbutiken</h2><p id="child-label" class="muted"></p><p class="help">Om din förälder aktiverar lärandeöversikten delas en sammanfattning av dina framsteg. Dina enskilda svar och räkneanteckningar skickas inte.</p><div id="child-balance"></div>
 <p class="muted">När du önskar en belöning reserveras stjärnorna tills en förälder svarar. Får du nej kommer stjärnorna tillbaka.</p>
 <div id="child-retry"></div><h3>Välj din belöning</h3><div id="child-rewards"></div><h3>Mina begäranden</h3><div id="child-requests"></div>
 <button class="btn" id="refresh-child">Uppdatera butik och saldo</button><a class="back" href="./">Fortsätt träna →</a></section>
@@ -72,21 +79,52 @@ const api={createAccountController,cleanCode};if(typeof module==='object'&&modul
 <!-- Pinned SDK; no service_role key. Wallet is online-only, learning app does not load it. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1"></script>
 <script src="./reward-shop.js?rev=2.39"></script>
+<script src="./learning-catalog.js?rev=2.43"></script>
+<script src="./learning-overview.js?rev=2.43"></script>
 <script id="wallet-auth-ui">
 (function(){
 'use strict';
 const URL='https://llxsqbvbrocjexrdxhqk.supabase.co',PUBLIC_KEY="sb_publishable_EZo68_Ix-mScmb9iwcqlHg_qDuxDoHv";
 const get=id=>document.getElementById(id);
-const sections=['signed-out','pairing','setup','parent-shop','parent','child','session-actions'];let ctrl,shop,state={role:'loading'},busy=false,activeInvite=null,editing=null,historyOffset=0,historyEpoch=0;
+const sections=['signed-out','pairing','setup','learning-parent','parent-shop','parent','child','session-actions'];let ctrl,shop,state={role:'loading'},busy=false,activeInvite=null,editing=null,historyOffset=0,historyEpoch=0;
 function status(message,error=false){get('notice').textContent=message;get('notice').className='status'+(error?' error':'');}
 function clearInvite(){activeInvite=null;get('invite').hidden=true;get('invite-code').textContent='';get('invite-expiry').textContent='';}
 function textNode(tag,text,className){const el=document.createElement(tag);el.textContent=text;if(className)el.className=className;return el}
 function button(label,fn,classes='btn'){const el=textNode('button',label,classes);el.type='button';el.addEventListener('click',fn);return el}
-function show(next){const changed=state.uid!==next.uid||state.role!==next.role;if(changed){clearInvite();resetEditor();clearHistory();for(const id of ['profiles','devices','parent-balances','parent-pending','parent-rewards','parent-decided','child-balance','child-retry','child-rewards','child-requests'])get(id).replaceChildren();get('child-label').textContent='';}state=next;for(const id of sections)get(id).hidden=true;get('retry-connection').hidden=true;const role=state.role;
+let learningEpoch=0,learningEnabled=null;
+function clearLearning(){learningEpoch++;learningEnabled=null;get('learning-toggle').hidden=true;get('learning-results').replaceChildren();get('learning-message').textContent='Kontrollerar delningen…'}
+async function loadLearning(expected){
+ clearLearning();const epoch=learningEpoch;
+ const current=()=>epoch===learningEpoch&&state.role==='parent'&&state.uid===expected.uid;
+ if(!window.AALearningOverview){get('learning-message').textContent='Lärandeöversikten behöver laddas om online.';return}
+ try{
+  const result=await client.rpc('aa_learning_parent');if(!current())return;
+  if(result.error||typeof result.data?.enabled!=='boolean'||!Array.isArray(result.data?.reports))throw Error('learning');
+  learningEnabled=result.data.enabled;
+  get('learning-toggle').hidden=false;get('learning-toggle').textContent=learningEnabled?'Stäng av och radera delade sammanfattningar':'Aktivera delning';
+  get('learning-message').textContent=learningEnabled?'Delning är på. Barnens mobiler uppdaterar när lärandeappen är öppen och har internet.':'Delning är av. Aktivera för att se barnens framsteg här.';
+  if(!learningEnabled)return;
+  const container=get('learning-results');
+  for(const p of expected.snapshot.profiles){
+   const el=textNode('article','','learn-card');el.append(textNode('h3',p.label+' · Åk '+p.grade));
+   const devices=expected.snapshot.devices.filter(d=>d.profile_id===p.id&&!d.revoked_at);
+   const reports=result.data.reports.filter(r=>r.profile_id===p.id&&devices.some(d=>d.id===r.device_id)&&Number.isFinite(Date.parse(r.updated_at))&&window.AALearningOverview.valid(r.summary,p.grade)).sort((a,b)=>Date.parse(b.updated_at)-Date.parse(a.updated_at));
+   if(!reports.length)el.append(textNode('p',devices.length?'Ingen sammanfattning ännu. Öppna barnets app med internet.':'Ingen kopplad mobil ännu. Skapa en engångskod nedan.','muted'));
+   for(const [i,r] of reports.entries()){
+    const item=textNode('details','','learn-device');item.open=i===0;const nr=devices.findIndex(d=>d.id===r.device_id)+1;item.append(textNode('summary','Mobil '+nr+' · '+new Date(r.updated_at).toLocaleString('sv-SE')));
+    if(Date.now()-Date.parse(r.updated_at)>86400000)item.append(textNode('p','Senaste synkning är äldre än ett dygn. Resultaten kan ha ändrats.','muted'));
+    const body=textNode('div','');body.innerHTML=window.AALearningOverview.render(r.summary,p.grade);item.append(body);el.append(item);
+   }
+   if(devices.length>reports.length&&reports.length)el.append(textNode('p',(devices.length-reports.length)+' kopplad(e) mobil(er) har ännu ingen sammanfattning.','muted small'));
+   container.append(el);
+  }
+ }catch{if(current())get('learning-message').textContent='Lärandeöversikten kunde inte hämtas. Försök igen online. Spargrisen påverkas inte.';}
+}
+function show(next){clearLearning();const changed=state.uid!==next.uid||state.role!==next.role;if(changed){clearInvite();resetEditor();clearHistory();for(const id of ['profiles','devices','parent-balances','parent-pending','parent-rewards','parent-decided','child-balance','child-retry','child-rewards','child-requests'])get(id).replaceChildren();get('child-label').textContent='';}state=next;for(const id of sections)get(id).hidden=true;get('retry-connection').hidden=true;const role=state.role;
  if(role==='signed-out'){get('signed-out').hidden=false;get('pairing').hidden=false;status('Välj föräldrainloggning eller koppla en barnmobil.');}
  else if(role==='unpaired'){get('pairing').hidden=false;get('session-actions').hidden=false;get('logout-hint').textContent='Begär en ny kod om den gamla inte fungerar.';status('Enheten har ännu ingen barnprofil.');}
  else if(role==='parent-setup'){get('setup').hidden=false;get('session-actions').hidden=false;get('logout-hint').textContent='Logga ut om någon annan använder mobilen.';status('Förälderkontot är verifierat. Skapa familjen en gång.');}
- else if(role==='parent'){get('parent').hidden=false;get('parent-shop').hidden=false;get('session-actions').hidden=false;get('logout-hint').textContent='Logga ut innan ett barn använder den här enheten.';renderParent(state.snapshot);renderParentShop();status('Ansluten som förälder.');}
+ else if(role==='parent'){get('parent').hidden=false;get('parent-shop').hidden=false;get('learning-parent').hidden=false;void loadLearning(state);get('session-actions').hidden=false;get('logout-hint').textContent='Logga ut innan ett barn använder den här enheten.';renderParent(state.snapshot);renderParentShop();status('Ansluten som förälder.');}
  else if(role==='child'){get('child').hidden=false;get('session-actions').hidden=false;get('logout-hint').textContent='Utloggning innebär att en ny engångskod behövs. Dina sparade lärandestjärnor finns kvar.';const p=state.snapshot.profiles[0];get('child-label').textContent=p.label+' · Årskurs '+p.grade;renderChildShop();status('Ansluten till din egen barnprofil.');}
  else {get('retry-connection').hidden=false;status('Anslutningen kunde inte verifieras. Försök igen när du har internet.',true);}
 }
@@ -129,6 +167,8 @@ function errorMessage(e){const m=String(e?.message||'');if(m.includes('Anonymous
 async function run(fn){if(busy)return;busy=true;const controls=Array.from(document.querySelectorAll('button,input')).filter(el=>!el.disabled);controls.forEach(el=>el.disabled=true);try{await fn();}catch(e){const msg=errorMessage(e);try{show(await ctrl.inspect());}catch{show({role:'unavailable'})}status(msg,true);}finally{busy=false;controls.forEach(el=>{if(el.isConnected)el.disabled=false;});if(state.role==='child')renderChildShop();}}
 if(!window.supabase?.createClient||!window.AARewardShop){get('retry-connection').onclick=()=>location.reload();show({role:'unavailable'});status('Kontosidan behöver internet för att ladda. Övriga appen fungerar som vanligt.',true);return}
 let client;try{client=window.supabase.createClient(URL,PUBLIC_KEY,{auth:{storageKey:'aventyrsakademin-wallet-auth-v1',persistSession:true,autoRefreshToken:true,detectSessionInUrl:false}});ctrl=window.AAWalletAuth.createAccountController(client);shop=window.AARewardShop.createShop({client,inspect:ctrl.inspect,storage:localStorage,uuid:()=>crypto.randomUUID(),online:()=>navigator.onLine!==false});}catch{show({role:'unavailable'});return}
+get('learning-refresh').addEventListener('click',()=>{if(state.role==='parent')void loadLearning(state)});
+get('learning-toggle').addEventListener('click',()=>{if(state.role!=='parent'||learningEnabled===null)return;const enable=!learningEnabled;if(!confirm(enable?'Aktivera delning av barnens lärandesammanfattningar? Berätta för barnen.':'Stänga av delning och radera sammanfattningar? Lokala framsteg finns kvar.'))return;run(async()=>{const r=await client.rpc('aa_learning_share',{p_enabled:enable});if(r.error)throw r.error;await loadLearning(state)})});
 get('parent-form').addEventListener('submit',e=>{e.preventDefault();const password=get('password').value;get('password').value='';run(async()=>show(await ctrl.signInParent(get('email').value,password)));});
 get('pair-form').addEventListener('submit',e=>{e.preventDefault();run(async()=>{const next=await ctrl.pair(get('pair-code').value);get('pair-code').value='';show(next)});});
 get('create-family').addEventListener('click',()=>run(async()=>show(await ctrl.createFamily())));
@@ -137,14 +177,14 @@ get('reward-form').addEventListener('submit',e=>{e.preventDefault();const origin
 get('reward-cancel').addEventListener('click',resetEditor);
 get('history-load').addEventListener('click',()=>run(()=>loadHistory(true)));
 get('history-more').addEventListener('click',()=>run(()=>loadHistory(false)));
-get('sign-out').addEventListener('click',()=>{if((state.role==='child'||state.role==='unpaired')&&!confirm('Logga ut från barnkontot? Du behöver en ny engångskod för att koppla mobilen igen.'))return;run(async()=>show(await ctrl.signOut()))});
+get('sign-out').addEventListener('click',()=>{if((state.role==='child'||state.role==='unpaired')&&!confirm('Logga ut från barnkontot? Du behöver en ny engångskod för att koppla mobilen igen.'))return;clearLearning();run(async()=>show(await ctrl.signOut()))});
 get('copy-code').addEventListener('click',async()=>{if(!activeInvite||Date.parse(activeInvite.expires_at)<=Date.now()){status('Koden har gått ut. Skapa en ny kod.',true);clearInvite();return}try{await navigator.clipboard.writeText(activeInvite.code);status('Koden är kopierad. Dela den privat.')}catch{status('Markera och kopiera koden manuellt.')}});
 get('share-code').addEventListener('click',async()=>{if(!activeInvite||Date.parse(activeInvite.expires_at)<=Date.now()){status('Koden har gått ut. Skapa en ny kod.',true);clearInvite();return}try{await navigator.share({title:'Äventyrsakademin – engångskod',text:activeInvite.code})}catch{}});
 run(async()=>show(await ctrl.inspect()));
 function refresh(){if(!busy)run(async()=>show(await ctrl.inspect()))}
 for(const event of ['focus','online','pageshow'])window.addEventListener(event,refresh);
 window.addEventListener('offline',()=>{if(!busy){show({role:'unavailable'});status('Butiken behöver internet. Lärandet fungerar som vanligt.',true)}});
-window.addEventListener('storage',e=>{if(e.key==='aventyrsakademin-wallet-auth-v1'){if(!busy){show({role:'loading'});refresh()}}else if(e.key?.startsWith(window.AARewardShop.KEY)&&state.role==='child'&&!busy)renderChildShop()});
+window.addEventListener('storage',e=>{if(e.key==='aventyrsakademin-wallet-auth-v1'){clearLearning();if(!busy){show({role:'loading'});refresh()}}else if(e.key?.startsWith(window.AARewardShop.KEY)&&state.role==='child'&&!busy)renderChildShop()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
 window.setInterval(()=>{if(!document.hidden&&state.role==='child')refresh()},45000);
 })();

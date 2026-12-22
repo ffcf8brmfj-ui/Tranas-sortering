@@ -291,7 +291,7 @@ async function boot(file,stored=null){
   click(){if(!this.disabled)this.onclick?.()}
  }
  const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
- const context=vm.createContext({AARepetition:require('../repetition.js'),checkpointRules,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const context=vm.createContext({AARepetition:require('../repetition.js'),AALearningOverview:require('../learning-overview.js'),checkpointRules,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
  const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
  vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();'),context);await context.ready;
  const run=code=>vm.runInContext(code,context);
@@ -302,6 +302,10 @@ async function boot(file,stored=null){
 
 (async()=>{
  const t=await boot(path.join(appDir,'index.html')),r=t.run;
+ const beforeParent=JSON.stringify(t.state());t.node('toggleParent').click();
+ assert.match(t.node('parent').innerHTML,/Nivåer klara/);assert.match(t.node('parent').innerHTML,/Upptäckaren/);
+ assert.equal(JSON.stringify(t.state()),beforeParent);assert.equal(r("AALearningOverview.valid(buildLearningSummary('9',3),3)"),true);
+ assert.equal(r("buildLearningSummary('11',3)===null"),true);t.node('toggleParent').click();
  const active=()=>r('data.active'),idx=()=>r('progress().questionIndex'),total=()=>r('player().total'),hidden=()=>t.node('diagnostic').classList.contains('hidden');
 
 // A saved Swedish level may contain retired source questions. Keep the entire

@@ -58,3 +58,9 @@ RPC med intern kontroll av separat anonym session, medlemskap och åtkomstkod.
 med versionskontrollerad progress och unik nyckel per spelare/nivå. Inga
 ändringar av spargrisens data, funktioner, sessioner eller frågebank. Se
 `../ADULT.md` och `tests/master-league.sql` för regler och verifiering.
+
+## Version 2.43 – Fördjupad föräldraöversikt
+Se `../LEARNING-OVERVIEW.md`. Två nya privata RLS-tabeller, opt-in per
+vanlig familj, endast minimerade per-enhetssammanfattningar. Föräldern
+aktiverar delning på familjens kontosida; avstängning raderar molnrapporter
+utan att röra lokala framsteg. Inga nya betaltjänster.

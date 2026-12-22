@@ -8,7 +8,7 @@ const PROFILES={'9':3,'11':5,'12':6};
 function expect(r){if(!r||r.error)throw r?.error||new Error('Servern svarade inte');return r.data}
 function validProfile(p){return p&&UUID.test(p.id)&&PROFILES[p.local_key]===p.grade&&['earned','available','reserved','spent'].every(k=>Number.isSafeInteger(p[k])&&p[k]>=0)}
 function validAnswers(a){return Array.isArray(a)&&a.length===5&&a.every(x=>x&&typeof x.id==='string'&&x.id.length>0&&x.id.length<250&&typeof x.selected==='string'&&x.selected.length<2000)&&new Set(a.map(x=>x.id)).size===5}
-function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true}){
+function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true,onVerifiedChild=null}){
  let session=null,sessionUid=null,mode='loading',running=null,rerun=false,client=null,problem='',lastResult=null;
  function read(){try{const p=JSON.parse(storage.getItem(STATE)||'{}');return {binding:p.binding||null,items:Array.isArray(p.items)?p.items:[],notice:p.notice||null}}catch{return {binding:null,items:[],notice:null}}}
  function write(state){storage.setItem(STATE,JSON.stringify(state))}
@@ -76,6 +76,7 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
    }
    if(authUid()!==b.uid){session=null;mode='unpaired';return}
    mode='online';problem='';
+   if(onVerifiedChild){try{void Promise.resolve(onVerifiedChild(client,b)).catch(()=>{})}catch{}}
   }catch(e){mode='offline';session=null;problem='Kontakten med spargrisen saknas. Försök igen när du har internet.'}
   finally{emit()}
  }
