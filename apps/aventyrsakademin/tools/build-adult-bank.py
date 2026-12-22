@@ -1,6 +1,6 @@
 """Reproducible, original adult question bank. Run from any directory."""
 from pathlib import Path
-import json, random, re, unicodedata, math
+import json, random, re, unicodedata, math, hashlib
 from fractions import Fraction
 from itertools import permutations
 ROOT=Path(__file__).resolve().parents[1]
@@ -182,6 +182,52 @@ logic_levels()
 load_facts()
 assert len(subjects)==10,subjects.keys()
 assert sum(len(s['blocks']) for s in subjects.values())==100
-out={'revision':'2.40','audience':'adult','status':'original_draft_content_review_required','subjects':subjects}
+# The 2.40 byte-identical source catalog is a compatibility contract.
+legacy={'revision':'2.40','audience':'adult','status':'original_draft_content_review_required','subjects':subjects}
+legacy_bytes=(json.dumps(legacy,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf8')
+assert hashlib.sha1(f'blob {len(legacy_bytes)}\0'.encode()+legacy_bytes).hexdigest()=='e85c9948425a8bcdbd1467563da2a8df795e521f'
+# Freeze the original random stream. Review overlays must never shuffle or rewrite
+# the published 2.40 questions; the server still accepts their original IDs.
+base={}
+for subject in subjects.values():
+    for b in subject['blocks']:
+        for group in (b['practiceQuestions'],b['diagnostic']['questions']):
+            for i,q in enumerate(group):
+                base[q['id']]=(b,group,i,q)
+review_rng=random.Random(247)
+new_counts={'variant':0,'replacement':0}
+reviewed=set()
+positions={}
+for line in (ROOT/'tools'/'adult-review-247.txt').read_text(encoding='utf8').splitlines():
+    if not line.strip() or line.startswith('#'):continue
+    bid,mode,prompt,answer,explain,*wrong=line.split('|')
+    assert bid in base and bid not in reviewed and mode in new_counts,line
+    reviewed.add(bid)
+    b,group,i,old=base[bid]
+    opts=[answer,*wrong]
+    assert len(opts)==4 and len(set(map(key,opts)))==4 and all(opts),line
+    assert key(prompt) not in seen,prompt
+    seen.add(key(prompt))
+    assert len(explain)>=15
+    # Distinct review IDs even when the answer is unchanged. Balanced positions
+    # per subject are set independently of the original random stream.
+    sid=bid.split('-')[1]
+    if not positions.get(sid):
+        positions[sid]=list(range(4));review_rng.shuffle(positions[sid])
+    right_position=positions[sid].pop()
+    distractor_order=wrong[:];review_rng.shuffle(distractor_order)
+    opts=distractor_order[:right_position]+[answer]+distractor_order[right_position:]
+    q=dict(id=bid+('-a47' if mode=='variant' else '-r47'),grade=20,
+           question=prompt,options=opts,answer=answer,correctIndex=opts.index(answer),
+           explanation=explain,difficulty=old['difficulty'],source='authored-adult-2.47',
+           bankRevision='2.47',variantOf=bid)
+    if mode=='variant':
+        assert group is b['practiceQuestions']
+        b.setdefault('practiceAlternatives',[]).append(q)
+    else:
+        group[i]=q
+    new_counts[mode]+=1
+assert new_counts=={'variant':96,'replacement':9},new_counts
+out={'revision':'2.47','audience':'adult','status':'staged_content_review_professional_review_pending','subjects':subjects}
 (ROOT/'adult-question-bank-v1.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
-print(f'{len(seen)} unika frågor, {sum(len(s["blocks"]) for s in subjects.values())} nivåer, {len(subjects)} ämnen')
+print(f'{1100+new_counts["variant"]} aktiva frågor, {sum(len(s["blocks"]) for s in subjects.values())} nivåer, {len(subjects)} ämnen; {new_counts}')
