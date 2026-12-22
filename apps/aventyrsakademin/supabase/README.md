@@ -22,3 +22,13 @@ Supabase project Aventyrsakademin, EU North, project ref `llxsqbvbrocjexrdxhqk`.
 4. Database/API/CI regressions, separate browser tests with parent and paired child, actual physical mobile tests if possible. Publish only after passing. Do not copy learning data or personal names into this DB without defined consent and purpose.
 
 The previous `wallet-foundation.draft.sql` is superseded; use recorded migration only.
+
+## Etapp 2–3 (2026-12-22)
+
+- Föräldrakonto och en faktisk barnmobil (åk 5) kopplade och verifierade. Åk 3 och 6 kan kopplas senare. Den separata kontosidan använder samma auth-lagringsnyckel som spargrisen.
+- Version 2.37 integrerar separat saldo och diagnoskvitton i lärandeappen. Frågebanken är oförändrad (katalogrevision och bank-URL 2.36); service worker-cache v62. Lärandets lagringsnyckel bevaras.
+- Fem spargrisstjärnor per godkänd diagnos, en gång per checkpoint, start 0. Endast en kopplad barnsession får skicka kvitton för sin profil; föräldrars session visar saldon men kan inte göra anspråk på stjärnor. Gamla slutförda diagnoser importeras inte. Äldre påbörjad diagnos utan komplett kvitto behåller sitt läranderesultat men kan inte belönas.
+- Lokala offlinekvitton knyts till verifierad profil och auth-uid, synkas vid återkomst online och vid öppning/fokus; servern kontrollerar källfråge-ID och svar. Dubbla anspråk är idempotenta. Avvisade kvitton visas tydligt. Inga auth-hemligheter kopieras till kvittolagret.
+- Tester: 718 simulerade nivåer, 7898 frågeurval, 64 scenarier, 38 synkkontroller och 22 kontoinloggningstester lokalt. Regressionen matchar de fem diagnosfrågorna mot serverns 83 checkpoint-regler. Fysisk test av en faktisk diagnos i 2.37 återstår.
+- Belöningsbutik och förälderns godkännandegränssnitt är nästa etapp. Inga belöningsköp från appen i denna version. Frågebankens facit är offentligt; inget påstående om manipulationssäker bevisning av faktisk kunskap.
+

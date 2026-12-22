@@ -4,6 +4,17 @@ const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/st
 const path=require('node:path');
 const appDir=path.resolve(__dirname,'..');
 const bank=JSON.parse(fs.readFileSync(path.join(appDir,'question-bank-teacher-review-v1.json'),'utf8'));
+// Check the browser's real diagnosis selections against the already deployed server allowlist.
+const checkpointRules={};
+for(const name of fs.readdirSync(path.join(appDir,'supabase/migrations')).filter(x=>x.includes('checkpoint_rules_236'))){
+ const sql=fs.readFileSync(path.join(appDir,'supabase/migrations',name),'utf8');
+ for(const [,sid,grade,checkpoint,id] of sql.matchAll(/\('2\.36','([^']+)',(\d+),'([^']+)','([^']+)'\)/g)){
+  const key=sid+'|'+grade+'|'+checkpoint;(checkpointRules[key]??=new Set()).add(id);
+ }
+}
+assert.equal(Object.keys(checkpointRules).length,83);
+assert.equal(Object.values(checkpointRules).reduce((n,s)=>n+s.size,0),5608);
+
 
 // New Swedish levels: source records are unique even across the prior bank.
 // Preserve punctuation/case in answer options because spelling exercises test them.
@@ -280,7 +291,7 @@ async function boot(file,stored=null){
   click(){if(!this.disabled)this.onclick?.()}
  }
  const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
- const context=vm.createContext({document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const context=vm.createContext({checkpointRules,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
  const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
  vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();'),context);await context.ready;
  const run=code=>vm.runInContext(code,context);
@@ -487,9 +498,20 @@ async function boot(file,stored=null){
  // Correct diagnostic UI + resume across reload + result threshold.
  r("data.active='9';data.subject='matte';progress().blockIndex=4;progress().questionIndex=5;progress().questionSet=null;renderAll();showQuestion()");t.answer();assert(hidden());t.tick();assert(!hidden());t.node('diagnostic').click();assert(hidden());t.answer();assert(hidden());t.tick();assert.equal(r('diagIndex'),1);t.answer(false);assert(hidden());
  const stored=t.state(),reloaded=await boot(path.join(appDir,'index.html'),stored);assert.equal(reloaded.run('diagIndex'),2);assert.equal(reloaded.run('diagCorrect'),1);assert.equal(reloaded.run('diagMode'),true);
+ assert.equal(reloaded.run('progress().diagnosticSession.answers.length'),2);
+ reloaded.run("globalThis.sentProofs=[];wallet={view:()=>null,enqueue:proof=>{sentProofs.push(JSON.parse(JSON.stringify(proof)));return 'queued'}}");
+
  for(let i=2;i<5;i++){reloaded.answer();if(i<4)reloaded.tick()}
  assert.equal(reloaded.timers.size,0);reloaded.node('next').click();assert.equal(reloaded.run('progress().lastDiagnostic.passed'),true);assert.equal(reloaded.run('progress().lastDiagnostic.correct'),4);assert.equal(reloaded.run('progress().blockIndex'),5);
- reloaded.run('progress().blockIndex=9;progress().questionIndex=6;progress().questionSet=null;renderAll();showQuestion()');reloaded.node('diagnostic').click();for(let i=0;i<5;i++){reloaded.answer(i<3);if(i<4)reloaded.tick()}reloaded.node('next').click();assert.equal(reloaded.run('progress().lastDiagnostic.passed'),false);assert.equal(reloaded.run('progress().blockIndex'),9);assert.equal(reloaded.run('progress().questionIndex'),0);
+ const proof=JSON.parse(reloaded.run('JSON.stringify(sentProofs[0])'));
+ assert.equal(proof.localKey,'9');assert.equal(proof.subject,'matte');assert.equal(proof.answers.length,5);
+ assert.equal(new Set(proof.answers.map(a=>a.id)).size,5);
+ assert(proof.answers.every(a=>checkpointRules['matte|3|'+proof.checkpoint].has(a.id)));
+ const source=bank.subjects.matte.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ assert.equal(proof.answers.filter(a=>source.find(q=>q.id===a.id)?.answer===a.selected).length,4);
+ assert.match(reloaded.node('feedback').textContent,/väntar på serverns bekräftelse/);
+
+ reloaded.run('progress().blockIndex=9;progress().questionIndex=6;progress().questionSet=null;renderAll();showQuestion()');reloaded.node('diagnostic').click();for(let i=0;i<5;i++){reloaded.answer(i<3);if(i<4)reloaded.tick()}reloaded.node('next').click();assert.equal(reloaded.run('progress().lastDiagnostic.passed'),false);assert.equal(reloaded.run('progress().blockIndex'),9);assert.equal(reloaded.run('progress().questionIndex'),0);assert.equal(reloaded.run('sentProofs.length'),1);
  // Adaptive review + mastery using actual question pools; no role assigned to diagnosis.
  const adapt=r(`(()=>{data.active='9';data.subject='matte';const blocks=available(),b=blocks.find(b=>b.title.startsWith('Addition')),weak=blocks[0].title,pool=bank.__candidatePools.matte.byGrade.get(3),history=pool.filter(x=>x.block.title===weak).slice(0,4).map(x=>({textKey:questionTextKey(x.q.question),ok:false}));const q=selectQuestionSetForProfile(b,{history});return JSON.stringify({weak,review:q.slice(0,6).filter(x=>x.adaptiveRole==='review').map(x=>x.sourceTopic),diag:q.slice(6).filter(x=>x.adaptiveRole).length,unique:new Set(q.map(x=>questionTextKey(x.question))).size})})()`);
  const ar=JSON.parse(adapt);assert.equal(ar.review.length,2);assert(ar.review.every(x=>x===ar.weak));assert.equal(ar.diag,0);assert.equal(ar.unique,11);
@@ -503,7 +525,7 @@ async function boot(file,stored=null){
    scenarios++;const p={history:[]};let previous=[];
    for(const block of available()){try{
     const q=selectQuestionSetForProfile(block,p);if(q.length!==11||new Set(q.map(x=>questionTextKey(x.question))).size!==11)throw Error('not 11 distinct');if(q.some(x=>x.options[x.correctIndex]!==x.answer||new Set(x.options).size!==4))throw Error('invalid answer');if(q.some(x=>previous.includes(questionTextKey(x.question))))throw Error('recent repeat');
-    if(q.slice(6).some(x=>x.adaptiveRole))throw Error('adaptive diagnosis');if(q.some(x=>x.grade!==c.grade))throw Error('wrong grade');
+    if(q.slice(6).some(x=>x.adaptiveRole))throw Error('adaptive diagnosis');const allowed=checkpointRules[sid+'|'+c.grade+'|'+block.id];if(allowed&&q.slice(6).some(x=>!allowed.has(x.sourceQuestionId)))throw Error('server checkpoint scope');if(q.some(x=>x.grade!==c.grade))throw Error('wrong grade');
     if(q.slice(0,6).filter(x=>x.adaptiveRole==='review').length>2)throw Error('too much review');
     const source=bank.__candidatePools[sid].byGrade.get(c.grade);if(q.some(x=>!source.some(record=>questionTextKey(record.q.question)===questionTextKey(x.question))))throw Error('wrong question pool');
     review+=q.filter(x=>x.adaptiveRole==='review').length;challenge+=q.filter(x=>x.adaptiveRole==='challenge').length;
