@@ -324,5 +324,32 @@ for line in (ROOT/'tools'/'adult-expansion-250.txt').read_text(encoding='utf8').
 assert counts250=={sid:32 for sid in ('geografi','historia','fysik','kemi','biologi','samhallskunskap')},counts250
 assert len(added250)==192
 out['revision']='2.50'
+# 2.51 replaces previously unrevised questions without altering historical IDs.
+previous_bytes=(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf8')
+assert hashlib.sha1(f'blob {len(previous_bytes)}\0'.encode()+previous_bytes).hexdigest()=='c53cdb9ffa0e0e970240b0a4dd334b6ecc2a7ff9'
+rng251=random.Random(251)
+positions={}; reviewed251=set(); counts251={}
+for line in (ROOT/'tools'/'adult-review-251.txt').read_text(encoding='utf8').splitlines():
+    if not line.strip() or line.startswith('#'):continue
+    bid,prompt,answer,explain,*wrong=line.split('|')
+    assert bid in base and bid not in reviewed251,line
+    b,group,i,old=base[bid]
+    assert group[i]['id']==bid, 'Already revised: '+bid
+    assert len(wrong)==3 and len(set(map(key,[answer,*wrong])))==4 and all(wrong),line
+    assert len(explain)>=15 and key(prompt) not in seen,line
+    seen.add(key(prompt))
+    sid=bid.split('-')[1]
+    if not positions.get(sid):
+        positions[sid]=list(range(4));rng251.shuffle(positions[sid])
+    right_pos=positions[sid].pop()
+    rng251.shuffle(wrong)
+    opts=wrong[:right_pos]+[answer]+wrong[right_pos:]
+    group[i]=dict(old,id=bid+'-r51',question=prompt,answer=answer,options=opts,
+                  correctIndex=right_pos,explanation=explain,source='authored-adult-2.51',
+                  bankRevision='2.51',variantOf=bid)
+    reviewed251.add(bid)
+    counts251[sid]=counts251.get(sid,0)+1
+assert counts251=={sid:8 for sid in ('fysik','kemi','biologi','samhallskunskap')},counts251
+out['revision']='2.51'
 (ROOT/'adult-question-bank-v1.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
 print(f'{1100+new_counts["variant"]+len(added250)} aktiva frågor, {sum(len(s["blocks"]) for s in subjects.values())} nivåer, {len(subjects)} ämnen; {new_counts}')
