@@ -13,27 +13,29 @@ assert.equal(Object.keys(bank.subjects).length,10);
 for(const [sid,subject] of Object.entries(bank.subjects)){
  let last=0;
  for(const b of subject.blocks){levels++;assert.equal(b.grade,20);assert(b.id.startsWith('adult-'+sid+'-'));assert.equal(b.practiceQuestions.length,6);assert.equal(b.diagnostic.questions.length,5);
-  for(const q of [...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])]){assert(!ids.has(q.id));ids.add(q.id);assert(!texts.has(questionKey(q.question)),q.question);texts.add(questionKey(q.question));assert.equal(q.grade,20);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.length>=15);assert(q.difficulty>=last);if(q.bankRevision){assert(['2.47','2.47.2'].includes(q.bankRevision));assert(q.variantOf);newIds.add(q.id)}count++;}
+  for(const q of [...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])]){assert(!ids.has(q.id));ids.add(q.id);assert(!texts.has(questionKey(q.question)),q.question);texts.add(questionKey(q.question));assert.equal(q.grade,20);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.length>=15);assert(q.difficulty>=last);if(q.bankRevision){assert(['2.47','2.47.2','2.49'].includes(q.bankRevision));assert(q.variantOf);newIds.add(q.id)}count++;}
   last=b.practiceQuestions[0].difficulty;
  }
 }
-assert.equal(count,1196);assert.equal(levels,100);assert.equal(newIds.size,349);
+assert.equal(count,1196);assert.equal(levels,100);assert.equal(newIds.size,454);
 // A generated active bank and its production migration agree on every new row.
 const SQL=fs.readFileSync(path.join(appDir,'supabase/migrations/20261222192336_aventyrsakademin_adult_review_247.sql'),'utf8');
 const DISTRACT_SQL=fs.readFileSync(path.join(appDir,'supabase/migrations',fs.readdirSync(path.join(appDir,'supabase/migrations')).find(p=>p.endsWith('_aventyrsakademin_adult_distractors_2472.sql'))),'utf8')+fs.readFileSync(path.join(appDir,'supabase/migrations','20261223064741_aventyrsakademin_adult_distractor_clarification_2472.sql'),'utf8');
+const REVIEW_SQL=fs.readFileSync(path.join(appDir,'supabase/migrations',fs.readdirSync(path.join(appDir,'supabase/migrations')).find(p=>p.endsWith('_aventyrsakademin_adult_review_249.sql'))),'utf8');
 const lit=s=>"'"+s.replace(/'/g,"''")+"'",arr=xs=>'array['+xs.map(lit).join(',')+']::text[]';
 for(const [sid,subject] of Object.entries(bank.subjects)){
- const counts=[0,0,0,0],distractCounts=[0,0,0,0];
+ const counts=[0,0,0,0],distractCounts=[0,0,0,0],reviewCounts=[0,0,0,0];
  for(const b of subject.blocks)for(const q of [...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])]){
   if(!q.bankRevision)continue;
-  const sql=q.bankRevision==='2.47.2'?DISTRACT_SQL:SQL;
-  (q.bankRevision==='2.47.2'?distractCounts:counts)[q.correctIndex]++;
+  const sql=q.bankRevision==='2.49'?REVIEW_SQL:q.bankRevision==='2.47.2'?DISTRACT_SQL:SQL;
+  (q.bankRevision==='2.49'?reviewCounts:q.bankRevision==='2.47.2'?distractCounts:counts)[q.correctIndex]++;
   const mode=q.id.endsWith('-a47')?'variant':'replacement';
   assert(sql.includes('('+[lit(q.id),lit(b.id),lit(q.answer),arr(q.options),lit(q.variantOf),lit(mode)].join(',')+')'),q.id+' league migration');
   assert(sql.includes('('+[lit(q.id),lit(sid),lit(q.question),arr(q.options),lit(q.answer),lit(q.explanation)].join(',')+')'),q.id+' weekly migration');
  }
  assert(Math.max(...counts)-Math.min(...counts)<=1,sid+' correct answer position balance');
  assert(Math.max(...distractCounts)-Math.min(...distractCounts)<=1,sid+' distractor revision answer position balance');
+ assert(Math.max(...reviewCounts)-Math.min(...reviewCounts)<=1,sid+' 2.49 answer position balance');
 }
 
 async function boot(file,stored=null,league=false){
@@ -46,7 +48,7 @@ async function boot(file,stored=null,league=false){
   click(){if(!this.disabled)this.onclick?.()}
  }
  const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
- const context=vm.createContext({AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),location:{search:league?'?mode=adult&league=1':'?mode=adult'},AALeague:league?{...require('../league.js'),mount:({start})=>start(stored||require('../league.js').initial(),{name:'Ligatest',avatar:'🦁'},{stage(){},isConflict:()=>false})}:undefined,document,localStorage:{getItem:k=>{assert(!league,'League read solo storage');assert.equal(k,"aventyrsakademin-adult-v1");return storage.get(k)||null},setItem:(k,v)=>{assert(!league,'League wrote solo storage');assert.equal(k,"aventyrsakademin-adult-v1");storage.set(k,v)}},fetch:async url=>{assert.equal(url,'./adult-question-bank-v1.json?rev=2.47.2');return {ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}},navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const context=vm.createContext({AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),location:{search:league?'?mode=adult&league=1':'?mode=adult'},AALeague:league?{...require('../league.js'),mount:({start})=>start(stored||require('../league.js').initial(),{name:'Ligatest',avatar:'🦁'},{stage(){},isConflict:()=>false})}:undefined,document,localStorage:{getItem:k=>{assert(!league,'League read solo storage');assert.equal(k,"aventyrsakademin-adult-v1");return storage.get(k)||null},setItem:(k,v)=>{assert(!league,'League wrote solo storage');assert.equal(k,"aventyrsakademin-adult-v1");storage.set(k,v)}},fetch:async url=>{assert.equal(url,'./adult-question-bank-v1.json?rev=2.49');return {ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}},navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
  const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
  vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();').replace('void init();','this.ready=init();'),context);await context.ready;
  const run=code=>vm.runInContext(code,context);
@@ -95,6 +97,16 @@ async function boot(file,stored=null,league=false){
  const oldResume=await boot(file,oldSnapshot);
  assert.deepEqual(oldResume.state().profiles.adult.progress.geografi.questionSet,oldSnapshot.profiles.adult.progress.geografi.questionSet);
  assert.equal(oldResume.run('progress().questionIndex'),1);
+ // 2.49 changed both the meaning and answer of truth-value questions.
+ // A saved pre-review question must still use its historical answer and options.
+ const legacyLogic=await boot(file);
+ legacyLogic.run("data.subject='logik';progress().blockIndex=9;progress().questionSet=null;renderAll();showQuestion()");
+ legacyLogic.run("progress().questionSet.questions[0]={...progress().questionSet.questions[0],id:'adult-logik-10-q01',sourceQuestionId:'adult-logik-10-q01',question:'A är falskt, B är sant. Vad gäller för uttrycket A och B?',options:['Kan inte avgöras','A och B saknar sanningsvärden','Sant','Falskt'],answer:'Falskt',correctIndex:3,explanation:'Uttrycket blir falskt.'};showQuestion()");
+ const savedLogic=legacyLogic.state(),resumedLogic=await boot(file,savedLogic);
+ assert.deepEqual(resumedLogic.state().profiles.adult.progress.logik.questionSet,savedLogic.profiles.adult.progress.logik.questionSet);
+ assert.equal(resumedLogic.run("currentQuestion.sourceQuestionId"),'adult-logik-10-q01');
+ assert.equal(resumedLogic.run("currentQuestion.options[currentQuestion.correctIndex]"),'Falskt');
+ resumedLogic.answer(true);resumedLogic.tick();assert.equal(resumedLogic.run('progress().questionIndex'),1);
  // Fresh variant, then original when the variation was already seen.
  const variant=await boot(file);
  variant.run("data.subject='geografi';renderAll();showQuestion()");
