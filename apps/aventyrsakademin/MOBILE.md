@@ -31,5 +31,8 @@ inloggning, föräldrabutik, lärandeöversikt och testmiljö. Kan köras med
 Chromium (eller `AA_BROWSER=webkit` om WebKit finns installerat).
 Detta är inte ett test mot den riktiga databasen.
 
-GitHub Actions kör både Chromium och WebKit med mobil viewport-emulering.
-WebKit är motorn som Safari använder, men emulering ersätter inte prov på iPhone.
+GitHub Actions kör Chromium automatiskt med mobil viewport-emulering.
+WebKit-jobbet kan köras via workflow_dispatch på Ubuntu 24.04; installationen
+av WebKit har ännu inte slutförts i testmiljön och är därför inte ett godkänt test.
+WebKit är motorn som Safari använder, men även ett godkänt emuleringstest
+ersätter inte prov på iPhone.
