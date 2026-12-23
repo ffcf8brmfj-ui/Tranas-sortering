@@ -2,6 +2,8 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const appDir=path.resolve(__dirname,'..'),file=path.join(appDir,'index.html');
 const bank=JSON.parse(fs.readFileSync(path.join(appDir,'adult-question-bank-v1.json'),'utf8'));
+const ostberg=bank.subjects.allmanbildning.blocks[10].diagnostic.questions.find(q=>q.id==='adult-allmanbildning-11-q10-r472');
+assert(ostberg);assert.deepEqual([...ostberg.options].sort(),['Carl Westman','Gunnar Asplund','Ivar Tengbom','Ragnar Östberg'].sort());
 const CHILD_SENTINEL=JSON.stringify({active:'11',profiles:{'11':{stars:918}}}),AUTH_SENTINEL='no adult auth access',SYNC_SENTINEL='no adult wallet access';
 const questionKey=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const ids=new Set(),texts=new Set();
@@ -11,24 +13,27 @@ assert.equal(Object.keys(bank.subjects).length,10);
 for(const [sid,subject] of Object.entries(bank.subjects)){
  let last=0;
  for(const b of subject.blocks){levels++;assert.equal(b.grade,20);assert(b.id.startsWith('adult-'+sid+'-'));assert.equal(b.practiceQuestions.length,6);assert.equal(b.diagnostic.questions.length,5);
-  for(const q of [...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])]){assert(!ids.has(q.id));ids.add(q.id);assert(!texts.has(questionKey(q.question)),q.question);texts.add(questionKey(q.question));assert.equal(q.grade,20);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.length>=15);assert(q.difficulty>=last);if(q.bankRevision){assert.equal(q.bankRevision,'2.47');assert(q.variantOf);newIds.add(q.id)}count++;}
+  for(const q of [...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])]){assert(!ids.has(q.id));ids.add(q.id);assert(!texts.has(questionKey(q.question)),q.question);texts.add(questionKey(q.question));assert.equal(q.grade,20);assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correctIndex],q.answer);assert(q.explanation.length>=15);assert(q.difficulty>=last);if(q.bankRevision){assert(['2.47','2.47.2'].includes(q.bankRevision));assert(q.variantOf);newIds.add(q.id)}count++;}
   last=b.practiceQuestions[0].difficulty;
  }
 }
-assert.equal(count,1196);assert.equal(levels,100);assert.equal(newIds.size,105);
+assert.equal(count,1196);assert.equal(levels,100);assert.equal(newIds.size,349);
 // A generated active bank and its production migration agree on every new row.
 const SQL=fs.readFileSync(path.join(appDir,'supabase/migrations/20261222192336_aventyrsakademin_adult_review_247.sql'),'utf8');
+const DISTRACT_SQL=fs.readFileSync(path.join(appDir,'supabase/migrations',fs.readdirSync(path.join(appDir,'supabase/migrations')).find(p=>p.endsWith('_aventyrsakademin_adult_distractors_2472.sql'))),'utf8')+fs.readFileSync(path.join(appDir,'supabase/migrations','20261223064741_aventyrsakademin_adult_distractor_clarification_2472.sql'),'utf8');
 const lit=s=>"'"+s.replace(/'/g,"''")+"'",arr=xs=>'array['+xs.map(lit).join(',')+']::text[]';
 for(const [sid,subject] of Object.entries(bank.subjects)){
- const counts=[0,0,0,0];
+ const counts=[0,0,0,0],distractCounts=[0,0,0,0];
  for(const b of subject.blocks)for(const q of [...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])]){
-  if(q.bankRevision!=='2.47')continue;
-  counts[q.correctIndex]++;
-  const mode=q.id.endsWith('-r47')?'replacement':'variant';
-  assert(SQL.includes('('+[lit(q.id),lit(b.id),lit(q.answer),arr(q.options),lit(q.variantOf),lit(mode)].join(',')+')'),q.id+' league migration');
-  assert(SQL.includes('('+[lit(q.id),lit(sid),lit(q.question),arr(q.options),lit(q.answer),lit(q.explanation)].join(',')+')'),q.id+' weekly migration');
+  if(!q.bankRevision)continue;
+  const sql=q.bankRevision==='2.47.2'?DISTRACT_SQL:SQL;
+  (q.bankRevision==='2.47.2'?distractCounts:counts)[q.correctIndex]++;
+  const mode=q.id.endsWith('-a47')?'variant':'replacement';
+  assert(sql.includes('('+[lit(q.id),lit(b.id),lit(q.answer),arr(q.options),lit(q.variantOf),lit(mode)].join(',')+')'),q.id+' league migration');
+  assert(sql.includes('('+[lit(q.id),lit(sid),lit(q.question),arr(q.options),lit(q.answer),lit(q.explanation)].join(',')+')'),q.id+' weekly migration');
  }
  assert(Math.max(...counts)-Math.min(...counts)<=1,sid+' correct answer position balance');
+ assert(Math.max(...distractCounts)-Math.min(...distractCounts)<=1,sid+' distractor revision answer position balance');
 }
 
 async function boot(file,stored=null,league=false){
@@ -41,7 +46,7 @@ async function boot(file,stored=null,league=false){
   click(){if(!this.disabled)this.onclick?.()}
  }
  const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
- const context=vm.createContext({AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),location:{search:league?'?mode=adult&league=1':'?mode=adult'},AALeague:league?{...require('../league.js'),mount:({start})=>start(stored||require('../league.js').initial(),{name:'Ligatest',avatar:'🦁'},{stage(){},isConflict:()=>false})}:undefined,document,localStorage:{getItem:k=>{assert(!league,'League read solo storage');assert.equal(k,"aventyrsakademin-adult-v1");return storage.get(k)||null},setItem:(k,v)=>{assert(!league,'League wrote solo storage');assert.equal(k,"aventyrsakademin-adult-v1");storage.set(k,v)}},fetch:async url=>{assert.equal(url,'./adult-question-bank-v1.json?rev=2.47');return {ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}},navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const context=vm.createContext({AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),location:{search:league?'?mode=adult&league=1':'?mode=adult'},AALeague:league?{...require('../league.js'),mount:({start})=>start(stored||require('../league.js').initial(),{name:'Ligatest',avatar:'🦁'},{stage(){},isConflict:()=>false})}:undefined,document,localStorage:{getItem:k=>{assert(!league,'League read solo storage');assert.equal(k,"aventyrsakademin-adult-v1");return storage.get(k)||null},setItem:(k,v)=>{assert(!league,'League wrote solo storage');assert.equal(k,"aventyrsakademin-adult-v1");storage.set(k,v)}},fetch:async url=>{assert.equal(url,'./adult-question-bank-v1.json?rev=2.47.2');return {ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}},navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
  const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
  vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();').replace('void init();','this.ready=init();'),context);await context.ready;
  const run=code=>vm.runInContext(code,context);
@@ -85,7 +90,7 @@ async function boot(file,stored=null,league=false){
  const diag=await boot(file);diag.run('progress().blockIndex=4;progress().questionIndex=6;progress().questionSet=null;renderAll();showQuestion();startDiagnostic()');diag.answer(true);diag.tick();const diagSave=diag.state(),diagReload=await boot(file,diagSave);assert.equal(diagReload.run('diagMode'),true);assert.equal(diagReload.run('diagIndex'),1);assert.equal(diagReload.run('diagCorrect'),1);
  // Old saved 2.40 snapshots keep their exact IDs and answer strings after revision 2.47.
  const prior=await boot(file);prior.run("data.subject='geografi';renderAll();showQuestion()");
- prior.run("progress().questionSet.questions[0]={...bank.subjects.geografi.blocks[0].practiceQuestions[0],sourceQuestionId:bank.subjects.geografi.blocks[0].practiceQuestions[0].id};showQuestion()");
+ prior.run("progress().questionSet.questions[0]={...bank.subjects.geografi.blocks[0].practiceQuestions[0],id:'adult-geografi-01-q01',sourceQuestionId:'adult-geografi-01-q01',options:['Sydafrika','Andorra','Etiopien','Portugal'],correctIndex:1};showQuestion()");
  prior.answer(true);prior.tick();const oldSnapshot=prior.state();
  const oldResume=await boot(file,oldSnapshot);
  assert.deepEqual(oldResume.state().profiles.adult.progress.geografi.questionSet,oldSnapshot.profiles.adult.progress.geografi.questionSet);
@@ -95,7 +100,7 @@ async function boot(file,stored=null,league=false){
  variant.run("data.subject='geografi';renderAll();showQuestion()");
  assert.match(variant.run('currentQuestion.sourceQuestionId'),/-a47$/);
  variant.run("progress().history.push({textKey:questionTextKey(currentQuestion.question),ok:true});progress().questionSet=null;showQuestion()");
- assert.equal(variant.run('currentQuestion.sourceQuestionId'),'adult-geografi-01-q01');
+ assert.equal(variant.run('currentQuestion.sourceQuestionId'),'adult-geografi-01-q01-r472');
  const l=await boot(file,null,true);assert(l.run('leagueMode'));assert.equal(l.run('child().name'),'Ligatest');
  let receipts=0,variantReceipts=0;
  for(const sid of Object.keys(bank.subjects)){

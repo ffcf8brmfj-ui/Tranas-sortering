@@ -5,10 +5,10 @@ begin
  assert (select count(*) from aa_league.levels)=100;
  assert (select count(*) from aa_league.questions where variant_of is null)=1100;
  assert (select count(*) from aa_league.questions where review_kind='variant')=96;
- assert (select count(*) from aa_league.questions where review_kind='replacement')=9;
- assert (select count(*) from aa_league.weekly_pool)=1205;n:=n+5;
- assert (select count(*) from aa_league.questions q join aa_league.questions b on b.id=q.variant_of where b.level_id=q.level_id and b.variant_of is null)=105;
- assert (select count(*) from aa_league.weekly_pool p join aa_league.questions q on q.id=p.id where q.answer=p.answer and q.options=p.options)=1205;n:=n+2;
+ assert (select count(*) from aa_league.questions where review_kind='replacement' and id like '%-r47')=9;
+ assert (select count(*) from aa_league.weekly_pool)=1449;n:=n+5;
+ assert (select count(*) from aa_league.questions q join aa_league.questions b on b.id=q.variant_of where b.level_id=q.level_id and b.variant_of is null and (q.id like '%-r47' or q.id like '%-a47'))=105;
+ assert (select count(*) from aa_league.weekly_pool p join aa_league.questions q on q.id=p.id where q.answer=p.answer and q.options=p.options)=1449;n:=n+2;
  insert into aa_league.groups(id,name,invite_hash) values(g,'Syntetisk revisionstest',sha256(convert_to(g::text,'UTF8')));
  insert into aa_league.members(id,group_id,name,avatar,access_hash) values(m1,g,'Legacy','🦁',sha256(convert_to(m1::text,'UTF8'))),(m2,g,'Rev247','🦊',sha256(convert_to(m2::text,'UTF8')));
  -- Old original slot arrays and queued receipts remain valid.
@@ -21,7 +21,7 @@ begin
   perform aa_league.receipt(m1,jsonb_build_object('level',lev,'answers',a));
   select jsonb_agg(jsonb_build_object('id',q.id,'selected',q.answer) order by z.pos) into a
    from aa_league.levels l cross join unnest(l.practice||l.diagnostic) with ordinality z(id,pos)
-   join aa_league.questions q on q.id=coalesce((select v.id from aa_league.questions v where v.variant_of=z.id),z.id) where l.id=lev;
+   join aa_league.questions q on q.id=coalesce((select v.id from aa_league.questions v where v.variant_of=z.id and (v.id like '%-r47' or v.id like '%-a47')),z.id) where l.id=lev;
   if idx=1 then
    -- Variant belonging to slot four cannot be supplied in slot one.
    bad:=jsonb_set(a,'{0}',a->3);
@@ -46,7 +46,7 @@ begin
   perform aa_league.receipt(m1,jsonb_build_object('level',lev,'answers',a));
   select jsonb_agg(jsonb_build_object('id',q.id,'selected',q.answer) order by z.pos) into a
    from aa_league.levels l cross join unnest(l.practice||l.diagnostic) with ordinality z(id,pos)
-   join aa_league.questions q on q.id=coalesce((select v.id from aa_league.questions v where v.variant_of=z.id),z.id) where l.id=lev;
+   join aa_league.questions q on q.id=coalesce((select v.id from aa_league.questions v where v.variant_of=z.id and (v.id like '%-r47' or v.id like '%-a47')),z.id) where l.id=lev;
   if idx=12 then
    assert exists(select 1 from jsonb_array_elements(a) x where x->>'id'='adult-allmanbildning-11-q07-r47');
    bad:=jsonb_set(a,'{6}',a->7);

@@ -228,6 +228,36 @@ for line in (ROOT/'tools'/'adult-review-247.txt').read_text(encoding='utf8').spl
         group[i]=q
     new_counts[mode]+=1
 assert new_counts=={'variant':96,'replacement':9},new_counts
-out={'revision':'2.47','audience':'adult','status':'staged_content_review_professional_review_pending','subjects':subjects}
+# Explicit distractor review: keep every prior ID and option array in the server
+# catalog; only the active frontend row is replaced. New IDs still reference
+# the *original* slot, including existing reserve questions for that slot.
+v247={'revision':'2.47','audience':'adult','status':'staged_content_review_professional_review_pending','subjects':subjects}
+v247_bytes=(json.dumps(v247,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf8')
+assert hashlib.sha1(f'blob {len(v247_bytes)}\0'.encode()+v247_bytes).hexdigest()=='87bca2add82ac3c696945c9059dc0d26204d0320'
+distractor_rng=random.Random(2472)
+positions={}; repaired=set()
+for line in (ROOT/'tools'/'adult-distractors-2472.txt').read_text(encoding='utf8').splitlines():
+    if not line.strip() or line.startswith('#'):continue
+    bid,*parts=line.split('|')
+    assert len(parts) in (3,4) and bid in base and bid not in repaired,line
+    wrong=parts[:3]
+    b,group,i,old=base[bid]
+    assert group[i]['id']==bid, 'Do not replace an already revised question: '+bid
+    prompt=parts[3] if len(parts)==4 else old['question']
+    if prompt!=old['question']:
+        assert key(prompt) not in seen,prompt
+        seen.add(key(prompt))
+    assert len(set(map(key,[old['answer'],*wrong])))==4 and all(wrong),line
+    sid=bid.split('-')[1]
+    if not positions.get(sid):
+        positions[sid]=list(range(4));distractor_rng.shuffle(positions[sid])
+    right_pos=positions[sid].pop()
+    distractor_rng.shuffle(wrong)
+    opts=wrong[:right_pos]+[old['answer']]+wrong[right_pos:]
+    group[i]=dict(old,id=bid+'-r472',question=prompt,options=opts,correctIndex=right_pos,
+                  source='authored-adult-2.47.2',bankRevision='2.47.2',variantOf=bid)
+    repaired.add(bid)
+assert len(repaired)==244
+out={'revision':'2.47.2','audience':'adult','status':'staged_content_review_professional_review_pending','subjects':subjects}
 (ROOT/'adult-question-bank-v1.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
 print(f'{1100+new_counts["variant"]} aktiva frågor, {sum(len(s["blocks"]) for s in subjects.values())} nivåer, {len(subjects)} ämnen; {new_counts}')
