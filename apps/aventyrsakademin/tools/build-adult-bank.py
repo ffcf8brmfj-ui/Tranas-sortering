@@ -288,5 +288,41 @@ for line in (ROOT/'tools'/'adult-review-249.txt').read_text(encoding='utf8').spl
     reviewed249.add(bid)
 assert len(reviewed249)==105
 out['revision']='2.49'
+# 2.50 appends original new variants, one per previously unvaried practice slot.
+previous_bytes=(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf8')
+assert hashlib.sha1(f'blob {len(previous_bytes)}\0'.encode()+previous_bytes).hexdigest()=='dc713d83b548123672cf770db4a7b998544169c2'
+rng250=random.Random(250)
+positions={}; added250=set(); counts250={}
+header=None
+for line in (ROOT/'tools'/'adult-expansion-250.txt').read_text(encoding='utf8').splitlines():
+    if not line.strip() or line.startswith('#'):continue
+    if line.startswith('@'):
+        header=line[1:]
+        continue
+    slot,prompt,answer,explain,*wrong=line.split('|')
+    bid=f'adult-{header}-q{slot}'
+    assert bid in base and bid not in added250,line
+    b,group,i,old=base[bid]
+    assert group is b['practiceQuestions'] and slot in ('02','03','05','06'),line
+    assert all(q.get('variantOf')!=bid for q in b.get('practiceAlternatives',[])),line
+    assert key(prompt) not in seen,prompt
+    seen.add(key(prompt))
+    assert len(wrong)==3 and len(set(map(key,[answer,*wrong])))==4 and all(wrong),line
+    assert len(explain)>=15,line
+    sid=bid.split('-')[1]
+    if not positions.get(sid):
+        positions[sid]=list(range(4));rng250.shuffle(positions[sid])
+    right_pos=positions[sid].pop()
+    rng250.shuffle(wrong)
+    opts=wrong[:right_pos]+[answer]+wrong[right_pos:]
+    b.setdefault('practiceAlternatives',[]).append(dict(
+        id=bid+'-a50',grade=20,question=prompt,options=opts,answer=answer,
+        correctIndex=right_pos,explanation=explain,difficulty=old['difficulty'],
+        source='authored-adult-2.50',bankRevision='2.50',variantOf=bid))
+    added250.add(bid)
+    counts250[sid]=counts250.get(sid,0)+1
+assert counts250=={sid:32 for sid in ('geografi','historia','fysik','kemi','biologi','samhallskunskap')},counts250
+assert len(added250)==192
+out['revision']='2.50'
 (ROOT/'adult-question-bank-v1.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
-print(f'{1100+new_counts["variant"]} aktiva frågor, {sum(len(s["blocks"]) for s in subjects.values())} nivåer, {len(subjects)} ämnen; {new_counts}')
+print(f'{1100+new_counts["variant"]+len(added250)} aktiva frågor, {sum(len(s["blocks"]) for s in subjects.values())} nivåer, {len(subjects)} ämnen; {new_counts}')
