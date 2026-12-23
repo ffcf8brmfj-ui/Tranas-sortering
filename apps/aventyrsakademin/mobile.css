@@ -1,0 +1,118 @@
+/* 2.48: shared responsive layer, loaded after the page-specific styles.
+   No fixed/sticky controls: keep the keyboard and Safari toolbar out of the way. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: calc(12px + env(safe-area-inset-top, 0px));
+  scroll-padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+}
+main {
+  padding-top: calc(16px + env(safe-area-inset-top, 0px));
+  padding-right: calc(14px + env(safe-area-inset-right, 0px));
+  padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px));
+  padding-left: calc(14px + env(safe-area-inset-left, 0px));
+}
+body { overflow-wrap: anywhere; }
+main, .panel, .hero, .grid > *, .row > *, .answers > *, .league-line > *,
+.weekly-line > *, .world-heading > *, .knowledge-head > *, .map-summary > *,
+.achievement-item > *, .wallet-actions > * {
+  min-width: 0;
+}
+.row, .map-summary, .knowledge-head, .map-footer { flex-wrap: wrap; }
+.stars, .tag, .repeat-panel .repeat-tag, .shop-price, .achievement-count {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.panel { scroll-margin-top: 0; }
+button, .btn, input:not([type=checkbox]), select, textarea {
+  max-width: 100%;
+  font-size: max(16px, 1rem);
+}
+button, .btn, summary, .back, .shop-jump {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+button, .btn { white-space: normal; overflow-wrap: anywhere; }
+a.btn, .back, .shop-jump { align-content: center; }
+button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible,
+textarea:focus-visible, select:focus-visible {
+  outline: 3px solid #a9c5ff;
+  outline-offset: 3px;
+}
+input[type=checkbox] { margin: 8px; }
+.league-panel summary { padding-block: 10px; }
+.league-line { grid-template-columns: minmax(24px, auto) minmax(0, 1fr) auto; }
+.league-line strong { white-space: normal; text-align: right; }
+.weekly-line span { min-width: 0; flex: 1 1 90px; }
+.weekly-line strong, .weekly-line small { max-width: 100%; }
+.achievement-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); }
+.achievement-records { grid-template-columns: repeat(auto-fit, minmax(min(100%, 115px), 1fr)); }
+.league-actions { grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); }
+.achievement-panel summary, .achievement-league summary { flex-wrap: wrap; }
+#languageMatch .grid > div { display: grid; align-content: start; gap: 8px; }
+#languageMatch .btn { min-height: 52px; }
+#languageAudio .btn { text-align: left; }
+.answer, .repeat-panel .repeat-answers button, .weekly-quiz .weekly-answer {
+  min-height: 56px;
+  padding: 14px;
+  line-height: 1.4;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  border-color: #727d90;
+}
+.answer.correct { border-color: #4ade80; }
+.answer.wrong { border-color: #fca5a5; }
+.answer.correct, .answer.wrong { opacity: 1; }
+.answer:disabled, .weekly-answer:disabled { cursor: default; }
+.scratchpad textarea, .repeat-panel textarea {
+  min-height: 110px;
+  max-width: 100%;
+  font-size: max(16px, 1rem);
+  line-height: 1.5;
+}
+#question, #repeatQuestion, #weeklyQuestion { scroll-margin-top: 4px; }
+#reward-form label:has(input[type=checkbox]) { min-height: 44px; cursor: pointer; }
+@media (max-width: 480px) {
+  main {
+    padding-right: calc(10px + env(safe-area-inset-right, 0px));
+    padding-left: calc(10px + env(safe-area-inset-left, 0px));
+  }
+  .hero { padding: 18px 14px; border-radius: 20px; }
+  .panel { padding: 14px 12px; border-radius: 18px; }
+  .question, .repeat-panel .repeat-question, .weekly-question {
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+  .world-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .world-stats small { font-size: .79rem; }
+  .zone-state, .zone-sub, .topic-status, .map-legend { font-size: .77rem; }
+  .zone { min-height: 106px; }
+  .wallet-actions > a, .wallet-actions > button, .repeat-panel .repeat-actions button {
+    flex: 1 1 140px;
+  }
+  .weekly-card { padding: 12px; }
+  .league-panel details, .achievement-league { padding: 10px; }
+  .shop-card, .profile, .learn-card { padding: 10px; }
+  .knowledge-summary > div { flex-wrap: wrap; }
+  .topic-status { max-width: 100%; text-align: left; }
+  .map-summary .tag, .knowledge-head .tag { max-width: 100%; }
+  .scratchpad textarea, .repeat-panel textarea { min-height: 98px; }
+  .answer, .repeat-panel .repeat-answers button, .weekly-quiz .weekly-answer { padding: 12px; }
+}
+@media (max-width: 360px) {
+  .hero { padding: 16px 12px; }
+  .wallet-actions > a, .wallet-actions > button { flex-basis: 100%; }
+  .league-actions, .learn-metrics { grid-template-columns: 1fr; }
+  .map-footer span:last-child { text-align: left; }
+  .zone-top { flex-wrap: wrap; }
+  .zone-state { text-align: left; }
+  .achievement-item { grid-template-columns: 36px minmax(0, 1fr); gap: 8px; }
+  .achievement-icon { width: 36px; height: 36px; }
+  .trail-step:nth-child(even) { margin-left: 4px; }
+}
+/* Keep a readable two-column subject map when the screen can accommodate it. */
+@media (max-width: 300px) {
+  #profiles, .grid.subjects, .world-zones, .knowledge-summary { grid-template-columns: 1fr; }
+}
