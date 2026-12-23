@@ -30,7 +30,7 @@ window.supabase={createClient(url,key,opts){
  }};
 }};`;
 async function audit(page,label,selector){
- await page.locator(selector).waitFor({state:'visible',timeout:15000});
+ await page.locator(selector).first().waitFor({state:'visible',timeout:15000});
  const result=await page.evaluate(()=>{
   const vw=document.documentElement.clientWidth;
   const scroll=document.documentElement.scrollWidth;
