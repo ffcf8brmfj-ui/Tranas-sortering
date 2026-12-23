@@ -259,5 +259,34 @@ for line in (ROOT/'tools'/'adult-distractors-2472.txt').read_text(encoding='utf8
     repaired.add(bid)
 assert len(repaired)==244
 out={'revision':'2.47.2','audience':'adult','status':'staged_content_review_professional_review_pending','subjects':subjects}
+# 2.49 review overlay: preserve the exact previous catalog and its snapshots.
+old_bytes=(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf8')
+assert hashlib.sha1(f'blob {len(old_bytes)}\0'.encode()+old_bytes).hexdigest()=='5c8e83ed665fd796fd20ac7fc7b4dcc600a83b21'
+rng249=random.Random(249)
+positions={}; reviewed249=set()
+for line in (ROOT/'tools'/'adult-review-249.txt').read_text(encoding='utf8').splitlines():
+    if not line.strip() or line.startswith('#'):continue
+    bid,prompt,answer,explain,*wrong=line.split('|')
+    assert bid in base and bid not in reviewed249,line
+    b,group,i,old=base[bid]
+    assert group[i]['id']==bid, 'Already revised: '+bid
+    assert len(wrong)==3 and len(set(map(key,[answer,*wrong])))==4 and all(wrong),line
+    assert len(explain)>=15,line
+    if key(prompt)!=key(old['question']):
+        assert key(prompt) not in seen,prompt
+        seen.add(key(prompt))
+    assert (prompt,answer,explain,set(wrong)) != (old['question'],old['answer'],old['explanation'],set(old['options'])-{old['answer']}),line
+    sid=bid.split('-')[1]
+    if not positions.get(sid):
+        positions[sid]=list(range(4));rng249.shuffle(positions[sid])
+    right_pos=positions[sid].pop()
+    rng249.shuffle(wrong)
+    opts=wrong[:right_pos]+[answer]+wrong[right_pos:]
+    group[i]=dict(old,id=bid+'-r49',question=prompt,answer=answer,options=opts,
+                  correctIndex=right_pos,explanation=explain,source='authored-adult-2.49',
+                  bankRevision='2.49',variantOf=bid)
+    reviewed249.add(bid)
+assert len(reviewed249)==105
+out['revision']='2.49'
 (ROOT/'adult-question-bank-v1.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
 print(f'{1100+new_counts["variant"]} aktiva frågor, {sum(len(s["blocks"]) for s in subjects.values())} nivåer, {len(subjects)} ämnen; {new_counts}')

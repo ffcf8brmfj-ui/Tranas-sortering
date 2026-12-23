@@ -24,6 +24,7 @@ jobs:
       - run: node apps/aventyrsakademin/tests/reward-shop-ui.cjs
       - run: python apps/aventyrsakademin/tools/build-adult-bank.py
       - run: git diff --exit-code -- apps/aventyrsakademin/adult-question-bank-v1.json
+      - run: python apps/aventyrsakademin/tools/audit-adult-249.py
       - run: node apps/aventyrsakademin/tests/adult.cjs
       - run: node apps/aventyrsakademin/tests/league.cjs
       - run: node apps/aventyrsakademin/tests/repetition.cjs
