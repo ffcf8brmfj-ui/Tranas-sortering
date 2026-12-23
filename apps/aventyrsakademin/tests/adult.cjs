@@ -20,7 +20,7 @@ for(const [sid,subject] of Object.entries(bank.subjects)){
 assert.equal(count,1196);assert.equal(levels,100);assert.equal(newIds.size,349);
 // A generated active bank and its production migration agree on every new row.
 const SQL=fs.readFileSync(path.join(appDir,'supabase/migrations/20261222192336_aventyrsakademin_adult_review_247.sql'),'utf8');
-const DISTRACT_SQL=fs.readFileSync(path.join(appDir,'supabase/migrations',fs.readdirSync(path.join(appDir,'supabase/migrations')).find(p=>p.endsWith('_aventyrsakademin_adult_distractors_2472.sql'))),'utf8');
+const DISTRACT_SQL=fs.readFileSync(path.join(appDir,'supabase/migrations',fs.readdirSync(path.join(appDir,'supabase/migrations')).find(p=>p.endsWith('_aventyrsakademin_adult_distractors_2472.sql'))),'utf8')+fs.readFileSync(path.join(appDir,'supabase/migrations','20261223064741_aventyrsakademin_adult_distractor_clarification_2472.sql'),'utf8');
 const lit=s=>"'"+s.replace(/'/g,"''")+"'",arr=xs=>'array['+xs.map(lit).join(',')+']::text[]';
 for(const [sid,subject] of Object.entries(bank.subjects)){
  const counts=[0,0,0,0],distractCounts=[0,0,0,0];
