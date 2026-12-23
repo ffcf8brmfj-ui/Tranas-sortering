@@ -30,3 +30,6 @@ tyska, vuxensolo, ligainloggning, långa namn i ligan, veckoutmaningen,
 inloggning, föräldrabutik, lärandeöversikt och testmiljö. Kan köras med
 Chromium (eller `AA_BROWSER=webkit` om WebKit finns installerat).
 Detta är inte ett test mot den riktiga databasen.
+
+GitHub Actions kör både Chromium och WebKit med mobil viewport-emulering.
+WebKit är motorn som Safari använder, men emulering ersätter inte prov på iPhone.

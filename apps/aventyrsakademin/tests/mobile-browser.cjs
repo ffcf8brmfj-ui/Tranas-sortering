@@ -53,7 +53,7 @@ async function audit(page,label,selector){
  const browser=await browserType.launch({headless:true,...(process.env.AA_CHROME?{executablePath:process.env.AA_CHROME}:{}),...(browserType===chromium?{args:['--no-sandbox']}: {})});
  try{
  for(const [width,height] of [[320,568],[375,667],[390,844],[430,932],[667,375],[768,1024],[1280,800]]){
-  const context=await browser.newContext({viewport:{width,height},serviceWorkers:'block',hasTouch:width<768});
+  const context=await browser.newContext({viewport:{width,height},serviceWorkers:'block',hasTouch:width<768,isMobile:width<768});
   await context.route('**/*',route=>{
    if(route.request().url().startsWith(origin+'/'))return route.continue();
    if(route.request().url().startsWith('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@'))return route.fulfill({contentType:'text/javascript',body:fakeSdk});
