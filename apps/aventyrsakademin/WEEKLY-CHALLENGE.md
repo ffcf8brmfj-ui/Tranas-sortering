@@ -49,3 +49,8 @@ upprepning. Den gamla rotationen används före brytdatumet. En redan skapad
 veckoomgång har alltid företräde (dess fråga-ID:n och facit bevaras).
 Första 52 veckorna kontrollerade i SQL: 520 distinkta frågor.
 Ingen ändring av befintliga veckoförsök, resultat eller regelverk.
+
+
+## 2.47.2 – Svarsalternativ
+
+244 explicita ersättningar läggs till utan att äldre frågor ändras (1 449 rader, 1 196 aktiva). Den befintliga rotationsregeln utesluter de ersatta original-ID:na från rotationen från 28 december. Den faktiska omgången som redan skapats för veckan 21 december är helt oförändrad. Ingen ändring av befintliga försök eller poäng.

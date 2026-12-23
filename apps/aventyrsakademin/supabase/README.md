@@ -90,3 +90,8 @@ explicit variant av rätt bas-ID; gamla ID:n förblir giltiga. Från 28 december
 väljs nya veckor ur den utökade aktiva poolen, medan lagrade veckor aldrig
 omräknas. RLS och RPC-privilegier är oförändrade. Regression i rollback:
 adult-review, master-league, weekly-challenge och achievements.
+
+
+### 2.47.2 – Adult distractor review
+
+Migration `20261223064439_aventyrsakademin_adult_distractors_2472.sql` appends 244 replacement rows to both private question catalogs. Existing rows, levels, rules, permissions, weekly rounds and player records are preserved. Run `tests/adult-distractors.sql` and the archival adult-review, master-league and weekly-challenge SQL tests in rollback. 1 449 catalog rows / 1 196 active.

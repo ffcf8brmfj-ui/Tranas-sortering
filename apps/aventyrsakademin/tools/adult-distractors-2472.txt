@@ -1,0 +1,250 @@
+# Explicit reviewed distractors: base question ID | three plausible incorrect alternatives.
+# Sources: original factual bank; Östberg: Stockholm stad, stadshuset.stockholm/utforska-stadshuset/ragnar-ostberg/
+# History: avoid mixing names, cities, eras, states, treaties, processes and definitions.
+adult-historia-01-q01|Hieroglyfer|Linear B|Fenicisk skrift
+adult-historia-01-q02|Assyriska riket|Hettitiska riket|Akkadiska riket
+adult-historia-01-q03|Sparta|Korinth|Thebe
+adult-historia-01-q04|Alexandria|Aten|Karthago
+adult-historia-01-q05|Filip II av Makedonien|Julius Caesar|Seleukos I
+adult-historia-01-q06|Aztekerna|Olmekerna|Toltekerna
+adult-historia-01-q07|Ostia|Neapel|Capua
+adult-historia-01-q08|Sumererna|Minoerna|Egyptierna
+adult-historia-01-q09|Syrakusa|Massalia|Byzantion
+adult-historia-01-q11|Han|Zhou|Tang
+adult-historia-02-q01|Lombardiska förbundet|Schweiziska edsförbundet|Kalmarunionen
+adult-historia-02-q02|Ravenna|Thessaloniki|Antiochia
+adult-historia-02-q03|Justinianska pesten|Pesten i Marseille 1720|Tredje pestpandemin
+adult-historia-02-q04|Hansan|Lombardiska förbundet|Polsk-litauiska unionen
+adult-historia-02-q05|Bärnstensvägen|Via Appia|Via Egnatia
+adult-historia-02-q06|Ghanariket|Songhairiket|Kanem-Bornuriket
+adult-historia-02-q07|Bill of Rights|Habeas Corpus Act|Act of Settlement
+adult-historia-02-q08|Ludvig den fromme|Karl Martell|Pippin den lille
+adult-historia-02-q09|Vikingarna|Timuriderna|Seljukerna
+adult-historia-02-q10|Emiratet Córdoba|Kungariket León|Kungariket Navarra
+adult-historia-02-q11|Damaskus|Kairo|Córdoba|Vilken stad grundlade abbasidkalifen al-Mansur år 762 som sin huvudstad?
+adult-historia-03-q01|William Caxton|Aldus Manutius|Martin Luther
+adult-historia-03-q02|Jean Calvin|Huldrych Zwingli|Thomas Müntzer
+adult-historia-03-q03|Portugal|England|Frankrike
+adult-historia-03-q04|Portugal|Danmark|Venedig
+adult-historia-03-q05|Vasco da Gama|Francis Drake|Juan Sebastián Elcano
+adult-historia-03-q06|Venedig|Palermo|Pisa|Vilken italiensk stadsstat styrdes under stora delar av renässansen av släkten Medici?
+adult-historia-03-q07|Alcáçovasfördraget|Zaragozafördraget|Utrechtfreden
+adult-historia-03-q08|Inkariket|Zapotekernas rike|Taraskriket
+adult-historia-03-q09|Aztekriket|Chimúriket|Muiscaförbundet
+adult-historia-03-q10|Erik XIV|Sten Sture den yngre|Karl IX
+adult-historia-03-q11|Jorden som planetsystemets centrum|Månen som planetsystemets centrum|Mars som planetsystemets centrum
+adult-historia-04-q03|Frankrike|Nederländerna|Belgien
+adult-historia-04-q04|Spinnmaskinen|Vattenhjulet|Förbränningsmotorn
+adult-historia-04-q05|Jordägande aristokrati|Medeltida skråmästare|Självägande bönder
+adult-historia-04-q06|Berlinkongressen|Parisfredskonferensen|Westfaliska fredsförhandlingarna
+adult-historia-04-q08|Klemens von Metternich|Giuseppe Garibaldi|Camillo di Cavour
+adult-historia-04-q09|Julirevolutionen|Franska revolutionen 1789|Pariskommunen 1871
+adult-historia-04-q10|Kina|Korea|Vietnam
+adult-historia-04-q11|Kubanska revolutionen|Mexikanska revolutionen|Amerikanska revolutionen
+adult-historia-05-q02|Införande av tvåkammarriksdag|Avskaffande av monarkin|Införande av enkammarriksdag
+adult-historia-05-q03|Decemberkompromissen|Industriavtalet|Huvudavtalet mellan Svenskt Näringsliv och PTK 2022
+adult-historia-05-q05|1918 års fattigvårdslag|1921 års rösträttsreform|1862 års kommunalförordningar
+adult-historia-05-q07|Arbetarrörelsen|Hembygdsrörelsen|Kooperationsrörelsen
+adult-historia-05-q08|Förstatligande av järnvägar|Avskaffande av kommuner|Kommunalisering av folkskolan
+adult-historia-05-q09|Egnahemsrörelsen|Barnrikehusprogrammet|ROT-programmet
+adult-historia-05-q11|Ståndssamhället|Skråväsendet|Fattigvårdsauktioner
+adult-historia-06-q01|Saint-Germainfreden|Trianonfreden|Neuillyfreden
+adult-historia-06-q02|Förenta nationerna|Europarådet|Nato
+adult-historia-06-q03|Sri Lanka|Bangladesh|Myanmar
+adult-historia-06-q04|Europeiska kol- och stålgemenskapen|Europeiska frihandelssammanslutningen|Europarådet
+adult-historia-06-q05|Parlamentarisk demokrati med lika rättigheter|Federalt självstyre utan rasindelning|Allmän rösträtt utan diskriminering
+adult-historia-06-q06|Österrike|Korea|Vietnam
+adult-historia-06-q07|Nationernas förbund|Europarådet|Nato
+adult-historia-06-q08|Dawesplanen|Youngplanen|Schumanplanen
+adult-historia-06-q09|Krimkriget|Koreakriget|Suezkrisen
+adult-historia-06-q11|Feodalismens framväxt|Transatlantiska slavhandelns expansion|Europeisk kolonisering under 1800-talet
+adult-historia-07-q01|Sekundärkälla|Tertiärkälla|Historisk rekonstruktion
+adult-historia-07-q02|Primärkälla om själva händelsen|Ögonvittnesskildring av händelsen|Arkeologiskt fynd från händelsen
+adult-historia-07-q06|Dendrokronologi|Typologisk datering|Stratigrafi
+adult-historia-07-q07|En källa som bygger på en annan|En avsiktligt partisk skildring|En indelning i historiska perioder
+adult-historia-07-q08|Källkritik|Historiografi|Kronologi
+adult-historia-07-q10|Plötsliga samhällsomvälvningar|Ordningsföljd mellan händelser|Skillnader mellan samtidiga samhällen
+adult-historia-08-q03|Isolationism|Federalism|Sekularisering
+adult-historia-08-q05|Staten bör styras enbart av en kyrka|Politisk makt bör fördelas efter ärftliga yrkesstånd|Stater bör upphöra att ha territoriella gränser
+adult-historia-08-q07|En internationellt neutral fristad|Ett helt självständigt imperium|Ett privat handelskompani
+adult-historia-08-q08|Kunskap blev förbehållen hovet|Avstånden mellan städer ökade|Tillgången till tryckta texter minskade
+adult-historia-08-q11|En enda orsak kan alltid förklara ett skeende|Enbart aktörers avsikter avgör historien|Samhällets ekonomiska förhållanden saknar betydelse
+# Geography: use alternatives of the same kind and comparable geographic scope.
+adult-geografi-01-q01|Monaco|Liechtenstein|San Marino
+adult-geografi-01-q02|Stora Bält|Lilla Bält|Fehmarn Bält
+adult-geografi-01-q03|Kroatien|Slovakien|Serbien
+adult-geografi-01-q04|Paris|Lissabon|Madrid
+adult-geografi-01-q06|Spanien|Frankrike|Italien
+adult-geografi-01-q07|Danmark|Sverige|Finland
+adult-geografi-01-q08|Joniska havet|Tyrrenska havet|Egeiska havet
+adult-geografi-01-q09|Lettland|Litauen|Finland
+adult-geografi-01-q10|Rhen|Elbe|Wisła
+adult-geografi-01-q11|Storbritannien|Island|Sicilien
+adult-geografi-02-q01|Tigris|Eufrat|Jordanfloden
+adult-geografi-02-q02|Eritrea|Kenya|Somalia
+adult-geografi-02-q03|Mauritius|Seychellerna|Kap Verde|Vilken stor östat skiljs från Moçambique av Moçambiquekanalen?
+adult-geografi-02-q04|Kalahari|Namib|Kongobäckenet
+adult-geografi-02-q05|Algeriet|Tunisien|Mauretanien
+adult-geografi-02-q06|Nordöstra Afrika|Sydöstra Afrika|Centrala Afrika
+adult-geografi-02-q07|Omanbukten|Adenviken|Suezviken
+adult-geografi-02-q08|Ghana|Burkina Faso|Senegal
+adult-geografi-02-q09|Namibia|Botswana|Moçambique
+adult-geografi-02-q10|Beirut|Damaskus|Muskat
+adult-geografi-02-q11|Tanganyikasjön|Malawisjön|Turkanasjön
+adult-geografi-03-q01|Eufrat|Jordanfloden|Indus
+adult-geografi-03-q02|Nepal|Bangladesh|Sri Lanka
+adult-geografi-03-q03|Fiji|Samoa|Tonga
+adult-geografi-03-q04|Hokkaido|Kyushu|Shikoku
+adult-geografi-03-q05|Laos|Kambodja|Thailand
+adult-geografi-03-q06|Japan|Kina|Vietnam
+adult-geografi-03-q07|Persiska viken|Thailandsbukten|Tonkinbukten
+adult-geografi-03-q08|Kazakstan|Kirgizistan|Uzbekistan
+adult-geografi-03-q09|Sumatra|Java|Sulawesi
+adult-geografi-03-q10|Sydney|Melbourne|Brisbane
+adult-geografi-03-q11|Vindhyabergen|Aravallibergen|Satpurabergen
+adult-geografi-04-q02|Paraguay|Argentina|Chile
+adult-geografi-04-q03|Suezkanalen|Kielkanalen|Wellandkanalen
+adult-geografi-04-q04|Jamaica|Hispaniola|Puerto Rico
+adult-geografi-04-q05|USA|Mexiko|Costa Rica
+adult-geografi-04-q07|Peru|Argentina|Brasilien
+adult-geografi-04-q08|Milwaukee|Detroit|Cleveland
+adult-geografi-04-q09|Appalacherna|Ozarkbergen|Laurentiska bergen
+adult-geografi-04-q10|Colombia|Peru|Bolivia
+adult-geografi-04-q11|Baja California|Floridahalvön|Guajirahalvön
+adult-geografi-05-q01|Låg värmekapacitet i vatten|Havets högre reflektion vid alla solvinklar|Havets avsaknad av avdunstning
+adult-geografi-05-q04|Avdunstning|Sublimation|Smältning
+adult-geografi-05-q07|Emissivitet|Luftfuktighet|Värmekapacitet
+adult-geografi-05-q10|Tjäle|Glaciäris|Packis
+adult-geografi-06-q01|Areor|Avstånd i alla riktningar|Skalan över hela kartan
+adult-geografi-06-q02|1 cm motsvarar 50 m|1 cm motsvarar 5 km|1 cm motsvarar 50 km
+adult-geografi-06-q03|Flack terräng|Konstant höjd|En sänka utan nivåskillnad
+adult-geografi-06-q04|Longitud|Höjd över havet|Kartografisk skala
+adult-geografi-06-q05|0° latitud|90° longitud|180° longitud
+adult-geografi-06-q09|Isoterm|Isohyet|Isohips
+adult-geografi-06-q10|Befolkningens medelålder|Befolkningstillväxt|Nettoinflyttning
+adult-geografi-07-q01|Spridning vid en divergent plattgräns|Transform rörelse|Kontinental riftbildning
+adult-geografi-07-q02|Fjord|Ås|U-dal
+adult-geografi-07-q04|Vittring|Sedimentation|Cementering
+adult-geografi-07-q05|Divergent plattgräns|Konvergent plattgräns|Subduktionszon
+adult-geografi-07-q06|Sedimentär bergart|Metamorf bergart|Organisk sedimentär bergart
+adult-geografi-07-q07|Sedimentation|Transport genom rinnande vatten|Transport genom glaciärer
+adult-geografi-07-q09|Moränrygg|Sanddyn|Drumlin
+adult-geografi-08-q04|Fossil resurs|Icke-förnybar resurs|Ändlig mineralresurs
+# General knowledge: analogous people, concepts and definitions.
+adult-allmanbildning-05-q01|Romansk stil|Renässans|Barock
+adult-allmanbildning-05-q02|Gotik|Rokoko|Nyklassicism
+adult-allmanbildning-05-q03|Balk|Pelare|Dragstag
+adult-allmanbildning-05-q04|Ramkonstruktion utan diagonaler|Massiv platta|Bärande skalmur
+adult-allmanbildning-05-q05|Renässans|Funktionalism|Jugend
+adult-allmanbildning-05-q06|De Stijl|Arts and Crafts|Wiener Werkstätte
+adult-allmanbildning-05-q07|Anfang|Fotpunkt|Baslinje
+adult-allmanbildning-05-q09|Låsa samman alla byggdelar utan rörelse|Minska takets spännvidd|Öka väggens egenvikt
+adult-allmanbildning-05-q10|Vägg som enbart delar in rum|Vägg som enbart fungerar som beklädnad|Vägg som enbart skärmar av vind
+adult-allmanbildning-05-q11|Valv som för över tryck till murar|Triangulära stag som bildar ett fackverk|Hängande kablar som bär lasten
+adult-allmanbildning-06-q01|Antonym|Homonym|Hyperonym
+adult-allmanbildning-06-q02|Synonym|Homonym|Hyponym
+adult-allmanbildning-06-q03|Ordens böjning|Satsdelarnas ordning|Ljudens artikulation
+adult-allmanbildning-06-q04|Ett sammansatt ord med helt genomskinlig betydelse|Ett ord med motsatt betydelse|Ett skrivtecken för ett språkljud
+adult-allmanbildning-06-q05|En uttrycklig jämförelse med ”som”|Upprepning av samma inledande ljud|En avsiktlig överdrift
+adult-allmanbildning-06-q06|En neutral uppräkning av fakta|En ordagrann upprepning|En fråga utan påstående
+adult-allmanbildning-06-q07|Upprepning av slutljud|Upprepning av ords betydelser|Växling mellan tempus
+adult-allmanbildning-06-q08|Fonem|Grafem|Stavelse
+adult-allmanbildning-06-q09|Regler för hur ord bildas och böjs|Läran om språkets ljudsystem|Läran om ordens historiska ursprung
+adult-allmanbildning-06-q10|Homonymi|Antonymi|Synonymi
+adult-allmanbildning-06-q11|En texts grammatiska struktur|En texts ordlängd och stavningsregler|En texts muntliga uttal
+adult-allmanbildning-07-q01|Sockermolekyler reagerar utan aminogrupper|Stärkelsekorn tar upp vatten och sväller|Proteiner bildar ett nätverk utan sockerreaktion
+adult-allmanbildning-07-q02|Lösning av ett salt i vatten|Blandning av två gaser|Suspension av fasta partiklar i en vätska
+adult-allmanbildning-07-q03|Karamellisering|Maillardreaktion|Proteindenaturering
+adult-allmanbildning-07-q05|Stärkelsen övergår direkt till gas|Blandningen blir alltid tunnare|Stärkelsen försvinner helt ur vätskan
+adult-allmanbildning-07-q06|Pilaff|Paella|Arancini
+adult-allmanbildning-07-q07|Sött|Surt|Beskt
+adult-allmanbildning-07-q08|Upplösning av chokladen i vatten|Karamellisering av allt socker|Jäsning av chokladmassan
+adult-allmanbildning-07-q09|Långsam tillagning under kokpunkten|Stekning i torr panna|Konservering genom torkning
+adult-allmanbildning-07-q10|Kasein|Kollagen|Myoglobin
+adult-allmanbildning-07-q11|De omvandlar sockret till stärkelse|De ersätter behovet av äggproteiner|De sänker volymen genom att pressa ihop vätskan
+adult-allmanbildning-09-q01|Aristoteles|Epikuros|Herakleitos
+adult-allmanbildning-09-q02|Aristoteles|Sokrates|Epikuros
+adult-allmanbildning-09-q03|Baruch Spinoza|John Locke|Gottfried Wilhelm Leibniz
+adult-allmanbildning-09-q04|Pliktetik|Dygdetik|Naturrättsetik
+adult-allmanbildning-09-q05|Utilitarism|Hedonism|Konsekvensetik
+adult-allmanbildning-09-q06|Halmgubbe|Falsk dikotomi|Cirkelargument
+adult-allmanbildning-09-q07|Att dra slutsatser från för få exempel|Att angripa den som yttrar sig|Att förvränga motståndarens argument
+adult-allmanbildning-09-q08|Att utgå från ett för litet urval|Att förväxla samband med orsak|Att angripa en persons karaktär
+adult-allmanbildning-09-q09|Läran om verklighetens natur|Läran om moral|Läran om skönhet och konst
+adult-allmanbildning-09-q10|Ett påstående måste vara sant för alla tider|Ett påstående har aldrig ifrågasatts|Ett påstående är definitionsmässigt omöjligt att motbevisa
+adult-allmanbildning-09-q11|Slutsatsen måste vara mer sannolik än varje premiss|Alla premisser måste vara empiriskt bevisade|Slutsatsen måste alltid tillföra en ny observation
+adult-allmanbildning-11-q01|Värmland|Hälsingland|Gästrikland
+adult-allmanbildning-11-q02|Malmö|Helsingborg|Halmstad
+adult-allmanbildning-11-q03|Drottningholms slottsområde|Örlogsstaden Karlskrona|Gammelstads kyrkstad
+adult-allmanbildning-11-q04|Borlänge|Avesta|Sala
+adult-allmanbildning-11-q05|Östergötland|Västergötland|Södermanland
+adult-allmanbildning-11-q06|Kungliga Vetenskapsakademien|Karolinska Institutets Nobelförsamling|Norska Nobelkommittén
+adult-allmanbildning-11-q09|Lund|Stockholm|Linköping
+adult-allmanbildning-11-q10|Carl Westman|Ivar Tengbom|Gunnar Asplund
+adult-allmanbildning-11-q11|Halland|Blekinge|Småland
+# Other subjects: conspicuous mismatches (units, formulas, elements, organs and institutions).
+adult-fysik-01-q05|mv|mv²|mv/2
+adult-fysik-01-q06|Kraft delad med hävarm|Massa gånger hastighet|Kraft gånger tid
+adult-fysik-01-q11|kg m/s|kg m²/s²|kg/m³
+adult-fysik-02-q01|Värmeledning|Konvektion|Ljudvågor
+adult-fysik-02-q04|Värmeledning|Strålning|Diffusion av fasta partiklar
+adult-fysik-02-q05|Tillförd energi delad med nyttig energi|Förlorad energi delad med nyttig energi|Nyttig energi delad med förlorad energi
+adult-fysik-02-q08|Konvektion|Strålning|Fasövergång
+adult-fysik-02-q11|Energi|Kraft|Impuls
+adult-fysik-03-q02|U = R/I|U = I/R|U = RI²
+adult-fysik-03-q04|Strömstyrkan i varje gren|Resistansen i varje gren|Effekten i varje gren
+adult-fysik-03-q06|Kondensator|Motstånd|Diod
+adult-fysik-03-q07|Spänning delad med ström|Ström delad med spänning|Spänning gånger ström i kvadrat
+adult-fysik-04-q02|v = f/λ|v = λ/f|v = 1/(fλ)
+adult-fysik-04-q04|Den ökar alltid|Den minskar alltid|Den ändras enligt kvoten mellan mediernas brytningsindex
+adult-fysik-04-q05|Diffraktion|Refraktion|Dispersion
+adult-fysik-04-q06|Interferens|Polarisation|Resonans
+adult-fysik-04-q07|Konvex spegel|Plan spegel|Konvex cylindrisk spegel
+adult-fysik-05-q03|Pascals princip|Bernoullis princip|Boyles lag
+adult-fysik-05-q06|Viskositet|Densitet|Värmekapacitet
+adult-fysik-05-q07|Den har lägre densitet|Den har högre temperatur|Den har lägre viskositet
+adult-fysik-07-q01|Elektromagnetisk repulsion|Starka kärnkraften|Solvindens tryck
+adult-fysik-07-q03|En tidsenhet|En massenhet|En energienhet
+adult-fysik-08-q01|Medelvärde|Median|Typvärde
+adult-fysik-08-q05|Acceleration|Kraft|Effekt
+adult-fysik-08-q06|Arbete|Effekt|Tryck
+adult-kemi-01-q01|Neutronantal|Totalt antal nukleoner|Antal elektronskal
+adult-kemi-01-q02|Protoner och elektroner|Neutroner och elektroner|Enbart protoner
+adult-kemi-01-q03|Proton|Neutron|Alfapartikel
+adult-kemi-01-q06|Koppar|Zink|Tenn
+adult-kemi-01-q07|Kalcium|Kobolt|Kol
+adult-kemi-01-q08|En syreatom med två protoner|Två väteatomer i en molekyl|Två separata oxidjoner
+adult-kemi-01-q09|En vattenmolekyl med tre väteatomer|En vattenmolekyl med tre syreatomer|Tre separata syreatomer
+adult-kemi-03-q06|Kolmonoxid och vatten|Koldioxid och vätgas|Sot och syrgas
+adult-kemi-03-q07|Sönderfallsreaktion|Substitutionsreaktion|Dubbel utbytesreaktion
+adult-kemi-04-q09|pH stiger en enhet|pH sjunker två enheter|pH är oförändrat
+adult-kemi-05-q10|Hypokloritjon|Kloratjon|Perkloratjon
+adult-kemi-06-q02|Hydroxylgrupp|Aminogrupp|Estergrupp
+adult-kemi-06-q07|Karbonylkol|Metylkol|Primärt kol
+adult-kemi-08-q09|Procentuellt utbyte|Reaktionshastighet|Aktiveringsenergi
+adult-biologi-01-q09|Aktiv transport|Endocytos|Exocytos
+adult-biologi-01-q10|Osmos|Faciliterad diffusion|Passiv diffusion
+adult-biologi-01-q11|Meios|Apoptos|Differentiering
+adult-biologi-02-q04|Mitos|Translation|Replikation
+adult-biologi-05-q01|Bronker|Luftstrupe|Struphuvud
+adult-biologi-05-q04|Erytrocyt|Osteocyt|Adipocyt
+adult-biologi-05-q08|Höger kammare|Vänster förmak|Höger förmak
+adult-biologi-05-q09|Njure|Mjälte|Bukspottkörtel
+adult-biologi-06-q03|Flagell|Ribosom|Pilus
+adult-biologi-06-q05|Cytotoxiska T-celler|Neutrofiler|Erytrocyter
+adult-biologi-06-q06|B-celler|Neutrofiler|Eosinofiler
+adult-biologi-06-q09|Bakterier|Protozoer|Mikroskopiska alger
+adult-biologi-06-q11|Aerob cellandning|Fotosyntes|Mjölksyrajäsning
+adult-biologi-07-q04|Rottrådar|Xylemkärl|Floemceller
+adult-biologi-07-q06|DNA|Cellulosa|Kolesterol
+adult-biologi-08-q10|PCR|DNA-sekvensering|Spektrofotometri
+adult-samhallskunskap-01-q01|Direktdemokrati|Federalism|Parlamentarism
+adult-samhallskunskap-01-q04|Presidentialism|Direktdemokrati|Absolut monarki
+adult-samhallskunskap-02-q01|Regeringen|Riksrevisionen|Riksbanken
+adult-samhallskunskap-02-q02|Riksdagen|Högsta domstolen|Riksrevisionen
+adult-samhallskunskap-02-q04|Staten|Kommunerna|EU:s institutioner
+adult-samhallskunskap-02-q05|Regionerna|Länsstyrelserna|EU:s institutioner
+adult-samhallskunskap-05-q01|Generalförsamlingen|Ekonomiska och sociala rådet|Internationella domstolen
+adult-samhallskunskap-05-q02|Europeiska rådet|Europaparlamentet|Europeiska kommissionen
+adult-samhallskunskap-05-q03|Europeiska rådet|Europeiska kommissionen|Europeiska unionens råd
+adult-samhallskunskap-05-q04|Europeiska rådet|Europeiska unionens råd|EU-domstolen
