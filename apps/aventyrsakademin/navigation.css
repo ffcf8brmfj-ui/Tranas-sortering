@@ -1,0 +1,14 @@
+/* Spelvärlden 2.54: foreground lessons, with direct access to optional activities. */
+.academy-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.academy-nav a,.academy-back{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:9px 5px;border:1px solid #536174;border-radius:12px;background:#282f3b;color:#e3eaf5;text-decoration:none;font-weight:650;font-size:.88rem;overflow-wrap:anywhere;line-height:1.3}
+.academy-nav .academy-primary{grid-column:1/-1;min-height:54px;font-size:1.1rem;background:#1f493c;border-color:#76b9a2;color:#eefff1}
+.academy-nav a:focus-visible,.academy-back:focus-visible{outline:3px solid #fde68a;outline-offset:3px}
+.game-world{border-color:#a88b50;background:linear-gradient(145deg,#33302e,#28313d)}
+.game-world h2{color:#ffe0a6}
+.game-world-links{display:grid;gap:8px}
+.game-world-links .league-link{margin:0}
+.academy-back{margin-top:12px}
+.academy-switch{margin:12px 0}
+.league-world{border:1px solid #a88b50;border-radius:15px;margin:12px 0;padding:12px}
+#learningContent,#walletPanel,#repeatPanel,#gameWorld,#leagueGameWorld{scroll-margin-top:12px}
+@media(min-width:650px){.academy-nav{grid-template-columns:2fr repeat(3,minmax(0,1fr))}.academy-nav .academy-primary{grid-column:auto}.game-world-links{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}}
