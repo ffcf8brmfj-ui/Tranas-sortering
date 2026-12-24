@@ -15,11 +15,11 @@ function buildPool(cat,bank,grade){
  const src=new Map(), profile=cat.profiles[String(grade)];
  if(!profile)throw Error('Profil saknas');
  for(const [sid,s] of Object.entries(bank.subjects))for(const b of s.blocks)if(b.grade===grade)for(const q of [...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])])src.set(q.id,{...q,subject:sid,topic:q.topic||b.title});
- for(const q of cat.authored)if(grade===20)src.set(q.id,q);
+ for(const q of cat.authored)if((q.grade??20)===grade)src.set(q.id,q);
  const pool=[];
  for(const [sid,entries] of Object.entries(profile))for(const [id,tier,group] of entries){
   const q=src.get(id);if(!q||q.subject!==sid||q.options?.length!==4||!q.options.includes(q.answer))throw Error('Frågeversionen matchar inte: '+id);
-  pool.push({id,subject:sid,tier,group,question:q.question,options:[...q.options],answer:q.answer,explanation:q.explanation,hint:q.hint||null,topic:q.topic||LABELS[sid],fresh:q.source==='new-authored-2.53'});
+  pool.push({id,subject:sid,tier,group,question:q.question,options:[...q.options],answer:q.answer,explanation:q.explanation,hint:q.hint||null,topic:q.topic||LABELS[sid],fresh:['new-authored-2.53','new-authored-2.55'].includes(q.source)});
  }
  return pool;
 }

@@ -69,6 +69,41 @@ for line in (ROOT/'tools/millionaire-hard-253.txt').read_text().splitlines():
     catalog['authored'].append(q)
     catalog['profiles']['20'][sid].append([qid,tier,hashlib.sha256(q['group'].encode()).hexdigest()[:16]])
 assert len(counts)==30 and set(counts.values())=={4}
+# Verify the exact published 2.53 catalogue before appending 2.55.
+raw=(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+assert hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()=='8f49c88503aa7f30efbf40e8b08613c816b83ba3'
+catalog['revision']='2.55'
+added=collections.Counter()
+# Each authored child question belongs to its own profile, never to the source learning bank.
+for grade in (3,5,6):
+    seen_by_grade={key(q['question']) for s in child['subjects'].values() for b in s['blocks'] if b['grade']==grade for q in b['practiceQuestions']+b['diagnostic']['questions']+b.get('practiceAlternatives',[])}
+    for line in (ROOT/'tools/millionaire-child-255.txt').read_text().splitlines():
+        if not line or line.startswith('#'): continue
+        g,sid,tier,prompt,answer,a,b,c,hint,why=line.split('|')
+        if int(g)!=grade: continue
+        tier=int(tier)
+        assert tier in (4,5) and sid in catalog['profiles'][str(grade)]
+        assert key(prompt) not in seen_by_grade and len(set([answer,a,b,c]))==4 and hint and why,prompt
+        seen_by_grade.add(key(prompt))
+        added[g,sid,tier]+=1
+        qid=f'mil-255-g{g}-{sid}-{tier}-{added[g,sid,tier]:02}'
+        q={'id':qid,'subject':sid,'tier':tier,'grade':grade,'question':prompt,'options':[answer,a,b,c],'answer':answer,'explanation':why,'hint':hint,'group':key(prompt),'source':'new-authored-2.55'}
+        catalog['authored'].append(q)
+        catalog['profiles'][g][sid].append([qid,tier,hashlib.sha256(q['group'].encode()).hexdigest()[:16]])
+for line in (ROOT/'tools/millionaire-hard-255.txt').read_text().splitlines():
+    if not line or line.startswith('#'): continue
+    sid,tier,prompt,answer,a,b,c,hint,why=line.split('|')
+    tier=int(tier)
+    assert tier in (4,5) and sid in catalog['profiles']['20']
+    assert key(prompt) not in seen and len(set([answer,a,b,c]))==4 and hint and why,prompt
+    seen.add(key(prompt))
+    added['20',sid,tier]+=1
+    qid=f"mil-255-{sid}-{tier}-{added['20',sid,tier]:02}"
+    q={'id':qid,'subject':sid,'tier':tier,'grade':20,'question':prompt,'options':[answer,a,b,c],'answer':answer,'explanation':why,'hint':hint,'group':key(prompt),'source':'new-authored-2.55'}
+    catalog['authored'].append(q)
+    catalog['profiles']['20'][sid].append([qid,tier,hashlib.sha256(q['group'].encode()).hexdigest()[:16]])
+assert all(sum(n for (g,s,t),n in added.items() if g==str(grade))==count for grade,count in [(3,10),(5,10),(6,10),(20,40)])
+assert all(added['20',sid,tier]==2 for sid in catalog['profiles']['20'] for tier in (4,5))
 for g,ss in catalog['profiles'].items():
     for s,qs in ss.items():
         cnt=collections.Counter(q[1] for q in qs)

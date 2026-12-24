@@ -35,8 +35,17 @@ const t=E.empty();E.start('adult','mixed',pool,t,rng,1000,true);assert(!E.expire
 const storage=new Map([['aventyrsakademin-block-v1','sentinel'],['aventyrsakademin-adult-v1','sentinel'],['aventyrsakademin-wallet-auth-v1','sentinel']]);const st={getItem:k=>{assert(k.startsWith(E.KEY));return storage.get(k)||null},setItem:(k,v)=>{assert(k.startsWith(E.KEY));storage.set(k,v)}};
 E.save(st,'adult',s);assert.deepEqual(E.read(st,'adult'),s);assert.deepEqual(E.read(st,'9'),E.empty());assert.equal(storage.get('aventyrsakademin-block-v1'),'sentinel');
 assert.deepEqual(E.board([{score:50,lines:2},{score:50,lines:1},{score:50,lines:1},{score:25,lines:0}]).map(x=>x.rank),[1,1,3,4]);
-assert.equal(cat.authored.length,200);assert.equal(new Set(cat.authored.map(q=>q.id)).size,200);
+assert.equal(cat.authored.length,270);assert.equal(new Set(cat.authored.map(q=>q.id)).size,270);
 const recent=cat.authored.filter(q=>q.id.startsWith("mil-253-"));assert.equal(recent.length,120);for(const sid of new Set(recent.map(q=>q.subject)))for(const tier of [3,4,5])assert.equal(recent.filter(q=>q.subject===sid&&q.tier===tier).length,4);
+const added=cat.authored.filter(q=>q.source==='new-authored-2.55');
+assert.equal(added.length,70);
+for(const [id,p] of Object.entries(E.PROFILES)){
+ const authored=added.filter(q=>q.grade===p.grade);
+ assert.equal(authored.length,p.grade===20?40:10);
+ const ids=new Set(pools[id].map(q=>q.id));
+ for(const q of added)assert.equal(ids.has(q.id),q.grade===p.grade);
+}
+for(const sid of Object.keys(cat.profiles['20']))for(const tier of [4,5])assert.equal(added.filter(q=>q.grade===20&&q.subject===sid&&q.tier===tier).length,2);
 const first=E.selectRound(pools.adult,"matte",{},rng);assert(first.slice(5,9).every(q=>q.id.startsWith("mil-253-")));
-const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8');for(const file of ['millionaire.html','millionaire.css?rev=2.52','millionaire.js?rev=2.53','millionaire-engine.js?rev=2.53','millionaire-catalog-v1.json?rev=2.53'])assert(sw.includes("'./"+file+"'"));
+const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8');for(const file of ['millionaire.html','millionaire.css?rev=2.52','millionaire.js?rev=2.55','millionaire-engine.js?rev=2.55','millionaire-catalog-v1.json?rev=2.55'])assert(sw.includes("'./"+file+"'"));
 console.log({rounds,nearTemplateFallbackRounds:dupes,poolCounts:Object.fromEntries(Object.entries(pools).map(([k,v])=>[k,v.length])),newAuthored:cat.authored.length});
