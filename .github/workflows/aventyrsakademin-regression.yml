@@ -35,6 +35,9 @@ jobs:
       - run: node apps/aventyrsakademin/tests/achievements.cjs
       - run: node apps/aventyrsakademin/tests/language-review.cjs
       - run: node apps/aventyrsakademin/tests/mobile.cjs
+      - run: python apps/aventyrsakademin/tools/build-millionaire.py
+      - run: git diff --exit-code -- apps/aventyrsakademin/millionaire-catalog-v1.json
+      - run: node apps/aventyrsakademin/tests/millionaire.cjs
   mobile-browser:
     runs-on: ubuntu-latest
     timeout-minutes: 8
@@ -52,6 +55,7 @@ jobs:
             "$RUNNER_TEMP/aa-browser/node_modules/.bin/playwright" install chromium
           fi
           node apps/aventyrsakademin/tests/mobile-browser.cjs
+          node apps/aventyrsakademin/tests/millionaire-browser.cjs
   mobile-webkit:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
