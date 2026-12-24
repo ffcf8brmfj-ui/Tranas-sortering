@@ -117,3 +117,5 @@ uppskattning; verkligt spelutfall och professionell granskning återstår.
 Oförändrade lagringsnycklar, poängregler, snapshots och lärandebanker.
 Cache v82. Serverns additiva seed tas fram oberoende via
 tools/build-millionaire-255-sql.py, endast vuxenfrågor.
+
+Migration 20261224192950_aventyrsakademin_millionaire_255.sql: tillagd i befintligt projekt. SQL-rollbackprov före/efter godkänt (2.52, 2.53, 2.55), 1 628 vuxenposter och oförändrad veckopool 1 778. RLS aktiv och ingen läsåtkomst för anon/authenticated till privat katalog. Testbranchens kodregression och Chromium godkända i Actions 51652996573; WebKit hoppades över.

@@ -39,6 +39,8 @@ jobs:
       - run: git diff --exit-code -- apps/aventyrsakademin/millionaire-catalog-v1.json
       - run: python apps/aventyrsakademin/tools/audit-millionaire-253.py
       - run: python apps/aventyrsakademin/tools/audit-millionaire-255.py
+      - run: python apps/aventyrsakademin/tools/build-millionaire-255-sql.py
+      - run: cmp apps/aventyrsakademin/tools/millionaire-255-migration-preview.sql apps/aventyrsakademin/supabase/migrations/20261224192950_aventyrsakademin_millionaire_255.sql
       - run: node apps/aventyrsakademin/tests/millionaire.cjs
   mobile-browser:
     runs-on: ubuntu-latest
