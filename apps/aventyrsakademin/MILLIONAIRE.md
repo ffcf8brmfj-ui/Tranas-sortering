@@ -73,3 +73,31 @@ poängsäkring, delad placering, lokal isolering.
 livlinor, reload, paus, offline. Körs i GitHub Actions. Lokala tester av
 ordinarie vuxen- och barnregression godkända. Fysisk iPhone/Android/Safari
 och professionell innehållsgranskning återstår.
+
+## 2.53 – Breddad vuxenbank
+120 nyskrivna vuxenfrågor, exakt fyra per ämne på vart och ett av steg
+3, 4 och 5 (fråga 6–15). 200 nyförfattade frågor totalt och 1 588
+tillgängliga vuxenposter. Barnens 4 130 profilposter är oförändrade.
+Åtta nyförfattade alternativ per ämne på respektive steg 4 och 5,
+jämfört med fyra tidigare. Nya osedda 2.53-frågor prioriteras vid
+lika historik. Förväntad vilja: mer tillämpning, nära distraktorer
+och mindre återanvändning. Svårighet behöver fortsätta kalibreras
+i verkligt spel; professionell granskning återstår.
+
+Frågeunderlag: tools/millionaire-hard-253.txt. Generatorn verifierar
+exakt Git-blob 2.52 före tillägget. Alla gamla ID:n, tier-värden,
+facit, frågor och snapshots bevaras. Automatisk exakt textdubblettkontroll
+mot vuxenbanken och 2.52 samt separat likhetskontroll (det närmaste
+oxidationstalsparet ersattes med ett neutralisationsproblem).
+35 kvantitativa/logiska facit kontrolleras av tools/audit-millionaire-253.py.
+Punktvis källkontroll:
+- Jacob Lawrence, The Migration Series: https://www.moma.org/calendar/exhibitions/444
+- Subsidiaritetsprincipen: https://eur-lex.europa.eu/eli/treaty/teu_2016/art_5/oj/eng
+
+Additiv migration 20261224171341_aventyrsakademin_millionaire_253.sql
+lägger endast till 120 poster i aa_league.millionaire_catalog.
+SQL-test i rollback verifierar att både 2.52- och 2.53-kvitton fungerar,
+att engångsstjärnor inte dubbelregistreras, att privata tabeller fortsatt
+är spärrade och att ordinarie kataloger och veckopool är oförändrade.
+Det äldre SQL-testets katalogantal gäller endast 2.52.
+Cache v80, ordinarie frågebanksrevisioner och progression oförändrade.

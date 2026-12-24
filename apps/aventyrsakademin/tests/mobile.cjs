@@ -9,7 +9,7 @@ for(const f of ['index.html','spargris-konto.html','spargris-test.html']){
  assert(s.indexOf('href="./mobile.css?rev=2.48"')>s.indexOf('</style>'),f+' loads overrides after inline style');
  assert(!s.includes('user-scalable=no')&&!s.includes('maximum-scale=1'),f+' keeps pinch zoom');
 }
-assert(sw.includes("'aventyrsakademin-v79'"));
+assert(sw.includes("'aventyrsakademin-v80'"));
 assert(sw.includes("'./mobile.css?rev=2.48'"));
 assert(sw.includes("'./question-bank-teacher-review-v1.json?rev=2.46'"));
 assert(sw.includes("'./adult-question-bank-v1.json?rev=2.51'"));

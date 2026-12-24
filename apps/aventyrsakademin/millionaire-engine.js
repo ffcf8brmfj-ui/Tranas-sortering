@@ -19,7 +19,7 @@ function buildPool(cat,bank,grade){
  const pool=[];
  for(const [sid,entries] of Object.entries(profile))for(const [id,tier,group] of entries){
   const q=src.get(id);if(!q||q.subject!==sid||q.options?.length!==4||!q.options.includes(q.answer))throw Error('Frågeversionen matchar inte: '+id);
-  pool.push({id,subject:sid,tier,group,question:q.question,options:[...q.options],answer:q.answer,explanation:q.explanation,hint:q.hint||null,topic:q.topic||LABELS[sid]});
+  pool.push({id,subject:sid,tier,group,question:q.question,options:[...q.options],answer:q.answer,explanation:q.explanation,hint:q.hint||null,topic:q.topic||LABELS[sid],fresh:q.source==='new-authored-2.53'});
  }
  return pool;
 }
@@ -27,7 +27,7 @@ function snapshot(q,rng){return {...q,options:shuffle(q.options,rng)}}
 function ranked(pool,seen,rng,now){
  return shuffle(pool,rng).sort((a,b)=>{
   const rank=q=>{const s=seen[q.id];if(!s)return 0;return s.wrong&&now-s.at>=86400000?1:2};
-  return rank(a)-rank(b)||(seen[a.id]?.at||0)-(seen[b.id]?.at||0);
+  return rank(a)-rank(b)||(rank(a)===0?Number(b.fresh)-Number(a.fresh):0)||(seen[a.id]?.at||0)-(seen[b.id]?.at||0);
  });
 }
 function selectRound(pool,mode,seen={},rng=Math.random,now=Date.now()){

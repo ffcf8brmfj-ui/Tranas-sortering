@@ -48,6 +48,27 @@ for line in (ROOT/'tools/millionaire-hard-252.txt').read_text().splitlines():
     q={'id':qid,'subject':sid,'tier':tier,'question':prompt,'options':[answer,a,b,c],'answer':answer,'explanation':why,'hint':hint,'group':key(prompt),'source':'new-authored-2.52'}
     catalog['authored'].append(q)
     catalog['profiles']['20'][sid].append([qid,tier,hashlib.sha256(q['group'].encode()).hexdigest()[:16]])
+# Freeze the exact 2.52 catalog before adding a new layer. Old snapshots and
+# server tier assignments must remain valid.
+old=json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n'
+raw=old.encode()
+assert hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()=='995f8d012696eebf2984221928c76610f3abf39f'
+catalog['revision']='2.53'
+counts=collections.Counter()
+seen={key(q['question']) for s in adult['subjects'].values() for b in s['blocks'] for q in b['practiceQuestions']+b['diagnostic']['questions']+b.get('practiceAlternatives',[])}
+seen.update(key(q['question']) for q in catalog['authored'])
+for line in (ROOT/'tools/millionaire-hard-253.txt').read_text().splitlines():
+    if not line or line.startswith('#'): continue
+    sid,tier,prompt,answer,a,b,c,hint,why=line.split('|')
+    tier=int(tier); counts[sid,tier]+=1
+    qid=f'mil-253-{sid}-{tier}-{counts[sid,tier]:02}'
+    assert len(set([answer,a,b,c]))==4 and hint and why and tier in (3,4,5)
+    assert key(prompt) not in seen,prompt
+    seen.add(key(prompt))
+    q={'id':qid,'subject':sid,'tier':tier,'question':prompt,'options':[answer,a,b,c],'answer':answer,'explanation':why,'hint':hint,'group':key(prompt),'source':'new-authored-2.53'}
+    catalog['authored'].append(q)
+    catalog['profiles']['20'][sid].append([qid,tier,hashlib.sha256(q['group'].encode()).hexdigest()[:16]])
+assert len(counts)==30 and set(counts.values())=={4}
 for g,ss in catalog['profiles'].items():
     for s,qs in ss.items():
         cnt=collections.Counter(q[1] for q in qs)
