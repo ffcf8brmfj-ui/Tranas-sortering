@@ -101,3 +101,19 @@ att engångsstjärnor inte dubbelregistreras, att privata tabeller fortsatt
 är spärrade och att ordinarie kataloger och veckopool är oförändrade.
 Det äldre SQL-testets katalogantal gäller endast 2.52.
 Cache v80, ordinarie frågebanksrevisioner och progression oförändrade.
+
+## 2.55 – Fördjupning
+70 nya spelunika frågor: 40 vuxna (två per ämne på vardera steg 4 och 5)
+och 10 per barnprofil (3, 5, 6). Vuxenpool 1 628; barnpooler 1 443,
+1 434, 1 283; 5 788 profilposter totalt, 270 särskilt författade frågor.
+Det långsiktiga målet om 1 900 nya är inte uppnått. Separata barnfrågor
+är endast för miljonärspelet, inte nya lärandefrågor eller diagnoser.
+Tidigare 5 718 katalogposter och 200 originalfrågor är byteverifierade
+innan tillägget. Nya frågor sparas i tools/millionaire-hard-255.txt
+och tools/millionaire-child-255.txt. Facit, exakt dubblettkontroll,
+tokenlikhet mot befintliga ämnesfrågor (granskade träffar) och
+22 oberoende räkne-/logikkontroller. Svårighet är en redaktionell
+uppskattning; verkligt spelutfall och professionell granskning återstår.
+Oförändrade lagringsnycklar, poängregler, snapshots och lärandebanker.
+Cache v82. Serverns additiva seed tas fram oberoende via
+tools/build-millionaire-255-sql.py, endast vuxenfrågor.

@@ -78,7 +78,7 @@ async function connect(){
 async function init(){
  try{
   $('back').href=league?'./?mode=adult&league=1':profile==='adult'?'./?mode=adult':'./';
-  const [cat,a,c]=await Promise.all([json('./millionaire-catalog-v1.json?rev=2.53'),json('./adult-question-bank-v1.json?rev=2.51'),json('./question-bank-teacher-review-v1.json?rev=2.46')]);
+  const [cat,a,c]=await Promise.all([json('./millionaire-catalog-v1.json?rev=2.55'),json('./adult-question-bank-v1.json?rev=2.51'),json('./question-bank-teacher-review-v1.json?rev=2.46')]);
   catalog=cat;for(const [id,p] of Object.entries(E.PROFILES))pools[id]=E.buildPool(cat,p.grade===20?a:c,p.grade);
   if(league){profile='adult';cloud=await connect()}
   selectProfile(profile);if(state.round&&!state.round.done){paused=false;E.expire(state);save();render()}else if(state.round?.done&&league&&!state.round.submitted)result();
