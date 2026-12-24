@@ -1,0 +1,3130 @@
+{
+  "schemaVersion": 1,
+  "status": "unpublished-recovery-draft-not-for-import",
+  "date": "2026-12-24",
+  "baseMainCommit": "37561afae15fd76d12609927a235e8f413f1c6f7",
+  "sourceNote": "Question records are quoted excerpts retrieved by targeted searches of earlier conversation, not independently verified against a raw conversation export. No new questions or missing text generated. Original draft IDs retained. Latest retrieved timestamp preferred; search excerpts may be inaccurate or incomplete; see review notes. Content not fact-checked or approved for publication.",
+  "adult": {
+    "expectedCount": 612,
+    "recoveredCount": 166,
+    "missingCount": 446,
+    "countBySubject": {
+      "MAT": {
+        "expected": 56,
+        "recovered": 9,
+        "missing": 47
+      },
+      "LOG": {
+        "expected": 56,
+        "recovered": 5,
+        "missing": 51
+      },
+      "ENG": {
+        "expected": 88,
+        "recovered": 19,
+        "missing": 69
+      },
+      "ALL": {
+        "expected": 88,
+        "recovered": 18,
+        "missing": 70
+      },
+      "GEO": {
+        "expected": 54,
+        "recovered": 17,
+        "missing": 37
+      },
+      "HIS": {
+        "expected": 54,
+        "recovered": 19,
+        "missing": 35
+      },
+      "FYS": {
+        "expected": 54,
+        "recovered": 20,
+        "missing": 34
+      },
+      "KEM": {
+        "expected": 54,
+        "recovered": 18,
+        "missing": 36
+      },
+      "BIO": {
+        "expected": 54,
+        "recovered": 20,
+        "missing": 34
+      },
+      "SAM": {
+        "expected": 54,
+        "recovered": 21,
+        "missing": 33
+      }
+    },
+    "missingIds": [
+      "MAT-001",
+      "MAT-002",
+      "MAT-003",
+      "MAT-005",
+      "MAT-006",
+      "MAT-007",
+      "MAT-008",
+      "MAT-009",
+      "MAT-010",
+      "MAT-012",
+      "MAT-013",
+      "MAT-014",
+      "MAT-016",
+      "MAT-017",
+      "MAT-018",
+      "MAT-019",
+      "MAT-021",
+      "MAT-022",
+      "MAT-023",
+      "MAT-024",
+      "MAT-025",
+      "MAT-026",
+      "MAT-027",
+      "MAT-029",
+      "MAT-031",
+      "MAT-032",
+      "MAT-033",
+      "MAT-034",
+      "MAT-035",
+      "MAT-036",
+      "MAT-037",
+      "MAT-038",
+      "MAT-039",
+      "MAT-040",
+      "MAT-042",
+      "MAT-043",
+      "MAT-044",
+      "MAT-045",
+      "MAT-047",
+      "MAT-048",
+      "MAT-049",
+      "MAT-050",
+      "MAT-051",
+      "MAT-053",
+      "MAT-054",
+      "MAT-055",
+      "MAT-056",
+      "LOG-001",
+      "LOG-002",
+      "LOG-003",
+      "LOG-004",
+      "LOG-005",
+      "LOG-006",
+      "LOG-007",
+      "LOG-008",
+      "LOG-009",
+      "LOG-010",
+      "LOG-011",
+      "LOG-012",
+      "LOG-013",
+      "LOG-014",
+      "LOG-015",
+      "LOG-016",
+      "LOG-017",
+      "LOG-019",
+      "LOG-020",
+      "LOG-021",
+      "LOG-022",
+      "LOG-023",
+      "LOG-024",
+      "LOG-025",
+      "LOG-026",
+      "LOG-027",
+      "LOG-028",
+      "LOG-029",
+      "LOG-030",
+      "LOG-031",
+      "LOG-034",
+      "LOG-035",
+      "LOG-036",
+      "LOG-037",
+      "LOG-038",
+      "LOG-039",
+      "LOG-040",
+      "LOG-041",
+      "LOG-042",
+      "LOG-043",
+      "LOG-044",
+      "LOG-045",
+      "LOG-047",
+      "LOG-048",
+      "LOG-049",
+      "LOG-050",
+      "LOG-051",
+      "LOG-052",
+      "LOG-053",
+      "LOG-054",
+      "LOG-055",
+      "ENG-002",
+      "ENG-003",
+      "ENG-004",
+      "ENG-005",
+      "ENG-006",
+      "ENG-007",
+      "ENG-008",
+      "ENG-009",
+      "ENG-010",
+      "ENG-011",
+      "ENG-012",
+      "ENG-013",
+      "ENG-014",
+      "ENG-015",
+      "ENG-017",
+      "ENG-018",
+      "ENG-019",
+      "ENG-020",
+      "ENG-021",
+      "ENG-022",
+      "ENG-023",
+      "ENG-024",
+      "ENG-026",
+      "ENG-027",
+      "ENG-029",
+      "ENG-031",
+      "ENG-032",
+      "ENG-033",
+      "ENG-035",
+      "ENG-037",
+      "ENG-038",
+      "ENG-040",
+      "ENG-041",
+      "ENG-043",
+      "ENG-044",
+      "ENG-046",
+      "ENG-048",
+      "ENG-051",
+      "ENG-052",
+      "ENG-053",
+      "ENG-054",
+      "ENG-055",
+      "ENG-056",
+      "ENG-057",
+      "ENG-058",
+      "ENG-059",
+      "ENG-060",
+      "ENG-062",
+      "ENG-064",
+      "ENG-065",
+      "ENG-066",
+      "ENG-067",
+      "ENG-068",
+      "ENG-069",
+      "ENG-070",
+      "ENG-072",
+      "ENG-073",
+      "ENG-074",
+      "ENG-075",
+      "ENG-076",
+      "ENG-077",
+      "ENG-078",
+      "ENG-079",
+      "ENG-081",
+      "ENG-082",
+      "ENG-084",
+      "ENG-085",
+      "ENG-086",
+      "ENG-087",
+      "ALL-001",
+      "ALL-002",
+      "ALL-003",
+      "ALL-004",
+      "ALL-005",
+      "ALL-006",
+      "ALL-008",
+      "ALL-010",
+      "ALL-011",
+      "ALL-012",
+      "ALL-014",
+      "ALL-015",
+      "ALL-016",
+      "ALL-019",
+      "ALL-020",
+      "ALL-021",
+      "ALL-022",
+      "ALL-024",
+      "ALL-025",
+      "ALL-026",
+      "ALL-027",
+      "ALL-030",
+      "ALL-031",
+      "ALL-032",
+      "ALL-033",
+      "ALL-034",
+      "ALL-036",
+      "ALL-038",
+      "ALL-040",
+      "ALL-042",
+      "ALL-044",
+      "ALL-045",
+      "ALL-046",
+      "ALL-047",
+      "ALL-048",
+      "ALL-049",
+      "ALL-051",
+      "ALL-052",
+      "ALL-053",
+      "ALL-054",
+      "ALL-055",
+      "ALL-056",
+      "ALL-057",
+      "ALL-058",
+      "ALL-059",
+      "ALL-060",
+      "ALL-061",
+      "ALL-062",
+      "ALL-063",
+      "ALL-064",
+      "ALL-065",
+      "ALL-066",
+      "ALL-068",
+      "ALL-070",
+      "ALL-071",
+      "ALL-072",
+      "ALL-073",
+      "ALL-074",
+      "ALL-075",
+      "ALL-076",
+      "ALL-077",
+      "ALL-078",
+      "ALL-079",
+      "ALL-080",
+      "ALL-081",
+      "ALL-082",
+      "ALL-083",
+      "ALL-086",
+      "ALL-087",
+      "ALL-088",
+      "GEO-001",
+      "GEO-002",
+      "GEO-003",
+      "GEO-004",
+      "GEO-005",
+      "GEO-006",
+      "GEO-007",
+      "GEO-008",
+      "GEO-009",
+      "GEO-010",
+      "GEO-011",
+      "GEO-012",
+      "GEO-013",
+      "GEO-014",
+      "GEO-016",
+      "GEO-018",
+      "GEO-021",
+      "GEO-022",
+      "GEO-023",
+      "GEO-026",
+      "GEO-027",
+      "GEO-029",
+      "GEO-031",
+      "GEO-032",
+      "GEO-034",
+      "GEO-036",
+      "GEO-037",
+      "GEO-040",
+      "GEO-041",
+      "GEO-044",
+      "GEO-045",
+      "GEO-046",
+      "GEO-047",
+      "GEO-049",
+      "GEO-050",
+      "GEO-053",
+      "GEO-054",
+      "HIS-002",
+      "HIS-005",
+      "HIS-006",
+      "HIS-009",
+      "HIS-011",
+      "HIS-013",
+      "HIS-017",
+      "HIS-019",
+      "HIS-020",
+      "HIS-022",
+      "HIS-023",
+      "HIS-024",
+      "HIS-025",
+      "HIS-027",
+      "HIS-029",
+      "HIS-031",
+      "HIS-032",
+      "HIS-033",
+      "HIS-034",
+      "HIS-035",
+      "HIS-036",
+      "HIS-038",
+      "HIS-039",
+      "HIS-040",
+      "HIS-041",
+      "HIS-042",
+      "HIS-043",
+      "HIS-044",
+      "HIS-046",
+      "HIS-047",
+      "HIS-048",
+      "HIS-049",
+      "HIS-050",
+      "HIS-052",
+      "HIS-053",
+      "FYS-004",
+      "FYS-006",
+      "FYS-007",
+      "FYS-009",
+      "FYS-014",
+      "FYS-015",
+      "FYS-016",
+      "FYS-019",
+      "FYS-021",
+      "FYS-023",
+      "FYS-024",
+      "FYS-026",
+      "FYS-028",
+      "FYS-029",
+      "FYS-032",
+      "FYS-033",
+      "FYS-034",
+      "FYS-035",
+      "FYS-036",
+      "FYS-038",
+      "FYS-039",
+      "FYS-040",
+      "FYS-041",
+      "FYS-042",
+      "FYS-043",
+      "FYS-045",
+      "FYS-046",
+      "FYS-047",
+      "FYS-048",
+      "FYS-050",
+      "FYS-051",
+      "FYS-052",
+      "FYS-053",
+      "FYS-054",
+      "KEM-001",
+      "KEM-002",
+      "KEM-003",
+      "KEM-004",
+      "KEM-006",
+      "KEM-008",
+      "KEM-011",
+      "KEM-014",
+      "KEM-016",
+      "KEM-017",
+      "KEM-020",
+      "KEM-022",
+      "KEM-023",
+      "KEM-024",
+      "KEM-027",
+      "KEM-028",
+      "KEM-030",
+      "KEM-031",
+      "KEM-033",
+      "KEM-035",
+      "KEM-036",
+      "KEM-038",
+      "KEM-039",
+      "KEM-040",
+      "KEM-041",
+      "KEM-042",
+      "KEM-043",
+      "KEM-044",
+      "KEM-045",
+      "KEM-046",
+      "KEM-048",
+      "KEM-049",
+      "KEM-051",
+      "KEM-052",
+      "KEM-053",
+      "KEM-054",
+      "BIO-001",
+      "BIO-002",
+      "BIO-003",
+      "BIO-004",
+      "BIO-007",
+      "BIO-008",
+      "BIO-010",
+      "BIO-013",
+      "BIO-015",
+      "BIO-017",
+      "BIO-019",
+      "BIO-021",
+      "BIO-022",
+      "BIO-023",
+      "BIO-025",
+      "BIO-026",
+      "BIO-029",
+      "BIO-031",
+      "BIO-033",
+      "BIO-035",
+      "BIO-036",
+      "BIO-037",
+      "BIO-038",
+      "BIO-040",
+      "BIO-041",
+      "BIO-042",
+      "BIO-045",
+      "BIO-046",
+      "BIO-047",
+      "BIO-049",
+      "BIO-050",
+      "BIO-051",
+      "BIO-052",
+      "BIO-053",
+      "SAM-002",
+      "SAM-005",
+      "SAM-009",
+      "SAM-010",
+      "SAM-012",
+      "SAM-014",
+      "SAM-015",
+      "SAM-017",
+      "SAM-019",
+      "SAM-022",
+      "SAM-023",
+      "SAM-024",
+      "SAM-025",
+      "SAM-029",
+      "SAM-030",
+      "SAM-032",
+      "SAM-033",
+      "SAM-034",
+      "SAM-036",
+      "SAM-038",
+      "SAM-039",
+      "SAM-040",
+      "SAM-042",
+      "SAM-043",
+      "SAM-044",
+      "SAM-045",
+      "SAM-046",
+      "SAM-048",
+      "SAM-049",
+      "SAM-050",
+      "SAM-051",
+      "SAM-052",
+      "SAM-053"
+    ],
+    "questions": [
+      {
+        "id": "ALL-007",
+        "difficulty": "Svår",
+        "question": "En konstnär applicerar vattenbaserade pigment direkt på fuktig kalkputs. Vilken teknik används?",
+        "options": [
+          "Temperamåleri",
+          "Freskomåleri",
+          "Enkaustik",
+          "Gouache"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vid äkta freskomåleri binds pigmenten när kalkputsen härdar.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-009",
+        "difficulty": "Svår",
+        "question": "Upphovsrätten till ett litterärt originalverk har löpt ut. Vilken slutsats är normalt korrekt?",
+        "options": [
+          "Alla moderna översättningar är automatiskt fria",
+          "Alla filmatiseringar är automatiskt fria",
+          "Ingen får sälja nya utgåvor",
+          "Originalverket får normalt återges utan upphovsrättsligt tillstånd"
+        ],
+        "correctIndex": 3,
+        "explanation": "Moderna bearbetningar kan fortfarande ha eget upphovsrättsligt skydd.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-013",
+        "difficulty": "Svår",
+        "question": "Tre självständiga melodiska stämmor klingar samtidigt i ett musikstycke. Vilket begrepp beskriver främst denna musikaliska textur?",
+        "options": [
+          "Polyfoni",
+          "Homofoni",
+          "Monofoni",
+          "Unison sång"
+        ],
+        "correctIndex": 0,
+        "explanation": "Polyfoni innebär flera självständiga samtidiga stämmor.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-017",
+        "difficulty": "Svår",
+        "question": "Ett musikstycke spelas i 120 fjärdedelsslag per minut. Hur länge varar en takt i fyrfjärdedelstakt?",
+        "options": [
+          "1 sekund",
+          "1,5 sekunder",
+          "2 sekunder",
+          "2,5 sekunder"
+        ],
+        "correctIndex": 2,
+        "explanation": "Fyra slag med två slag per sekund ger två sekunder.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-018",
+        "difficulty": "Svår",
+        "question": "En berättare beskriver sig själv som ärlig, men handlingen avslöjar återkommande motsägelser i berättelsen. Vilket litterärt grepp används?",
+        "options": [
+          "Allvetande berättare",
+          "Opålitlig berättare",
+          "Objektiv berättare",
+          "Ramberättelse"
+        ],
+        "correctIndex": 1,
+        "explanation": "Läsaren får anledning att ifrågasätta berättarens trovärdighet.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-023",
+        "difficulty": "Svår",
+        "question": "Pasta ska tillagas al dente och därefter färdigställas i varm sås. När bör den normalt tas ur kokvattnet?",
+        "options": [
+          "När den är helt mjuk",
+          "När stärkelsen börjar lösas upp kraftigt",
+          "När den fortfarande är hård och okokt",
+          "Strax innan önskad slutlig konsistens"
+        ],
+        "correctIndex": 3,
+        "explanation": "Pastan fortsätter tillagas i såsen.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-028",
+        "difficulty": "Avancerad",
+        "question": "En forskare hävdar att en teori är vetenskaplig endast om tänkbara observationer skulle kunna motbevisa den. Vilken filosof förknippas med detta kriterium?",
+        "options": [
+          "Karl Popper",
+          "Thomas Kuhn",
+          "David Hume",
+          "Bertrand Russell"
+        ],
+        "correctIndex": 0,
+        "explanation": "Popper betonade falsifierbarhet.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-029",
+        "difficulty": "Svår",
+        "question": "Ett pajskal ska förgräddas utan fyllning. Varför används ofta pajvikter?",
+        "options": [
+          "För att höja degens jäskraft",
+          "För att öka degens vattenhalt",
+          "För att motverka att botten reser sig",
+          "För att förhindra all färgning"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vikterna håller degen på plats.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-035",
+        "difficulty": "Svår",
+        "question": "Majonnäs skär sig när oljan tillsätts för snabbt. Vilken fysikalisk struktur har destabiliserats?",
+        "options": [
+          "En suspension av fasta partiklar",
+          "En emulsion",
+          "En gaslösning",
+          "En kristallstruktur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Majonnäs är en emulsion där oljedroppar fördelas i en vattenfas.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-037",
+        "difficulty": "Svår",
+        "question": "En musikalisk accent placeras återkommande mellan de normalt betonade taktslagen. Vilket begrepp beskriver detta?",
+        "options": [
+          "Fermat",
+          "Rubato",
+          "Legato",
+          "Synkopering"
+        ],
+        "correctIndex": 3,
+        "explanation": "Synkopering förskjuter den förväntade rytmiska betoningen.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-039",
+        "difficulty": "Svår",
+        "question": "Vilken retorisk figur används i uttrycket mindre är mer?",
+        "options": [
+          "Paradox",
+          "Hyperbol",
+          "Anafor",
+          "Metonymi"
+        ],
+        "correctIndex": 0,
+        "explanation": "En skenbar motsägelse uttrycker en möjlig djupare sanning.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-041",
+        "difficulty": "Svår",
+        "question": "Efter stekning tillsätts vin i pannan för att lösa upp brynta smakämnen från botten. Vilken teknik används?",
+        "options": [
+          "Reducering",
+          "Konfitering",
+          "Deglasering",
+          "Blanchering"
+        ],
+        "correctIndex": 2,
+        "explanation": "Deglasering löser upp smakrika stekrester.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-043",
+        "difficulty": "Avancerad",
+        "question": "En kompositör kombinerar självständiga melodier enligt regler för deras melodiska och harmoniska samspel. Vilken kompositionsteknik används?",
+        "options": [
+          "Orkestrering",
+          "Kontrapunkt",
+          "Transponering",
+          "Harmonisering av en ensam melodistämma"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kontrapunkt behandlar samspelet mellan självständiga stämmor.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-050",
+        "difficulty": "Avancerad",
+        "question": "Personer ska utforma samhällets grundläggande regler utan att veta vilken position de själva kommer att få. Vilken filosof förknippas med detta tankeexperiment?",
+        "options": [
+          "Robert Nozick",
+          "Jeremy Bentham",
+          "Friedrich Hayek",
+          "John Rawls"
+        ],
+        "correctIndex": 3,
+        "explanation": "Rawls använder okunnighetens slöja för att diskutera rättvisa.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-067",
+        "difficulty": "Svår",
+        "question": "Choklad får en matt yta och dåliga brytegenskaper efter okontrollerad avsvalning. Vilken process bör förbättras?",
+        "options": [
+          "Temperering",
+          "Karamellisering",
+          "Emulgering",
+          "Pastörisering"
+        ],
+        "correctIndex": 0,
+        "explanation": "Temperering styr kakaosmörets kristallstruktur.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-069",
+        "difficulty": "Svår",
+        "question": "En orkester ska spela med oförändrat tempo men gradvis lägre ljudstyrka. Vilken instruktion är lämplig?",
+        "options": [
+          "Ritardando",
+          "Accelerando",
+          "Diminuendo",
+          "Crescendo"
+        ],
+        "correctIndex": 2,
+        "explanation": "Diminuendo förändrar dynamiken, inte tempot.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-084",
+        "difficulty": "Avancerad",
+        "question": "En moralisk bedömning utgår från vilken handling som sammantaget skapar störst överskott av välbefinnande över lidande. Vilken etisk teori ligger närmast?",
+        "options": [
+          "Pliktetik",
+          "Klassisk utilitarism",
+          "Dygdetik",
+          "Kontraktualism"
+        ],
+        "correctIndex": 1,
+        "explanation": "Klassisk utilitarism bedömer handlingar efter deras samlade konsekvenser.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ALL-085",
+        "difficulty": "Svår",
+        "question": "En historisk roman som utspelar sig år 1500 beskriver en person som läser en tryckt dagstidning från 1700-talet. Vilken typ av fel är detta?",
+        "options": [
+          "Allegori",
+          "Anakolut",
+          "Analeps",
+          "Anakronism"
+        ],
+        "correctIndex": 3,
+        "explanation": "Föremålet har placerats i fel historisk tidsperiod.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "BIO-005",
+        "difficulty": "Avancerad",
+        "question": "En skada på glomerulus filtrationsbarriär gör att större proteiner passerar lättare. Vilken förändring är mest sannolik?",
+        "options": [
+          "Minskad proteinhalt i urinen",
+          "Ökad glukosproduktion i njuren",
+          "Minskad filtration av samtliga små molekyler",
+          "Ökad proteinhalt i urinen"
+        ],
+        "correctIndex": 3,
+        "explanation": "Filtrationsbarriären begränsar normalt passage av större plasmaproteiner.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-006",
+        "difficulty": "Svår",
+        "question": "Två gener ligger mycket nära varandra på samma kromosom. Hur påverkar detta normalt deras nedärvning?",
+        "options": [
+          "De ärvs alltid oberoende",
+          "De ärvs oftare tillsammans",
+          "De muterar alltid samtidigt",
+          "De uttrycks alltid i samma vävnad"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kort avstånd minskar sannolikheten för överkorsning mellan generna.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-009",
+        "difficulty": "Avancerad",
+        "question": "En arbetande muskel producerar mer koldioxid och får lägre lokalt pH. Vilken effekt uppstår genom Bohreffekten?",
+        "options": [
+          "Hemoglobin avger lättare syre",
+          "Hemoglobin binder syre starkare",
+          "Hemoglobinets koncentration ökar omedelbart",
+          "Syrets löslighet i blodet fördubblas"
+        ],
+        "correctIndex": 0,
+        "explanation": "Lägre pH minskar hemoglobinets syreaffinitet.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-011",
+        "difficulty": "Svår",
+        "question": "En fågelpopulation lever i en miljö med huvudsakligen mycket små och mycket stora frön. Fåglar med mellanstora näbbar missgynnas. Vilken typ av urval beskrivs?",
+        "options": [
+          "Stabiliserande urval",
+          "Riktat urval",
+          "Disruptivt urval",
+          "Frekvensoberoende genetisk drift"
+        ],
+        "correctIndex": 2,
+        "explanation": "Båda ytterligheterna gynnas framför mellanformen.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-012",
+        "difficulty": "Avancerad",
+        "question": "Mitokondriernas innermembran blir genomsläppligt för protoner. Vilken direkt effekt får detta på oxidativ fosforylering?",
+        "options": [
+          "ATP-produktionen ökar proportionellt",
+          "Elektrontransporten producerar mer glukos",
+          "Syre ersätts av koldioxid som elektronacceptor",
+          "ATP-produktionen försämras när protongradienten minskar"
+        ],
+        "correctIndex": 3,
+        "explanation": "ATP-syntas behöver en elektrokemisk protongradient.",
+        "sourceTimestamp": "2026-12-24T15:16:38Z"
+      },
+      {
+        "id": "BIO-014",
+        "difficulty": "Svår",
+        "question": "Två heterozygota föräldrar Aa får avkomma. Sannolikhet för aa vid enkel mendelsk nedärvning?",
+        "options": [
+          "25 procent",
+          "50 procent",
+          "75 procent",
+          "12,5 procent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Korsningsschemat ger AA, Aa, Aa och aa.",
+        "sourceTimestamp": "2026-12-24T15:16:38Z"
+      },
+      {
+        "id": "BIO-016",
+        "difficulty": "Svår",
+        "question": "En nukleotid försvinner tidigt i den kodande delen av en gen. Vilken konsekvens är mest sannolik?",
+        "options": [
+          "Endast en aminosyra förändras",
+          "Samtliga kromosomer fördubblas",
+          "Läsramen förskjuts nedströms mutationen",
+          "Genens transkription ökar alltid"
+        ],
+        "correctIndex": 2,
+        "explanation": "En deletion som inte är delbar med tre kan förändra läsramen.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-018",
+        "difficulty": "Svår",
+        "question": "Syrehalten i vattenmättad jord sjunker kraftigt. Vilken kväveprocess gynnas ofta under sådana förhållanden?",
+        "options": [
+          "Denitrifikation",
+          "Nitrifikation",
+          "Aerob ammoniumoxidation",
+          "Oxidation av nitrit till nitrat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Denitrifierande mikroorganismer kan använda nitrat vid syrebrist.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-020",
+        "difficulty": "Avancerad",
+        "question": "En naturkatastrof reducerar en stor population till ett fåtal slumpmässigt överlevande individer. Vilken genetisk konsekvens är särskilt sannolik?",
+        "options": [
+          "Ökad genetisk variation genom genflöde",
+          "Oförändrade allelfrekvenser",
+          "Omedelbar reproduktiv isolering",
+          "Minskad genetisk variation genom flaskhalseffekt"
+        ],
+        "correctIndex": 3,
+        "explanation": "En liten överlevande population representerar endast en del av den ursprungliga variationen.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-024",
+        "difficulty": "Svår",
+        "question": "En person förlorar mycket vatten genom svettning. Vilken hormonell reaktion hjälper normalt kroppen att bevara vatten?",
+        "options": [
+          "Minskad ADH-frisättning",
+          "Ökad ADH-frisättning",
+          "Minskad aldosteronfrisättning som enda reaktion",
+          "Ökad insulinfrisättning"
+        ],
+        "correctIndex": 1,
+        "explanation": "ADH ökar vattenåterupptaget i njurarnas samlingsrör.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-027",
+        "difficulty": "Avancerad",
+        "question": "Fotosyntesens ljusreaktioner blockeras medan Calvin-cykelns enzymer fortfarande fungerar. Varför avtar koldioxidfixeringen?",
+        "options": [
+          "Koldioxid kan inte längre diffundera genom cellväggen",
+          "Rubisco omvandlas direkt till klorofyll",
+          "Tillgången på ATP och NADPH minskar",
+          "Syre blir den enda kolkällan"
+        ],
+        "correctIndex": 2,
+        "explanation": "Calvin-cykeln behöver energi och reduktionskraft från ljusreaktionerna.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-028",
+        "difficulty": "Svår",
+        "question": "Varför ger passiv immunisering normalt snabbare men kortvarigare skydd än aktiv vaccination?",
+        "options": [
+          "Färdiga antikroppar tillförs utan att ett eget långvarigt immunologiskt minne nödvändigtvis utvecklas",
+          "Antikropparna förändrar mottagarens DNA",
+          "Passiv immunisering skapar fler minnesceller",
+          "Aktiv vaccination förhindrar all antikroppsbildning"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tillförda antikroppar verkar direkt men bryts gradvis ned.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-030",
+        "difficulty": "Svår",
+        "question": "En bakteriepopulation innehåller redan ett fåtal resistenta individer innan antibiotika tillförs. Varför ökar resistensens frekvens efter behandling?",
+        "options": [
+          "Antibiotikan skapar alltid samma mutation i alla bakterier",
+          "Resistenta bakterier upphör att föröka sig",
+          "Känsliga bakterier utvecklar avsiktligt resistens",
+          "Resistenta bakterier får en relativ överlevnads- och reproduktionsfördel"
+        ],
+        "correctIndex": 3,
+        "explanation": "Antibiotikan fungerar som ett selektionstryck.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-032",
+        "difficulty": "Svår",
+        "question": "En djurcell placeras i en lösning med högre koncentration av icke membranpasserande lösta ämnen än cellens inre. Vad händer normalt?",
+        "options": [
+          "Cellen sväller",
+          "Cellen krymper",
+          "Cellen delar sig omedelbart",
+          "Cellens vatteninnehåll förblir alltid konstant"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vatten lämnar cellen genom osmos.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-034",
+        "difficulty": "Avancerad",
+        "question": "En population följer den logistiska tillväxtmodellen med bärförmågan K. Vid vilken populationsstorlek är den absoluta tillväxthastigheten störst?",
+        "options": [
+          "K/4",
+          "K",
+          "K/2",
+          "3K/4"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tillväxtfunktionen rN(1-N/K) når sitt maximum vid N=K/2.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-039",
+        "difficulty": "Svår",
+        "question": "Vid syrebrist kan muskelceller omvandla pyruvat till laktat. Varför är denna process viktig för fortsatt glykolys?",
+        "options": [
+          "Den återbildar NAD⁺",
+          "Den producerar stora mängder syrgas",
+          "Den ersätter glukos med fettsyror",
+          "Den fördubblar mitokondriernas ATP-produktion"
+        ],
+        "correctIndex": 0,
+        "explanation": "NAD⁺ behövs för att glykolysen ska kunna fortsätta.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-043",
+        "difficulty": "Svår",
+        "question": "Vad händer normalt med nervimpulsens fortledning när ett axons myelinskida skadas?",
+        "options": [
+          "Ledningshastigheten ökar",
+          "Nervimpulsen blir alltid starkare",
+          "Axonet producerar automatiskt mer myelin omedelbart",
+          "Ledningshastigheten minskar och fortledningen kan blockeras"
+        ],
+        "correctIndex": 3,
+        "explanation": "Myelin möjliggör effektiv saltatorisk impulsledning.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-044",
+        "difficulty": "Svår",
+        "question": "Varför kan en rovfågel ha högre koncentration av ett svårnedbrytbart miljögift än sina bytesdjur?",
+        "options": [
+          "Rovfågeln producerar själv miljögiftet",
+          "Ämnet ansamlas genom konsumtion av många förorenade bytesdjur",
+          "Giftet bryts alltid ned snabbare hos bytesdjuren",
+          "Rovfågeln absorberar inga näringsämnen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Biomagnifikation kan ge högre koncentrationer på högre trofinivåer.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-048",
+        "difficulty": "Svår",
+        "question": "Delfiner och hajar har liknande strömlinjeformade kroppar trots olika evolutionärt ursprung. Vad förklarar likheten bäst?",
+        "options": [
+          "Genetisk drift",
+          "Artificiellt urval",
+          "Divergent evolution",
+          "Konvergent evolution"
+        ],
+        "correctIndex": 2,
+        "explanation": "Liknande miljökrav kan gynna liknande egenskaper oberoende av släktskap.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "BIO-054",
+        "difficulty": "Avancerad",
+        "question": "En organism har genotypen AaBb. Generna är fullständigt kopplade i kombinationerna AB och ab. Vilka könsceller kan bildas utan överkorsning?",
+        "options": [
+          "Ab och aB",
+          "AB och aB",
+          "AB och ab",
+          "Samtliga fyra kombinationer"
+        ],
+        "correctIndex": 2,
+        "explanation": "Fullständig koppling utan överkorsning bevarar de ursprungliga allelkombinationerna.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z",
+        "sourceNote": "difficulty from separate retrieval of same message"
+      },
+      {
+        "id": "ENG-001",
+        "difficulty": "Svår",
+        "question": "Neither of the two proposals ___ acceptable to the committee at yesterday's meeting. Choose the singular verb in formal written English.",
+        "options": [
+          "were",
+          "have been",
+          "was",
+          "are"
+        ],
+        "correctIndex": 2,
+        "explanation": "Neither behandlas här som singular och yesterday kräver dåtid.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-016",
+        "difficulty": "Svår",
+        "question": "Although demand increased, supplies remained scarce. Which statement follows?",
+        "options": [
+          "Supply necessarily exceeded demand",
+          "Prices necessarily fell",
+          "Production necessarily stopped",
+          "Available supplies remained limited"
+        ],
+        "correctIndex": 3,
+        "explanation": "Scarce betyder begränsad tillgång; övriga slutsatser är inte givna.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-025",
+        "difficulty": "Avancerad",
+        "question": "The meeting was ostensibly about safety, although its actual purpose was to discuss costs.",
+        "options": [
+          "Safety was the only possible subject",
+          "Safety was the apparent or stated purpose",
+          "Safety was deliberately excluded",
+          "The costs had already been approved"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ostensibly skiljer det skenbara syftet från det verkliga.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-028",
+        "difficulty": "Svår",
+        "question": "A defendant was acquitted because the evidence was insufficient.",
+        "options": [
+          "The defendant was found not guilty",
+          "The defendant admitted the offence",
+          "The accusation was proven false",
+          "The defendant received a reduced sentence"
+        ],
+        "correctIndex": 0,
+        "explanation": "Acquittal innebär frikännande, inte nödvändigtvis bevisad faktisk oskuld.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-030",
+        "difficulty": "Svår",
+        "question": "In formal American English: It is essential that every applicant ___ the declaration before submission.",
+        "options": [
+          "sign",
+          "signs",
+          "signed",
+          "has signed"
+        ],
+        "correctIndex": 0,
+        "explanation": "Mandativ konjunktiv använder verbets grundform.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-034",
+        "difficulty": "Svår",
+        "question": "Notwithstanding the objections, the proposal was approved. Which interpretation is correct?",
+        "options": [
+          "Approval depended on withdrawing the objections",
+          "The proposal was approved despite the objections",
+          "The objections caused the approval",
+          "Approval was postponed because of the objections"
+        ],
+        "correctIndex": 1,
+        "explanation": "Notwithstanding betyder trots.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-036",
+        "difficulty": "Svår",
+        "question": "The inspector examined every component with exceptional attention to the smallest details.",
+        "options": [
+          "Methodical",
+          "Diligent",
+          "Systematic",
+          "Meticulous"
+        ],
+        "correctIndex": 3,
+        "explanation": "Meticulous betonar särskilt noggrannhet i små detaljer.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-039",
+        "difficulty": "Svår",
+        "question": "When the technician arrived, the machine had been running for six hours.",
+        "options": [
+          "A completed repair",
+          "The duration of an activity before a past event",
+          "An activity beginning at the technician's arrival",
+          "A future operating period"
+        ],
+        "correctIndex": 1,
+        "explanation": "Past perfect continuous betonar aktivitetens varaktighet före en tidigare tidpunkt.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-042",
+        "difficulty": "Avancerad",
+        "question": "Payment is contingent upon satisfactory completion of the work.",
+        "options": [
+          "Payment must precede completion",
+          "Payment is independent of quality",
+          "Payment depends on satisfactory completion",
+          "Payment is guaranteed regardless of performance"
+        ],
+        "correctIndex": 2,
+        "explanation": "Contingent upon uttrycker ett villkor.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-045",
+        "difficulty": "Svår",
+        "question": "The supervisor rejected identical applications using different criteria without justification. Which adjective best describes the decisions?",
+        "options": [
+          "Arbitrary",
+          "Impartial",
+          "Consistent",
+          "Proportionate"
+        ],
+        "correctIndex": 0,
+        "explanation": "Arbitrary beskriver beslut som saknar saklig eller konsekvent grund.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-047",
+        "difficulty": "Svår",
+        "question": "The explanation is plausible but has not been independently verified. What can reasonably be concluded?",
+        "options": [
+          "It has been disproved",
+          "It is necessarily correct",
+          "It appears credible but remains unconfirmed",
+          "It cannot be tested"
+        ],
+        "correctIndex": 2,
+        "explanation": "Plausible innebär trovärdig eller rimlig, inte bevisad.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-049",
+        "difficulty": "Svår",
+        "question": "All certified components have been inspected. This component is certified. Therefore, it has been inspected. What kind of reasoning is this?",
+        "options": [
+          "Inductive",
+          "Analogical",
+          "Deductive",
+          "Abductive"
+        ],
+        "correctIndex": 2,
+        "explanation": "Slutsatsen följer nödvändigt av premisserna.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-050",
+        "difficulty": "Svår",
+        "question": "The contract precludes employees from accepting competing assignments.",
+        "options": [
+          "Employees must disclose such assignments",
+          "Employees may accept them conditionally",
+          "Employees must postpone them",
+          "The contract prevents employees from accepting them"
+        ],
+        "correctIndex": 3,
+        "explanation": "Preclude innebär förhindra eller utesluta.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-061",
+        "difficulty": "Avancerad",
+        "question": "The new findings corroborate the witness's account. What does corroborate mean in this context?",
+        "options": [
+          "Provide independent support",
+          "Offer an alternative interpretation",
+          "Establish a contradiction",
+          "Introduce an unrelated explanation"
+        ],
+        "correctIndex": 0,
+        "explanation": "Corroborate means to strengthen a claim through supporting evidence.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "ENG-063",
+        "difficulty": "Svår",
+        "question": "She spends carefully but never avoids necessary purchases. Which adjective best describes her?",
+        "options": [
+          "Frugal",
+          "Miserly",
+          "Indulgent",
+          "Extravagant"
+        ],
+        "correctIndex": 0,
+        "explanation": "Frugal innebär sparsam utan att nödvändigtvis vara snål.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-071",
+        "difficulty": "Svår",
+        "question": "The report repeats the same information in three consecutive paragraphs. What is the most appropriate criticism?",
+        "options": [
+          "It is inconsistent",
+          "It is inconclusive",
+          "It is ambiguous",
+          "It is redundant"
+        ],
+        "correctIndex": 3,
+        "explanation": "Redundant betyder här onödigt upprepande.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-080",
+        "difficulty": "Svår",
+        "question": "The invoice lists 48 units, but the delivery contains 46. Which term best describes this difference?",
+        "options": [
+          "Deviation from a forecast",
+          "Discrepancy",
+          "Contradiction in reasoning",
+          "Misinterpretation"
+        ],
+        "correctIndex": 1,
+        "explanation": "Discrepancy beskriver en skillnad mellan uppgifter som borde överensstämma.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "ENG-083",
+        "difficulty": "Svår",
+        "question": "The manager introduced regular discussions to foster cooperation. What was the intended outcome?",
+        "options": [
+          "To enforce identical opinions",
+          "To measure existing cooperation",
+          "To encourage cooperation to develop",
+          "To replace informal cooperation"
+        ],
+        "correctIndex": 2,
+        "explanation": "Foster innebär att främja utvecklingen av något.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "ENG-088",
+        "difficulty": "Svår",
+        "question": "The treatment reduces discomfort without addressing the underlying disease. How is it best described?",
+        "options": [
+          "Palliative",
+          "Preventive",
+          "Curative",
+          "Diagnostic"
+        ],
+        "correctIndex": 0,
+        "explanation": "Palliative innebär symtomlindrande snarare än botande.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "FYS-001",
+        "difficulty": "Svår",
+        "question": "En motor lyfter 250 kg fyra meter på åtta sekunder. Tillförd effekt är 1,5 kW. Vilken är verkningsgraden vid g=9,81?",
+        "options": [
+          "76,4 procent",
+          "85,2 procent",
+          "81,8 procent",
+          "91,6 procent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nyttig effekt är 250×9,81×4/8=1226,25 W. Dividerat med 1500 W ger 81,75 procent.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-002",
+        "difficulty": "Svår",
+        "question": "En kropp på 12 kg dras horisontellt med 80 N. Friktionskraften är 26 N. Vilken acceleration får kroppen?",
+        "options": [
+          "4,5 m/s²",
+          "6,7 m/s²",
+          "5,4 m/s²",
+          "3,8 m/s²"
+        ],
+        "correctIndex": 0,
+        "explanation": "Nettokraften är 54 N. Accelerationen är 54/12=4,5.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-003",
+        "difficulty": "Svår",
+        "question": "En resistiv värmare märkt 230 V och 2000 W ansluts till 207 V. Vilken effekt utvecklas om resistansen är konstant?",
+        "options": [
+          "1800 W",
+          "1700 W",
+          "1900 W",
+          "1620 W"
+        ],
+        "correctIndex": 3,
+        "explanation": "Effekten är proportionell mot spänningen i kvadrat. 2000×0,9²=1620 W.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-005",
+        "difficulty": "Svår",
+        "question": "En bil ökar hastigheten från 80 till 100 km/h. Hur mycket ökar rörelseenergin?",
+        "options": [
+          "25 procent",
+          "56,25 procent",
+          "50 procent",
+          "62,5 procent"
+        ],
+        "correctIndex": 1,
+        "explanation": "Hastighetsförhållandet i kvadrat är 1,25²=1,5625.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-008",
+        "difficulty": "Avancerad",
+        "question": "Två motstånd på 6 respektive 12 ohm parallellkopplas och ansluts i serie med ett motstånd på 8 ohm. Spänningen är 24 V. Vilken ström går genom motståndet på 6 ohm?",
+        "options": [
+          "1,33 A",
+          "0,67 A",
+          "2 A",
+          "1 A"
+        ],
+        "correctIndex": 0,
+        "explanation": "Parallellgrenen har 4 ohm. Totalströmmen är 2 A och spänningen över grenen är 8 V. 8/6≈1,33 A.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-010",
+        "difficulty": "Svår",
+        "question": "En kran lyfter 500 kg sex meter. Verkningsgraden är 75 procent. Hur mycket energi måste tillföras vid g=9,81?",
+        "options": [
+          "29,43 kJ",
+          "35,32 kJ",
+          "39,24 kJ",
+          "44,15 kJ"
+        ],
+        "correctIndex": 2,
+        "explanation": "Nyttig energi är 29430 J. Tillförd energi är 29430/0,75.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-011",
+        "difficulty": "Svår",
+        "question": "Vad händer med trycket i en ideal gas om volymen halveras vid konstant temperatur?",
+        "options": [
+          "Det fördubblas",
+          "Det halveras",
+          "Det fyrdubblas",
+          "Det förblir oförändrat"
+        ],
+        "correctIndex": 0,
+        "explanation": "Boyles lag ger konstant produkt av tryck och volym.",
+        "sourceTimestamp": "2026-12-24T15:10:28Z"
+      },
+      {
+        "id": "FYS-012",
+        "difficulty": "Svår",
+        "question": "En radioaktiv isotop har halveringstiden 8 dagar. Hur stor andel återstår efter 24 dagar?",
+        "options": [
+          "25 procent",
+          "6,25 procent",
+          "12,5 procent",
+          "37,5 procent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Tre halveringar ger 1/8.",
+        "sourceTimestamp": "2026-12-24T15:10:28Z"
+      },
+      {
+        "id": "FYS-013",
+        "difficulty": "Avancerad",
+        "question": "En vagn på 3 kg färdas med 8 m/s och kolliderar med en stillastående vagn på 5 kg. Vagnarna fastnar i varandra. Hur stor rörelseenergi förloras?",
+        "options": [
+          "36 J",
+          "48 J",
+          "60 J",
+          "72 J"
+        ],
+        "correctIndex": 2,
+        "explanation": "Begynnelseenergin är 96 J. Gemensam hastighet blir 3 m/s och slutenergin 36 J.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-017",
+        "difficulty": "Svår",
+        "question": "En motor har verkningsgraden 90 procent och driver en transmission med verkningsgraden 85 procent. Vilken blir systemets totala verkningsgrad?",
+        "options": [
+          "76,5 procent",
+          "87,5 procent",
+          "75 procent",
+          "80,5 procent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Verkningsgraderna multipliceras: 0,90×0,85.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-018",
+        "difficulty": "Svår",
+        "question": "En ideal fjäder med fjäderkonstanten 400 N/m komprimeras 15 cm. Hur mycket energi lagras?",
+        "options": [
+          "9 J",
+          "6 J",
+          "3 J",
+          "4,5 J"
+        ],
+        "correctIndex": 3,
+        "explanation": "Fjäderenergin är kx²/2=400×0,15²/2.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-020",
+        "difficulty": "Avancerad",
+        "question": "En kondensator på 200 µF laddas till 50 V. Hur mycket energi lagras?",
+        "options": [
+          "0,5 J",
+          "0,25 J",
+          "0,125 J",
+          "2,5 J"
+        ],
+        "correctIndex": 1,
+        "explanation": "E=CU²/2=0,0002×2500/2.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-022",
+        "difficulty": "Svår",
+        "question": "En kraft på 120 N verkar i 30 graders vinkel mot en 0,5 meter lång hävarm. Vilket vridmoment uppstår?",
+        "options": [
+          "30 Nm",
+          "60 Nm",
+          "52 Nm",
+          "45 Nm"
+        ],
+        "correctIndex": 0,
+        "explanation": "Vridmomentet är rF sin(30°).",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-025",
+        "difficulty": "Svår",
+        "question": "En sluten tank innehåller vatten till fyra meters djup. Gastrycket ovanför vattnet är 30 kPa över atmosfärstrycket. Vilket övertryck råder vid botten?",
+        "options": [
+          "39,2 kPa",
+          "59,4 kPa",
+          "79,2 kPa",
+          "69,2 kPa"
+        ],
+        "correctIndex": 3,
+        "explanation": "Gastrycket adderas till det hydrostatiska trycket: 30+39,24 kPa.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-027",
+        "difficulty": "Avancerad",
+        "question": "Fyra lika starka, oberoende ljudkällor ger vardera 70 dB vid en mätpunkt. Vilken sammanlagd ljudnivå uppstår?",
+        "options": [
+          "73 dB",
+          "74 dB",
+          "76 dB",
+          "80 dB"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ökningen är 10 log₁₀(4)≈6,02 dB.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-030",
+        "difficulty": "Svår",
+        "question": "En resistor på 20 ohm ansluts till 40 V under fem minuter. Hur mycket elektrisk energi omvandlas till värme?",
+        "options": [
+          "12 kJ",
+          "24 kJ",
+          "18 kJ",
+          "48 kJ"
+        ],
+        "correctIndex": 1,
+        "explanation": "Effekten är U²/R=80 W. Energin blir 80×300=24000 J.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-031",
+        "difficulty": "Avancerad",
+        "question": "En boll kastas lodrätt uppåt med 19,62 m/s. Hur lång tid tar det innan den återvänder till utgångshöjden utan luftmotstånd?",
+        "options": [
+          "4 sekunder",
+          "2 sekunder",
+          "3 sekunder",
+          "5 sekunder"
+        ],
+        "correctIndex": 0,
+        "explanation": "Uppstigningen tar två sekunder och nedfärden lika lång tid.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-037",
+        "difficulty": "Svår",
+        "question": "En värmepump har COP 4,2 och levererar 21 kWh värme. Hur mycket energi hämtas från värmekällan?",
+        "options": [
+          "5 kWh",
+          "15 kWh",
+          "17,8 kWh",
+          "16 kWh"
+        ],
+        "correctIndex": 3,
+        "explanation": "Elförbrukningen är 5 kWh. Resterande 16 kWh kommer från värmekällan.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-044",
+        "difficulty": "Svår",
+        "question": "En ideal gas värms vid konstant tryck från 20 °C till 80 °C. Ungefär hur mycket ökar volymen?",
+        "options": [
+          "300 procent",
+          "25,6 procent",
+          "20,5 procent",
+          "17 procent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Absoluta temperaturer används: 353,15/293,15≈1,205.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "FYS-049",
+        "difficulty": "Avancerad",
+        "question": "En metalltråd sträcks till dubbla längden med oförändrad volym och resistivitet. Hur förändras resistansen?",
+        "options": [
+          "Den fördubblas",
+          "Den fyrdubblas",
+          "Den tredubblas",
+          "Den åttadubblas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Längden fördubblas samtidigt som tvärsnittsarean halveras.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "GEO-015",
+        "difficulty": "Svår",
+        "question": "Varför är Namibias kust mycket torr trots närheten till Atlanten?",
+        "options": [
+          "Varma havsströmmar ökar luftens fuktighet",
+          "Kalla havsströmmar stabiliserar luften och hämmar konvektion",
+          "Monsunvindar för bort nederbörden",
+          "Kustens tidvatten begränsar molnbildningen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Benguelaströmmen bidrar till stabil luft och begränsad nederbörd.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-017",
+        "difficulty": "Svår",
+        "question": "Varför är Corioliseffekten svagast vid ekvatorn?",
+        "options": [
+          "Jordens rotation upphör där",
+          "Jordens radie är mindre där",
+          "Den horisontella avlänkningen beror på latitudens sinus",
+          "Atmosfärstrycket är konstant där"
+        ],
+        "correctIndex": 2,
+        "explanation": "Coriolisparametern är proportionell mot sinus av latituden.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "GEO-019",
+        "difficulty": "Svår",
+        "question": "Varför är Corioliseffekten svagast vid ekvatorn?",
+        "options": [
+          "Jordens rotation upphör där",
+          "Jordens radie är mindre där",
+          "Den horisontella avlänkningen beror på latitudens sinus",
+          "Atmosfärstrycket är konstant där"
+        ],
+        "correctIndex": 2,
+        "explanation": "Coriolisparametern är proportionell mot sinus av latituden.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "GEO-020",
+        "difficulty": "Svår",
+        "question": "En sjö saknar utlopp och avdunstningen överstiger nederbörden. Vilken långsiktig förändring kan förväntas om tillrinningen minskar?",
+        "options": [
+          "Lägre salthalt och högre vattennivå",
+          "Oförändrad salthalt och högre vattennivå",
+          "Högre salthalt och lägre vattennivå",
+          "Lägre salthalt och lägre vattennivå"
+        ],
+        "correctIndex": 2,
+        "explanation": "Vatten avdunstar medan huvuddelen av de lösta salterna stannar kvar.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-024",
+        "difficulty": "Svår",
+        "question": "Fuktiga västvindar passerar Anderna i Patagonien. Varför blir östsidan torrare?",
+        "options": [
+          "Luften kyls när den sjunker",
+          "Luften värms när den sjunker och dess relativa luftfuktighet minskar",
+          "Lufttrycket minskar när luften sjunker",
+          "Havsströmmarna förhindrar all avdunstning"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sjunkande luft värms adiabatiskt.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-025",
+        "difficulty": "Svår",
+        "question": "Två orter ligger på samma longitud men på 55 respektive 65 grader nord. Ungefär hur långt är avståndet mellan dem?",
+        "options": [
+          "780 km",
+          "950 km",
+          "1250 km",
+          "1110 km"
+        ],
+        "correctIndex": 3,
+        "explanation": "En breddgrad motsvarar ungefär 111 km.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-028",
+        "difficulty": "Svår",
+        "question": "Vilken flod tillhör ett avrinningsområde som saknar naturlig förbindelse med världshaven?",
+        "options": [
+          "Volga",
+          "Donau",
+          "Dnepr",
+          "Rhen"
+        ],
+        "correctIndex": 0,
+        "explanation": "Volga mynnar i det slutna Kaspiska havet.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-030",
+        "difficulty": "Medel",
+        "question": "Varför kokar vatten vid lägre temperatur på hög höjd?",
+        "options": [
+          "Vattnets värmekapacitet ökar",
+          "Syrehalten förändrar vattenmolekylerna",
+          "Vattnets densitet ökar",
+          "Atmosfärstrycket är lägre"
+        ],
+        "correctIndex": 3,
+        "explanation": "Kokning inträffar när vätskans ångtryck motsvarar omgivningens tryck.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "GEO-033",
+        "difficulty": "Svår",
+        "question": "Vilken geologisk process förklarar huvuddelen av Andernas vulkanism?",
+        "options": [
+          "Kontinental spridning",
+          "Subduktion av oceanisk jordskorpa",
+          "Transformförkastning",
+          "Kollision mellan två oceanryggar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nazcaplattan subduceras under Sydamerika.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-035",
+        "difficulty": "Svår",
+        "question": "Vilken huvudstad ligger vid sammanflödet mellan Sava och Donau?",
+        "options": [
+          "Zagreb",
+          "Bratislava",
+          "Budapest",
+          "Belgrad"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sava mynnar i Donau vid Belgrad.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-038",
+        "difficulty": "Svår",
+        "question": "Vilken av dessa öar ligger i Medelhavet?",
+        "options": [
+          "Madeira",
+          "Korsika",
+          "Fuerteventura",
+          "São Miguel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Korsika ligger väster om Italiens fastland.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "GEO-039",
+        "difficulty": "Svår",
+        "question": "Vilken atmosfärisk mekanism bidrar främst till Medelhavsområdets torra somrar?",
+        "options": [
+          "Permanenta polära lågtryck",
+          "Intensifierade vintermonsuner",
+          "Subtropiska högtryck med sjunkande luft",
+          "Kontinuerlig frontal nederbörd"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sjunkande luft hämmar molnbildning och nederbörd.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-042",
+        "difficulty": "Svår",
+        "question": "En ort ligger 30 longitudgrader öster om en annan. Hur mycket tidigare inträffar lokal solmiddag där?",
+        "options": [
+          "En timme",
+          "Två timmar",
+          "Tre timmar",
+          "Fyra timmar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Jorden roterar ungefär 15 grader per timme.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-043",
+        "difficulty": "Svår",
+        "question": "Vilken geologisk process har huvudsakligen format Tanganyikasjöns djupa bassäng?",
+        "options": [
+          "Glacial erosion",
+          "Vulkanisk kalderabildning",
+          "Kontinental subduktion",
+          "Kontinental riftbildning"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sjön ligger i den östafrikanska gravsänkan.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-048",
+        "difficulty": "Svår",
+        "question": "Varför är salthalten generellt lägre i Bottenviken än i södra Östersjön?",
+        "options": [
+          "Stort sötvattentillflöde och begränsad tillförsel av saltvatten",
+          "Kraftigare avdunstning i norr",
+          "Större tidvattenvariationer i norr",
+          "Högre genomsnittlig vattentemperatur i norr"
+        ],
+        "correctIndex": 0,
+        "explanation": "Flodvatten späder ut havsvattnet och saltvattenutbytet är begränsat.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-051",
+        "difficulty": "Avancerad",
+        "question": "När uppstår normalt springflodens största tidvattenskillnader?",
+        "options": [
+          "Vid första och sista kvarteret",
+          "När månen står vinkelrätt mot solen",
+          "Omkring ny- och fullmåne",
+          "Endast vid månförmörkelse"
+        ],
+        "correctIndex": 2,
+        "explanation": "Solens och månens tidvattenkrafter samverkar när de ligger ungefär i linje med jorden.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "GEO-052",
+        "difficulty": "Svår",
+        "question": "Vilket sund förbinder Svarta havet med Marmarasjön?",
+        "options": [
+          "Dardanellerna",
+          "Bosporen",
+          "Kertjsundet",
+          "Otrantosundet"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bosporen förbinder Svarta havet med Marmarasjön.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "HIS-001",
+        "difficulty": "Svår",
+        "question": "Vilken politisk utveckling förknippas med Westfaliska freden 1648?",
+        "options": [
+          "Återupprättad centralmakt i hela Europa",
+          "Stärkt territoriell självständighet för rikets furstar",
+          "Upplösning av samtliga europeiska monarkier",
+          "Bildandet av en gemensam europeisk regering"
+        ],
+        "correctIndex": 1,
+        "explanation": "Fredsavtalen stärkte bland annat de tyska riksständernas självständighet.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-003",
+        "difficulty": "Svår",
+        "question": "Varför kunde Portugal göra anspråk på delar av dagens Brasilien enligt Tordesillasfördraget?",
+        "options": [
+          "Området låg norr om ekvatorn",
+          "Spanien hade avstått hela Sydamerika",
+          "Portugal hade erövrat området från Spanien",
+          "Området låg öster om fördragets demarkationslinje"
+        ],
+        "correctIndex": 3,
+        "explanation": "Den portugisiska intressesfären låg öster om linjen.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-004",
+        "difficulty": "Svår",
+        "question": "Vilket administrativt problem försökte Diocletianus lösa genom tetrarkin?",
+        "options": [
+          "Svårigheten att styra och försvara ett vidsträckt imperium",
+          "Avsaknaden av romersk valuta",
+          "Bristen på jordbruk i Italien",
+          "Senatens kontroll över alla provinser"
+        ],
+        "correctIndex": 0,
+        "explanation": "Flera härskare skulle effektivisera styre och försvar.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-007",
+        "difficulty": "Svår",
+        "question": "Vilken är korrekt kronologisk ordning?",
+        "options": [
+          "Pariskommunen, julirevolutionen, februarirevolutionen",
+          "Februarirevolutionen, julirevolutionen, Pariskommunen",
+          "Julirevolutionen, februarirevolutionen, Pariskommunen",
+          "Julirevolutionen, Pariskommunen, februarirevolutionen"
+        ],
+        "correctIndex": 2,
+        "explanation": "Händelserna inträffade 1830, 1848 och 1871.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-008",
+        "difficulty": "Svår",
+        "question": "Vilket var ett centralt mål för Wienkongressen efter Napoleonkrigen?",
+        "options": [
+          "Att förena Tyskland under Preussen",
+          "Att återställa maktbalansen mellan Europas stormakter",
+          "Att avskaffa Europas monarkier",
+          "Att skapa en gemensam europeisk valuta"
+        ],
+        "correctIndex": 1,
+        "explanation": "Stormakterna ville förhindra ny dominerande expansion.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-010",
+        "difficulty": "Svår",
+        "question": "Vilken grundläggande förändring innebar 1809 års svenska regeringsform?",
+        "options": [
+          "Fullständig parlamentarism infördes",
+          "Allmän rösträtt infördes",
+          "Kungamakten avskaffades",
+          "Kungens makt begränsades genom en reglerad maktfördelning"
+        ],
+        "correctIndex": 3,
+        "explanation": "Regeringsformen reglerade bland annat förhållandet mellan kung och riksdag.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-012",
+        "difficulty": "Svår",
+        "question": "Vilken egenskap hos inkarikets quipu gjorde systemet användbart för administration?",
+        "options": [
+          "Knutarnas placering och typ kunde representera numeriska uppgifter",
+          "Snörena fungerade som tryckplåtar",
+          "Knutarna motsvarade ett känt fonetiskt alfabet",
+          "Snörena användes främst som standardiserade mynt"
+        ],
+        "correctIndex": 0,
+        "explanation": "Quipu användes bland annat för decimalbaserad registrering.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-014",
+        "difficulty": "Svår",
+        "question": "Vilken förändring kännetecknade Meijirestaurationen?",
+        "options": [
+          "Återgång till feodal isolering",
+          "Avskaffande av kejsarämbetet",
+          "Centralisering och modernisering av staten",
+          "Överföring av makten till Tokugawashogunatet"
+        ],
+        "correctIndex": 2,
+        "explanation": "Japan moderniserade förvaltning, ekonomi och försvar.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-015",
+        "difficulty": "Svår",
+        "question": "Vilken svensk stad grundades 1621 och anlades med betydande nederländskt inflytande över stadsplaneringen?",
+        "options": [
+          "Göteborg",
+          "Sundsvall",
+          "Umeå",
+          "Karlskrona"
+        ],
+        "correctIndex": 0,
+        "explanation": "Göteborgs tidiga stadsplanering präglades av nederländsk expertis.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "HIS-016",
+        "difficulty": "Svår",
+        "question": "Vilken tänkare förknippas främst med tredelningen av statsmakten i lagstiftande, verkställande och dömande funktioner?",
+        "options": [
+          "Rousseau",
+          "Montesquieu",
+          "Voltaire",
+          "Diderot"
+        ],
+        "correctIndex": 1,
+        "explanation": "Montesquieu utvecklade maktdelningsläran.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-018",
+        "difficulty": "Svår",
+        "question": "Vilken svensk territoriell vinst skedde genom Brömsebrofreden 1645 snarare än Roskildefreden 1658?",
+        "options": [
+          "Skåne",
+          "Blekinge",
+          "Bohuslän",
+          "Jämtland"
+        ],
+        "correctIndex": 3,
+        "explanation": "Jämtland och Härjedalen övergick till Sverige 1645.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-021",
+        "difficulty": "Svår",
+        "question": "Varför kallas perioden 1719–1772 för frihetstiden?",
+        "options": [
+          "Kungens makt begränsades till förmån för riksdagen",
+          "Samtliga vuxna fick rösträtt",
+          "Bönderna befriades från all beskattning",
+          "Sverige upphörde att ha en monark"
+        ],
+        "correctIndex": 0,
+        "explanation": "Frihetstiden innebar starkare riksdagsmakt.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-026",
+        "difficulty": "Svår",
+        "question": "Vilket lands självständighet och neutralitet erkändes internationellt genom Londonfördraget 1839?",
+        "options": [
+          "Nederländerna",
+          "Luxemburg",
+          "Belgien",
+          "Schweiz"
+        ],
+        "correctIndex": 2,
+        "explanation": "Belgien hade förklarat sig självständigt 1830.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-028",
+        "difficulty": "Svår",
+        "question": "Vilken ekonomisk effekt eftersträvades genom Karl XI:s stora reduktion?",
+        "options": [
+          "Ökade adliga skatteprivilegier",
+          "Återföring av jord och inkomster till kronan",
+          "Avskaffande av statliga jordegendomar",
+          "Överföring av kronans jord till utländska handelskompanier"
+        ],
+        "correctIndex": 1,
+        "explanation": "Reduktionen stärkte kronans ekonomi.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-030",
+        "difficulty": "Svår",
+        "question": "Vilket fredsfördrag reglerade villkoren för den nya österrikiska republiken efter första världskriget?",
+        "options": [
+          "Trianon",
+          "Neuilly",
+          "Versailles",
+          "Saint-Germain"
+        ],
+        "correctIndex": 3,
+        "explanation": "Saint-Germainfördraget slöts med Österrike 1919.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-037",
+        "difficulty": "Svår",
+        "question": "Vilken är korrekt kronologisk ordning för Sveriges parlamentariska utveckling?",
+        "options": [
+          "Ståndsriksdag, tvåkammarriksdag, enkammarriksdag",
+          "Tvåkammarriksdag, ståndsriksdag, enkammarriksdag",
+          "Ståndsriksdag, enkammarriksdag, tvåkammarriksdag",
+          "Enkammarriksdag, ståndsriksdag, tvåkammarriksdag"
+        ],
+        "correctIndex": 0,
+        "explanation": "Tvåkammarsystemet infördes 1866 och enkammarsystemet 1971.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-045",
+        "difficulty": "Svår",
+        "question": "Vilken rikskansler förknippas särskilt med 1634 års svenska regeringsform och förvaltningsreformer?",
+        "options": [
+          "Magnus Gabriel De la Gardie",
+          "Carl Gyllenborg",
+          "Axel Oxenstierna",
+          "Arvid Horn"
+        ],
+        "correctIndex": 2,
+        "explanation": "Oxenstierna hade en central roll i förvaltningens organisering.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-051",
+        "difficulty": "Avancerad",
+        "question": "Vilken förändring 1971 underminerade Bretton Woods-systemets ursprungliga konstruktion?",
+        "options": [
+          "USA knöt dollarn närmare guldet",
+          "USA upphörde med dollarns officiella inlösbarhet i guld",
+          "IMF avskaffades",
+          "Samtliga länder införde en gemensam valuta"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nixon stoppade dollarns officiella guldkonvertibilitet.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "HIS-054",
+        "difficulty": "Svår",
+        "question": "Vilken är korrekt kronologisk ordning för dessa japanska historiska perioder?",
+        "options": [
+          "Meiji, Edo, Shōwa, Taishō",
+          "Edo, Taishō, Meiji, Shōwa",
+          "Shōwa, Edo, Meiji, Taishō",
+          "Edo, Meiji, Taishō, Shōwa"
+        ],
+        "correctIndex": 3,
+        "explanation": "Perioderna följer på varandra i denna ordning.",
+        "sourceTimestamp": "2026-12-24T15:28:14Z"
+      },
+      {
+        "id": "KEM-005",
+        "difficulty": "Svår",
+        "question": "10 gram rent kalciumkarbonat reagerar fullständigt med överskott av saltsyra. Hur stor massa koldioxid bildas? Använd molmassorna 100 och 44 g/mol.",
+        "options": [
+          "2,2 g",
+          "5,6 g",
+          "4,4 g",
+          "8,8 g"
+        ],
+        "correctIndex": 2,
+        "explanation": "0,1 mol kalciumkarbonat ger 0,1 mol koldioxid.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-007",
+        "difficulty": "Svår",
+        "question": "Vilken jon har samma elektronkonfiguration som argon?",
+        "options": [
+          "Mg²⁺",
+          "K⁺",
+          "Na⁺",
+          "O²⁻"
+        ],
+        "correctIndex": 1,
+        "explanation": "Kaliumjonen har 19 protoner och 18 elektroner.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-009",
+        "difficulty": "Svår",
+        "question": "En katalysator tillsätts till ett slutet system som redan befinner sig i kemisk jämvikt. Vad händer?",
+        "options": [
+          "Jämviktskonstanten ökar",
+          "Produktkoncentrationen ökar permanent",
+          "Båda reaktionshastigheterna ökar utan att jämviktsläget förändras",
+          "Reaktanternas kemiska energi minskar permanent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Katalysatorn påverkar kinetiken men inte jämviktens termodynamik.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-010",
+        "difficulty": "Svår",
+        "question": "Hur mycket av en lösning med koncentrationen 2 mol/l behövs för att framställa 500 ml lösning med koncentrationen 0,3 mol/l?",
+        "options": [
+          "75 ml",
+          "60 ml",
+          "100 ml",
+          "125 ml"
+        ],
+        "correctIndex": 0,
+        "explanation": "C₁V₁=C₂V₂. V₁=0,3×500/2.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-012",
+        "difficulty": "Svår",
+        "question": "Järn reagerar med kopparjoner enligt Fe + Cu²⁺ → Fe²⁺ + Cu. Vilket ämne är oxidationsmedlet?",
+        "options": [
+          "Metalliskt järn",
+          "Järnjonen",
+          "Metallisk koppar",
+          "Kopparjonen"
+        ],
+        "correctIndex": 3,
+        "explanation": "Kopparjonen tar upp elektroner och reduceras.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-013",
+        "difficulty": "Avancerad",
+        "question": "En ideal gasblandning innehåller lika många mol metan och koldioxid. Vilken är blandningens genomsnittliga molmassa?",
+        "options": [
+          "28 g/mol",
+          "30 g/mol",
+          "32 g/mol",
+          "36 g/mol"
+        ],
+        "correctIndex": 1,
+        "explanation": "Medelvärdet av 16 och 44 är 30.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "KEM-015",
+        "difficulty": "Avancerad",
+        "question": "Ammoniak bildas i en exoterm jämviktsreaktion: N₂ + 3H₂ ⇌ 2NH₃. Vilken kombination gynnar jämviktsutbytet av ammoniak?",
+        "options": [
+          "Hög temperatur och lågt tryck",
+          "Hög temperatur och högt tryck",
+          "Låg temperatur och lågt tryck",
+          "Låg temperatur och högt tryck"
+        ],
+        "correctIndex": 3,
+        "explanation": "Låg temperatur gynnar den exoterma riktningen och högt tryck sidan med färre gasmolekyler.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-018",
+        "difficulty": "Svår",
+        "question": "Hur mycket natriumklorid behövs för 0,2 mol om molmassan är 58,5 g/mol?",
+        "options": [
+          "5,85 g",
+          "10,7 g",
+          "11,7 g",
+          "29,25 g"
+        ],
+        "correctIndex": 2,
+        "explanation": "Massan är 0,2 gånger 58,5.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-019",
+        "difficulty": "Svår",
+        "question": "Vilken typ av reaktion sker när en syra och en bas bildar salt och vatten?",
+        "options": [
+          "Polymerisation",
+          "Neutralisation",
+          "Hydrolys",
+          "Substitution"
+        ],
+        "correctIndex": 1,
+        "explanation": "Syrans och basens egenskaper neutraliseras.",
+        "sourceTimestamp": "2026-12-24T15:16:38Z"
+      },
+      {
+        "id": "KEM-021",
+        "difficulty": "Svår",
+        "question": "Vilken egenskap skiljer isotoper av samma grundämne?",
+        "options": [
+          "Antalet neutroner",
+          "Antalet protoner",
+          "Atomnumret",
+          "Kärnans elektriska laddning"
+        ],
+        "correctIndex": 0,
+        "explanation": "Isotoper har samma protonantal men olika neutronantal.",
+        "sourceTimestamp": "2026-12-24T15:16:38Z"
+      },
+      {
+        "id": "KEM-025",
+        "difficulty": "Avancerad",
+        "question": "En buffert innehåller lika stora koncentrationer av en svag syra och dess konjugerade bas. Syrans pKa är 4,76. Vilket pH har bufferten enligt Henderson-Hasselbalchs ekvation?",
+        "options": [
+          "7,00",
+          "2,38",
+          "5,76",
+          "4,76"
+        ],
+        "correctIndex": 3,
+        "explanation": "När koncentrationerna är lika blir logaritmtermen noll.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-026",
+        "difficulty": "Svår",
+        "question": "Hur många mol syrgas krävs för fullständig förbränning av 2,5 mol metan?",
+        "options": [
+          "2,5 mol",
+          "5 mol",
+          "7,5 mol",
+          "10 mol"
+        ],
+        "correctIndex": 1,
+        "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-029",
+        "difficulty": "Svår",
+        "question": "Vad innebär en negativ reaktionsentalpi?",
+        "options": [
+          "Reaktionen avger värme vid konstant tryck",
+          "Reaktionen måste vara långsam",
+          "Reaktionen kräver alltid ljus",
+          "Reaktionen är alltid spontan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Negativ entalpiändring innebär exoterm reaktion.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-032",
+        "difficulty": "Svår",
+        "question": "Vilken förening innehåller högst massandel syre?",
+        "options": [
+          "CO",
+          "CO₂",
+          "SO₂",
+          "H₂O"
+        ],
+        "correctIndex": 3,
+        "explanation": "Vatten innehåller cirka 88,9 massprocent syre.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-034",
+        "difficulty": "Svår",
+        "question": "Två vätskor är fullständigt blandbara men har relativt närliggande kokpunkter. Vilken metod är normalt bäst för att separera dem utifrån flyktighet?",
+        "options": [
+          "Fraktionerad destillation",
+          "Vakuumfiltrering",
+          "Centrifugering",
+          "Enkel dekantering"
+        ],
+        "correctIndex": 0,
+        "explanation": "Upprepade förångnings- och kondensationssteg förbättrar separationen.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-037",
+        "difficulty": "Avancerad",
+        "question": "En ideal gas upptar 10 liter vid 100 kPa och 300 K. Vilken volym får den vid 200 kPa och 450 K?",
+        "options": [
+          "5 liter",
+          "6,67 liter",
+          "7,5 liter",
+          "15 liter"
+        ],
+        "correctIndex": 2,
+        "explanation": "V₂=10×100/200×450/300.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "KEM-047",
+        "difficulty": "Svår",
+        "question": "Vad händer med koncentrationen om 100 ml lösning späds till 400 ml utan förlust av löst ämne?",
+        "options": [
+          "Den halveras",
+          "Den blir en fjärdedel",
+          "Den fördubblas",
+          "Den blir en tredjedel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Substansmängden är konstant medan volymen fyrdubblas.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "KEM-050",
+        "difficulty": "Svår",
+        "question": "Varför kan en liten repa i rostfritt stål återfå sitt korrosionsskydd i syrerik miljö?",
+        "options": [
+          "Kromet avdunstar från repan",
+          "Järnet omvandlas till nickel",
+          "Reporna fylls automatiskt med metalliskt kol",
+          "Ett nytt passiverande kromrikt oxidskikt bildas"
+        ],
+        "correctIndex": 3,
+        "explanation": "Krom reagerar med syre och återbildar det skyddande oxidskiktet.",
+        "sourceTimestamp": "2026-12-24T15:32:13Z"
+      },
+      {
+        "id": "LOG-018",
+        "difficulty": "Svår",
+        "question": "Tre personer A, B och C är antingen alltid sanningsenliga eller alltid lögnaktiga. A säger att B ljuger. B säger att C ljuger. C säger att A och B är av olika typ. Vem ljuger?",
+        "options": [
+          "Endast B",
+          "Endast A",
+          "Endast C",
+          "A och C"
+        ],
+        "correctIndex": 0,
+        "explanation": "C måste tala sanning eftersom A och B är av olika typ. Därmed ljuger B.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "LOG-032",
+        "difficulty": "Avancerad",
+        "question": "Exakt en av fyra maskiner är defekt. A säger att B är defekt. B säger att D är defekt. C säger att A är defekt. D säger att B inte är defekt. Exakt två påståenden är sanna och B:s påstående är falskt. Vilken maskin är defekt?",
+        "options": [
+          "C",
+          "D",
+          "B",
+          "A"
+        ],
+        "correctIndex": 3,
+        "explanation": "A och D:s påståenden är varandras negationer. Eftersom B:s påstående är falskt måste C:s påstående vara sant för att totalt två ska vara sanna.",
+        "sourceTimestamp": "2026-12-24T15:26:46Z"
+      },
+      {
+        "id": "LOG-033",
+        "difficulty": "Svår",
+        "question": "Fyra personer har olika yrken: läkare, lärare, kock och ingenjör. Anna är varken läkare eller kock. Bo är lärare. Cecilia är inte kock. Vilket yrke har David?",
+        "options": [
+          "Läkare",
+          "Kock",
+          "Ingenjör",
+          "Lärare"
+        ],
+        "correctIndex": 1,
+        "explanation": "Anna måste vara ingenjör och Cecilia läkare.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "LOG-046",
+        "difficulty": "Svår",
+        "question": "Fem lådor väger olika mycket. A är tyngre än B. C är lättare än D. B är tyngre än D. E är tyngre än A. Vilken låda är tredje tyngst?",
+        "options": [
+          "A",
+          "D",
+          "C",
+          "B"
+        ],
+        "correctIndex": 3,
+        "explanation": "Ordningen är E, A, B, D, C.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "LOG-056",
+        "difficulty": "Svår",
+        "question": "Ett tresiffrigt tal har olika siffror. Hundratalet är tre gånger entalet. Tiotalet är två mindre än hundratalet. Siffersumman är 12. Vilket är talet?",
+        "options": [
+          "642",
+          "624",
+          "753",
+          "531"
+        ],
+        "correctIndex": 0,
+        "explanation": "Om entalet är x blir summan 3x+3x-2+x=12, vilket ger x=2.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-004",
+        "difficulty": "Svår",
+        "question": "En cirkels area ökar med 44 procent. Hur mycket ökar radien?",
+        "options": [
+          "22 procent",
+          "18 procent",
+          "20 procent",
+          "21 procent"
+        ],
+        "correctIndex": 2,
+        "explanation": "Kvadratroten ur 1,44 är 1,2.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-011",
+        "difficulty": "Medel",
+        "question": "En låda innehåller 5 röda och 7 blå kulor. Två dras utan återläggning. Sannolikhet att båda är röda?",
+        "options": [
+          "25/144",
+          "7/33",
+          "10/33",
+          "5/33"
+        ],
+        "correctIndex": 3,
+        "explanation": "5/12 × 4/11 = 5/33.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-015",
+        "difficulty": "Svår",
+        "question": "En vara säljs med 20 procents vinst räknat på inköpspriset. Hur stor är vinsten som andel av försäljningspriset?",
+        "options": [
+          "16,67 procent",
+          "20 procent",
+          "24 procent",
+          "25 procent"
+        ],
+        "correctIndex": 0,
+        "explanation": "0,20/1,20 = 0,1667.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-020",
+        "difficulty": "Svår",
+        "question": "Två likformiga trianglar har areaförhållandet 49:81. Den mindre triangelns längsta sida är 14 cm. Hur lång är motsvarande sida i den större?",
+        "options": [
+          "16 cm",
+          "18 cm",
+          "21 cm",
+          "22 cm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Längdförhållandet är 7:9.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-028",
+        "difficulty": "Svår",
+        "question": "En rätvinklig triangel har hypotenusan 25 cm och arean 150 cm². Hur stor är kateternas sammanlagda längd?",
+        "options": [
+          "30 cm",
+          "32 cm",
+          "40 cm",
+          "35 cm"
+        ],
+        "correctIndex": 3,
+        "explanation": "(a+b)²=625+600=1225.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-030",
+        "difficulty": "Svår",
+        "question": "Ett tal ökas med en tredjedel och minskas därefter med en fjärdedel. Vilken nettoförändring uppstår?",
+        "options": [
+          "Ingen förändring",
+          "Ökning med 1/12",
+          "Minskning med 1/12",
+          "Ökning med 1/6"
+        ],
+        "correctIndex": 0,
+        "explanation": "4/3 × 3/4 = 1.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-041",
+        "difficulty": "Svår",
+        "question": "Lös 4 upphöjt till x = 8 upphöjt till x-1.",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "correctIndex": 2,
+        "explanation": "2x=3x-3, alltså x=3.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-046",
+        "difficulty": "Svår",
+        "question": "En rektangulär låda har kvadratisk botten och saknar lock. Botten har sidan 20 cm. Materialytan är 2000 cm². Vilken volym har lådan?",
+        "options": [
+          "6 liter",
+          "8 liter",
+          "10 liter",
+          "12 liter"
+        ],
+        "correctIndex": 1,
+        "explanation": "Höjden är (2000-400)/80=20 cm.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "MAT-052",
+        "difficulty": "Svår",
+        "question": "En ramp har längden 5 meter och stiger 1,5 meter vertikalt. Vilken vinkel bildar rampen med horisontalplanet?",
+        "options": [
+          "16,7 grader",
+          "18,9 grader",
+          "20,5 grader",
+          "17,5 grader"
+        ],
+        "correctIndex": 3,
+        "explanation": "Arcsin(1,5/5)≈17,46 grader.",
+        "sourceTimestamp": "2026-12-24T15:25:07Z"
+      },
+      {
+        "id": "SAM-001",
+        "difficulty": "Svår",
+        "question": "Vid en svensk statsministeromröstning röstar 140 ledamöter ja, 174 nej och 35 avstår. Vad blir resultatet?",
+        "options": [
+          "Kandidaten förkastas eftersom ja-rösterna är färre än nej-rösterna",
+          "Kandidaten godkänns eftersom färre än 175 röstar nej",
+          "Kandidaten förkastas eftersom 175 ja-röster krävs",
+          "Omröstningen måste göras om"
+        ],
+        "correctIndex": 1,
+        "explanation": "Svensk negativ parlamentarism innebär att minst 175 nej-röster krävs för att förkasta förslaget.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-003",
+        "difficulty": "Svår",
+        "question": "En företagare väljer ett uppdrag som ger 12 000 kr framför ett annat som skulle gett 15 000 kr. Uppdragen kräver samma tid och har inga övriga kostnader. Vilken är alternativkostnaden för det valda uppdraget?",
+        "options": [
+          "3 000 kr",
+          "12 000 kr",
+          "27 000 kr",
+          "15 000 kr"
+        ],
+        "correctIndex": 3,
+        "explanation": "Alternativkostnaden är värdet av det bästa alternativ som väljs bort.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-004",
+        "difficulty": "Svår",
+        "question": "I ett förenklat skattesystem beskattas de första 300 000 kronorna med 20 procent och resterande inkomst med 40 procent. Vilken blir den genomsnittliga skattesatsen vid 500 000 kr i inkomst?",
+        "options": [
+          "28 procent",
+          "30 procent",
+          "32 procent",
+          "40 procent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Skatten blir 60000+80000=140000 kr, vilket motsvarar 28 procent.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-006",
+        "difficulty": "Svår",
+        "question": "En fabrik säljer en produkt för 100 kr. Produktionen orsakar dessutom miljöskador värderade till 20 kr per enhet som fabriken inte betalar för. Vilken åtgärd motsvarar bäst principen bakom en pigouviansk skatt?",
+        "options": [
+          "En subvention på 20 kr per enhet",
+          "En skatt på hela försäljningspriset",
+          "En skatt motsvarande den marginella externa skadan på 20 kr",
+          "En skatt som enbart beror på företagets årsomsättning"
+        ],
+        "correctIndex": 2,
+        "explanation": "Skatten syftar till att internalisera den externa kostnaden.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-007",
+        "difficulty": "Svår",
+        "question": "Två stora företag dominerar en marknad och anpassar sina priser efter varandras förväntade agerande. Vilket begrepp beskriver marknadsstrukturen mest specifikt?",
+        "options": [
+          "Duopol",
+          "Monopson",
+          "Monopolistisk konkurrens",
+          "Bilateralt monopol"
+        ],
+        "correctIndex": 0,
+        "explanation": "Duopol är ett oligopol med två dominerande säljare.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-008",
+        "difficulty": "Svår",
+        "question": "En lön ökar med 4 procent samtidigt som prisnivån stiger med 6 procent. Hur förändras reallönen ungefär?",
+        "options": [
+          "-2,12 procent",
+          "-1,89 procent",
+          "+1,92 procent",
+          "-2,40 procent"
+        ],
+        "correctIndex": 1,
+        "explanation": "1,04/1,06-1≈-0,01887.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-011",
+        "difficulty": "Svår",
+        "question": "Ett industriföretag automatiserar produktionen. Tidigare anställda saknar kompetensen som efterfrågas i de nya tjänsterna trots hög efterfrågan på arbetskraft. Vilken arbetslöshet dominerar?",
+        "options": [
+          "Konjunkturarbetslöshet",
+          "Friktionsarbetslöshet",
+          "Säsongsarbetslöshet",
+          "Strukturarbetslöshet"
+        ],
+        "correctIndex": 3,
+        "explanation": "Kompetenskraven har förändrats strukturellt.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "SAM-013",
+        "difficulty": "Avancerad",
+        "question": "En försäkrad person blir mindre försiktig efter att ett omfattande försäkringsskydd tecknats. Vilket ekonomiskt problem illustreras?",
+        "options": [
+          "Adverse selection",
+          "Negativ extern effekt",
+          "Moral hazard",
+          "Komparativ nackdel"
+        ],
+        "correctIndex": 2,
+        "explanation": "Moral hazard avser förändrat beteende efter att skyddet etablerats.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-016",
+        "difficulty": "Svår",
+        "question": "Staten ökar sina utgifter med 10 miljarder kronor. I en förenklad keynesiansk modell är utgiftsmultiplikatorn 1,5. Hur mycket ökar BNP enligt modellen?",
+        "options": [
+          "6,67 miljarder",
+          "10 miljarder",
+          "25 miljarder",
+          "15 miljarder"
+        ],
+        "correctIndex": 3,
+        "explanation": "Utgiftsökningen multipliceras med 1,5.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-018",
+        "difficulty": "Svår",
+        "question": "Priset på en vara stiger med 10 procent och efterfrågad kvantitet minskar med 15 procent. Vilken blir den approximativa priselasticiteten beräknad från de angivna procentförändringarna?",
+        "options": [
+          "-0,67",
+          "-1,5",
+          "-2,5",
+          "-0,5"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elasticiteten är -15/10=-1,5.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-020",
+        "difficulty": "Svår",
+        "question": "En euro kostar först 11 kronor och därefter 12 kronor. Hur mycket har kronans värde uttryckt i euro minskat?",
+        "options": [
+          "8,33 procent",
+          "9,09 procent",
+          "10 procent",
+          "7,69 procent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Kronans värde förändras från 1/11 till 1/12 euro. Förhållandet är 11/12.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-021",
+        "difficulty": "Svår",
+        "question": "Vad innebär ett budgetunderskott för staten?",
+        "options": [
+          "Statens utgifter överstiger dess inkomster under perioden",
+          "Statsskulden är större än BNP",
+          "Exporten understiger importen",
+          "Centralbankens reserver minskar"
+        ],
+        "correctIndex": 0,
+        "explanation": "Budgetunderskott avser ett flöde under en viss period.",
+        "sourceTimestamp": "2026-12-24T15:16:38Z"
+      },
+      {
+        "id": "SAM-026",
+        "difficulty": "Svår",
+        "question": "Vad innebär komparativa fördelar i internationell handel?",
+        "options": [
+          "Att ett land har högst produktivitet i alla branscher",
+          "Att ett land alltid har lägst löner",
+          "Att ett land har lägre alternativkostnad för viss produktion",
+          "Att ett land har störst exportöverskott"
+        ],
+        "correctIndex": 2,
+        "explanation": "Handel kan gynna länder även när deras absoluta produktivitet skiljer sig.",
+        "sourceTimestamp": "2026-12-24T15:16:38Z"
+      },
+      {
+        "id": "SAM-027",
+        "difficulty": "Svår",
+        "question": "En person söker aktivt efter information som stöder den egna uppfattningen och bortser från motstridiga belägg. Vilket fenomen illustreras?",
+        "options": [
+          "Förankringseffekt",
+          "Bekräftelsebias",
+          "Tillgänglighetsheuristik",
+          "Förlustaversion"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bekräftelsebias innebär selektiv behandling av information som stöder tidigare uppfattningar.",
+        "sourceTimestamp": "2026-12-24T15:40:44Z"
+      },
+      {
+        "id": "SAM-028",
+        "difficulty": "Svår",
+        "question": "Ett lån på 200 000 kr har 5 procents årsränta. Efter ett år betalas 30 000 kr, varav upplupen ränta betalas först. Hur stor är kvarvarande skuld?",
+        "options": [
+          "170 000 kr",
+          "180 000 kr",
+          "185 000 kr",
+          "190 000 kr"
+        ],
+        "correctIndex": 1,
+        "explanation": "Räntan är 10000 kr och amorteringen 20000 kr.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-031",
+        "difficulty": "Svår",
+        "question": "Nominell BNP ökar med 8 procent medan BNP-deflatorn ökar med 5 procent. Hur mycket ökar real BNP ungefär?",
+        "options": [
+          "2,86 procent",
+          "3,15 procent",
+          "4 procent",
+          "13 procent"
+        ],
+        "correctIndex": 0,
+        "explanation": "1,08/1,05-1≈0,02857.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-035",
+        "difficulty": "Svår",
+        "question": "Fem personer tjänar 25 000, 28 000, 30 000, 32 000 respektive 35 000 kr. Den högsta lönen fördubblas. Hur förändras medianlönen?",
+        "options": [
+          "Den ökar med 7000 kr",
+          "Den ökar med 2000 kr",
+          "Den förblir oförändrad",
+          "Den ökar med 3500 kr"
+        ],
+        "correctIndex": 2,
+        "explanation": "Den mittersta lönen är fortfarande 30000 kr.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-037",
+        "difficulty": "Avancerad",
+        "question": "På en begagnatmarknad vet säljarna mer om varornas kvalitet än köparna. Köparnas betalningsvilja sjunker och säljare av högkvalitativa varor lämnar marknaden. Vilket fenomen beskrivs?",
+        "options": [
+          "Moral hazard",
+          "Naturligt monopol",
+          "Prisdiskriminering",
+          "Adverse selection"
+        ],
+        "correctIndex": 3,
+        "explanation": "Informationsasymmetri kan leda till ett negativt urval före transaktionen.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-041",
+        "difficulty": "Svår",
+        "question": "Under en lågkonjunktur sjunker skatteintäkterna samtidigt som utbetalningarna av arbetslöshetsersättning ökar utan nya politiska beslut. Vad illustrerar detta?",
+        "options": [
+          "Diskretionär penningpolitik",
+          "Automatiska stabilisatorer",
+          "Valutaintervention",
+          "Strukturell budgetbalans"
+        ],
+        "correctIndex": 1,
+        "explanation": "Befintliga skatte- och bidragssystem dämpar automatiskt efterfrågefallet.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-047",
+        "difficulty": "Svår",
+        "question": "Centralbanken höjer styrräntan samtidigt som övriga förhållanden är oförändrade. Vilken effekt eftersträvas normalt vid hög inflation?",
+        "options": [
+          "Ökad konsumtion genom billigare krediter",
+          "Ökade investeringar genom lägre finansieringskostnader",
+          "Minskad efterfrågan genom stramare finansiella villkor",
+          "Ökad offentlig konsumtion genom direkta budgetbeslut"
+        ],
+        "correctIndex": 2,
+        "explanation": "Högre räntor tenderar att dämpa efterfrågan och inflationstryck.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      },
+      {
+        "id": "SAM-054",
+        "difficulty": "Svår",
+        "question": "Ett företag höjer priset med 10 procent. Såld kvantitet minskar med 4 procent. Hur förändras försäljningsintäkterna?",
+        "options": [
+          "De ökar med 5,6 procent",
+          "De ökar med 6 procent",
+          "De minskar med 5,6 procent",
+          "De ökar med 14,4 procent"
+        ],
+        "correctIndex": 0,
+        "explanation": "Intäktsförhållandet är 1,10×0,96=1,056.",
+        "sourceTimestamp": "2026-12-24T15:33:28Z"
+      }
+    ]
+  },
+  "millionaire": {
+    "expectedCount": 150,
+    "fullQuotedExcerptsRecovered": 0,
+    "provisionalTranscriptSummaryExcerpts": 1,
+    "unrecoveredCount": 149,
+    "questions": [
+      {
+        "recoveryId": "MILL-RECOVERY-001",
+        "originalId": null,
+        "level": 10,
+        "subject": "Logik",
+        "question": "En tresiffrig kod har olika siffror. Hundratalet är dubbelt så stort som entalet. Tiotalet är två större än entalet. Siffersumman är 14. Vilken är koden?",
+        "options": [
+          "653",
+          "663",
+          "753",
+          "842"
+        ],
+        "correctIndex": 0,
+        "explanation": "Entalet är 3, hundratalet 6 och tiotalet 5. Summan är 14.",
+        "sourceStatus": "Exact-looking array retained in conversation summary; original raw message not independently verified. Recovery ID is new, not an original ID.",
+        "status": "provisional-do-not-import"
+      }
+    ]
+  },
+  "validation": {
+    "adultUniqueIds": 166,
+    "invalidStructureCount": 0,
+    "exactDuplicateQuestionIdGroups": [
+      [
+        "GEO-017",
+        "GEO-019"
+      ]
+    ],
+    "latestCorrectionsIdentifiedButNotIndependentlyVerified": [
+      "GEO-017",
+      "GEO-019",
+      "GEO-030",
+      "GEO-052",
+      "ENG-061",
+      "ENG-080",
+      "BIO-054",
+      "HIS-015",
+      "SAM-027"
+    ],
+    "reviewNotes": [
+      "GEO-017 and GEO-019 have conflicting attribution in retrieval results; both quoted later rows are retained and require source reconciliation before use.",
+      "GEO-052 reportedly overlaps GEO-010; ENG-061 reportedly overlaps ENG-015; those earlier rows are missing.",
+      "ENG-080 was mentioned in a list of corrections but later retrieval says ENG-061 rather than ENG-080; newest available complete ENG-080 row is retained. Verify against original transcript.",
+      "All content requires fact, math and semantic duplicate review before import. No app or database changes."
+    ],
+    "versionConflicts": [
+      {
+        "id": "BIO-024",
+        "status": "latest timestamp selected",
+        "versions": [
+          {
+            "id": "BIO-024",
+            "difficulty": "Svår",
+            "question": "En person förlorar mycket vatten genom svettning. Vilken hormonell reaktion hjälper normalt kroppen att bevara vatten?",
+            "options": [
+              "Minskad ADH-frisättning",
+              "Ökad ADH-frisättning",
+              "Minskad aldosteronfrisättning som enda reaktion",
+              "Ökad insulinfrisättning"
+            ],
+            "correctIndex": 1,
+            "explanation": "ADH ökar vattenåterupptaget i njurarnas samlingsrör.",
+            "sourceTimestamp": "2026-12-24T15:33:28Z"
+          },
+          {
+            "id": "BIO-024",
+            "difficulty": "Svår",
+            "question": "Vilket hormon ökar njurarnas återupptag av vatten genom att påverka samlingsrören?",
+            "options": [
+              "Insulin",
+              "Tyroxin",
+              "Glukagon",
+              "ADH"
+            ],
+            "correctIndex": 3,
+            "explanation": "ADH ökar vattenpermeabiliteten genom aquaporiner.",
+            "sourceTimestamp": "2026-12-24T15:16:38Z"
+          }
+        ]
+      },
+      {
+        "id": "BIO-034",
+        "status": "latest timestamp selected",
+        "versions": [
+          {
+            "id": "BIO-034",
+            "difficulty": "Avancerad",
+            "question": "En population följer den logistiska tillväxtmodellen med bärförmågan K. Vid vilken populationsstorlek är den absoluta tillväxthastigheten störst?",
+            "options": [
+              "K/4",
+              "K",
+              "K/2",
+              "3K/4"
+            ],
+            "correctIndex": 2,
+            "explanation": "Tillväxtfunktionen rN(1-N/K) når sitt maximum vid N=K/2.",
+            "sourceTimestamp": "2026-12-24T15:33:28Z"
+          },
+          {
+            "id": "BIO-034",
+            "difficulty": "Svår",
+            "question": "Vad händer normalt med populationens tillväxt när den närmar sig miljöns bärförmåga enligt den logistiska modellen?",
+            "options": [
+              "Den accelererar obegränsat",
+              "Den avtar",
+              "Den blir omedelbart negativ",
+              "Den blir oberoende av resurser"
+            ],
+            "correctIndex": 1,
+            "explanation": "Resursbegränsning minskar nettotillväxten.",
+            "sourceTimestamp": "2026-12-24T15:16:38Z"
+          }
+        ]
+      },
+      {
+        "id": "SAM-008",
+        "status": "latest timestamp selected",
+        "versions": [
+          {
+            "id": "SAM-008",
+            "difficulty": "Svår",
+            "question": "En lön ökar med 4 procent samtidigt som prisnivån stiger med 6 procent. Hur förändras reallönen ungefär?",
+            "options": [
+              "-2,12 procent",
+              "-1,89 procent",
+              "+1,92 procent",
+              "-2,40 procent"
+            ],
+            "correctIndex": 1,
+            "explanation": "1,04/1,06-1≈-0,01887.",
+            "sourceTimestamp": "2026-12-24T15:33:28Z"
+          },
+          {
+            "id": "SAM-008",
+            "difficulty": "Svår",
+            "question": "Vad innebär real löneökning?",
+            "options": [
+              "Att bruttolönen stiger oavsett priserna",
+              "Att lönen ökar efter hänsyn till prisutvecklingen",
+              "Att marginalskatten sänks",
+              "Att arbetstiden minskar"
+            ],
+            "correctIndex": 1,
+            "explanation": "Reallönen beskriver lönens köpkraft.",
+            "sourceTimestamp": "2026-12-24T15:16:38Z"
+          }
+        ]
+      },
+      {
+        "id": "KEM-012",
+        "status": "latest timestamp selected",
+        "versions": [
+          {
+            "id": "KEM-012",
+            "difficulty": "Svår",
+            "question": "Järn reagerar med kopparjoner enligt Fe + Cu²⁺ → Fe²⁺ + Cu. Vilket ämne är oxidationsmedlet?",
+            "options": [
+              "Metalliskt järn",
+              "Järnjonen",
+              "Metallisk koppar",
+              "Kopparjonen"
+            ],
+            "correctIndex": 3,
+            "explanation": "Kopparjonen tar upp elektroner och reduceras.",
+            "sourceTimestamp": "2026-12-24T15:32:13Z"
+          },
+          {
+            "id": "KEM-012",
+            "difficulty": "Svår",
+            "question": "Vilket ämne reduceras i en redoxreaktion?",
+            "options": [
+              "Det som avger protoner",
+              "Det som avger elektroner",
+              "Det som ökar sitt oxidationstal",
+              "Det som tar upp elektroner"
+            ],
+            "correctIndex": 3,
+            "explanation": "Reduktion innebär elektronupptag.",
+            "sourceTimestamp": "2026-12-24T15:10:28Z"
+          }
+        ]
+      },
+      {
+        "id": "GEO-019",
+        "status": "later quoted correction selected",
+        "versions": [
+          {
+            "id": "GEO-019",
+            "difficulty": "Svår",
+            "question": "Varför är Corioliseffekten svagast vid ekvatorn?",
+            "options": [
+              "Jordens rotation upphör där",
+              "Jordens radie är mindre där",
+              "Den horisontella avlänkningen beror på latitudens sinus",
+              "Atmosfärstrycket är konstant där"
+            ],
+            "correctIndex": 2,
+            "explanation": "Coriolisparametern är proportionell mot sinus av latituden.",
+            "sourceTimestamp": "2026-12-24T15:40:44Z"
+          },
+          {
+            "id": "GEO-019",
+            "difficulty": "Svår",
+            "question": "Vilket europeiskt land har en exklav vid namn Büsingen am Hochrhein, omgiven av Schweiz?",
+            "options": [
+              "Tyskland",
+              "Frankrike",
+              "Italien",
+              "Österrike"
+            ],
+            "correctIndex": 0,
+            "explanation": "Büsingen tillhör Tyskland trots att området omges av Schweiz.",
+            "sourceTimestamp": "2026-12-24T15:28:14Z"
+          }
+        ]
+      },
+      {
+        "id": "BIO-054",
+        "status": "later quoted correction selected",
+        "versions": [
+          {
+            "id": "BIO-054",
+            "difficulty": "Avancerad",
+            "question": "En organism har genotypen AaBb. Generna är fullständigt kopplade i kombinationerna AB och ab. Vilka könsceller kan bildas utan överkorsning?",
+            "options": [
+              "Ab och aB",
+              "AB och aB",
+              "AB och ab",
+              "Samtliga fyra kombinationer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fullständig koppling utan överkorsning bevarar de ursprungliga allelkombinationerna.",
+            "sourceTimestamp": "2026-12-24T15:40:44Z",
+            "sourceNote": "difficulty from separate retrieval of same message"
+          },
+          {
+            "id": "BIO-054",
+            "difficulty": "Avancerad",
+            "question": "En organism har genotypen AaBb. Generna är fullständigt kopplade i kombinationerna AB och ab. Vilka könsceller kan bildas utan överkorsning?",
+            "options": [
+              "Ab och aB",
+              "AB och aB",
+              "AB och ab",
+              "Samtliga fyra kombinationer"
+            ],
+            "correctIndex": 2,
+            "explanation": "Fullständig koppling utan överkorsning bevarar de ursprungliga allelkombinationerna.",
+            "sourceTimestamp": "2026-12-24T15:40:44Z"
+          }
+        ]
+      }
+    ],
+    "incompleteSourceExcerpts": [
+      {
+        "pair": "spec5",
+        "timestamp": "2026-12-24T15:33:28Z",
+        "raw": "SAM-003 | Svår | En företagare väljer ett uppdrag som ger 12 000 kr framför ett annat som skulle gett 15 000 kr. Uppdragen kräver samma tid och har inga övriga kostnader. Vilken är alternativkostnaden för det valda uppdraget? | 3 000 kr | 12 000 kr | 27 000 kr | 15 000 kr | D | Alternativkostnaden är värdet av det bästa"
+      },
+      {
+        "pair": "LOG-033 LOG-056",
+        "timestamp": "2026-12-24T15:25:07Z",
+        "raw": "LOG-056 | Svår | Ett tresiffrigt tal har olika siffror. Hundratalet är tre gånger entalet. Tiotalet är två mindre än hundratalet. Siffersumman är 12. Vilket är talet? | 642 | 624 | 753 | 531 | A | Om ent"
+      },
+      {
+        "pair": "BIO-020 BIO-024",
+        "timestamp": "2026-12-24T15:16:38Z",
+        "raw": "BIO-020 | Svår | Vilken process kan ge stora slumpmässiga förändringar i allelfrekvenser i små populationer? | Genflöde | Stabiliserande urval | Genetisk drift"
+      },
+      {
+        "pair": "BIO-034 BIO-039",
+        "timestamp": "2026-12-24T15:16:38Z",
+        "raw": "BIO-039 | Svår | Vilken process sker i cellens cytoplasma och omvandlar glukos till pyruvat? | Citr"
+      },
+      {
+        "pair": "SAM-008 SAM-011",
+        "timestamp": "2026-12-24T15:16:38Z",
+        "raw": "SAM-011 | Svår | Vilken arbetslöshet beror främst på att arbetskraftens kompetens inte motsvarar arbetsmarknadens behov? | Friktionsarbetslöshet | Konjunkt"
+      },
+      {
+        "pair": "KEM-012 KEM-013",
+        "timestamp": "2026-12-24T15:32:13Z",
+        "raw": "KEM-013 | Avancerad | En ideal gasblandning innehåller lika många mol metan och koldioxid. Vilken är blandningens genomsnittliga molmassa? | 28 g/mol | 30 g/mol | 32"
+      }
+    ]
+  }
+}
