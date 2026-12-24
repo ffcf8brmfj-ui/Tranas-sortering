@@ -12,7 +12,7 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://local
   await page.goto(url+'/millionaire.html?profile=adult');await page.locator('#setup').waitFor();
   await page.locator('#mode').selectOption('matte');await page.locator('#start').click();await page.locator('#prompt').waitFor();
   assert.equal(await page.locator('#step').textContent(),'Fråga 1 av 15');
-  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow '+width);
+  const layout=await page.evaluate(()=>({vw:innerWidth,scroll:document.documentElement.scrollWidth,bad:[...document.querySelectorAll('body *')].filter(e=>e.getClientRects().length&&e.getBoundingClientRect().right>innerWidth+1).map(e=>[e.id,e.tagName,e.textContent.trim().slice(0,35)]).slice(0,20)}));assert(layout.scroll<=layout.vw,'horizontal overflow '+width+' '+JSON.stringify(layout));
   assert(await page.locator('#options button').first().evaluate(e=>e.getBoundingClientRect().height>=56));
   await page.locator('#swap').click();assert(await page.locator('#swap').isDisabled());
   await page.locator('#halve').click();assert.equal(await page.locator('#options button:disabled').count(),2);
@@ -21,7 +21,7 @@ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://local
   const right=await page.evaluate(()=>JSON.parse(localStorage.getItem('aventyrsakademin-millionaire-v1:adult')).round.questions[0].answer);
   const ix=await page.locator('#options button').evaluateAll((bs,right)=>bs.findIndex(b=>b.textContent.slice(3)===right),right);assert(ix>=0);await page.locator('#options button').nth(ix).click();await page.locator('#next').click();assert.equal(await page.locator('#step').textContent(),'Fråga 2 av 15');
   await page.locator('#pause').click();await page.locator('#setup').waitFor();await page.locator('#start').click();assert.equal(await page.locator('#step').textContent(),'Fråga 2 av 15');
-  await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);
+  await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,{},{timeout:20000});
   await context.setOffline(true);await page.reload();await page.locator('#prompt').waitFor();assert.equal(await page.locator('#step').textContent(),'Fråga 2 av 15');
   assert.deepEqual(errors,[]);await context.close();
  }
