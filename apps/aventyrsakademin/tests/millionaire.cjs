@@ -35,6 +35,8 @@ const t=E.empty();E.start('adult','mixed',pool,t,rng,1000,true);assert(!E.expire
 const storage=new Map([['aventyrsakademin-block-v1','sentinel'],['aventyrsakademin-adult-v1','sentinel'],['aventyrsakademin-wallet-auth-v1','sentinel']]);const st={getItem:k=>{assert(k.startsWith(E.KEY));return storage.get(k)||null},setItem:(k,v)=>{assert(k.startsWith(E.KEY));storage.set(k,v)}};
 E.save(st,'adult',s);assert.deepEqual(E.read(st,'adult'),s);assert.deepEqual(E.read(st,'9'),E.empty());assert.equal(storage.get('aventyrsakademin-block-v1'),'sentinel');
 assert.deepEqual(E.board([{score:50,lines:2},{score:50,lines:1},{score:50,lines:1},{score:25,lines:0}]).map(x=>x.rank),[1,1,3,4]);
-assert.equal(cat.authored.length,80);assert.equal(new Set(cat.authored.map(q=>q.id)).size,80);
-const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8');for(const file of ['millionaire.html','millionaire.css?rev=2.52','millionaire.js?rev=2.52','millionaire-engine.js?rev=2.52','millionaire-catalog-v1.json?rev=2.52'])assert(sw.includes("'./"+file+"'"));
+assert.equal(cat.authored.length,200);assert.equal(new Set(cat.authored.map(q=>q.id)).size,200);
+const recent=cat.authored.filter(q=>q.id.startsWith("mil-253-"));assert.equal(recent.length,120);for(const sid of new Set(recent.map(q=>q.subject)))for(const tier of [3,4,5])assert.equal(recent.filter(q=>q.subject===sid&&q.tier===tier).length,4);
+const first=E.selectRound(pools.adult,"matte",{},rng);assert(first.slice(5,9).every(q=>q.id.startsWith("mil-253-")));
+const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8');for(const file of ['millionaire.html','millionaire.css?rev=2.52','millionaire.js?rev=2.53','millionaire-engine.js?rev=2.53','millionaire-catalog-v1.json?rev=2.53'])assert(sw.includes("'./"+file+"'"));
 console.log({rounds,nearTemplateFallbackRounds:dupes,poolCounts:Object.fromEntries(Object.entries(pools).map(([k,v])=>[k,v.length])),newAuthored:cat.authored.length});
