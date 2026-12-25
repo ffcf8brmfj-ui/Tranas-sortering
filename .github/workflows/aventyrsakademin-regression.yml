@@ -79,6 +79,7 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/aa-browser/node_modules"
           export AA_BROWSER=webkit
           node apps/aventyrsakademin/tests/mobile-browser.cjs
+          node apps/aventyrsakademin/tests/duel-browser.cjs
   duel-db:
     runs-on: ubuntu-latest
     timeout-minutes: 8
@@ -107,6 +108,8 @@ jobs:
       - run: python apps/aventyrsakademin/tools/build-duel-256.py
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-ci-scaffold.sql
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/tools/duel-256-fixtures.sql
-      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/tools/duel-256-migration-preview.sql
+      - run: cmp apps/aventyrsakademin/tools/duel-256-migration-preview.sql apps/aventyrsakademin/supabase/migrations/20261225140059_aventyrsakademin_duel_256.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/migrations/20261225140059_aventyrsakademin_duel_256.sql
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-256.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-pool-exhaustion.sql
       - run: python apps/aventyrsakademin/tests/duel-concurrency.py

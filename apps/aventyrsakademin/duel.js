@@ -11,7 +11,8 @@ let controller=null,client=null,activeUid=null,initializing=false,stopped=false;
 function localUid(){try{return JSON.parse(localStorage.getItem(AUTH)||'null')?.user?.id||null}catch{return null}}
 function row(label,sub,right){const r=el('div','','row'),a=el('div');a.append(el('strong',label),el('p',sub,'muted'));r.append(a);if(right)r.append(right);return r}
 function stat(label,value){const e=el('div','','stat');e.append(el('strong',String(value)),el('span',label));return e}
-function showMatch(id){void controller.refresh(id);$('matchPanel').scrollIntoView?.({behavior:'smooth',block:'start'})}
+async function showMatch(id){if(await controller.refresh(id))$('matchPanel').scrollIntoView?.({behavior:'smooth',block:'start'})}
+async function invitePlayer(id){if(await controller.invite(id))$('matchPanel').scrollIntoView?.({behavior:'smooth',block:'start'})}
 function describe(m,member){if(m.state==='complete')return m.winner===member?'Vinst':'Förlust';if(m.state==='cancelled'&&m.reason==='pool_exhausted')return 'Frågepoolen tog slut';return states[m.state]||'Duell'}
 function render(view){
  const {state:s,busy,needsRefresh,error,closed}=view;const locked=busy||needsRefresh||closed||navigator.onLine===false;
@@ -34,7 +35,7 @@ function render(view){
   $('board').append(row(person.place+'. '+person.avatar+' '+person.name+(me?' (du)':''),person.division+' · '+person.wins+' vinster av '+person.played,el('strong',String(person.rating))));
   if(me)continue;
   const pending=open.find(m=>m.other_id===person.id);
-  $('opponents').append(row(person.avatar+' '+person.name,person.division+' · '+person.rating+(person.busy?' · spelar duell':''),button(pending?'Öppna':'Utmana',()=>pending?showMatch(pending.id):void controller.invite(person.id),locked||(!pending&&(person.busy||s.me.busy)),pending?'btn':'btn primary')));
+  $('opponents').append(row(person.avatar+' '+person.name,person.division+' · '+person.rating+(person.busy?' · spelar duell':''),button(pending?'Öppna':'Utmana',()=>pending?void showMatch(pending.id):void invitePlayer(person.id),locked||(!pending&&(person.busy||s.me.busy)),pending?'btn':'btn primary')));
  }
  if(s.board.length===1)$('opponents').append(el('p','Bjud in fler vuxna till Mästarligan för att kunna utmana dem.','muted'));
  const m=s.match;$('matchPanel').hidden=!m;clear('matchInfo');clear('matchBody');if(!m)return;

@@ -87,6 +87,7 @@ async function audit(page,label,selector){
    await audit(page,width+' league standings','#leagueBoard .league-line');
    assert.equal(await page.locator('#leagueGameWorld #weeklyCard').isVisible(),true);
    assert.equal(await page.locator('#leagueGameWorld a[href="./millionaire.html?league=1"]').isVisible(),true);
+   assert.equal(await page.locator('#leagueGameWorld a[href="./duel.html"]').isVisible(),true);
    await page.locator('#weeklyStart').click();
    await audit(page,width+' weekly question','.weekly-answer');
    await page.goto(origin+'/spargris-konto.html');
