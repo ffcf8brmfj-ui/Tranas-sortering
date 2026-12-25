@@ -4,7 +4,7 @@ root=pathlib.Path(__file__).resolve().parents[1]
 def load(f): return json.loads((root/f).read_text())
 bank=load('question-bank-teacher-review-v1.json')
 src={q['id']:q for s in bank['subjects'].values() for b in s['blocks'] for q in b['practiceQuestions']+b['diagnostic']['questions']+b.get('practiceAlternatives',[])}
-rows=[r for r in load('tools/quality-distractor-review-259.json')['edits']+load('tools/quality-math-replacements-259.json')['edits'] if r['grade']!=20]
+rows=[r for r in load('tools/quality-distractor-review-259.json')['edits']+load('tools/quality-math-replacements-259.json')['edits']+load('tools/quality-fact-review-259.json')['edits'] if r['grade']!=20]
 def key(s):return re.sub(r'[^\w]+',' ',unicodedata.normalize('NFKC',s).lower().replace('_',' ').replace('”',"'").replace('“',"'").replace('‘',"'").replace('’',"'")).strip()
 def lit(s):return "'"+s.replace("'","''")+"'"
 def arr(xs):return 'array['+','.join(map(lit,xs))+']'
@@ -13,7 +13,7 @@ for r in rows:
  for effective_grade in ([3,5] if r['subject']=='matte' and r['grade'] in [3,5] else [r['grade']]):
   old=src[r['replaces']]
   vals.append('('+','.join([lit(r['subject']),str(effective_grade),lit(r['replaces']),lit(r['newId']),lit(key(old['question'])),lit(old['answer']),arr(old['options']),lit(key(r['question'])),lit(r['answer']),arr(r['options'])])+')')
-assert len(rows)==131 and len(vals)==171
+assert len(rows)==132 and len(vals)==172
 print("""-- 2.59 draft child-wallet revision. Execute only after CI and compatible client release preparation.
 -- Must run inside a single transaction. 2.36 and 2.46 stay immutable.
 create temporary table quality_child_edits_259(

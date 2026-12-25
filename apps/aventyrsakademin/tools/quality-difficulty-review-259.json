@@ -1,0 +1,2228 @@
+{
+  "status": "Provisional review of task demand, not empirical calibration. Historical source IDs unchanged. Arithmetic verification: 122 source records.",
+  "rows": [
+    {
+      "id": "matte-17-p1",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är 25 % av 240?",
+      "answer": "60",
+      "difficulty": 2,
+      "reason": "procent av belopp"
+    },
+    {
+      "id": "matte-17-p4",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En resa är 4 km och tar 2 timmar. Vad är medelhastigheten i km/h?",
+      "answer": "2 km/h",
+      "difficulty": 2,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-17-p5",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En resa är 6 km och tar 3 timmar. Vad är medelhastigheten?",
+      "answer": "2",
+      "difficulty": 2,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-17-p6",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En resa är 8 km och tar 4 timmar. Vad är medelhastigheten?",
+      "answer": "2",
+      "difficulty": 2,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-17-p7",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En resa är 10 km och tar 5 timmar. Vad är medelhastigheten i km/h?",
+      "answer": "2 km/h",
+      "difficulty": 2,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-17-p8",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En resa är 4 km och tar 6 timmar. Vad är medelhastigheten i km/h? Avrunda till två decimaler.",
+      "answer": "0,67 km/h",
+      "difficulty": 3,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-17-p9",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En resa är 6 km och tar 7 timmar. Vad är medelhastigheten i km/h? Avrunda till två decimaler.",
+      "answer": "0,86 km/h",
+      "difficulty": 3,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-17-p10",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En resa är 8 km och tar 8 timmar. Vad är medelhastigheten i km/h?",
+      "answer": "1 km/h",
+      "difficulty": 2,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-18-p1",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vilket tal är lika med 0,6?",
+      "answer": "60/100",
+      "difficulty": 2,
+      "reason": "samma värde i olika talrepresentationer"
+    },
+    {
+      "id": "matte-18-p2",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 7, 5 och 14? Avrunda till en decimal.",
+      "answer": "8,7",
+      "difficulty": 3,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p1",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En jacka kostar 800 kr och reas med 15 %. Vad blir rabatten?",
+      "answer": "120 kr",
+      "difficulty": 2,
+      "reason": "procent av belopp"
+    },
+    {
+      "id": "matte-21-p3",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 3, 10 och 11?",
+      "answer": "8",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p4",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 4, 4 och 4?",
+      "answer": "4",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p5",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 5, 6 och 7?",
+      "answer": "6",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p6",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 6, 8 och 10?",
+      "answer": "8",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p7",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 7, 10 och 13?",
+      "answer": "10",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p8",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 8, 4 och 6?",
+      "answer": "6",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p9",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 9, 6 och 9?",
+      "answer": "8",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-21-p10",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 10, 8 och 12?",
+      "answer": "10",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-22-p1",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 11, 10 och 5? Avrunda till en decimal.",
+      "answer": "8,7",
+      "difficulty": 3,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-22-p2",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 12, 4 och 8?",
+      "answer": "8",
+      "difficulty": 2,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-22-p3",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är 7 + 8?",
+      "answer": "15",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-22-p4",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En triangel har vinklarna 8° och 8°. Hur stor är den tredje vinkeln?",
+      "answer": "164",
+      "difficulty": 3,
+      "reason": "vinkelsumma och två operationer"
+    },
+    {
+      "id": "matte-31-p2",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Vad är 8 − 2?",
+      "answer": "6",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-36-p1",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 2x = 9. Vad är x?",
+      "answer": "4.5",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p2",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 3x = 3. Vad är x?",
+      "answer": "1",
+      "difficulty": 2,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p3",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 4x = 5. Vad är x?",
+      "answer": "1.25",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p4",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 5x = 7. Vad är x?",
+      "answer": "1.4",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p5",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 6x = 9. Vad är x?",
+      "answer": "1.5",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p6",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 7x = 3. Vad är x? Avrunda till två decimaler.",
+      "answer": "0,43",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p7",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 8x = 5. Vad är x?",
+      "answer": "0.625",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p8",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 9x = 7. Vad är x? Avrunda till två decimaler.",
+      "answer": "0,78",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p9",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 10x = 9. Vad är x?",
+      "answer": "0.9",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-36-p10",
+      "grade": 6,
+      "subject": "matte",
+      "question": "Lös: 11x = 3. Vad är x? Avrunda till två decimaler.",
+      "answer": "0,27",
+      "difficulty": 3,
+      "reason": "isolera obekant genom division"
+    },
+    {
+      "id": "matte-37-p1",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 4 cm lång och 3 cm bred. Vad är arean?",
+      "answer": "12",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p2",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 5 cm lång och 5 cm bred. Vad är arean?",
+      "answer": "25",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p3",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 6 cm lång och 7 cm bred. Vad är arean?",
+      "answer": "42",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p4",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 7 cm lång och 9 cm bred. Vad är arean?",
+      "answer": "63",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p5",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 8 cm lång och 3 cm bred. Vad är arean?",
+      "answer": "24",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p6",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 9 cm lång och 5 cm bred. Vad är arean?",
+      "answer": "45",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p7",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 10 cm lång och 7 cm bred. Vad är arean?",
+      "answer": "70",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p8",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 11 cm lång och 9 cm bred. Vad är arean?",
+      "answer": "99",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p9",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 12 cm lång och 3 cm bred. Vad är arean?",
+      "answer": "36",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-37-p10",
+      "grade": 6,
+      "subject": "matte",
+      "question": "En rektangel är 13 cm lång och 5 cm bred. Vad är arean?",
+      "answer": "65",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-1-p1",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 7 × 8?",
+      "answer": "56",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-1-p6",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 4 × 5?",
+      "answer": "20",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-1-p7",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 5 × 7?",
+      "answer": "35",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-1-p8",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 6 × 9?",
+      "answer": "54",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-1-p9",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 7 × 3?",
+      "answer": "21",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-1-p10",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 8 × 5?",
+      "answer": "40",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-2-p1",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 9 × 7?",
+      "answer": "63",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-2-p2",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 10 × 9?",
+      "answer": "90",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-2-p3",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 11 × 3?",
+      "answer": "33",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-2-p4",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 12 × 5?",
+      "answer": "60",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-2-p5",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 13 × 7?",
+      "answer": "91",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-2-p6",
+      "grade": 3,
+      "subject": "matte",
+      "question": "En rektangel är 9 cm lång och 2 cm bred. Vad är arean?",
+      "answer": "18",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-10-p1",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vilket tal är störst?",
+      "answer": "398",
+      "difficulty": 1,
+      "reason": "positionssystem och jämförelse"
+    },
+    {
+      "id": "matte-10-p4",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 3, 8 och 6? Avrunda till en decimal.",
+      "answer": "5,7",
+      "difficulty": 3,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-12-p1",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Du har 50 kr och handlar för 32 kr. Hur mycket är kvar?",
+      "answer": "18 kr",
+      "difficulty": 2,
+      "reason": "subtraktion i vardagssituation"
+    },
+    {
+      "id": "matte-12-p2",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 3 − 4?",
+      "answer": "-1",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-12-p3",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 4 − 6?",
+      "answer": "-2",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-12-p4",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 5 − 8?",
+      "answer": "-3",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-12-p5",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 6 − 10?",
+      "answer": "-4",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-12-p6",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 7 − 4?",
+      "answer": "3",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-12-p7",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 8 − 6?",
+      "answer": "2",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-12-p8",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 9 − 8?",
+      "answer": "1",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-12-p9",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 11 − 4?",
+      "answer": "7",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-12-p10",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 12 − 6?",
+      "answer": "6",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-23-p2",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 6% av 2?",
+      "answer": "0.12",
+      "difficulty": 3,
+      "reason": "procent av belopp"
+    },
+    {
+      "id": "matte-23-p3",
+      "grade": 3,
+      "subject": "matte",
+      "question": "En vara kostar 5 kr och sänks med 7%. Vad kostar den nu?",
+      "answer": "4.65",
+      "difficulty": 3,
+      "reason": "beräkna rabatt och nytt pris"
+    },
+    {
+      "id": "matte-32-p1",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 2 + 3?",
+      "answer": "5",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p2",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 3 + 5?",
+      "answer": "8",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p3",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 4 + 7?",
+      "answer": "11",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p4",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 5 + 9?",
+      "answer": "14",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p5",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 6 + 3?",
+      "answer": "9",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p6",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 7 + 5?",
+      "answer": "12",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p7",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 8 + 7?",
+      "answer": "15",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p8",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 9 + 9?",
+      "answer": "18",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p9",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 10 + 3?",
+      "answer": "13",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-32-p10",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Hur mycket är 11 + 5?",
+      "answer": "16",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-33-p1",
+      "grade": 3,
+      "subject": "matte",
+      "question": "Vad är 3 + 2?",
+      "answer": "5",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-33-p2",
+      "grade": 3,
+      "subject": "matte",
+      "question": "En triangel har vinklarna 4° och 2°. Hur stor är den tredje vinkeln?",
+      "answer": "174",
+      "difficulty": 3,
+      "reason": "vinkelsumma och två operationer"
+    },
+    {
+      "id": "matte-38-p1",
+      "grade": 3,
+      "subject": "matte",
+      "question": "En resa är 5 km och tar 10 timmar. Vad är medelhastigheten i km/h?",
+      "answer": "0,5 km/h",
+      "difficulty": 3,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "matte-g5-mirror-1-p-1",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 7 × 8?",
+      "answer": "56",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-1-p-6",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 4 × 5?",
+      "answer": "20",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-1-p-7",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 5 × 7?",
+      "answer": "35",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-1-p-8",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 6 × 9?",
+      "answer": "54",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-1-p-9",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 7 × 3?",
+      "answer": "21",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-1-p-10",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 8 × 5?",
+      "answer": "40",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-2-p-1",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 9 × 7?",
+      "answer": "63",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-2-p-2",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 10 × 9?",
+      "answer": "90",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-2-p-3",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 11 × 3?",
+      "answer": "33",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-g5-mirror-2-p-4",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 12 × 5?",
+      "answer": "60",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-g5-mirror-2-p-5",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 13 × 7?",
+      "answer": "91",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-g5-mirror-2-p-6",
+      "grade": 5,
+      "subject": "matte",
+      "question": "En rektangel är 9 cm lång och 2 cm bred. Vad är arean?",
+      "answer": "18",
+      "difficulty": 2,
+      "reason": "area som produkt"
+    },
+    {
+      "id": "matte-g5-mirror-10-p-1",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vilket tal är störst?",
+      "answer": "398",
+      "difficulty": 1,
+      "reason": "positionssystem och jämförelse"
+    },
+    {
+      "id": "matte-g5-mirror-10-p-4",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är medelvärdet av 3, 8 och 6? Avrunda till en decimal.",
+      "answer": "5,7",
+      "difficulty": 3,
+      "reason": "summa delad med antal"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-1",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Du har 50 kr och handlar för 32 kr. Hur mycket är kvar?",
+      "answer": "18 kr",
+      "difficulty": 2,
+      "reason": "subtraktion i vardagssituation"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-2",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 3 − 4?",
+      "answer": "-1",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-3",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 4 − 6?",
+      "answer": "-2",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-4",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 5 − 8?",
+      "answer": "-3",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-5",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 6 − 10?",
+      "answer": "-4",
+      "difficulty": 2,
+      "reason": "utvidgat talområde eller större faktorer"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-6",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 7 − 4?",
+      "answer": "3",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-7",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 8 − 6?",
+      "answer": "2",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-8",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 9 − 8?",
+      "answer": "1",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-9",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 11 − 4?",
+      "answer": "7",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-12-p-10",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 12 − 6?",
+      "answer": "6",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-15-p-2",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 6% av 2?",
+      "answer": "0.12",
+      "difficulty": 3,
+      "reason": "procent av belopp"
+    },
+    {
+      "id": "matte-g5-mirror-15-p-3",
+      "grade": 5,
+      "subject": "matte",
+      "question": "En vara kostar 5 kr och sänks med 7%. Vad kostar den nu?",
+      "answer": "4.65",
+      "difficulty": 3,
+      "reason": "beräkna rabatt och nytt pris"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-1",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 2 + 3?",
+      "answer": "5",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-2",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 3 + 5?",
+      "answer": "8",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-3",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 4 + 7?",
+      "answer": "11",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-4",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 5 + 9?",
+      "answer": "14",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-5",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 6 + 3?",
+      "answer": "9",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-6",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 7 + 5?",
+      "answer": "12",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-7",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 8 + 7?",
+      "answer": "15",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-8",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 9 + 9?",
+      "answer": "18",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-9",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 10 + 3?",
+      "answer": "13",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-17-p-10",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Hur mycket är 11 + 5?",
+      "answer": "16",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-18-p-1",
+      "grade": 5,
+      "subject": "matte",
+      "question": "Vad är 3 + 2?",
+      "answer": "5",
+      "difficulty": 1,
+      "reason": "grundläggande räkning"
+    },
+    {
+      "id": "matte-g5-mirror-18-p-2",
+      "grade": 5,
+      "subject": "matte",
+      "question": "En triangel har vinklarna 4° och 2°. Hur stor är den tredje vinkeln?",
+      "answer": "174",
+      "difficulty": 3,
+      "reason": "vinkelsumma och två operationer"
+    },
+    {
+      "id": "matte-g5-mirror-20-p-1",
+      "grade": 5,
+      "subject": "matte",
+      "question": "En resa är 5 km och tar 10 timmar. Vad är medelhastigheten i km/h?",
+      "answer": "0,5 km/h",
+      "difficulty": 3,
+      "reason": "sträcka delat med tid"
+    },
+    {
+      "id": "svenska-1-p1",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vilket ord visar vad någon gör?",
+      "answer": "springer",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-1-p6",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vad kallas personen berättelsen främst följer?",
+      "answer": "Huvudperson",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-1-p7",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vad bör du kontrollera när du bedömer en digital faktakälla?",
+      "answer": "Avsändare, belägg och datum",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-3-p1",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vilket ord är stavat rätt?",
+      "answer": "stjärna",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-3-p2",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”glad”?",
+      "answer": "lycklig",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-3-p3",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vad är syftet med en sammanfattning?",
+      "answer": "Återge huvudpunkterna kort",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-4-p3",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vilket ord är ett substantiv i meningen ”Jag ser en hund”?",
+      "answer": "hund",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-5-p4",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vilket ord beskriver substantivet i meningen: ”Den snälla hunden skällde”?",
+      "answer": "snälla",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-5-p5",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vilken mening innehåller en liknelse?",
+      "answer": "Hon sprang som vinden.",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-5-p6",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vad är ett argument?",
+      "answer": "Ett skäl som stöder en ståndpunkt",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-5-p7",
+      "grade": 3,
+      "subject": "svenska",
+      "question": "Vilket skiljetecken avslutar normalt en direkt fråga?",
+      "answer": "Frågetecken",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-8-p1",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är ett adjektiv i meningen ”Den lilla hunden skällde”?",
+      "answer": "lilla",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-8-p5",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är ett substantiv i meningen ”Jag ser en bil”?",
+      "answer": "bil",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-8-p6",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord visar vad någon gör?",
+      "answer": "springer",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-8-p7",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är ett adjektiv i meningen ”Den röda cykeln står här”?",
+      "answer": "röda",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-8-p8",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vad är ett argument?",
+      "answer": "Ett skäl som stöder en ståndpunkt",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-8-p9",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket skiljetecken avslutar normalt en direkt fråga?",
+      "answer": "Frågetecken",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p1",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vad är en synonym till ”modig”?",
+      "answer": "tappert",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p2",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”glad”?",
+      "answer": "lycklig",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p3",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”snabb”?",
+      "answer": "rask",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p4",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”arg”?",
+      "answer": "ilsken",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p5",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”stor”?",
+      "answer": "väldig",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p6",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”börja”?",
+      "answer": "starta",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p7",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”sluta”?",
+      "answer": "avsluta",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p8",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”tyst”?",
+      "answer": "ljudlös",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p9",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”vacker”?",
+      "answer": "fin",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-10-p10",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”rädd”?",
+      "answer": "skrämd",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-11-p1",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilket ord är en synonym till ”klok”?",
+      "answer": "vis",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-11-p2",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vad är syftet med en sammanfattning?",
+      "answer": "Återge huvudpunkterna kort",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-12-p1",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vilken texttyp berättar ofta om något som har hänt?",
+      "answer": "Nyhetsartikel",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-12-p5",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vad kallas en berättelses person som läsaren främst följer?",
+      "answer": "huvudperson",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-12-p6",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vad kallas personen berättelsen främst följer?",
+      "answer": "Huvudperson",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-12-p7",
+      "grade": 5,
+      "subject": "svenska",
+      "question": "Vad bör du kontrollera när du bedömer en digital faktakälla?",
+      "answer": "Avsändare, belägg och datum",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-15-p1",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vad är en metafor?",
+      "answer": "Ett bildligt uttryck utan jämförelseord",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-15-p2",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vad är ett argument?",
+      "answer": "Ett skäl som stöder en ståndpunkt",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-16-p1",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vad bör du kontrollera när du bedömer en källa?",
+      "answer": "Vem som står bakom och när den publicerades",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-16-p6",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vad bör du kontrollera först när du bedömer en digital faktakälla?",
+      "answer": "Avsändare, belägg och datum",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-16-p7",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vad innebär att sammanfatta en text?",
+      "answer": "Återge huvudpunkterna kort med egna ord",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-16-p8",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vad kallas personen berättelsen främst följer?",
+      "answer": "Huvudperson",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-16-p9",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vad bör du kontrollera när du bedömer en digital faktakälla?",
+      "answer": "Avsändare, belägg och datum",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-20-p1",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vilket skiljetecken avslutar normalt en direkt fråga?",
+      "answer": "Frågetecken",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-20-p2",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vilket ord är ett substantiv i meningen ”Jag ser en boll”?",
+      "answer": "boll",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-20-p3",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vilket ord visar vad någon gör?",
+      "answer": "springer",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "svenska-20-p4",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vilket ord är ett adjektiv i meningen ”Den röda cykeln står här”?",
+      "answer": "röda",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "svenska-20-p5",
+      "grade": 6,
+      "subject": "svenska",
+      "question": "Vilken mening innehåller en liknelse?",
+      "answer": "Hon sprang som vinden.",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-1-p1",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What is the plural of “book”?",
+      "answer": "books",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p2",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “behind” mean?",
+      "answer": "bakom",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p4",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “apple” mean in Swedish?",
+      "answer": "äpple",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p5",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “green” mean in Swedish?",
+      "answer": "grön",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p6",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “book” mean in Swedish?",
+      "answer": "bok",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p7",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “water” mean in Swedish?",
+      "answer": "vatten",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p8",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “school” mean in Swedish?",
+      "answer": "skola",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p9",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “friend” mean in Swedish?",
+      "answer": "vän",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-1-p10",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “small” mean in Swedish?",
+      "answer": "liten",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-2-p1",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “happy” mean in Swedish?",
+      "answer": "glad",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-2-p2",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “window” mean in Swedish?",
+      "answer": "fönster",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-2-p3",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "What does “jump” mean in Swedish?",
+      "answer": "hoppa",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-2-p4",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "Choose the plural of “cat”.",
+      "answer": "cats",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-2-p5",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "Choose the plural of “dog”.",
+      "answer": "dogs",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-3-p4",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
+      "answer": "went",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-3-p5",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "Choose the correct question.",
+      "answer": "Where do you live?",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-6-p1",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "Choose the correct word: “I ___ seven years old.”",
+      "answer": "am",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-6-p6",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "Choose the correct word: “I ___ happy.”",
+      "answer": "am",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-10-p1",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "Choose the correct sentence.",
+      "answer": "She has a cat.",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-10-p2",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "What is the past tense of “go”?",
+      "answer": "went",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-10-p3",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "What does “although” mean?",
+      "answer": "även om",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-10-p9",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
+      "answer": "went",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-10-p10",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "What does “although” express?",
+      "answer": "A contrast",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-11-p1",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "Choose the plural of “dog”.",
+      "answer": "dogs",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-11-p2",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "Choose the grammatically correct sentence.",
+      "answer": "She has finished.",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-11-p3",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "Which is an opinion rather than a checkable fact?",
+      "answer": "This is the most exciting book ever.",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-11-p4",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "What does “reliable source” mean?",
+      "answer": "A source likely to provide trustworthy information",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-15-p1",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the correct option: “If I ___ time, I will help.”",
+      "answer": "have",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-15-p2",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the best connector: “It was raining, ___ we stayed inside.”",
+      "answer": "so",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-16-p1",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "What does “reliable source” mean?",
+      "answer": "en pålitlig källa",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-16-p5",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the grammatically correct sentence.",
+      "answer": "She has finished.",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-16-p6",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Which is an opinion rather than a checkable fact?",
+      "answer": "This is the most exciting book ever.",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-16-p7",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the plural of “book”.",
+      "answer": "books",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-16-p8",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the correct past tense: “Yesterday I ___ to school.”",
+      "answer": "went",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-16-p9",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the correct question.",
+      "answer": "Where do you live?",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-16-p10",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "What does “although” express?",
+      "answer": "A contrast",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-20-p1",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the best linking word: “It was raining, ___ we stayed inside.”",
+      "answer": "so",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-20-p4",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "Choose the correct word: “I ___ happy.”",
+      "answer": "am",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-20-p5",
+      "grade": 6,
+      "subject": "engelska",
+      "question": "What does “book” mean in Swedish?",
+      "answer": "bok",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-23-p2",
+      "grade": 3,
+      "subject": "engelska",
+      "question": "Choose the best connector: “It was raining, ___ we stayed inside.”",
+      "answer": "so",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "engelska-24-p1",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "Choose the correct word: “I ___ happy.”",
+      "answer": "am",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "engelska-24-p2",
+      "grade": 5,
+      "subject": "engelska",
+      "question": "What does “green” mean in Swedish?",
+      "answer": "grön",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "geografi-1-p1",
+      "grade": 3,
+      "subject": "geografi",
+      "question": "Vilket väderstreck ligger mitt emot norr?",
+      "answer": "söder",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "geografi-5-p1",
+      "grade": 6,
+      "subject": "geografi",
+      "question": "Vilket kan vara en orsak till att människor lämnar ett område?",
+      "answer": "Krig eller brist på försörjning",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "geografi-7-p2",
+      "grade": 6,
+      "subject": "geografi",
+      "question": "Vad innebär hållbar utveckling?",
+      "answer": "Att möta dagens behov utan att försämra framtida generationers möjligheter",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "geografi-7-p3",
+      "grade": 6,
+      "subject": "geografi",
+      "question": "Varför ligger många städer vid floder eller kuster?",
+      "answer": "Transport, handel och vatten",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "geografi-8-p4",
+      "grade": 5,
+      "subject": "geografi",
+      "question": "Varför kan avskogning påverka klimatet?",
+      "answer": "Skogar lagrar kol och påverkar ekosystem",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "geografi-8-p5",
+      "grade": 5,
+      "subject": "geografi",
+      "question": "Varför kan klimatet skilja sig mellan kust och inland?",
+      "answer": "Havet jämnar ut temperaturer över tid",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "geografi-10-p5",
+      "grade": 6,
+      "subject": "geografi",
+      "question": "Vad är en naturresurs?",
+      "answer": "Något från naturen som människor använder",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "geografi-13-p5",
+      "grade": 5,
+      "subject": "geografi",
+      "question": "Vad visar en tematisk karta?",
+      "answer": "Ett särskilt tema, till exempel nederbörd eller befolkning",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "geografi-16-p1",
+      "grade": 5,
+      "subject": "geografi",
+      "question": "Varför är ekvatorn viktig när man beskriver jordens läge?",
+      "answer": "Den är utgångspunkt för breddgrader och delar jorden i två halvklot",
+      "difficulty": 3,
+      "reason": "sammanvägning av samband eller källperspektiv"
+    },
+    {
+      "id": "geografi-20-p1",
+      "grade": 3,
+      "subject": "geografi",
+      "question": "Vad är en naturresurs?",
+      "answer": "Något från naturen som människor använder",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "historia-1-p1",
+      "grade": 5,
+      "subject": "historia",
+      "question": "Varför använder historiker flera källor?",
+      "answer": "För att jämföra uppgifter och perspektiv",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "historia-1-p5",
+      "grade": 5,
+      "subject": "historia",
+      "question": "Vad kan ett gammalt mynt berätta om?",
+      "answer": "Handel, makt eller bilder från sin tid",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "historia-1-p7",
+      "grade": 5,
+      "subject": "historia",
+      "question": "Vad innebär att sätta en historisk händelse i sitt sammanhang?",
+      "answer": "Undersöka orsaker, förlopp och konsekvenser",
+      "difficulty": 3,
+      "reason": "sammanvägning av samband eller källperspektiv"
+    },
+    {
+      "id": "historia-6-p6",
+      "grade": 5,
+      "subject": "historia",
+      "question": "Vad är en historisk tidslinje bra för?",
+      "answer": "Ordna händelser i tidsföljd",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "historia-6-p7",
+      "grade": 5,
+      "subject": "historia",
+      "question": "Vad är en sekundärkälla?",
+      "answer": "En senare framställning som bygger på andra källor",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "historia-12-p4",
+      "grade": 3,
+      "subject": "historia",
+      "question": "Vad kan jordbrukets utveckling ha lett till på många platser?",
+      "answer": "Mer bofasta samhällen och förändrade arbetsuppgifter",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "historia-12-p5",
+      "grade": 3,
+      "subject": "historia",
+      "question": "En historiker har hittat två källor som säger olika saker. Vad är bäst att göra?",
+      "answer": "Undersöka avsändare, tid, syfte och andra belägg",
+      "difficulty": 3,
+      "reason": "sammanvägning av samband eller källperspektiv"
+    },
+    {
+      "id": "historia-12-p6",
+      "grade": 3,
+      "subject": "historia",
+      "question": "Vad menas med att tolka en historisk källa?",
+      "answer": "Att använda källans innehåll för att dra slutsatser med eftertanke",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "historia-18-p1",
+      "grade": 6,
+      "subject": "historia",
+      "question": "Vad är en sekundärkälla?",
+      "answer": "En källa som i efterhand beskriver eller analyserar en händelse",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "historia-18-p2",
+      "grade": 6,
+      "subject": "historia",
+      "question": "Vad kan en tidslinje hjälpa dig att se?",
+      "answer": "I vilken ordning händelser inträffade och hur de ligger i tiden",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "historia-18-p3",
+      "grade": 6,
+      "subject": "historia",
+      "question": "Vad är en primärkälla i studiet av en viss händelse?",
+      "answer": "En källa från tiden eller från någon med direkt anknytning till händelsen",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "historia-18-p4",
+      "grade": 6,
+      "subject": "historia",
+      "question": "Varför kan ett brev vara användbart men ändå begränsat?",
+      "answer": "Det visar en avsändares upplevelse men inte nödvändigtvis allas erfarenheter",
+      "difficulty": 3,
+      "reason": "sammanvägning av samband eller källperspektiv"
+    },
+    {
+      "id": "religion-1-p5",
+      "grade": 3,
+      "subject": "religion",
+      "question": "Vad betyder religionsfrihet?",
+      "answer": "Rätten att ha eller avstå från religion",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-1-p6",
+      "grade": 3,
+      "subject": "religion",
+      "question": "Vad kan en religiös symbol uttrycka?",
+      "answer": "En idé, berättelse eller gemenskap",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-1-p9",
+      "grade": 3,
+      "subject": "religion",
+      "question": "Varför kan människor inom samma religion tolka den olika?",
+      "answer": "Traditioner och individer kan ha olika tolkningar",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-6-p6",
+      "grade": 5,
+      "subject": "religion",
+      "question": "Vad är en tradition?",
+      "answer": "Något människor brukar göra och föra vidare",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "religion-6-p8",
+      "grade": 5,
+      "subject": "religion",
+      "question": "Vad är en helig byggnad?",
+      "answer": "En plats med särskild religiös betydelse",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "religion-6-p9",
+      "grade": 5,
+      "subject": "religion",
+      "question": "Hur jämför man religioner sakligt?",
+      "answer": "Beskriva likheter och skillnader utan stereotyper",
+      "difficulty": 3,
+      "reason": "sammanvägning av samband eller källperspektiv"
+    },
+    {
+      "id": "religion-6-p10",
+      "grade": 5,
+      "subject": "religion",
+      "question": "Varför kan människor inom samma religion tolka den olika?",
+      "answer": "Traditioner och individer kan ha olika tolkningar",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-7-p1",
+      "grade": 5,
+      "subject": "religion",
+      "question": "Vad är ett icke-religiöst livsåskådningsperspektiv?",
+      "answer": "Ett sätt att tänka om livet utan att bygga på religion",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-10-p4",
+      "grade": 6,
+      "subject": "religion",
+      "question": "Varför kan människor inom samma religion tolka den olika?",
+      "answer": "Traditioner och individer kan ha olika tolkningar",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-10-p5",
+      "grade": 6,
+      "subject": "religion",
+      "question": "Vad är ett icke-religiöst livsåskådningsperspektiv?",
+      "answer": "Ett sätt att tänka om livet utan att bygga på religion",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-10-p9",
+      "grade": 6,
+      "subject": "religion",
+      "question": "Vad betyder religionsfrihet?",
+      "answer": "Rätten att ha eller avstå från religion",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-11-p1",
+      "grade": 6,
+      "subject": "religion",
+      "question": "Vad menas med en livsåskådning?",
+      "answer": "Tankar om livet, människan och vad som är viktigt",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "religion-13-p1",
+      "grade": 5,
+      "subject": "religion",
+      "question": "Vad är ett etiskt dilemma?",
+      "answer": "Ett svårt val där viktiga värden står mot varandra",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "fysik-7-p1",
+      "grade": 5,
+      "subject": "fysik",
+      "question": "Vilken kraft gör att saker faller mot marken?",
+      "answer": "Tyngdkraft",
+      "difficulty": 1,
+      "reason": "kort faktakunskap, ordigenkänning eller grundläggande regel"
+    },
+    {
+      "id": "fysik-8-p2",
+      "grade": 5,
+      "subject": "fysik",
+      "question": "Vad händer med en metallstav när den värms upp?",
+      "answer": "Den utvidgas vanligtvis",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    },
+    {
+      "id": "fysik-15-p1",
+      "grade": 6,
+      "subject": "fysik",
+      "question": "Varför sprids ljud inte genom ett helt tomt vakuum?",
+      "answer": "Ljud behöver ett material att spridas genom",
+      "difficulty": 2,
+      "reason": "begreppstolkning, enkel tillämpning eller samband"
+    }
+  ]
+}

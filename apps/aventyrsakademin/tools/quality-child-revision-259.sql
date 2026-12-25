@@ -175,7 +175,8 @@ insert into quality_child_edits_259 values
 ('matte',3,'matte-42-p3','matte-42-p3-r259','vilket ämnesord beskriver följande enheten som passar för mängden mjölk i ett paket är','liter',array['kilogram','centimeter','liter','grad'],'vilken mängd är störst','2 liter',array['15 deciliter','2 liter','10 deciliter','5 deciliter']),
 ('matte',5,'matte-42-p3','matte-42-p3-r259','vilket ämnesord beskriver följande enheten som passar för mängden mjölk i ett paket är','liter',array['kilogram','centimeter','liter','grad'],'vilken mängd är störst','2 liter',array['15 deciliter','2 liter','10 deciliter','5 deciliter']),
 ('matte',3,'matte-g5-mirror-24-p-3','matte-g5-mirror-24-p-3-r259','vilket ämnesord beskriver följande enheten som passar för mängden mjölk i ett paket är','liter',array['kilogram','centimeter','liter','grad'],'vilken mängd är störst','2 liter',array['15 deciliter','10 deciliter','5 deciliter','2 liter']),
-('matte',5,'matte-g5-mirror-24-p-3','matte-g5-mirror-24-p-3-r259','vilket ämnesord beskriver följande enheten som passar för mängden mjölk i ett paket är','liter',array['kilogram','centimeter','liter','grad'],'vilken mängd är störst','2 liter',array['15 deciliter','10 deciliter','5 deciliter','2 liter']);
+('matte',5,'matte-g5-mirror-24-p-3','matte-g5-mirror-24-p-3-r259','vilket ämnesord beskriver följande enheten som passar för mängden mjölk i ett paket är','liter',array['kilogram','centimeter','liter','grad'],'vilken mängd är störst','2 liter',array['15 deciliter','10 deciliter','5 deciliter','2 liter']),
+('svenska',5,'svenska-10-p1','svenska-10-p1-r259','vad är en synonym till modig','tappert',array['försiktig','rädd','tappert','trött'],'vad är en synonym till modig','tapper',array['försiktig','rädd','tapper','trött']);
 
 do $guard$
 begin

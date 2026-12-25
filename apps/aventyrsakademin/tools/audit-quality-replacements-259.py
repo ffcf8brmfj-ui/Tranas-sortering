@@ -40,4 +40,10 @@ for r in m:
  assert r['question'] not in bygrade[r['grade']]
  bygrade[r['grade']][r['question']]=(r['answer'],set(r['options']),r['explanation'])
 assert bygrade[3]==bygrade[5]
-print('PASS',len(d),'distractor revisions;',len(m),'math records / 38 original prompts; 3/5 mirror; new IDs and exact source guards')
+f=json.loads((root/'tools/quality-fact-review-259.json').read_text())['edits']
+for r in f:
+ q=validate(r)
+ assert (r['question'],r['oldAnswer'],r['oldOptions'])==(q['question'],q['answer'],q['options'])
+ assert r['answer']!=q['answer']
+assert len(f)==1
+print('PASS',len(f),'answer correction;',len(d),'distractor revisions;',len(m),'math records / 38 original prompts; 3/5 mirror; new IDs and exact source guards')

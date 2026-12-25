@@ -12,8 +12,9 @@ out.mkdir(parents=True,exist_ok=True)
 def load(name):return json.loads((root/name).read_text())
 d=load('tools/quality-distractor-review-259.json')['edits'];m=load('tools/quality-math-replacements-259.json')['edits']
 explanations={r['id']:r for r in load('tools/quality-explanation-review-259.json')['edits']}
-byold={r['replaces']:r for r in d+m};archive={};replacement_by_id={}
-assert len(byold)==139
+f=load('tools/quality-fact-review-259.json')['edits']
+byold={r['replaces']:r for r in d+m+f};archive={};replacement_by_id={}
+assert len(byold)==140
 for name in ['question-bank-teacher-review-v1.json','adult-question-bank-v1.json']:
  bank=load(name)
  for sid,subject in bank['subjects'].items():
@@ -35,7 +36,7 @@ for name in ['question-bank-teacher-review-v1.json','adult-question-bank-v1.json
       q['explanation']=e['newExplanation']
      replacement_by_id[old['id']]=q;questions[i]=q
  (out/name).write_text(json.dumps(bank,ensure_ascii=False,separators=(',',':'))+'\n')
-assert len(archive)==139
+assert len(archive)==140
 cat=load('millionaire-catalog-v1.json');mapped=0
 for g,subjects in cat['profiles'].items():
  for sid,items in subjects.items():

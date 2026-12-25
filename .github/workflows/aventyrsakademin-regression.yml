@@ -49,6 +49,9 @@ jobs:
       - run: cmp /tmp/quality-259.json apps/aventyrsakademin/tools/quality-audit-259.json
       - run: python apps/aventyrsakademin/tools/build-quality-explanation-259.py
       - run: python apps/aventyrsakademin/tools/build-quality-concepts-259.py
+      - run: python apps/aventyrsakademin/tools/build-quality-difficulty-259.py > /tmp/quality-difficulty-259.json
+      - run: cmp /tmp/quality-difficulty-259.json apps/aventyrsakademin/tools/quality-difficulty-review-259.json
+      - run: python apps/aventyrsakademin/tools/apply-quality-difficulty-259.py
       - run: python apps/aventyrsakademin/tools/audit-quality-replacements-259.py
       - run: python apps/aventyrsakademin/tools/audit-quality-near-pairs-259.py
       - run: python apps/aventyrsakademin/tools/build-quality-replacement-preview-259.py --out /tmp/aa259-preview

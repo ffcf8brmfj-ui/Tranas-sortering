@@ -1,0 +1,29 @@
+{
+  "status": "Reviewed correction draft, not deployed",
+  "edits": [
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 5,
+      "replaces": "svenska-10-p1",
+      "newId": "svenska-10-p1-r259",
+      "question": "Vad är en synonym till ”modig”?",
+      "oldAnswer": "tappert",
+      "answer": "tapper",
+      "oldOptions": [
+        "försiktig",
+        "rädd",
+        "tappert",
+        "trött"
+      ],
+      "options": [
+        "försiktig",
+        "rädd",
+        "tapper",
+        "trött"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tapper och modig är adjektiv med liknande betydelse. Tappert är bland annat en adverbform: hon kämpade tappert."
+    }
+  ]
+}

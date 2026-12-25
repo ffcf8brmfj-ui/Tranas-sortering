@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),path=require('node:path');
 const E=require('../millionaire-engine'),B=require('../boss-engine');
 const p=path.resolve(process.argv[2]||'/tmp/aa259-preview');
 const child=require(path.join(p,'question-bank-teacher-review-v1.json')),adult=require(path.join(p,'adult-question-bank-v1.json')),cat=require(path.join(p,'millionaire-catalog-v1.json')),archive=require(path.join(p,'legacy-question-archive-259.json'));
-assert.equal(Object.keys(archive).length,139);
+assert.equal(Object.keys(archive).length,140);
 let rounds=0,revised=0,seed=259;
 const rng=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296};
 for(const profile of [9,11,12,'adult']){
@@ -18,5 +18,5 @@ for(const profile of [9,11,12,'adult']){
   }
  }
 }
-assert.equal(revised,139);
+assert.equal(revised,140);
 console.log('PASS preview',rounds,'rounds,',revised,'new catalogue IDs, old IDs archived');

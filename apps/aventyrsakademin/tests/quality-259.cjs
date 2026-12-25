@@ -57,3 +57,12 @@ for(const grade of [3,5,6]){
  }
 }
 console.log('PASS 36 reviewed near-pairs grouped in local games');
+const metadata=require('../tools/quality-difficulty-review-259.json').rows;
+const difficultyOverlay=html.match(/\/\/ BEGIN GENERATED QUALITY DIFFICULTY 2\.59[\s\S]*?\/\/ END GENERATED QUALITY DIFFICULTY 2\.59/)[0];
+const reviewDifficulty=new Function(difficultyOverlay+'\nreturn reviewedDifficulty259;')();
+const raw=new Map(Object.values(child.subjects).flatMap(s=>s.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions,...(b.practiceAlternatives||[])] )).map(q=>[q.id,q]));
+assert.equal(metadata.length,247);
+for(const r of metadata){
+ const q=raw.get(r.id);assert(q);assert(q.difficulty==null);assert.equal(reviewDifficulty(q).difficulty,r.difficulty);assert.equal(reviewDifficulty({...q,answer:'changed'}).difficulty,q.difficulty);assert.equal(reviewDifficulty({...q,difficulty:5}).difficulty,5);assert.equal(q.id,r.id);
+}
+console.log('PASS 247 reviewed task-demand labels, original source guard and existing labels preserved');
