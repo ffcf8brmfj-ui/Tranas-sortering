@@ -1,0 +1,325 @@
+{
+  "status": "reviewed draft; not yet applied to live banks; preserve question, answers, IDs and snapshots",
+  "edits": [
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 6,
+      "id": "matte-22-p3",
+      "question": "Vad är 7 + 8?",
+      "answer": "15",
+      "oldExplanation": "Addera talen.",
+      "newExplanation": "7 + 8 = 15. Dela 8 i 3 och 5: 7 + 3 blir 10 och ytterligare 5 blir 15."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-23-p2",
+      "question": "Vad är 6% av 2?",
+      "answer": "0.12",
+      "oldExplanation": "Procent betyder hundradelar.",
+      "newExplanation": "Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-15-p-2",
+      "question": "Vad är 6% av 2?",
+      "answer": "0.12",
+      "oldExplanation": "Procent betyder hundradelar.",
+      "newExplanation": "Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 3,
+      "id": "svenska-3-p1",
+      "question": "Vilket ord är stavat rätt?",
+      "answer": "stjärna",
+      "oldExplanation": "Ordet stavas stjärna.",
+      "newExplanation": "Stjärna skrivs med stj, trots att de tre bokstäverna tillsammans bildar ett sj-ljud. Jämför med stjäla."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 6,
+      "id": "svenska-15-p4-r28",
+      "question": "Du vill övertyga skolan om att införa en läshörna. Vilket argument ger bäst stöd åt förslaget?",
+      "answer": "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+      "oldExplanation": "Argumentet kopplar förslaget till en konkret möjlig nytta.",
+      "newExplanation": "Ett argument förklarar varför förslaget är bra. Här kopplas läshörnan till bättre koncentration, vilket kan hjälpa elever att läsa."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-1-p2",
+      "question": "What does “behind” mean?",
+      "answer": "bakom",
+      "oldExplanation": "Behind betyder bakom.",
+      "newExplanation": "Behind betyder bakom. Till exempel: The cat is behind the chair = Katten är bakom stolen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 5,
+      "id": "engelska-24-p7-r29",
+      "question": "Which reply best answers “Why are you learning English?”",
+      "answer": "Because I want to talk to people in other countries.",
+      "oldExplanation": "Why frågar varför; because inleder ett skäl.",
+      "newExplanation": "Why frågar efter orsaken. Because betyder eftersom och inleder därför ett svar som förklarar varför man lär sig engelska."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 3,
+      "id": "geografi-24-p6-v30",
+      "question": "Vilken världsdel ligger på jordens allra sydligaste del?",
+      "answer": "Antarktis",
+      "oldExplanation": "Antarktis omger Sydpolen.",
+      "newExplanation": "Antarktis ligger runt Sydpolen och är en världsdel. Arktis ligger runt Nordpolen och består till stor del av hav."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 6,
+      "id": "geografi-6-p1",
+      "question": "Vad betyder ett samhälles sårbarhet inför en naturfara?",
+      "answer": "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+      "oldExplanation": "Sårbarhet påverkas bland annat av byggnader, beredskap, ekonomi och människors möjligheter.",
+      "newExplanation": "Sårbarhet handlar om hur känsligt ett samhälle är när en fara inträffar. Till exempel kan ett område med dåligt byggnadsskydd och liten möjlighet till hjälp få större skador av samma storm."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 5,
+      "id": "historia-14-p1-r31",
+      "question": "Vad betyder emigration i svensk historia under 1800-talet?",
+      "answer": "Att människor flyttade från Sverige till andra länder",
+      "oldExplanation": "Emigration betyder utvandring.",
+      "newExplanation": "Emigration betyder utvandring från ett land. Immigration betyder invandring till ett land. På 1800-talet utvandrade många svenskar."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "id": "religion-25-p2",
+      "question": "Vad kallas islams fastemånad?",
+      "answer": "Ramadan",
+      "oldExplanation": "Ramadan är fastemånaden.",
+      "newExplanation": "Ramadan är en månad i den muslimska kalendern då många muslimer fastar från gryning till solnedgång. Det finns undantag från fastan."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 3,
+      "id": "biology-repeatfix-g3-1",
+      "question": "Vad visar en enkel näringskedja?",
+      "answer": "Hur energi förs vidare när organismer äter varandra",
+      "oldExplanation": "En näringskedja visar hur energi förs vidare mellan organismer.",
+      "newExplanation": "En näringskedja visar hur energi förs vidare från en organism till nästa, till exempel gräs → hare → räv."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 6,
+      "id": "bio6-v23-b6-q6",
+      "question": "Vad är antibiotikaresistens?",
+      "answer": "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+      "oldExplanation": "Resistens gäller bakterier som inte längre påverkas tillräckligt av vissa antibiotika.",
+      "newExplanation": "Antibiotika kan döda eller hämma känsliga bakterier. Resistenta bakterier påverkas mindre och kan överleva och föröka sig. Det är bakterierna, inte människan, som är resistenta."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 6,
+      "id": "fysik-20-p3-r35",
+      "question": "Vad anger strömstyrkan i en krets?",
+      "answer": "Hur mycket elektrisk laddning som passerar per sekund",
+      "oldExplanation": "Strömstyrka beskriver laddningsflöde och mäts i ampere.",
+      "newExplanation": "Strömstyrka är hur mycket elektrisk laddning som passerar en punkt varje sekund. En ampere motsvarar en coulomb per sekund."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 5,
+      "id": "kemi-8-p1-r36",
+      "question": "Vad är en legering, till exempel brons?",
+      "answer": "Ett metalliskt material av minst två grundämnen",
+      "oldExplanation": "Legeringar kan kombineras för att få önskade materialegenskaper.",
+      "newExplanation": "En legering är ett metalliskt material som innehåller minst två grundämnen, varav minst ett är en metall. Brons består vanligtvis huvudsakligen av koppar och tenn."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "samhallskunskap",
+      "grade": 3,
+      "id": "samhällskunskap-1-p10",
+      "question": "Vad bör den som leder klassrådet göra när två elever vill tala?",
+      "answer": "Ge båda möjlighet att tala i tur och ordning",
+      "oldExplanation": "Att lyssna på fler hjälper gruppen att förstå olika förslag.",
+      "newExplanation": "När båda får tala i tur och ordning får klassrådet höra fler åsikter. Det gör mötet mer rättvist och hjälper gruppen att fatta genomtänkta beslut."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-1-p4",
+      "question": "Vad betyder ”Merci”?",
+      "answer": "Tack",
+      "oldExplanation": "Merci betyder tack.",
+      "newExplanation": "Merci betyder tack på franska. Merci beaucoup betyder tack så mycket."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-1-p1",
+      "question": "Vad betyder ”Hallo” på tyska?",
+      "answer": "Hej",
+      "oldExplanation": "Hallo betyder hej.",
+      "newExplanation": "Hallo betyder hej på tyska och används som en vanlig hälsning. Guten Tag är en något mer formell hälsning."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "matte",
+      "grade": 20,
+      "id": "adult-matte-01-q01",
+      "question": "Beräkna 17 + 3 × 6.",
+      "answer": "35",
+      "oldExplanation": "Multiplicera först: 3 × 6 = 18. Lägg sedan till 17.",
+      "newExplanation": "Multiplikation går före addition: 3 × 6 = 18, sedan 17 + 18 = 35. Om additionen skulle göras först behövs parenteser."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "logik",
+      "grade": 20,
+      "id": "adult-logik-01-q01",
+      "question": "Vilket tal fortsätter följden 5, 10, 15, 20 om skillnaden är konstant?",
+      "answer": "25",
+      "oldExplanation": "Varje steg ökar med 5. Nästa tal är 25.",
+      "newExplanation": "Skillnaden mellan två följande tal är alltid 5. Därför fortsätter följden med 20 + 5 = 25."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "geografi",
+      "grade": 20,
+      "id": "adult-geografi-01-q01-r472",
+      "question": "Vilket land gränsar till både Spanien och Frankrike i Pyrenéerna?",
+      "answer": "Andorra",
+      "oldExplanation": "Andorra är en liten stat mellan Spanien och Frankrike.",
+      "newExplanation": "Andorra ligger i bergskedjan Pyrenéerna mellan Frankrike och Spanien och har landgräns till båda länderna."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "historia",
+      "grade": 20,
+      "id": "adult-historia-02-q04-r472",
+      "question": "Vilken medeltida union förenade Danmark, Norge och Sverige under en gemensam monark?",
+      "answer": "Kalmarunionen",
+      "oldExplanation": "Unionen upprättades 1397.",
+      "newExplanation": "Kalmarunionen etablerades 1397 och förenade de tre nordiska kungarikena under en gemensam monark, även om deras lagar och institutioner inte blev identiska."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "fysik",
+      "grade": 20,
+      "id": "adult-fysik-05-q02",
+      "question": "Hur förändras hydrostatiskt tryck med djupet i en homogen vätska?",
+      "answer": "Ökar linjärt",
+      "oldExplanation": "Tryckskillnaden är ρgh.",
+      "newExplanation": "Vätskans övertryck på djupet h är ρgh, där ρ är densitet och g tyngdacceleration. Vid konstant densitet ökar övertrycket linjärt med djupet."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "fysik",
+      "grade": 20,
+      "id": "adult-fysik-05-q04",
+      "question": "Vad mäter densitet?",
+      "answer": "Massa per volym",
+      "oldExplanation": "SI-enheten är kg/m³.",
+      "newExplanation": "Densitet är massa per volym, ρ = m/V. SI-enheten är kg/m³; två lika stora föremål kan ha olika massa om deras densitet skiljer sig."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "id": "adult-kemi-04-q01",
+      "question": "Vad betecknar pH ungefär i en utspädd vattenlösning?",
+      "answer": "Negativa tiologaritmen av vätejonaktiviteten",
+      "oldExplanation": "Lägre pH betyder högre vätejonaktivitet.",
+      "newExplanation": "pH definieras som minus tiologaritmen av vätejonaktiviteten. En sänkning med en pH-enhet innebär tio gånger högre vätejonaktivitet."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "id": "adult-kemi-01-q01-r472",
+      "question": "Vad anger atomnumret i periodiska systemet?",
+      "answer": "Protonantal",
+      "oldExplanation": "Protonantalet bestämmer grundämnet.",
+      "newExplanation": "Atomnumret anger protonantalet i atomkärnan. Isotoper av samma grundämne har samma protonantal men olika antal neutroner."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "biologi",
+      "grade": 20,
+      "id": "adult-biologi-02-q02",
+      "question": "Vad är genotyp?",
+      "answer": "En individs genetiska sammansättning vid ett eller flera loci",
+      "oldExplanation": "Fenotypen påverkas ofta också av miljön.",
+      "newExplanation": "Genotypen beskriver den genetiska sammansättningen, till exempel vilka alleler som finns vid ett visst locus. Fenotypen är observerbara egenskaper som kan påverkas av både genotyp och miljö."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "biologi",
+      "grade": 20,
+      "id": "adult-biologi-05-q06",
+      "question": "Vilken vävnad förbinder skelettmuskel med ben?",
+      "answer": "Sena",
+      "oldExplanation": "Senor överför muskelkraft.",
+      "newExplanation": "Senor överför kraft från skelettmuskler till skelettet. Ledband förbinder i stället främst ben med ben och stabiliserar leder."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "samhallskunskap",
+      "grade": 20,
+      "id": "adult-samhallskunskap-05-q01-a47",
+      "question": "Vilken skillnad finns mellan Europeiska rådet och Europeiska unionens råd?",
+      "answer": "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar",
+      "oldExplanation": "Organen har olika deltagare och uppgifter även om namnen liknar varandra.",
+      "newExplanation": "Europeiska rådet består bland annat av medlemsländernas stats- och regeringschefer och anger EU:s övergripande politiska riktning. Europeiska unionens råd samlar medlemsländernas ministrar och deltar bland annat i lagstiftningen."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-12-q08",
+      "question": "Vad är ett skjutmått främst avsett för?",
+      "answer": "Mätning av bland annat yttre, inre och djupmått",
+      "oldExplanation": "Verktyget har käftar och ofta en djupmätare.",
+      "newExplanation": "Skjutmåttet har yttre och inre mätkäftar samt ofta en djupmätare. Det används för att mäta exempelvis diameter, bredd och håldjup."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-01-q05",
+      "question": "Vilken konstnär målade Nattvakten?",
+      "answer": "Rembrandt",
+      "oldExplanation": "Gruppporträttet målades 1642.",
+      "newExplanation": "Nattvakten målades av Rembrandt 1642. Det är ett grupporträtt av ett nederländskt borgargarde från den nederländska guldåldern."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "engelska",
+      "grade": 20,
+      "id": "adult-engelska-05-q08-r49",
+      "question": "Choose the modal expressing obligation: We ___ finish before noon; it is a compulsory deadline.",
+      "answer": "must",
+      "oldExplanation": "Must expresses obligation.",
+      "newExplanation": "Must expresses a strong obligation: the deadline is compulsory. May expresses permission or possibility, and might expresses possibility."
+    }
+  ]
+}
