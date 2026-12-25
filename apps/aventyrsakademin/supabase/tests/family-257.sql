@@ -8,7 +8,7 @@ declare
  p uuid[]:=array(select gen_random_uuid() from generate_series(1,5));
  m uuid[]:=array(select gen_random_uuid() from generate_series(1,3));
  g uuid:=gen_random_uuid(); i int; j int; n int:=0; claim jsonb[]:=array[]::jsonb[]; r jsonb;r2 jsonb; q aa_private.fm_questions%rowtype;
- token uuid; old_code uuid; code uuid; child_token uuid; denied boolean; payload jsonb; monday date;
+ v_token uuid; old_code uuid; code uuid; child_token uuid; denied boolean; payload jsonb; monday date;
  old_wallet bigint;old_league bigint;old_weekly bigint;
 begin
  assert (select count(*) from aa_private.fm_catalog where grade=3)=596;
@@ -74,16 +74,16 @@ begin
   for j in 1..4 loop
    r:=public.aa_family_mission('next',jsonb_build_object('grade',20,'family_id',f[2]));
    assert not (r->'question'?'answer') and not (r->'question'?'explanation') and jsonb_array_length(r->'question'->'options')=4;
-   token:=(r->'question'->>'token')::uuid;
+   v_token:=(r->'question'->>'token')::uuid;
    r2:=public.aa_family_mission('next');assert r2->'question'=r->'question';
-   reset role;select * into q from aa_private.fm_questions x where x.token=token;
+   reset role;select * into q from aa_private.fm_questions x where x.token=v_token;
    assert q.grade=case i when 3 then 3 when 4 then 5 when 5 then 6 else 20 end and q.family_id=f[1];
-   if i=3 and j=1 then child_token:=token;end if;
+   if i=3 and j=1 then child_token:=v_token;end if;
    execute 'set local role authenticated';
    if j=1 then
-    denied:=false;begin perform public.aa_family_mission('answer',jsonb_build_object('token',token,'selected','INVALID'));exception when invalid_parameter_value then denied:=true;end;assert denied;n:=n+1;
+    denied:=false;begin perform public.aa_family_mission('answer',jsonb_build_object('token',v_token,'selected','INVALID'));exception when invalid_parameter_value then denied:=true;end;assert denied;n:=n+1;
    end if;
-   payload:=jsonb_build_object('token',token,'selected',case when j=1 then (select opt from unnest(q.options) opt where opt<>q.answer limit 1) else q.answer end);
+   payload:=jsonb_build_object('token',v_token,'selected',case when j=1 then (select opt from unnest(q.options) opt where opt<>q.answer limit 1) else q.answer end);
    r:=public.aa_family_mission('answer',payload);assert (r->'feedback'->>'correct')::boolean=(j<>1) and r->'feedback'->>'answer'=q.answer and (r->>'my_points')::int=j-1;
    r2:=public.aa_family_mission('answer',payload);assert r2->'week'->>'points'=r->'week'->>'points';
    denied:=false;begin perform public.aa_family_mission('answer',payload||jsonb_build_object('selected',case when j=1 then q.answer else (select opt from unnest(q.options) opt where opt<>q.answer limit 1) end));exception when invalid_parameter_value then denied:=true;end;assert denied;n:=n+5;
@@ -106,6 +106,14 @@ begin
  r:=public.aa_family_mission('revoke',jsonb_build_object('member',m[1]));assert jsonb_array_length(r->'adults')=0;
  perform set_config('request.jwt.claims',claim[8]::text,true);
  r:=public.aa_family_mission('status');assert r->>'connected'='false' and not r?'week';n:=n+3;
+ -- Separate synthetic family has an earlier frozen week and a different future goal.
+ reset role;
+ insert into aa_private.fm_settings(family_id,next_goal,next_reward,next_bonus) values(f[2],25,'New week',true);
+ insert into aa_private.fm_weeks(family_id,week,goal,reward,bonus,points) values(f[2],monday-7,5,'Previous',false,15);
+ execute 'set local role authenticated';
+ perform set_config('request.jwt.claims',claim[2]::text,true);
+ r:=public.aa_family_mission('status');
+ assert r->'week'->>'goal'='25' and r->'week'->>'points'='0' and r->'week'->>'bonus'='true' and r->'history'->0->>'goal'='5' and r->'history'->0->>'points'='15';n:=n+1;
  -- Simulate prior week for synthetic family only, to test frozen history and next goal.
  reset role;
  insert into aa_private.fm_weeks(family_id,week,goal,reward,bonus,points,celebrated) values(f[1],monday-7,10,'Earlier',true,30,true);

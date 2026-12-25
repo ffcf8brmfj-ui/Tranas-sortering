@@ -166,7 +166,7 @@ begin
  if p_action='next' then
   select * into q from aa_private.fm_questions x where x.family_id=f and x.week=monday and x.actor_kind=who.actor_kind and x.actor_id=who.actor_id and x.answered_at is null;
   if not found then
-   -- Least-used subject then least-used question family; once exhausted repeat without a contribution cap.
+   -- Least-used question family first, then least-used subject; no repeats until exhaustion.
    -- One row per group chosen randomly; tiers are mixed within the verified age-specific pool.
    with used as (
     select x.subject,x.family_key,count(*) n from aa_private.fm_questions x
@@ -174,7 +174,7 @@ begin
    ), subjects as (select used.subject,sum(n) n from used group by 1)
    select x.* into c from aa_private.fm_catalog x left join used h on h.subject=x.subject and h.family_key=x.family_key
    left join subjects s on s.subject=x.subject where x.grade=who.grade
-   order by coalesce(s.n,0),coalesce(h.n,0),random() limit 1;
+   order by coalesce(h.n,0),coalesce(s.n,0),random() limit 1;
    if not found then raise exception 'Frågebanken är inte tillgänglig';end if;
    insert into aa_private.fm_questions(family_id,week,actor_kind,actor_id,grade,source_id,subject,family_key,prompt,options,answer,explanation)
    values(f,monday,who.actor_kind,who.actor_id,who.grade,c.id,c.subject,c.family_key,c.prompt,
