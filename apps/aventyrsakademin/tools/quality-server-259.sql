@@ -1,0 +1,271 @@
+-- 2.59 draft; isolated CI until release approval. No updates of question snapshots or scores.
+create or replace function aa_league.duel_pick(mid uuid,pos integer,wanted_tier integer,wanted_subject text default null)
+ returns boolean language plpgsql set search_path='' as $$
+begin
+ insert into aa_league.duel_questions(match_id,position,question_id,subject,tier,family_key,prompt,options,answer,explanation)
+ select mid,pos,c.id,c.subject,c.tier,c.family_key,c.prompt,array(select o from unnest(c.options) o order by random()),c.answer,c.explanation
+ from aa_league.duel_catalog c
+ left join (
+   select q.family_key,count(*) n,max(p.accepted_at) last_at
+   from (
+     select m.id,m.accepted_at
+     from aa_league.duel_matches m join aa_league.duel_matches current_match on current_match.id=mid
+     where m.id<>mid and m.group_id=current_match.group_id
+       and m.accepted_at is not null
+       and (m.challenger in(current_match.challenger,current_match.opponent)
+         or m.opponent in(current_match.challenger,current_match.opponent))
+     order by m.accepted_at desc,m.id limit 20
+   ) p join aa_league.duel_questions q on q.match_id=p.id
+   group by q.family_key
+ ) history on history.family_key=c.family_key
+ where c.tier=wanted_tier and (wanted_subject is null or c.subject=wanted_subject)
+ and not exists(select 1 from aa_league.duel_questions q where q.match_id=mid and q.family_key=c.family_key)
+ order by coalesce(history.n,0),history.last_at nulls first,random() limit 1;
+ return found;
+end $$;
+create or replace function aa_private.fm_api(p_action text, p_payload jsonb)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare who record; checked record; cfg aa_private.fm_settings%rowtype; wk aa_private.fm_weeks%rowtype;
+ q aa_private.fm_questions%rowtype; c aa_private.fm_catalog%rowtype;
+ inv aa_private.fm_invites%rowtype; f uuid; monday date; chosen uuid; requested_goal int;
+ reward_text text; bonus_flag boolean; choice text; current_question jsonb; feedback jsonb;
+ extras jsonb:='{}'::jsonb; history jsonb; my_points bigint; adult_links jsonb;
+begin
+ if p_action is null or p_action not in('status','configure','pause','resume','invite','join','revoke','next','answer','celebrate')
+ or jsonb_typeof(p_payload) is distinct from 'object' or octet_length(p_payload::text)>4000 then raise invalid_parameter_value;end if;
+ select * into strict who from aa_private.fm_identity();
+ f:=who.family_id;
+ if p_action='join' then
+  if who.actor_kind<>'adult' then raise insufficient_privilege;end if;
+  perform pg_advisory_xact_lock(hashtextextended('fm-adult:'||who.actor_id::text,0));
+  select * into strict who from aa_private.fm_identity(); f:=who.family_id;
+  if f is not null then raise invalid_parameter_value using message='Du är redan kopplad till ett familjeuppdrag';end if;
+  if jsonb_typeof(p_payload->'code') is distinct from 'string' then raise invalid_parameter_value;end if;
+  select * into inv from aa_private.fm_invites i where i.code=(p_payload->>'code')::uuid and not i.cancelled and i.redeemed_by is null and i.expires_at>clock_timestamp();
+  if not found then raise insufficient_privilege using message='Koden är ogiltig eller har gått ut';end if;
+  f:=inv.family_id;
+ elsif f is null then
+  if p_action<>'status' then raise insufficient_privilege;end if;
+  return jsonb_build_object('role',who.actor_kind,'connected',false,'grade',who.grade);
+ end if;
+ -- All mutations within a family serialize, including invitations, locking answers and weekly rollover.
+ perform pg_advisory_xact_lock(hashtextextended('fm:'||f::text,0));
+ select * into strict checked from aa_private.fm_identity();
+ if checked.actor_id is distinct from who.actor_id or checked.actor_kind is distinct from who.actor_kind or checked.family_id is distinct from who.family_id then raise insufficient_privilege;end if;
+ monday:=date_trunc('week',clock_timestamp() at time zone 'Europe/Stockholm')::date;
+ select * into cfg from aa_private.fm_settings s where s.family_id=f;
+ if p_action='join' then
+  if cfg.family_id is null or not cfg.enabled then raise insufficient_privilege;end if;
+  select * into inv from aa_private.fm_invites i where i.code=inv.code and i.family_id=f and not i.cancelled and i.redeemed_by is null and i.expires_at>clock_timestamp() for update;
+  if not found then raise insufficient_privilege using message='Koden är ogiltig eller har gått ut';end if;
+  insert into aa_private.fm_adults(member_id,family_id) values(who.actor_id,f)
+   on conflict(member_id) do update set family_id=excluded.family_id,revoked_at=null where aa_private.fm_adults.revoked_at is not null;
+  if not found then raise insufficient_privilege;end if;
+  update aa_private.fm_invites set redeemed_by=who.actor_id where code=inv.code;
+ end if;
+ if p_action in('configure','pause','resume','invite','revoke','celebrate') and who.actor_kind<>'parent' then raise insufficient_privilege;end if;
+ if p_action='configure' then
+  if jsonb_typeof(p_payload->'goal') is distinct from 'number' or (p_payload->>'goal') !~ '^[0-9]+$'
+    or jsonb_typeof(p_payload->'reward') is distinct from 'string' or jsonb_typeof(p_payload->'bonus') is distinct from 'boolean' then raise invalid_parameter_value;end if;
+  requested_goal:=(p_payload->>'goal')::int;reward_text:=btrim(p_payload->>'reward');bonus_flag:=(p_payload->>'bonus')::boolean;
+  if requested_goal not between 5 and 10000 or char_length(reward_text)>160 then raise invalid_parameter_value;end if;
+  -- Freeze a new week using the old settings before editing future settings.
+  if cfg.family_id is not null and cfg.enabled then
+   insert into aa_private.fm_weeks(family_id,week,goal,reward,bonus) values(f,monday,cfg.next_goal,cfg.next_reward,cfg.next_bonus) on conflict do nothing;
+  end if;
+  insert into aa_private.fm_settings(family_id,next_goal,next_reward,next_bonus) values(f,requested_goal,reward_text,bonus_flag)
+   on conflict(family_id) do update set next_goal=excluded.next_goal,next_reward=excluded.next_reward,next_bonus=excluded.next_bonus;
+ elsif p_action in('pause','resume') then
+  if cfg.family_id is null then raise invalid_parameter_value;end if;
+  update aa_private.fm_settings set enabled=(p_action='resume') where family_id=f;
+  if p_action='pause' then update aa_private.fm_invites set cancelled=true where family_id=f and redeemed_by is null;end if;
+ elsif p_action='invite' then
+  if cfg.family_id is null or not cfg.enabled then raise insufficient_privilege;end if;
+  update aa_private.fm_invites set cancelled=true where family_id=f and redeemed_by is null and not cancelled;
+  insert into aa_private.fm_invites(family_id) values(f) returning * into inv;
+  extras:=jsonb_build_object('invite_code',inv.code,'invite_expires',inv.expires_at);
+ elsif p_action='revoke' then
+  chosen:=(p_payload->>'member')::uuid;
+  update aa_private.fm_adults set revoked_at=clock_timestamp() where family_id=f and member_id=chosen and revoked_at is null;
+  if not found then raise insufficient_privilege;end if;
+ elsif p_action='celebrate' then
+  update aa_private.fm_weeks set celebrated=true where family_id=f and week=(p_payload->>'week')::date and points>=goal and reward<>'';
+  if not found then raise insufficient_privilege;end if;
+ end if;
+ select * into cfg from aa_private.fm_settings s where s.family_id=f;
+ if cfg.family_id is null then
+  if p_action<>'status' then raise insufficient_privilege;end if;
+  return jsonb_build_object('role',who.actor_kind,'connected',true,'configured',false,'grade',who.grade);
+ end if;
+ if cfg.enabled then
+  insert into aa_private.fm_weeks(family_id,week,goal,reward,bonus) values(f,monday,cfg.next_goal,cfg.next_reward,cfg.next_bonus) on conflict do nothing;
+ end if;
+ select * into wk from aa_private.fm_weeks w where w.family_id=f and w.week=monday;
+ if p_action in('next','answer') and (not cfg.enabled or wk.family_id is null) then raise insufficient_privilege using message='Familjeuppdraget är pausat';end if;
+ if p_action='next' then
+  select * into q from aa_private.fm_questions x where x.family_id=f and x.week=monday and x.actor_kind=who.actor_kind and x.actor_id=who.actor_id and x.answered_at is null;
+  if not found then
+   -- Least-used question family first, then least-used subject; no repeats until exhaustion.
+   -- One row per group chosen randomly; tiers are mixed within the verified age-specific pool.
+   with used as (
+    select x.subject,x.family_key,count(*) n from aa_private.fm_questions x
+      where x.family_id=f and x.week=monday and x.actor_kind=who.actor_kind and x.actor_id=who.actor_id group by 1,2
+   ), subjects as (select used.subject,sum(n) n from used group by 1),
+   prior as (
+    select x.subject,x.family_key,count(*) n,max(x.asked_at) last_at
+    from aa_private.fm_questions x
+    where x.family_id=f and x.actor_kind=who.actor_kind and x.actor_id=who.actor_id
+      and x.grade=who.grade and x.week>=monday-56 and x.week<monday
+    group by 1,2
+   )
+   select x.* into c from aa_private.fm_catalog x left join used h on h.subject=x.subject and h.family_key=x.family_key
+   left join subjects s on s.subject=x.subject
+   left join prior p on p.subject=x.subject and p.family_key=x.family_key where x.grade=who.grade
+   order by coalesce(h.n,0),coalesce(p.n,0),coalesce(s.n,0),p.last_at nulls first,random() limit 1;
+   if not found then raise exception 'Frågebanken är inte tillgänglig';end if;
+   insert into aa_private.fm_questions(family_id,week,actor_kind,actor_id,grade,source_id,subject,family_key,prompt,options,answer,explanation)
+   values(f,monday,who.actor_kind,who.actor_id,who.grade,c.id,c.subject,c.family_key,c.prompt,
+   array(select v from unnest(c.options) v order by random()),c.answer,c.explanation);
+  end if;
+ elsif p_action='answer' then
+  if jsonb_typeof(p_payload->'token') is distinct from 'string' or jsonb_typeof(p_payload->'selected') is distinct from 'string' then raise invalid_parameter_value;end if;
+  chosen:=(p_payload->>'token')::uuid;choice:=p_payload->>'selected';
+  select * into q from aa_private.fm_questions x where x.token=chosen and x.family_id=f and x.week=monday and x.actor_kind=who.actor_kind and x.actor_id=who.actor_id for update;
+  if not found then raise insufficient_privilege using message='Frågan är inte aktiv för dig denna vecka';end if;
+  if q.answered_at is not null then
+   if q.selected is distinct from choice then raise invalid_parameter_value using message='Svaret är redan låst';end if;
+  else
+   if not choice=any(q.options) then raise invalid_parameter_value;end if;
+   update aa_private.fm_questions set selected=choice,answered_at=clock_timestamp() where token=chosen;
+   if choice=q.answer then update aa_private.fm_weeks set points=points+1 where family_id=f and week=monday;end if;
+  end if;
+ end if;
+ -- No children's labels, individual scores or answers are shared with other players.
+ select * into wk from aa_private.fm_weeks w where w.family_id=f and w.week=monday;
+ select count(*) into my_points from aa_private.fm_questions x where x.family_id=f and x.week=monday and x.actor_kind=who.actor_kind and x.actor_id=who.actor_id and x.correct;
+ if cfg.enabled then
+  select * into q from aa_private.fm_questions x where x.family_id=f and x.week=monday and x.actor_kind=who.actor_kind and x.actor_id=who.actor_id order by asked_at desc,token desc limit 1;
+  if found then
+   if q.answered_at is null then current_question:=jsonb_build_object('token',q.token,'subject',q.subject,'prompt',q.prompt,'options',q.options);
+   else feedback:=jsonb_build_object('token',q.token,'prompt',q.prompt,'selected',q.selected,'correct',q.correct,'answer',q.answer,'explanation',q.explanation);end if;
+  end if;
+ end if;
+ select coalesce(jsonb_agg(to_jsonb(h) order by h.week desc),'[]'::jsonb) into history from
+  (select w.week,w.goal,w.points,w.reward,w.bonus,w.celebrated from aa_private.fm_weeks w where w.family_id=f and w.week<monday order by w.week desc limit 52) h;
+ if who.actor_kind='parent' then
+  select coalesce(jsonb_agg(jsonb_build_object('member',a.member_id,'name',m.name) order by m.name),'[]'::jsonb) into adult_links from aa_private.fm_adults a join aa_league.members m on m.id=a.member_id where a.family_id=f and a.revoked_at is null;
+  extras:=extras||jsonb_build_object('settings',jsonb_build_object('goal',cfg.next_goal,'reward',cfg.next_reward,'bonus',cfg.next_bonus),'adults',adult_links);
+ end if;
+ return jsonb_build_object('role',who.actor_kind,'connected',true,'configured',true,'enabled',cfg.enabled,'grade',who.grade,
+ 'label',who.label,'week',case when wk.family_id is null then null else jsonb_build_object('week',wk.week,'goal',wk.goal,'points',wk.points,'reward',wk.reward,'bonus',wk.bonus,'celebrated',wk.celebrated) end,
+ 'my_points',my_points,'question',current_question,'feedback',feedback,'history',history)||extras;
+end $$;
+with edits(id,prompt,answer,old_explanation,new_explanation) as (values
+('matte-22-p3','Vad är 7 + 8?','15','Addera talen.','7 + 8 = 15. Dela 8 i 3 och 5: 7 + 3 blir 10 och ytterligare 5 blir 15.'),
+('matte-23-p2','Vad är 6% av 2?','0.12','Procent betyder hundradelar.','Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12.'),
+('matte-g5-mirror-15-p-2','Vad är 6% av 2?','0.12','Procent betyder hundradelar.','Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12.'),
+('svenska-3-p1','Vilket ord är stavat rätt?','stjärna','Ordet stavas stjärna.','Stjärna skrivs med stj, trots att de tre bokstäverna tillsammans bildar ett sj-ljud. Jämför med stjäla.'),
+('svenska-15-p4-r28','Du vill övertyga skolan om att införa en läshörna. Vilket argument ger bäst stöd åt förslaget?','En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.','Argumentet kopplar förslaget till en konkret möjlig nytta.','Ett argument förklarar varför förslaget är bra. Här kopplas läshörnan till bättre koncentration, vilket kan hjälpa elever att läsa.'),
+('engelska-1-p2','What does “behind” mean?','bakom','Behind betyder bakom.','Behind betyder bakom. Till exempel: The cat is behind the chair = Katten är bakom stolen.'),
+('engelska-24-p7-r29','Which reply best answers “Why are you learning English?”','Because I want to talk to people in other countries.','Why frågar varför; because inleder ett skäl.','Why frågar efter orsaken. Because betyder eftersom och inleder därför ett svar som förklarar varför man lär sig engelska.'),
+('geografi-24-p6-v30','Vilken världsdel ligger på jordens allra sydligaste del?','Antarktis','Antarktis omger Sydpolen.','Antarktis ligger runt Sydpolen och är en världsdel. Arktis ligger runt Nordpolen och består till stor del av hav.'),
+('geografi-6-p1','Vad betyder ett samhälles sårbarhet inför en naturfara?','Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna','Sårbarhet påverkas bland annat av byggnader, beredskap, ekonomi och människors möjligheter.','Sårbarhet handlar om hur känsligt ett samhälle är när en fara inträffar. Till exempel kan ett område med dåligt byggnadsskydd och liten möjlighet till hjälp få större skador av samma storm.'),
+('historia-14-p1-r31','Vad betyder emigration i svensk historia under 1800-talet?','Att människor flyttade från Sverige till andra länder','Emigration betyder utvandring.','Emigration betyder utvandring från ett land. Immigration betyder invandring till ett land. På 1800-talet utvandrade många svenskar.'),
+('religion-25-p2','Vad kallas islams fastemånad?','Ramadan','Ramadan är fastemånaden.','Ramadan är en månad i den muslimska kalendern då många muslimer fastar från gryning till solnedgång. Det finns undantag från fastan.'),
+('biology-repeatfix-g3-1','Vad visar en enkel näringskedja?','Hur energi förs vidare när organismer äter varandra','En näringskedja visar hur energi förs vidare mellan organismer.','En näringskedja visar hur energi förs vidare från en organism till nästa, till exempel gräs → hare → räv.'),
+('bio6-v23-b6-q6','Vad är antibiotikaresistens?','När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade','Resistens gäller bakterier som inte längre påverkas tillräckligt av vissa antibiotika.','Antibiotika kan döda eller hämma känsliga bakterier. Resistenta bakterier påverkas mindre och kan överleva och föröka sig. Det är bakterierna, inte människan, som är resistenta.'),
+('fysik-20-p3-r35','Vad anger strömstyrkan i en krets?','Hur mycket elektrisk laddning som passerar per sekund','Strömstyrka beskriver laddningsflöde och mäts i ampere.','Strömstyrka är hur mycket elektrisk laddning som passerar en punkt varje sekund. En ampere motsvarar en coulomb per sekund.'),
+('kemi-8-p1-r36','Vad är en legering, till exempel brons?','Ett metalliskt material av minst två grundämnen','Legeringar kan kombineras för att få önskade materialegenskaper.','En legering är ett metalliskt material som innehåller minst två grundämnen, varav minst ett är en metall. Brons består vanligtvis huvudsakligen av koppar och tenn.'),
+('samhällskunskap-1-p10','Vad bör den som leder klassrådet göra när två elever vill tala?','Ge båda möjlighet att tala i tur och ordning','Att lyssna på fler hjälper gruppen att förstå olika förslag.','När båda får tala i tur och ordning får klassrådet höra fler åsikter. Det gör mötet mer rättvist och hjälper gruppen att fatta genomtänkta beslut.'),
+('fr-1-p4','Vad betyder ”Merci”?','Tack','Merci betyder tack.','Merci betyder tack på franska. Merci beaucoup betyder tack så mycket.'),
+('de-1-p1','Vad betyder ”Hallo” på tyska?','Hej','Hallo betyder hej.','Hallo betyder hej på tyska och används som en vanlig hälsning. Guten Tag är en något mer formell hälsning.'),
+('adult-matte-01-q01','Beräkna 17 + 3 × 6.','35','Multiplicera först: 3 × 6 = 18. Lägg sedan till 17.','Multiplikation går före addition: 3 × 6 = 18, sedan 17 + 18 = 35. Om additionen skulle göras först behövs parenteser.'),
+('adult-logik-01-q01','Vilket tal fortsätter följden 5, 10, 15, 20 om skillnaden är konstant?','25','Varje steg ökar med 5. Nästa tal är 25.','Skillnaden mellan två följande tal är alltid 5. Därför fortsätter följden med 20 + 5 = 25.'),
+('adult-geografi-01-q01-r472','Vilket land gränsar till både Spanien och Frankrike i Pyrenéerna?','Andorra','Andorra är en liten stat mellan Spanien och Frankrike.','Andorra ligger i bergskedjan Pyrenéerna mellan Frankrike och Spanien och har landgräns till båda länderna.'),
+('adult-historia-02-q04-r472','Vilken medeltida union förenade Danmark, Norge och Sverige under en gemensam monark?','Kalmarunionen','Unionen upprättades 1397.','Kalmarunionen etablerades 1397 och förenade de tre nordiska kungarikena under en gemensam monark, även om deras lagar och institutioner inte blev identiska.'),
+('adult-fysik-05-q02','Hur förändras hydrostatiskt tryck med djupet i en homogen vätska?','Ökar linjärt','Tryckskillnaden är ρgh.','Vätskans övertryck på djupet h är ρgh, där ρ är densitet och g tyngdacceleration. Vid konstant densitet ökar övertrycket linjärt med djupet.'),
+('adult-fysik-05-q04','Vad mäter densitet?','Massa per volym','SI-enheten är kg/m³.','Densitet är massa per volym, ρ = m/V. SI-enheten är kg/m³; två lika stora föremål kan ha olika massa om deras densitet skiljer sig.'),
+('adult-kemi-04-q01','Vad betecknar pH ungefär i en utspädd vattenlösning?','Negativa tiologaritmen av vätejonaktiviteten','Lägre pH betyder högre vätejonaktivitet.','pH definieras som minus tiologaritmen av vätejonaktiviteten. En sänkning med en pH-enhet innebär tio gånger högre vätejonaktivitet.'),
+('adult-kemi-01-q01-r472','Vad anger atomnumret i periodiska systemet?','Protonantal','Protonantalet bestämmer grundämnet.','Atomnumret anger protonantalet i atomkärnan. Isotoper av samma grundämne har samma protonantal men olika antal neutroner.'),
+('adult-biologi-02-q02','Vad är genotyp?','En individs genetiska sammansättning vid ett eller flera loci','Fenotypen påverkas ofta också av miljön.','Genotypen beskriver den genetiska sammansättningen, till exempel vilka alleler som finns vid ett visst locus. Fenotypen är observerbara egenskaper som kan påverkas av både genotyp och miljö.'),
+('adult-biologi-05-q06','Vilken vävnad förbinder skelettmuskel med ben?','Sena','Senor överför muskelkraft.','Senor överför kraft från skelettmuskler till skelettet. Ledband förbinder i stället främst ben med ben och stabiliserar leder.'),
+('adult-samhallskunskap-05-q01-a47','Vilken skillnad finns mellan Europeiska rådet och Europeiska unionens råd?','Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar','Organen har olika deltagare och uppgifter även om namnen liknar varandra.','Europeiska rådet består bland annat av medlemsländernas stats- och regeringschefer och anger EU:s övergripande politiska riktning. Europeiska unionens råd samlar medlemsländernas ministrar och deltar bland annat i lagstiftningen.'),
+('adult-allmanbildning-12-q08','Vad är ett skjutmått främst avsett för?','Mätning av bland annat yttre, inre och djupmått','Verktyget har käftar och ofta en djupmätare.','Skjutmåttet har yttre och inre mätkäftar samt ofta en djupmätare. Det används för att mäta exempelvis diameter, bredd och håldjup.'),
+('adult-allmanbildning-01-q05','Vilken konstnär målade Nattvakten?','Rembrandt','Gruppporträttet målades 1642.','Nattvakten målades av Rembrandt 1642. Det är ett grupporträtt av ett nederländskt borgargarde från den nederländska guldåldern.'),
+('adult-engelska-05-q08-r49','Choose the modal expressing obligation: We ___ finish before noon; it is a compulsory deadline.','must','Must expresses obligation.','Must expresses a strong obligation: the deadline is compulsory. May expresses permission or possibility, and might expresses possibility.')
+)
+update aa_league.duel_catalog c set explanation=e.new_explanation
+from edits e where c.source_id=e.id and c.prompt=e.prompt and c.answer=e.answer and c.explanation=e.old_explanation;
+with edits(id,prompt,answer,old_explanation,new_explanation) as (values
+('matte-22-p3','Vad är 7 + 8?','15','Addera talen.','7 + 8 = 15. Dela 8 i 3 och 5: 7 + 3 blir 10 och ytterligare 5 blir 15.'),
+('matte-23-p2','Vad är 6% av 2?','0.12','Procent betyder hundradelar.','Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12.'),
+('matte-g5-mirror-15-p-2','Vad är 6% av 2?','0.12','Procent betyder hundradelar.','Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12.'),
+('svenska-3-p1','Vilket ord är stavat rätt?','stjärna','Ordet stavas stjärna.','Stjärna skrivs med stj, trots att de tre bokstäverna tillsammans bildar ett sj-ljud. Jämför med stjäla.'),
+('svenska-15-p4-r28','Du vill övertyga skolan om att införa en läshörna. Vilket argument ger bäst stöd åt förslaget?','En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.','Argumentet kopplar förslaget till en konkret möjlig nytta.','Ett argument förklarar varför förslaget är bra. Här kopplas läshörnan till bättre koncentration, vilket kan hjälpa elever att läsa.'),
+('engelska-1-p2','What does “behind” mean?','bakom','Behind betyder bakom.','Behind betyder bakom. Till exempel: The cat is behind the chair = Katten är bakom stolen.'),
+('engelska-24-p7-r29','Which reply best answers “Why are you learning English?”','Because I want to talk to people in other countries.','Why frågar varför; because inleder ett skäl.','Why frågar efter orsaken. Because betyder eftersom och inleder därför ett svar som förklarar varför man lär sig engelska.'),
+('geografi-24-p6-v30','Vilken världsdel ligger på jordens allra sydligaste del?','Antarktis','Antarktis omger Sydpolen.','Antarktis ligger runt Sydpolen och är en världsdel. Arktis ligger runt Nordpolen och består till stor del av hav.'),
+('geografi-6-p1','Vad betyder ett samhälles sårbarhet inför en naturfara?','Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna','Sårbarhet påverkas bland annat av byggnader, beredskap, ekonomi och människors möjligheter.','Sårbarhet handlar om hur känsligt ett samhälle är när en fara inträffar. Till exempel kan ett område med dåligt byggnadsskydd och liten möjlighet till hjälp få större skador av samma storm.'),
+('historia-14-p1-r31','Vad betyder emigration i svensk historia under 1800-talet?','Att människor flyttade från Sverige till andra länder','Emigration betyder utvandring.','Emigration betyder utvandring från ett land. Immigration betyder invandring till ett land. På 1800-talet utvandrade många svenskar.'),
+('religion-25-p2','Vad kallas islams fastemånad?','Ramadan','Ramadan är fastemånaden.','Ramadan är en månad i den muslimska kalendern då många muslimer fastar från gryning till solnedgång. Det finns undantag från fastan.'),
+('biology-repeatfix-g3-1','Vad visar en enkel näringskedja?','Hur energi förs vidare när organismer äter varandra','En näringskedja visar hur energi förs vidare mellan organismer.','En näringskedja visar hur energi förs vidare från en organism till nästa, till exempel gräs → hare → räv.'),
+('bio6-v23-b6-q6','Vad är antibiotikaresistens?','När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade','Resistens gäller bakterier som inte längre påverkas tillräckligt av vissa antibiotika.','Antibiotika kan döda eller hämma känsliga bakterier. Resistenta bakterier påverkas mindre och kan överleva och föröka sig. Det är bakterierna, inte människan, som är resistenta.'),
+('fysik-20-p3-r35','Vad anger strömstyrkan i en krets?','Hur mycket elektrisk laddning som passerar per sekund','Strömstyrka beskriver laddningsflöde och mäts i ampere.','Strömstyrka är hur mycket elektrisk laddning som passerar en punkt varje sekund. En ampere motsvarar en coulomb per sekund.'),
+('kemi-8-p1-r36','Vad är en legering, till exempel brons?','Ett metalliskt material av minst två grundämnen','Legeringar kan kombineras för att få önskade materialegenskaper.','En legering är ett metalliskt material som innehåller minst två grundämnen, varav minst ett är en metall. Brons består vanligtvis huvudsakligen av koppar och tenn.'),
+('samhällskunskap-1-p10','Vad bör den som leder klassrådet göra när två elever vill tala?','Ge båda möjlighet att tala i tur och ordning','Att lyssna på fler hjälper gruppen att förstå olika förslag.','När båda får tala i tur och ordning får klassrådet höra fler åsikter. Det gör mötet mer rättvist och hjälper gruppen att fatta genomtänkta beslut.'),
+('fr-1-p4','Vad betyder ”Merci”?','Tack','Merci betyder tack.','Merci betyder tack på franska. Merci beaucoup betyder tack så mycket.'),
+('de-1-p1','Vad betyder ”Hallo” på tyska?','Hej','Hallo betyder hej.','Hallo betyder hej på tyska och används som en vanlig hälsning. Guten Tag är en något mer formell hälsning.'),
+('adult-matte-01-q01','Beräkna 17 + 3 × 6.','35','Multiplicera först: 3 × 6 = 18. Lägg sedan till 17.','Multiplikation går före addition: 3 × 6 = 18, sedan 17 + 18 = 35. Om additionen skulle göras först behövs parenteser.'),
+('adult-logik-01-q01','Vilket tal fortsätter följden 5, 10, 15, 20 om skillnaden är konstant?','25','Varje steg ökar med 5. Nästa tal är 25.','Skillnaden mellan två följande tal är alltid 5. Därför fortsätter följden med 20 + 5 = 25.'),
+('adult-geografi-01-q01-r472','Vilket land gränsar till både Spanien och Frankrike i Pyrenéerna?','Andorra','Andorra är en liten stat mellan Spanien och Frankrike.','Andorra ligger i bergskedjan Pyrenéerna mellan Frankrike och Spanien och har landgräns till båda länderna.'),
+('adult-historia-02-q04-r472','Vilken medeltida union förenade Danmark, Norge och Sverige under en gemensam monark?','Kalmarunionen','Unionen upprättades 1397.','Kalmarunionen etablerades 1397 och förenade de tre nordiska kungarikena under en gemensam monark, även om deras lagar och institutioner inte blev identiska.'),
+('adult-fysik-05-q02','Hur förändras hydrostatiskt tryck med djupet i en homogen vätska?','Ökar linjärt','Tryckskillnaden är ρgh.','Vätskans övertryck på djupet h är ρgh, där ρ är densitet och g tyngdacceleration. Vid konstant densitet ökar övertrycket linjärt med djupet.'),
+('adult-fysik-05-q04','Vad mäter densitet?','Massa per volym','SI-enheten är kg/m³.','Densitet är massa per volym, ρ = m/V. SI-enheten är kg/m³; två lika stora föremål kan ha olika massa om deras densitet skiljer sig.'),
+('adult-kemi-04-q01','Vad betecknar pH ungefär i en utspädd vattenlösning?','Negativa tiologaritmen av vätejonaktiviteten','Lägre pH betyder högre vätejonaktivitet.','pH definieras som minus tiologaritmen av vätejonaktiviteten. En sänkning med en pH-enhet innebär tio gånger högre vätejonaktivitet.'),
+('adult-kemi-01-q01-r472','Vad anger atomnumret i periodiska systemet?','Protonantal','Protonantalet bestämmer grundämnet.','Atomnumret anger protonantalet i atomkärnan. Isotoper av samma grundämne har samma protonantal men olika antal neutroner.'),
+('adult-biologi-02-q02','Vad är genotyp?','En individs genetiska sammansättning vid ett eller flera loci','Fenotypen påverkas ofta också av miljön.','Genotypen beskriver den genetiska sammansättningen, till exempel vilka alleler som finns vid ett visst locus. Fenotypen är observerbara egenskaper som kan påverkas av både genotyp och miljö.'),
+('adult-biologi-05-q06','Vilken vävnad förbinder skelettmuskel med ben?','Sena','Senor överför muskelkraft.','Senor överför kraft från skelettmuskler till skelettet. Ledband förbinder i stället främst ben med ben och stabiliserar leder.'),
+('adult-samhallskunskap-05-q01-a47','Vilken skillnad finns mellan Europeiska rådet och Europeiska unionens råd?','Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar','Organen har olika deltagare och uppgifter även om namnen liknar varandra.','Europeiska rådet består bland annat av medlemsländernas stats- och regeringschefer och anger EU:s övergripande politiska riktning. Europeiska unionens råd samlar medlemsländernas ministrar och deltar bland annat i lagstiftningen.'),
+('adult-allmanbildning-12-q08','Vad är ett skjutmått främst avsett för?','Mätning av bland annat yttre, inre och djupmått','Verktyget har käftar och ofta en djupmätare.','Skjutmåttet har yttre och inre mätkäftar samt ofta en djupmätare. Det används för att mäta exempelvis diameter, bredd och håldjup.'),
+('adult-allmanbildning-01-q05','Vilken konstnär målade Nattvakten?','Rembrandt','Gruppporträttet målades 1642.','Nattvakten målades av Rembrandt 1642. Det är ett grupporträtt av ett nederländskt borgargarde från den nederländska guldåldern.'),
+('adult-engelska-05-q08-r49','Choose the modal expressing obligation: We ___ finish before noon; it is a compulsory deadline.','must','Must expresses obligation.','Must expresses a strong obligation: the deadline is compulsory. May expresses permission or possibility, and might expresses possibility.')
+)
+update aa_private.fm_catalog c set explanation=e.new_explanation
+from edits e where c.id='fm-'||e.id and c.prompt=e.prompt and c.answer=e.answer and c.explanation=e.old_explanation;
+with edits(id,prompt,answer,old_explanation,new_explanation) as (values
+('matte-22-p3','Vad är 7 + 8?','15','Addera talen.','7 + 8 = 15. Dela 8 i 3 och 5: 7 + 3 blir 10 och ytterligare 5 blir 15.'),
+('matte-23-p2','Vad är 6% av 2?','0.12','Procent betyder hundradelar.','Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12.'),
+('matte-g5-mirror-15-p-2','Vad är 6% av 2?','0.12','Procent betyder hundradelar.','Sex procent är 6 av 100, alltså 0,06. Multiplicera 2 med 0,06: 0,12.'),
+('svenska-3-p1','Vilket ord är stavat rätt?','stjärna','Ordet stavas stjärna.','Stjärna skrivs med stj, trots att de tre bokstäverna tillsammans bildar ett sj-ljud. Jämför med stjäla.'),
+('svenska-15-p4-r28','Du vill övertyga skolan om att införa en läshörna. Vilket argument ger bäst stöd åt förslaget?','En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.','Argumentet kopplar förslaget till en konkret möjlig nytta.','Ett argument förklarar varför förslaget är bra. Här kopplas läshörnan till bättre koncentration, vilket kan hjälpa elever att läsa.'),
+('engelska-1-p2','What does “behind” mean?','bakom','Behind betyder bakom.','Behind betyder bakom. Till exempel: The cat is behind the chair = Katten är bakom stolen.'),
+('engelska-24-p7-r29','Which reply best answers “Why are you learning English?”','Because I want to talk to people in other countries.','Why frågar varför; because inleder ett skäl.','Why frågar efter orsaken. Because betyder eftersom och inleder därför ett svar som förklarar varför man lär sig engelska.'),
+('geografi-24-p6-v30','Vilken världsdel ligger på jordens allra sydligaste del?','Antarktis','Antarktis omger Sydpolen.','Antarktis ligger runt Sydpolen och är en världsdel. Arktis ligger runt Nordpolen och består till stor del av hav.'),
+('geografi-6-p1','Vad betyder ett samhälles sårbarhet inför en naturfara?','Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna','Sårbarhet påverkas bland annat av byggnader, beredskap, ekonomi och människors möjligheter.','Sårbarhet handlar om hur känsligt ett samhälle är när en fara inträffar. Till exempel kan ett område med dåligt byggnadsskydd och liten möjlighet till hjälp få större skador av samma storm.'),
+('historia-14-p1-r31','Vad betyder emigration i svensk historia under 1800-talet?','Att människor flyttade från Sverige till andra länder','Emigration betyder utvandring.','Emigration betyder utvandring från ett land. Immigration betyder invandring till ett land. På 1800-talet utvandrade många svenskar.'),
+('religion-25-p2','Vad kallas islams fastemånad?','Ramadan','Ramadan är fastemånaden.','Ramadan är en månad i den muslimska kalendern då många muslimer fastar från gryning till solnedgång. Det finns undantag från fastan.'),
+('biology-repeatfix-g3-1','Vad visar en enkel näringskedja?','Hur energi förs vidare när organismer äter varandra','En näringskedja visar hur energi förs vidare mellan organismer.','En näringskedja visar hur energi förs vidare från en organism till nästa, till exempel gräs → hare → räv.'),
+('bio6-v23-b6-q6','Vad är antibiotikaresistens?','När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade','Resistens gäller bakterier som inte längre påverkas tillräckligt av vissa antibiotika.','Antibiotika kan döda eller hämma känsliga bakterier. Resistenta bakterier påverkas mindre och kan överleva och föröka sig. Det är bakterierna, inte människan, som är resistenta.'),
+('fysik-20-p3-r35','Vad anger strömstyrkan i en krets?','Hur mycket elektrisk laddning som passerar per sekund','Strömstyrka beskriver laddningsflöde och mäts i ampere.','Strömstyrka är hur mycket elektrisk laddning som passerar en punkt varje sekund. En ampere motsvarar en coulomb per sekund.'),
+('kemi-8-p1-r36','Vad är en legering, till exempel brons?','Ett metalliskt material av minst två grundämnen','Legeringar kan kombineras för att få önskade materialegenskaper.','En legering är ett metalliskt material som innehåller minst två grundämnen, varav minst ett är en metall. Brons består vanligtvis huvudsakligen av koppar och tenn.'),
+('samhällskunskap-1-p10','Vad bör den som leder klassrådet göra när två elever vill tala?','Ge båda möjlighet att tala i tur och ordning','Att lyssna på fler hjälper gruppen att förstå olika förslag.','När båda får tala i tur och ordning får klassrådet höra fler åsikter. Det gör mötet mer rättvist och hjälper gruppen att fatta genomtänkta beslut.'),
+('fr-1-p4','Vad betyder ”Merci”?','Tack','Merci betyder tack.','Merci betyder tack på franska. Merci beaucoup betyder tack så mycket.'),
+('de-1-p1','Vad betyder ”Hallo” på tyska?','Hej','Hallo betyder hej.','Hallo betyder hej på tyska och används som en vanlig hälsning. Guten Tag är en något mer formell hälsning.'),
+('adult-matte-01-q01','Beräkna 17 + 3 × 6.','35','Multiplicera först: 3 × 6 = 18. Lägg sedan till 17.','Multiplikation går före addition: 3 × 6 = 18, sedan 17 + 18 = 35. Om additionen skulle göras först behövs parenteser.'),
+('adult-logik-01-q01','Vilket tal fortsätter följden 5, 10, 15, 20 om skillnaden är konstant?','25','Varje steg ökar med 5. Nästa tal är 25.','Skillnaden mellan två följande tal är alltid 5. Därför fortsätter följden med 20 + 5 = 25.'),
+('adult-geografi-01-q01-r472','Vilket land gränsar till både Spanien och Frankrike i Pyrenéerna?','Andorra','Andorra är en liten stat mellan Spanien och Frankrike.','Andorra ligger i bergskedjan Pyrenéerna mellan Frankrike och Spanien och har landgräns till båda länderna.'),
+('adult-historia-02-q04-r472','Vilken medeltida union förenade Danmark, Norge och Sverige under en gemensam monark?','Kalmarunionen','Unionen upprättades 1397.','Kalmarunionen etablerades 1397 och förenade de tre nordiska kungarikena under en gemensam monark, även om deras lagar och institutioner inte blev identiska.'),
+('adult-fysik-05-q02','Hur förändras hydrostatiskt tryck med djupet i en homogen vätska?','Ökar linjärt','Tryckskillnaden är ρgh.','Vätskans övertryck på djupet h är ρgh, där ρ är densitet och g tyngdacceleration. Vid konstant densitet ökar övertrycket linjärt med djupet.'),
+('adult-fysik-05-q04','Vad mäter densitet?','Massa per volym','SI-enheten är kg/m³.','Densitet är massa per volym, ρ = m/V. SI-enheten är kg/m³; två lika stora föremål kan ha olika massa om deras densitet skiljer sig.'),
+('adult-kemi-04-q01','Vad betecknar pH ungefär i en utspädd vattenlösning?','Negativa tiologaritmen av vätejonaktiviteten','Lägre pH betyder högre vätejonaktivitet.','pH definieras som minus tiologaritmen av vätejonaktiviteten. En sänkning med en pH-enhet innebär tio gånger högre vätejonaktivitet.'),
+('adult-kemi-01-q01-r472','Vad anger atomnumret i periodiska systemet?','Protonantal','Protonantalet bestämmer grundämnet.','Atomnumret anger protonantalet i atomkärnan. Isotoper av samma grundämne har samma protonantal men olika antal neutroner.'),
+('adult-biologi-02-q02','Vad är genotyp?','En individs genetiska sammansättning vid ett eller flera loci','Fenotypen påverkas ofta också av miljön.','Genotypen beskriver den genetiska sammansättningen, till exempel vilka alleler som finns vid ett visst locus. Fenotypen är observerbara egenskaper som kan påverkas av både genotyp och miljö.'),
+('adult-biologi-05-q06','Vilken vävnad förbinder skelettmuskel med ben?','Sena','Senor överför muskelkraft.','Senor överför kraft från skelettmuskler till skelettet. Ledband förbinder i stället främst ben med ben och stabiliserar leder.'),
+('adult-samhallskunskap-05-q01-a47','Vilken skillnad finns mellan Europeiska rådet och Europeiska unionens råd?','Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar','Organen har olika deltagare och uppgifter även om namnen liknar varandra.','Europeiska rådet består bland annat av medlemsländernas stats- och regeringschefer och anger EU:s övergripande politiska riktning. Europeiska unionens råd samlar medlemsländernas ministrar och deltar bland annat i lagstiftningen.'),
+('adult-allmanbildning-12-q08','Vad är ett skjutmått främst avsett för?','Mätning av bland annat yttre, inre och djupmått','Verktyget har käftar och ofta en djupmätare.','Skjutmåttet har yttre och inre mätkäftar samt ofta en djupmätare. Det används för att mäta exempelvis diameter, bredd och håldjup.'),
+('adult-allmanbildning-01-q05','Vilken konstnär målade Nattvakten?','Rembrandt','Gruppporträttet målades 1642.','Nattvakten målades av Rembrandt 1642. Det är ett grupporträtt av ett nederländskt borgargarde från den nederländska guldåldern.'),
+('adult-engelska-05-q08-r49','Choose the modal expressing obligation: We ___ finish before noon; it is a compulsory deadline.','must','Must expresses obligation.','Must expresses a strong obligation: the deadline is compulsory. May expresses permission or possibility, and might expresses possibility.')
+)
+update aa_league.weekly_pool c set explanation=e.new_explanation
+from edits e where c.id=e.id and c.prompt=e.prompt and c.answer=e.answer and c.explanation=e.old_explanation
+and not exists(select 1 from aa_league.weekly_rounds r where c.id=any(r.question_ids));

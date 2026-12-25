@@ -130,3 +130,7 @@ jobs:
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/tools/family-257-adult-fixture.sql
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/family-257.sql
       - run: python apps/aventyrsakademin/tests/family-concurrency.py
+      - run: python apps/aventyrsakademin/tools/build-quality-server-259.py > /tmp/quality-server-259.sql
+      - run: cmp /tmp/quality-server-259.sql apps/aventyrsakademin/tools/quality-server-259.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/quality-server-259-ci.sql
+
