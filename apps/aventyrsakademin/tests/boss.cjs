@@ -11,6 +11,9 @@ function play(s,pool,right=true,weak=true){
 for(const [profile,p] of Object.entries(B.PROFILES)){
  const pool=B.preparePool(M.buildPool(catalog,require(p.grade===20?'../adult-question-bank-v1.json':'../question-bank-teacher-review-v1.json'),p.grade),profile);
  assert.equal(pool.length,counts[profile]);assert.equal(pool.some(q=>q.subject==='tyska'),p.grade===5);assert.equal(pool.some(q=>q.subject==='franska'),p.grade===6);
+ const distribution=[0,0,0,0];
+ for(let sample=0;sample<160;sample++){const trial=B.empty(profile);B.start(trial,'moss',pool,rng);for(const q of trial.active.offers)distribution[q.options.indexOf(q.answer)]++}
+ assert(distribution.every(n=>n>=45&&n<=115),JSON.stringify({profile,distribution}));console.log('PASS shuffled answer positions',profile,distribution);
  const s=B.empty(profile);assert.throws(()=>B.start(s,'star',pool,rng));
  for(const boss of B.BOSSES){B.start(s,boss.id,pool,rng);verify(s);let phases=new Set(),turns=0;while(s.active.stage!=='won'){const a=play(s,pool,true,turns%2===0);phases.add(a.phase);turns++;assert(turns<=15);if(a.stage!=='won'){const turn=a.turn;B.advance(s,pool,turn,rng);verify(s);assert.throws(()=>B.advance(s,pool,turn,rng))}}assert.equal(phases.size,3);assert.equal(s.trophies[boss.id].wins,1);assert(s.trophies[boss.id].master);B.leave(s)}
  assert.equal(Object.keys(s.trophies).length,4);assert(!s.active);verify(s);
@@ -24,5 +27,5 @@ for(const [profile,p] of Object.entries(B.PROFILES)){
 }
 const keys=Object.keys(B.PROFILES).map(B.key);assert.equal(new Set(keys).size,4);assert.throws(()=>B.key('constructor'));assert.throws(()=>B.key('unknown'));
 const root=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8'),sw=read('sw.js'),html=read('index.html');
-for(const f of ['boss.html','boss.css?rev=2.58','boss.js?rev=2.59','boss-engine.js?rev=2.59','boss-atlas.webp','millionaire-engine.js?rev=2.59','millionaire-catalog-v1.json?rev=2.55','adult-question-bank-v1.json?rev=2.51','question-bank-teacher-review-v1.json?rev=2.46'])assert(sw.includes("'./"+f+"'"),f);
+for(const f of ['boss.html','boss.css?rev=2.59.1','boss.js?rev=2.59','boss-engine.js?rev=2.59','boss-atlas.webp','millionaire-engine.js?rev=2.59','millionaire-catalog-v1.json?rev=2.55','adult-question-bank-v1.json?rev=2.51','question-bank-teacher-review-v1.json?rev=2.46'])assert(sw.includes("'./"+f+"'"),f);
 assert(sw.includes("url.pathname.endsWith('/boss.html')?caches.match('./boss.html')"));assert(html.includes('id="bossLink"'));assert(html.includes("boss.html?profile='+encodeURIComponent(data.active)"));assert(html.includes('boss.html?profile=adult'));assert(!/supabase|wallet|league-auth|reward-shop/i.test(read('boss.js')));console.log('PASS profile isolation, offline assets, navigation, no backend access');
