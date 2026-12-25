@@ -50,6 +50,8 @@ jobs:
       - run: python apps/aventyrsakademin/tools/build-quality-explanation-259.py
       - run: python apps/aventyrsakademin/tools/build-quality-concepts-259.py
       - run: python apps/aventyrsakademin/tools/audit-quality-replacements-259.py
+      - run: python apps/aventyrsakademin/tools/build-quality-replacement-preview-259.py --out /tmp/aa259-preview
+      - run: node apps/aventyrsakademin/tests/quality-preview-259.cjs /tmp/aa259-preview
       - run: git diff --exit-code -- apps/aventyrsakademin/index.html apps/aventyrsakademin/millionaire-engine.js
       - run: node apps/aventyrsakademin/tests/quality-259.cjs
   mobile-browser:
