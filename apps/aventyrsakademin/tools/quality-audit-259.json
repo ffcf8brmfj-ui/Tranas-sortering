@@ -1,0 +1,2541 @@
+{
+  "source_groups": {
+    "6:matte": {
+      "records": 203,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 9,
+      "flags": {
+        "unknown_difficulty": 44,
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "matte-17-p1",
+          "matte-17-p4",
+          "matte-17-p5",
+          "matte-17-p6",
+          "matte-17-p7",
+          "matte-17-p8",
+          "matte-17-p9",
+          "matte-17-p10",
+          "matte-18-p1",
+          "matte-18-p2",
+          "matte-21-p1",
+          "matte-21-p3",
+          "matte-21-p4",
+          "matte-21-p5",
+          "matte-21-p6",
+          "matte-21-p7",
+          "matte-21-p8",
+          "matte-21-p9",
+          "matte-21-p10",
+          "matte-22-p1",
+          "matte-22-p2",
+          "matte-22-p3",
+          "matte-22-p4",
+          "matte-31-p2",
+          "matte-36-p1",
+          "matte-36-p2",
+          "matte-36-p3",
+          "matte-36-p4",
+          "matte-36-p5",
+          "matte-36-p6",
+          "matte-36-p7",
+          "matte-36-p8",
+          "matte-36-p9",
+          "matte-36-p10",
+          "matte-37-p1",
+          "matte-37-p2",
+          "matte-37-p3",
+          "matte-37-p4",
+          "matte-37-p5",
+          "matte-37-p6",
+          "matte-37-p7",
+          "matte-37-p8",
+          "matte-37-p9",
+          "matte-37-p10"
+        ],
+        "short_explanation": [
+          "matte-22-p3"
+        ]
+      },
+      "concept_candidate_ids": [
+        [
+          "matte-18-p3",
+          "matte-block-18-d4",
+          "matte-block-18-d5",
+          "matte-20-p8"
+        ],
+        [
+          "matte-18-p8",
+          "matte-18-p9",
+          "matte-18-p10",
+          "matte-19-p1",
+          "matte-19-p2",
+          "matte-20-p9"
+        ],
+        [
+          "matte-19-p3",
+          "matte-block-19-d4",
+          "matte-block-19-d5",
+          "matte-20-p10"
+        ],
+        [
+          "matte-19-p8",
+          "matte-19-p9",
+          "matte-19-p10",
+          "matte-20-p1",
+          "matte-20-p2"
+        ],
+        [
+          "matte-20-p3",
+          "matte-block-20-d4",
+          "matte-block-20-d5"
+        ],
+        [
+          "matte-26-p3",
+          "matte-26-p4",
+          "matte-26-p5",
+          "matte-26-p6",
+          "matte-26-p7"
+        ],
+        [
+          "matte-26-p8",
+          "matte-26-p9",
+          "matte-26-p10"
+        ],
+        [
+          "matte-31-p3",
+          "matte-31-p4",
+          "matte-31-p5",
+          "matte-31-p6",
+          "matte-31-p7",
+          "matte-31-p8"
+        ],
+        [
+          "matte-45-p1",
+          "matte-45-p2",
+          "matte-45-p3",
+          "matte-45-p4",
+          "matte-45-p5",
+          "matte-45-p6"
+        ]
+      ]
+    },
+    "3:matte": {
+      "records": 339,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 10,
+      "flags": {
+        "unknown_difficulty": 39,
+        "short_explanation": 12
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "matte-1-p1",
+          "matte-1-p6",
+          "matte-1-p7",
+          "matte-1-p8",
+          "matte-1-p9",
+          "matte-1-p10",
+          "matte-2-p1",
+          "matte-2-p2",
+          "matte-2-p3",
+          "matte-2-p4",
+          "matte-2-p5",
+          "matte-2-p6",
+          "matte-10-p1",
+          "matte-10-p4",
+          "matte-12-p1",
+          "matte-12-p2",
+          "matte-12-p3",
+          "matte-12-p4",
+          "matte-12-p5",
+          "matte-12-p6",
+          "matte-12-p7",
+          "matte-12-p8",
+          "matte-12-p9",
+          "matte-12-p10",
+          "matte-23-p2",
+          "matte-23-p3",
+          "matte-32-p1",
+          "matte-32-p2",
+          "matte-32-p3",
+          "matte-32-p4",
+          "matte-32-p5",
+          "matte-32-p6",
+          "matte-32-p7",
+          "matte-32-p8",
+          "matte-32-p9",
+          "matte-32-p10",
+          "matte-33-p1",
+          "matte-33-p2",
+          "matte-38-p1"
+        ],
+        "short_explanation": [
+          "matte-23-p2",
+          "matte-32-p1",
+          "matte-32-p2",
+          "matte-32-p3",
+          "matte-32-p4",
+          "matte-32-p5",
+          "matte-32-p6",
+          "matte-32-p7",
+          "matte-32-p8",
+          "matte-32-p9",
+          "matte-32-p10",
+          "matte-33-p1"
+        ]
+      },
+      "concept_candidate_ids": [
+        [
+          "matte-2-p7",
+          "matte-2-p8",
+          "matte-2-p9",
+          "matte-2-p10",
+          "matte-3-p1",
+          "matte-3-p2"
+        ],
+        [
+          "matte-10-p5",
+          "matte-10-p6",
+          "matte-10-p7",
+          "matte-10-p8",
+          "matte-10-p9",
+          "matte-11-p5"
+        ],
+        [
+          "matte-10-p10",
+          "matte-11-p1",
+          "matte-11-p2",
+          "matte-11-p3",
+          "matte-11-p4",
+          "matte-11-p6"
+        ],
+        [
+          "matte-23-p4",
+          "matte-23-p5",
+          "matte-23-p6",
+          "matte-23-p7",
+          "matte-23-p8",
+          "matte-24-p9"
+        ],
+        [
+          "matte-23-p9",
+          "matte-23-p10",
+          "matte-24-p1",
+          "matte-24-p2",
+          "matte-24-p3",
+          "matte-24-p10"
+        ],
+        [
+          "matte-24-p4",
+          "matte-24-p5",
+          "matte-24-p6",
+          "matte-24-p7",
+          "matte-24-p8"
+        ],
+        [
+          "matte-38-p2",
+          "matte-38-p3",
+          "matte-38-p4",
+          "matte-38-p5",
+          "matte-38-p6",
+          "matte-38-p7"
+        ],
+        [
+          "matte-41-p1",
+          "matte-41-p2",
+          "matte-41-p3",
+          "matte-41-p4",
+          "matte-41-p5",
+          "matte-42-p6"
+        ],
+        [
+          "matte-41-p6",
+          "matte-41-p7",
+          "matte-41-p8",
+          "matte-41-p9",
+          "matte-41-p10",
+          "matte-42-p7"
+        ],
+        [
+          "matte-42-p1",
+          "matte-42-p2",
+          "matte-42-p3",
+          "matte-42-p4",
+          "matte-42-p5",
+          "matte-42-p8"
+        ]
+      ]
+    },
+    "5:matte": {
+      "records": 319,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 10,
+      "flags": {
+        "unknown_difficulty": 39,
+        "short_explanation": 12
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "matte-g5-mirror-1-p-1",
+          "matte-g5-mirror-1-p-6",
+          "matte-g5-mirror-1-p-7",
+          "matte-g5-mirror-1-p-8",
+          "matte-g5-mirror-1-p-9",
+          "matte-g5-mirror-1-p-10",
+          "matte-g5-mirror-2-p-1",
+          "matte-g5-mirror-2-p-2",
+          "matte-g5-mirror-2-p-3",
+          "matte-g5-mirror-2-p-4",
+          "matte-g5-mirror-2-p-5",
+          "matte-g5-mirror-2-p-6",
+          "matte-g5-mirror-10-p-1",
+          "matte-g5-mirror-10-p-4",
+          "matte-g5-mirror-12-p-1",
+          "matte-g5-mirror-12-p-2",
+          "matte-g5-mirror-12-p-3",
+          "matte-g5-mirror-12-p-4",
+          "matte-g5-mirror-12-p-5",
+          "matte-g5-mirror-12-p-6",
+          "matte-g5-mirror-12-p-7",
+          "matte-g5-mirror-12-p-8",
+          "matte-g5-mirror-12-p-9",
+          "matte-g5-mirror-12-p-10",
+          "matte-g5-mirror-15-p-2",
+          "matte-g5-mirror-15-p-3",
+          "matte-g5-mirror-17-p-1",
+          "matte-g5-mirror-17-p-2",
+          "matte-g5-mirror-17-p-3",
+          "matte-g5-mirror-17-p-4",
+          "matte-g5-mirror-17-p-5",
+          "matte-g5-mirror-17-p-6",
+          "matte-g5-mirror-17-p-7",
+          "matte-g5-mirror-17-p-8",
+          "matte-g5-mirror-17-p-9",
+          "matte-g5-mirror-17-p-10",
+          "matte-g5-mirror-18-p-1",
+          "matte-g5-mirror-18-p-2",
+          "matte-g5-mirror-20-p-1"
+        ],
+        "short_explanation": [
+          "matte-g5-mirror-15-p-2",
+          "matte-g5-mirror-17-p-1",
+          "matte-g5-mirror-17-p-2",
+          "matte-g5-mirror-17-p-3",
+          "matte-g5-mirror-17-p-4",
+          "matte-g5-mirror-17-p-5",
+          "matte-g5-mirror-17-p-6",
+          "matte-g5-mirror-17-p-7",
+          "matte-g5-mirror-17-p-8",
+          "matte-g5-mirror-17-p-9",
+          "matte-g5-mirror-17-p-10",
+          "matte-g5-mirror-18-p-1"
+        ]
+      },
+      "concept_candidate_ids": [
+        [
+          "matte-g5-mirror-2-p-7",
+          "matte-g5-mirror-2-p-8",
+          "matte-g5-mirror-2-p-9",
+          "matte-g5-mirror-2-p-10",
+          "matte-g5-mirror-3-p-1",
+          "matte-g5-mirror-3-p-2"
+        ],
+        [
+          "matte-g5-mirror-10-p-5",
+          "matte-g5-mirror-10-p-6",
+          "matte-g5-mirror-10-p-7",
+          "matte-g5-mirror-10-p-8",
+          "matte-g5-mirror-10-p-9",
+          "matte-g5-mirror-11-p-5"
+        ],
+        [
+          "matte-g5-mirror-10-p-10",
+          "matte-g5-mirror-11-p-1",
+          "matte-g5-mirror-11-p-2",
+          "matte-g5-mirror-11-p-3",
+          "matte-g5-mirror-11-p-4",
+          "matte-g5-mirror-11-p-6"
+        ],
+        [
+          "matte-g5-mirror-15-p-4",
+          "matte-g5-mirror-15-p-5",
+          "matte-g5-mirror-15-p-6",
+          "matte-g5-mirror-15-p-7",
+          "matte-g5-mirror-15-p-8",
+          "matte-g5-mirror-16-p-9"
+        ],
+        [
+          "matte-g5-mirror-15-p-9",
+          "matte-g5-mirror-15-p-10",
+          "matte-g5-mirror-16-p-1",
+          "matte-g5-mirror-16-p-2",
+          "matte-g5-mirror-16-p-3",
+          "matte-g5-mirror-16-p-10"
+        ],
+        [
+          "matte-g5-mirror-16-p-4",
+          "matte-g5-mirror-16-p-5",
+          "matte-g5-mirror-16-p-6",
+          "matte-g5-mirror-16-p-7",
+          "matte-g5-mirror-16-p-8"
+        ],
+        [
+          "matte-g5-mirror-20-p-2",
+          "matte-g5-mirror-20-p-3",
+          "matte-g5-mirror-20-p-4",
+          "matte-g5-mirror-20-p-5",
+          "matte-g5-mirror-20-p-6",
+          "matte-g5-mirror-20-p-7"
+        ],
+        [
+          "matte-g5-mirror-23-p-1",
+          "matte-g5-mirror-23-p-2",
+          "matte-g5-mirror-23-p-3",
+          "matte-g5-mirror-23-p-4",
+          "matte-g5-mirror-23-p-5",
+          "matte-g5-mirror-24-p-6"
+        ],
+        [
+          "matte-g5-mirror-23-p-6",
+          "matte-g5-mirror-23-p-7",
+          "matte-g5-mirror-23-p-8",
+          "matte-g5-mirror-23-p-9",
+          "matte-g5-mirror-23-p-10",
+          "matte-g5-mirror-24-p-7"
+        ],
+        [
+          "matte-g5-mirror-24-p-1",
+          "matte-g5-mirror-24-p-2",
+          "matte-g5-mirror-24-p-3",
+          "matte-g5-mirror-24-p-4",
+          "matte-g5-mirror-24-p-5",
+          "matte-g5-mirror-24-p-8"
+        ]
+      ]
+    },
+    "3:svenska": {
+      "records": 123,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 11,
+        "short_explanation": 2,
+        "long_answer_cue": 1,
+        "case_sensitive_options": 2
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "svenska-1-p1",
+          "svenska-1-p6",
+          "svenska-1-p7",
+          "svenska-3-p1",
+          "svenska-3-p2",
+          "svenska-3-p3",
+          "svenska-4-p3",
+          "svenska-5-p4",
+          "svenska-5-p5",
+          "svenska-5-p6",
+          "svenska-5-p7"
+        ],
+        "short_explanation": [
+          "svenska-3-p1",
+          "svenska-25-p6"
+        ],
+        "long_answer_cue": [
+          "svenska-22-p3-r28"
+        ],
+        "case_sensitive_options": [
+          "svenska-28-p1",
+          "svenska-28-p4"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:svenska": {
+      "records": 102,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 22
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "svenska-8-p1",
+          "svenska-8-p5",
+          "svenska-8-p6",
+          "svenska-8-p7",
+          "svenska-8-p8",
+          "svenska-8-p9",
+          "svenska-10-p1",
+          "svenska-10-p2",
+          "svenska-10-p3",
+          "svenska-10-p4",
+          "svenska-10-p5",
+          "svenska-10-p6",
+          "svenska-10-p7",
+          "svenska-10-p8",
+          "svenska-10-p9",
+          "svenska-10-p10",
+          "svenska-11-p1",
+          "svenska-11-p2",
+          "svenska-12-p1",
+          "svenska-12-p5",
+          "svenska-12-p6",
+          "svenska-12-p7"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:svenska": {
+      "records": 78,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 12,
+        "long_answer_cue": 5
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "svenska-15-p1",
+          "svenska-15-p2",
+          "svenska-16-p1",
+          "svenska-16-p6",
+          "svenska-16-p7",
+          "svenska-16-p8",
+          "svenska-16-p9",
+          "svenska-20-p1",
+          "svenska-20-p2",
+          "svenska-20-p3",
+          "svenska-20-p4",
+          "svenska-20-p5"
+        ],
+        "long_answer_cue": [
+          "svenska-15-p4-r28",
+          "svenska-15-p7-r28",
+          "svenska-16-p4",
+          "svenska-30-p5",
+          "svenska-30-p10"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:engelska": {
+      "records": 135,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 19,
+        "short_explanation": 20
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "engelska-1-p1",
+          "engelska-1-p2",
+          "engelska-1-p4",
+          "engelska-1-p5",
+          "engelska-1-p6",
+          "engelska-1-p7",
+          "engelska-1-p8",
+          "engelska-1-p9",
+          "engelska-1-p10",
+          "engelska-2-p1",
+          "engelska-2-p2",
+          "engelska-2-p3",
+          "engelska-2-p4",
+          "engelska-2-p5",
+          "engelska-3-p4",
+          "engelska-3-p5",
+          "engelska-6-p1",
+          "engelska-6-p6",
+          "engelska-23-p2"
+        ],
+        "short_explanation": [
+          "engelska-1-p2",
+          "engelska-1-p3",
+          "engelska-2-p8-r29",
+          "engelska-3-p2-r29",
+          "engelska-3-p7-r29",
+          "engelska-3-p8-r29",
+          "engelska-5-p7-r29",
+          "engelska-6-p2",
+          "engelska-6-p8-r29",
+          "engelska-9-p2",
+          "engelska-9-p7-r29",
+          "engelska-9-p9-r29",
+          "engelska-9-p10-r29",
+          "engelska-23-p6-r29",
+          "engelska-27-p3-r29",
+          "engelska-27-p5",
+          "engelska-27-p7-r29",
+          "engelska-27-p8-r29",
+          "engelska-28-p6",
+          "engelska-28-p7-r29"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:engelska": {
+      "records": 87,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 11,
+        "short_explanation": 3,
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "engelska-10-p1",
+          "engelska-10-p2",
+          "engelska-10-p3",
+          "engelska-10-p9",
+          "engelska-10-p10",
+          "engelska-11-p1",
+          "engelska-11-p2",
+          "engelska-11-p3",
+          "engelska-11-p4",
+          "engelska-24-p1",
+          "engelska-24-p2"
+        ],
+        "short_explanation": [
+          "engelska-14-p7-r29",
+          "engelska-14-p10-r29",
+          "engelska-25-p4-r29"
+        ],
+        "long_answer_cue": [
+          "engelska-24-p7-r29"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:engelska": {
+      "records": 88,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 12,
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "engelska-15-p1",
+          "engelska-15-p2",
+          "engelska-16-p1",
+          "engelska-16-p5",
+          "engelska-16-p6",
+          "engelska-16-p7",
+          "engelska-16-p8",
+          "engelska-16-p9",
+          "engelska-16-p10",
+          "engelska-20-p1",
+          "engelska-20-p4",
+          "engelska-20-p5"
+        ],
+        "short_explanation": [
+          "engelska-16-p1"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:geografi": {
+      "records": 126,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 2,
+        "long_answer_cue": 3,
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "geografi-1-p1",
+          "geografi-20-p1"
+        ],
+        "long_answer_cue": [
+          "geografi-block-2-d2-r30",
+          "geografi-3-p5",
+          "geografi-23-p1"
+        ],
+        "short_explanation": [
+          "geografi-24-p6-v30"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:geografi": {
+      "records": 101,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 4,
+        "long_answer_cue": 5
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "geografi-5-p1",
+          "geografi-7-p2",
+          "geografi-7-p3",
+          "geografi-10-p5"
+        ],
+        "long_answer_cue": [
+          "geografi-6-p1",
+          "geografi-6-p2",
+          "geografi-6-p4",
+          "geografi-6-p6",
+          "geografi-7-p2"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:geografi": {
+      "records": 102,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 4,
+        "short_explanation": 1,
+        "long_answer_cue": 2
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "geografi-8-p4",
+          "geografi-8-p5",
+          "geografi-13-p5",
+          "geografi-16-p1"
+        ],
+        "short_explanation": [
+          "geografi-block-9-d3-r30"
+        ],
+        "long_answer_cue": [
+          "geografi-13-p5",
+          "geografi-17-p4"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:historia": {
+      "records": 112,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 5,
+        "short_explanation": 1,
+        "long_answer_cue": 2
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "historia-1-p1",
+          "historia-1-p5",
+          "historia-1-p7",
+          "historia-6-p6",
+          "historia-6-p7"
+        ],
+        "short_explanation": [
+          "historia-14-p1-r31"
+        ],
+        "long_answer_cue": [
+          "historia-14-p5",
+          "historia-block-14-d4-r31"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:historia": {
+      "records": 131,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 3,
+        "long_answer_cue": 4
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "historia-12-p4",
+          "historia-12-p5",
+          "historia-12-p6"
+        ],
+        "long_answer_cue": [
+          "historia-13-p1",
+          "historia-22-p2-r31",
+          "historia-22-p4",
+          "historia-24-p2-r31"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:historia": {
+      "records": 105,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 8,
+        "unknown_difficulty": 4
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "historia-11-p2",
+          "historia-16-p1",
+          "historia-block-16-d3-r31",
+          "historia-17-p3",
+          "historia-17-p4",
+          "historia-18-p7",
+          "historia-19-p6",
+          "historia-27-p7-v31"
+        ],
+        "unknown_difficulty": [
+          "historia-18-p1",
+          "historia-18-p2",
+          "historia-18-p3",
+          "historia-18-p4"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:religion": {
+      "records": 125,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 9,
+        "unknown_difficulty": 3,
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "religion-1-p1",
+          "religion-1-p3",
+          "religion-2-p2-r32",
+          "religion-4-p6-r32",
+          "religion-5-p5-r32",
+          "religion-14-p1-r32",
+          "religion-15-p4-r32",
+          "religion-15-p6-r32",
+          "religion-25-p7"
+        ],
+        "unknown_difficulty": [
+          "religion-1-p5",
+          "religion-1-p6",
+          "religion-1-p9"
+        ],
+        "short_explanation": [
+          "religion-25-p2"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:religion": {
+      "records": 110,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 5,
+        "unknown_difficulty": 6
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "religion-6-p2",
+          "religion-6-p6",
+          "religion-6-p8",
+          "religion-6-p11-v32",
+          "religion-13-p1"
+        ],
+        "unknown_difficulty": [
+          "religion-6-p6",
+          "religion-6-p8",
+          "religion-6-p9",
+          "religion-6-p10",
+          "religion-7-p1",
+          "religion-13-p1"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:religion": {
+      "records": 99,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 4,
+        "outside_runtime_difficulty": 26,
+        "unknown_difficulty": 4
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "religion-9-p1",
+          "religion-10-p2",
+          "religion-11-p1",
+          "religion-21-p10-r32"
+        ],
+        "outside_runtime_difficulty": [
+          "religion-9-p9-v32",
+          "religion-9-p10-v32",
+          "religion-9-p11-v32",
+          "religion-10-p10-r32",
+          "religion-10-p11-v32",
+          "religion-11-p9-r32",
+          "religion-11-p10-r32",
+          "religion-11-p11-v32",
+          "religion-12-p9-r32",
+          "religion-12-p10-v32",
+          "religion-12-p11-v32",
+          "religion-21-p9-r32",
+          "religion-21-p10-r32",
+          "religion-21-p11-v32",
+          "religion-22-p9-r32",
+          "religion-22-p10-r32",
+          "religion-22-p11-v32",
+          "religion-23-p9-r32",
+          "religion-23-p10-r32",
+          "religion-23-p11-v32",
+          "religion-24-p9-v32",
+          "religion-24-p10-v32",
+          "religion-24-p11-v32",
+          "religion-30-p9",
+          "religion-30-p10",
+          "religion-30-p11"
+        ],
+        "unknown_difficulty": [
+          "religion-10-p4",
+          "religion-10-p5",
+          "religion-10-p9",
+          "religion-11-p1"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:biologi": {
+      "records": 121,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "biology-repeatfix-g3-1"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:biologi": {
+      "records": 99,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "bio6-v23-b6-q6"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:biologi": {
+      "records": 99,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 3,
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "biologi-14-r34-extra-11",
+          "biologi-15-p10-r34",
+          "biologi-16-r34-extra-11"
+        ],
+        "short_explanation": [
+          "biologi-20-p4-r34"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:fysik": {
+      "records": 110,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 3
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "fysik-21-r35-extra-9",
+          "fysik-21-r35-extra-11",
+          "fysik-22-r35-extra-10"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:fysik": {
+      "records": 88,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 2,
+        "long_answer_cue": 3
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "fysik-7-p1",
+          "fysik-8-p2"
+        ],
+        "long_answer_cue": [
+          "fysik-10-p8-r35",
+          "fysik-13-p6-r35",
+          "fysik-25-r35-extra-11"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:fysik": {
+      "records": 88,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "unknown_difficulty": 1,
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "unknown_difficulty": [
+          "fysik-15-p1"
+        ],
+        "long_answer_cue": [
+          "fysik-20-p3-r35"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:kemi": {
+      "records": 88,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 3
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "kemi-8-p1-r36",
+          "kemi-8-p5-r36",
+          "kemi-26-r36-extra-11"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:kemi": {
+      "records": 121,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 3
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "kemi-4-p2-r36",
+          "kemi-13-p2-r36",
+          "kemi-14-p8-r36"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:kemi": {
+      "records": 88,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 4
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "kemi-16-p3-r36",
+          "kemi-16-p6-r36",
+          "kemi-19-p5-r36",
+          "kemi-20-r36-extra-11"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "3:samhallskunskap": {
+      "records": 110,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "samhällskunskap-1-p10"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:samhallskunskap": {
+      "records": 88,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:samhallskunskap": {
+      "records": 88,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "samhallskunskap-21-p4-r33"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "6:franska": {
+      "records": 236,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 42
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "fr-1-p4",
+          "fr-1-p7",
+          "fr-1-p8",
+          "franska-extra-223-1-4-0",
+          "fr-3-p2",
+          "franska-extra-223-3-1-1-r46",
+          "fr-3-p3",
+          "fr-3-p4",
+          "franska-extra-223-3-2-1-r46",
+          "fr-3-p5",
+          "fr-3-p6",
+          "franska-extra-223-3-3-1-r46",
+          "fr-3-p7",
+          "fr-3-p8",
+          "franska-extra-223-3-4-1-r46",
+          "fr-3-p10",
+          "franska-extra-223-3-5-1-r46",
+          "franska-extra-223-3-1-0",
+          "franska-extra-223-3-2-0",
+          "franska-extra-223-3-3-0",
+          "franska-extra-223-3-4-0",
+          "franska-extra-223-3-5-0",
+          "fr-4-p1",
+          "fr-4-p4",
+          "fr-6-p9",
+          "fr-6-p10",
+          "fr-10-p2",
+          "fr-10-p3",
+          "fr-10-p4",
+          "fr-10-p5",
+          "fr-10-p6",
+          "fr-10-p7",
+          "fr-10-p8",
+          "fr-10-p9",
+          "fr-10-p10",
+          "fr-11-p10",
+          "fr-12-p2",
+          "fr-12-p3",
+          "fr-12-p4",
+          "franska-extra-223-12-2-1-r46",
+          "fr-12-p5",
+          "fr-12-p7"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "5:tyska": {
+      "records": 237,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 50
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "de-1-p1",
+          "de-1-p7",
+          "de-3-p2",
+          "tyska-extra-223-3-1-1-r46",
+          "de-3-p3",
+          "de-3-p4",
+          "tyska-extra-223-3-2-1-r46",
+          "de-3-p5",
+          "de-3-p6",
+          "tyska-extra-223-3-3-1-r46",
+          "de-3-p7",
+          "de-3-p8",
+          "tyska-extra-223-3-4-1-r46",
+          "de-3-p9",
+          "de-3-p10",
+          "tyska-extra-223-3-5-1-r46",
+          "tyska-extra-223-3-1-0",
+          "tyska-extra-223-3-2-0",
+          "tyska-extra-223-3-3-0",
+          "tyska-extra-223-3-4-0",
+          "tyska-extra-223-3-5-0",
+          "de-4-p1",
+          "de-4-p2",
+          "de-4-p3",
+          "de-4-p4",
+          "de-4-p5",
+          "de-4-p6",
+          "de-4-p10",
+          "tyska-extra-223-4-3-0",
+          "de-6-p9",
+          "de-6-p10",
+          "tyska-extra-223-9-1-1-r46",
+          "tyska-extra-223-9-2-1-r46",
+          "de-10-p2",
+          "de-10-p3",
+          "de-10-p4",
+          "de-10-p5",
+          "de-10-p6",
+          "de-10-p7",
+          "de-10-p8",
+          "de-10-p10",
+          "de-11-p10",
+          "de-12-p2",
+          "de-12-p3",
+          "de-12-p5",
+          "de-12-p6",
+          "de-12-p7",
+          "tyska-extra-223-12-1-0",
+          "tyska-extra-223-12-2-0",
+          "tyska-extra-223-12-5-0"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:matte": {
+      "records": 154,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "20:logik": {
+      "records": 154,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "20:geografi": {
+      "records": 136,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "20:historia": {
+      "records": 136,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 1,
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "adult-historia-02-q04-r472"
+        ],
+        "long_answer_cue": [
+          "adult-historia-04-q01-a47"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:fysik": {
+      "records": 136,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 2
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "adult-fysik-05-q02",
+          "adult-fysik-05-q04"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:kemi": {
+      "records": 136,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 6,
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "adult-kemi-01-q01-r472",
+          "adult-kemi-04-q06-a50",
+          "adult-kemi-05-q01",
+          "adult-kemi-05-q02",
+          "adult-kemi-05-q05",
+          "adult-kemi-06-q02-r472"
+        ],
+        "long_answer_cue": [
+          "adult-kemi-04-q01"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:biologi": {
+      "records": 136,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 4,
+        "short_explanation": 2
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "adult-biologi-02-q02",
+          "adult-biologi-06-q01",
+          "adult-biologi-07-q11",
+          "adult-biologi-08-q05"
+        ],
+        "short_explanation": [
+          "adult-biologi-05-q06",
+          "adult-biologi-06-q09-r472"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:samhallskunskap": {
+      "records": 136,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "long_answer_cue": [
+          "adult-samhallskunskap-05-q01-a47"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:allmanbildning": {
+      "records": 132,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 9,
+        "long_answer_cue": 1
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "adult-allmanbildning-01-q05",
+          "adult-allmanbildning-04-q10",
+          "adult-allmanbildning-06-q07-r472",
+          "adult-allmanbildning-08-q08",
+          "adult-allmanbildning-10-q01",
+          "adult-allmanbildning-10-q05",
+          "adult-allmanbildning-11-q06-r472",
+          "adult-allmanbildning-11-q10-r472",
+          "adult-allmanbildning-12-q05"
+        ],
+        "long_answer_cue": [
+          "adult-allmanbildning-12-q08"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:engelska": {
+      "records": 132,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 2
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "adult-engelska-05-q08-r49",
+          "adult-engelska-11-q02"
+        ]
+      },
+      "concept_candidate_ids": []
+    }
+  },
+  "catalog_profiles": {
+    "3": {
+      "matte": {
+        "records": 333,
+        "groups": 103,
+        "tier_counts": {
+          "1": 67,
+          "2": 66,
+          "3": 66,
+          "4": 67,
+          "5": 67
+        },
+        "tier_groups": {
+          "1": 8,
+          "2": 26,
+          "3": 20,
+          "4": 45,
+          "5": 23
+        }
+      },
+      "svenska": {
+        "records": 125,
+        "groups": 125,
+        "tier_counts": {
+          "1": 25,
+          "2": 25,
+          "3": 24,
+          "4": 26,
+          "5": 25
+        },
+        "tier_groups": {
+          "1": 25,
+          "2": 25,
+          "3": 24,
+          "4": 26,
+          "5": 25
+        }
+      },
+      "engelska": {
+        "records": 137,
+        "groups": 137,
+        "tier_counts": {
+          "1": 27,
+          "2": 27,
+          "3": 27,
+          "4": 28,
+          "5": 28
+        },
+        "tier_groups": {
+          "1": 27,
+          "2": 27,
+          "3": 27,
+          "4": 28,
+          "5": 28
+        }
+      },
+      "geografi": {
+        "records": 127,
+        "groups": 127,
+        "tier_counts": {
+          "1": 26,
+          "2": 25,
+          "3": 25,
+          "4": 25,
+          "5": 26
+        },
+        "tier_groups": {
+          "1": 26,
+          "2": 25,
+          "3": 25,
+          "4": 25,
+          "5": 26
+        }
+      },
+      "historia": {
+        "records": 131,
+        "groups": 131,
+        "tier_counts": {
+          "1": 27,
+          "2": 26,
+          "3": 26,
+          "4": 26,
+          "5": 26
+        },
+        "tier_groups": {
+          "1": 27,
+          "2": 26,
+          "3": 26,
+          "4": 26,
+          "5": 26
+        }
+      },
+      "religion": {
+        "records": 125,
+        "groups": 125,
+        "tier_counts": {
+          "1": 25,
+          "2": 25,
+          "3": 25,
+          "4": 25,
+          "5": 25
+        },
+        "tier_groups": {
+          "1": 25,
+          "2": 25,
+          "3": 25,
+          "4": 25,
+          "5": 25
+        }
+      },
+      "biologi": {
+        "records": 122,
+        "groups": 122,
+        "tier_counts": {
+          "1": 25,
+          "2": 24,
+          "3": 24,
+          "4": 24,
+          "5": 25
+        },
+        "tier_groups": {
+          "1": 25,
+          "2": 24,
+          "3": 24,
+          "4": 24,
+          "5": 25
+        }
+      },
+      "fysik": {
+        "records": 111,
+        "groups": 111,
+        "tier_counts": {
+          "1": 22,
+          "2": 22,
+          "3": 22,
+          "4": 22,
+          "5": 23
+        },
+        "tier_groups": {
+          "1": 22,
+          "2": 22,
+          "3": 22,
+          "4": 22,
+          "5": 23
+        }
+      },
+      "kemi": {
+        "records": 121,
+        "groups": 121,
+        "tier_counts": {
+          "1": 25,
+          "2": 24,
+          "3": 24,
+          "4": 24,
+          "5": 24
+        },
+        "tier_groups": {
+          "1": 25,
+          "2": 24,
+          "3": 24,
+          "4": 24,
+          "5": 24
+        }
+      },
+      "samhallskunskap": {
+        "records": 111,
+        "groups": 111,
+        "tier_counts": {
+          "1": 22,
+          "2": 22,
+          "3": 22,
+          "4": 22,
+          "5": 23
+        },
+        "tier_groups": {
+          "1": 22,
+          "2": 22,
+          "3": 22,
+          "4": 22,
+          "5": 23
+        }
+      }
+    },
+    "5": {
+      "matte": {
+        "records": 313,
+        "groups": 91,
+        "tier_counts": {
+          "1": 63,
+          "2": 62,
+          "3": 62,
+          "4": 63,
+          "5": 63
+        },
+        "tier_groups": {
+          "1": 8,
+          "2": 18,
+          "3": 27,
+          "4": 34,
+          "5": 20
+        }
+      },
+      "svenska": {
+        "records": 103,
+        "groups": 103,
+        "tier_counts": {
+          "1": 21,
+          "2": 20,
+          "3": 21,
+          "4": 20,
+          "5": 21
+        },
+        "tier_groups": {
+          "1": 21,
+          "2": 20,
+          "3": 21,
+          "4": 20,
+          "5": 21
+        }
+      },
+      "engelska": {
+        "records": 88,
+        "groups": 88,
+        "tier_counts": {
+          "1": 18,
+          "2": 17,
+          "3": 18,
+          "4": 17,
+          "5": 18
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 17,
+          "3": 18,
+          "4": 17,
+          "5": 18
+        }
+      },
+      "geografi": {
+        "records": 103,
+        "groups": 103,
+        "tier_counts": {
+          "1": 21,
+          "2": 20,
+          "3": 21,
+          "4": 20,
+          "5": 21
+        },
+        "tier_groups": {
+          "1": 21,
+          "2": 20,
+          "3": 21,
+          "4": 20,
+          "5": 21
+        }
+      },
+      "historia": {
+        "records": 113,
+        "groups": 113,
+        "tier_counts": {
+          "1": 23,
+          "2": 22,
+          "3": 23,
+          "4": 22,
+          "5": 23
+        },
+        "tier_groups": {
+          "1": 23,
+          "2": 22,
+          "3": 23,
+          "4": 22,
+          "5": 23
+        }
+      },
+      "religion": {
+        "records": 111,
+        "groups": 111,
+        "tier_counts": {
+          "1": 22,
+          "2": 22,
+          "3": 22,
+          "4": 22,
+          "5": 23
+        },
+        "tier_groups": {
+          "1": 22,
+          "2": 22,
+          "3": 22,
+          "4": 22,
+          "5": 23
+        }
+      },
+      "biologi": {
+        "records": 99,
+        "groups": 99,
+        "tier_counts": {
+          "1": 20,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 19
+        },
+        "tier_groups": {
+          "1": 20,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 19
+        }
+      },
+      "fysik": {
+        "records": 89,
+        "groups": 89,
+        "tier_counts": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        }
+      },
+      "kemi": {
+        "records": 89,
+        "groups": 89,
+        "tier_counts": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        }
+      },
+      "samhallskunskap": {
+        "records": 88,
+        "groups": 88,
+        "tier_counts": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 17
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 17
+        }
+      },
+      "tyska": {
+        "records": 238,
+        "groups": 237,
+        "tier_counts": {
+          "1": 48,
+          "2": 47,
+          "3": 48,
+          "4": 47,
+          "5": 48
+        },
+        "tier_groups": {
+          "1": 47,
+          "2": 47,
+          "3": 48,
+          "4": 47,
+          "5": 48
+        }
+      }
+    },
+    "6": {
+      "matte": {
+        "records": 205,
+        "groups": 97,
+        "tier_counts": {
+          "1": 41,
+          "2": 41,
+          "3": 40,
+          "4": 42,
+          "5": 41
+        },
+        "tier_groups": {
+          "1": 13,
+          "2": 15,
+          "3": 12,
+          "4": 34,
+          "5": 40
+        }
+      },
+      "svenska": {
+        "records": 79,
+        "groups": 79,
+        "tier_counts": {
+          "1": 16,
+          "2": 16,
+          "3": 15,
+          "4": 16,
+          "5": 16
+        },
+        "tier_groups": {
+          "1": 16,
+          "2": 16,
+          "3": 15,
+          "4": 16,
+          "5": 16
+        }
+      },
+      "engelska": {
+        "records": 89,
+        "groups": 89,
+        "tier_counts": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        }
+      },
+      "geografi": {
+        "records": 102,
+        "groups": 102,
+        "tier_counts": {
+          "1": 21,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 21
+        },
+        "tier_groups": {
+          "1": 21,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 21
+        }
+      },
+      "historia": {
+        "records": 106,
+        "groups": 106,
+        "tier_counts": {
+          "1": 21,
+          "2": 21,
+          "3": 21,
+          "4": 21,
+          "5": 22
+        },
+        "tier_groups": {
+          "1": 21,
+          "2": 21,
+          "3": 21,
+          "4": 21,
+          "5": 22
+        }
+      },
+      "religion": {
+        "records": 99,
+        "groups": 99,
+        "tier_counts": {
+          "1": 20,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 19
+        },
+        "tier_groups": {
+          "1": 20,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 19
+        }
+      },
+      "biologi": {
+        "records": 100,
+        "groups": 100,
+        "tier_counts": {
+          "1": 20,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 20
+        },
+        "tier_groups": {
+          "1": 20,
+          "2": 20,
+          "3": 20,
+          "4": 20,
+          "5": 20
+        }
+      },
+      "fysik": {
+        "records": 89,
+        "groups": 89,
+        "tier_counts": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        }
+      },
+      "kemi": {
+        "records": 89,
+        "groups": 89,
+        "tier_counts": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 18
+        }
+      },
+      "samhallskunskap": {
+        "records": 88,
+        "groups": 88,
+        "tier_counts": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 17
+        },
+        "tier_groups": {
+          "1": 18,
+          "2": 18,
+          "3": 17,
+          "4": 18,
+          "5": 17
+        }
+      },
+      "franska": {
+        "records": 237,
+        "groups": 236,
+        "tier_counts": {
+          "1": 48,
+          "2": 47,
+          "3": 47,
+          "4": 47,
+          "5": 48
+        },
+        "tier_groups": {
+          "1": 47,
+          "2": 47,
+          "3": 47,
+          "4": 47,
+          "5": 48
+        }
+      }
+    },
+    "20": {
+      "matte": {
+        "records": 178,
+        "groups": 38,
+        "tier_counts": {
+          "1": 44,
+          "2": 44,
+          "3": 70,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 4,
+          "2": 4,
+          "3": 10,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "logik": {
+        "records": 178,
+        "groups": 78,
+        "tier_counts": {
+          "1": 44,
+          "2": 44,
+          "3": 70,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 4,
+          "2": 24,
+          "3": 30,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "geografi": {
+        "records": 160,
+        "groups": 160,
+        "tier_counts": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "historia": {
+        "records": 160,
+        "groups": 160,
+        "tier_counts": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "fysik": {
+        "records": 160,
+        "groups": 160,
+        "tier_counts": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "kemi": {
+        "records": 160,
+        "groups": 159,
+        "tier_counts": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "biologi": {
+        "records": 160,
+        "groups": 160,
+        "tier_counts": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "samhallskunskap": {
+        "records": 160,
+        "groups": 160,
+        "tier_counts": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 34,
+          "2": 34,
+          "3": 72,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "allmanbildning": {
+        "records": 156,
+        "groups": 156,
+        "tier_counts": {
+          "1": 22,
+          "2": 22,
+          "3": 92,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 22,
+          "2": 22,
+          "3": 92,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "engelska": {
+        "records": 156,
+        "groups": 156,
+        "tier_counts": {
+          "1": 44,
+          "2": 44,
+          "3": 48,
+          "4": 10,
+          "5": 10
+        },
+        "tier_groups": {
+          "1": 44,
+          "2": 44,
+          "3": 48,
+          "4": 10,
+          "5": 10
+        }
+      }
+    }
+  },
+  "notes": [
+    "Case-sensitive answers may be intentional; length and similarity flags require human review.",
+    "Exact groups scoped to subject and grade; mirrored 3/5 math intentionally preserved.",
+    "No factual or curriculum certification is implied."
+  ],
+  "authored_groups": {
+    "20:matte": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "mil-253-matte-3-04"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:logik": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "mil-253-logik-4-04"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:engelska": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 2
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "mil-252-engelska-4-03",
+          "mil-253-engelska-4-02"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:allmanbildning": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "20:geografi": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "20:historia": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 1
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "mil-255-historia-4-02"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:fysik": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {
+        "short_explanation": 2
+      },
+      "flag_ids": {
+        "short_explanation": [
+          "mil-252-fysik-5-03",
+          "mil-253-fysik-3-04"
+        ]
+      },
+      "concept_candidate_ids": []
+    },
+    "20:kemi": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "20:biologi": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "20:samhallskunskap": {
+      "records": 24,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "3:matte": {
+      "records": 2,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "3:svenska": {
+      "records": 2,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "3:engelska": {
+      "records": 2,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "3:geografi": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "3:biologi": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "3:fysik": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "3:samhallskunskap": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:matte": {
+      "records": 2,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:svenska": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:engelska": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:geografi": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:historia": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:religion": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:fysik": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:kemi": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "5:tyska": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:matte": {
+      "records": 2,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:svenska": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:engelska": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:geografi": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:historia": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:biologi": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:fysik": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:kemi": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    },
+    "6:franska": {
+      "records": 1,
+      "exact_duplicate_groups": 0,
+      "conflicting_answer_groups": 0,
+      "concept_candidate_groups": 0,
+      "flags": {},
+      "flag_ids": {},
+      "concept_candidate_ids": []
+    }
+  },
+  "blocks": {
+    "6": 106,
+    "3": 130,
+    "5": 123,
+    "20": 100
+  }
+}
