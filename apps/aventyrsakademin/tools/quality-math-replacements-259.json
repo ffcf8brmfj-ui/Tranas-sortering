@@ -1,0 +1,1049 @@
+{
+  "status": "reviewed draft; not yet active; requires new IDs, catalog/checkpoint migration and revision testing; shared grade 3/5 mirror preserved",
+  "edits": [
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "proportionalitet",
+      "replaces": "matte-block-18-d4",
+      "newId": "matte-block-18-d4-r259",
+      "question": "En cyklist håller samma fart. På 20 minuter cyklar hon 6 km. Hur långt cyklar hon på 50 minuter?",
+      "answer": "15 km",
+      "options": [
+        "12 km",
+        "18 km",
+        "30 km",
+        "15 km"
+      ],
+      "correctIndex": 3,
+      "explanation": "50 minuter är 2,5 gånger 20 minuter. Sträckan blir därför 6 × 2,5 = 15 km.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "proportionalitet",
+      "replaces": "matte-block-18-d5",
+      "newId": "matte-block-18-d5-r259",
+      "question": "Tre likadana pennor kostar tillsammans 27 kr. Vilken beräkning ger priset för åtta pennor?",
+      "answer": "27 ÷ 3 × 8",
+      "options": [
+        "27 ÷ 3 × 8",
+        "27 × 3 ÷ 8",
+        "27 ÷ 8 × 3",
+        "27 + 8 − 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dela först totalpriset med antalet pennor för att få styckpriset. Multiplicera sedan med åtta.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "negativt tal",
+      "replaces": "matte-18-p9",
+      "newId": "matte-18-p9-r259",
+      "question": "Temperaturen är −4 °C. Den stiger 7 grader och sjunker sedan 5 grader. Vad visar termometern?",
+      "answer": "−2 °C",
+      "options": [
+        "−6 °C",
+        "2 °C",
+        "8 °C",
+        "−2 °C"
+      ],
+      "correctIndex": 3,
+      "explanation": "−4 + 7 = 3. När temperaturen sjunker 5 grader blir den 3 − 5 = −2 °C.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "negativt tal",
+      "replaces": "matte-18-p10",
+      "newId": "matte-18-p10-r259",
+      "question": "Vilket tal ligger mellan −9 och −5 på tallinjen?",
+      "answer": "−7",
+      "options": [
+        "−7",
+        "−10",
+        "−4",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "−7 är större än −9 men mindre än −5.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "primtal",
+      "replaces": "matte-block-19-d4",
+      "newId": "matte-block-19-d4-r259",
+      "question": "Vilket tal har exakt två positiva delare, 1 och talet självt?",
+      "answer": "29",
+      "options": [
+        "21",
+        "27",
+        "33",
+        "29"
+      ],
+      "correctIndex": 3,
+      "explanation": "29 är inte delbart med 2, 3 eller 5 och har inga andra positiva delare än 1 och 29.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "primtal",
+      "replaces": "matte-block-19-d5",
+      "newId": "matte-block-19-d5-r259",
+      "question": "Varför är talet 49 inte ett primtal?",
+      "answer": "Det är delbart med 7.",
+      "options": [
+        "Det är delbart med 7.",
+        "Det är udda.",
+        "Det är större än 10.",
+        "Det slutar på 9."
+      ],
+      "correctIndex": 0,
+      "explanation": "49 = 7 × 7. Det har därmed en delare utöver 1 och 49.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "variabel",
+      "replaces": "matte-19-p9",
+      "newId": "matte-19-p9-r259",
+      "question": "Uttrycket 4n + 3 beskriver antalet pärlor i ett mönster. Hur många pärlor finns om n = 5?",
+      "answer": "23",
+      "options": [
+        "15",
+        "20",
+        "35",
+        "23"
+      ],
+      "correctIndex": 3,
+      "explanation": "Byt n mot 5: 4 × 5 + 3 = 23.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "variabel",
+      "replaces": "matte-19-p10",
+      "newId": "matte-19-p10-r259",
+      "question": "En biobiljett kostar 95 kr. Vilket uttryck anger priset för x biljetter?",
+      "answer": "95x",
+      "options": [
+        "95x",
+        "95 + x",
+        "95 ÷ x",
+        "x − 95"
+      ],
+      "correctIndex": 0,
+      "explanation": "Antalet biljetter multipliceras med styckpriset.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "ekvation",
+      "replaces": "matte-block-20-d4",
+      "newId": "matte-block-20-d4-r259",
+      "question": "Vilket värde på x gör likheten 3x + 5 = 26 sann?",
+      "answer": "7",
+      "options": [
+        "5",
+        "9",
+        "13",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtrahera 5 från båda leden: 3x = 21. Dela med 3: x = 7.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "ekvation",
+      "replaces": "matte-block-20-d5",
+      "newId": "matte-block-20-d5-r259",
+      "question": "Vilken ekvation beskriver att tre lika dyra böcker och en frakt på 40 kr tillsammans kostar 250 kr?",
+      "answer": "3x + 40 = 250",
+      "options": [
+        "3x + 40 = 250",
+        "x + 3 + 40 = 250",
+        "3(x + 40) = 250",
+        "3x − 40 = 250"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tre böcker kostar 3x och frakten tillkommer en gång.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "enhetsomvandling",
+      "replaces": "matte-26-p4",
+      "newId": "matte-26-p4-r259",
+      "question": "En ledning är 2,4 m lång. Du klipper bort 65 cm. Hur lång är resten i centimeter?",
+      "answer": "175 cm",
+      "options": [
+        "185 cm",
+        "235 cm",
+        "305 cm",
+        "175 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "2,4 m är 240 cm. 240 − 65 = 175 cm.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "enhetsomvandling",
+      "replaces": "matte-26-p5",
+      "newId": "matte-26-p5-r259",
+      "question": "En dunk innehåller 1,75 liter vatten. Hur många milliliter är det?",
+      "answer": "1 750 ml",
+      "options": [
+        "1 750 ml",
+        "175 ml",
+        "17 500 ml",
+        "1 075 ml"
+      ],
+      "correctIndex": 0,
+      "explanation": "En liter innehåller 1 000 ml. Multiplicera 1,75 med 1 000.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "centimeter",
+      "replaces": "matte-26-p9",
+      "newId": "matte-26-p9-r259",
+      "question": "En låda är 5 cm lång, 3 cm bred och 2 cm hög. Vilken volym har den?",
+      "answer": "30 cm³",
+      "options": [
+        "10 cm³",
+        "16 cm³",
+        "60 cm³",
+        "30 cm³"
+      ],
+      "correctIndex": 3,
+      "explanation": "Volymen av ett rätblock är längd × bredd × höjd: 5 × 3 × 2 = 30 cm³.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "centimeter",
+      "replaces": "matte-26-p10",
+      "newId": "matte-26-p10-r259",
+      "question": "Vilken enhet är lämplig när du anger volymen av en liten kub som har sidan 2 cm?",
+      "answer": "cm³",
+      "options": [
+        "cm³",
+        "cm²",
+        "cm",
+        "g"
+      ],
+      "correctIndex": 0,
+      "explanation": "Volym mäter tre dimensioner. Kubikcentimeter används när kanterna mäts i centimeter.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "procentenheter",
+      "replaces": "matte-31-p4",
+      "newId": "matte-31-p4-r259",
+      "question": "Andelen som cyklar till skolan ökar från 30 % till 42 %. Hur många procentenheter ökar andelen?",
+      "answer": "12 procentenheter",
+      "options": [
+        "40 procentenheter",
+        "72 procentenheter",
+        "28 procentenheter",
+        "12 procentenheter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Skillnaden är 42 − 30 = 12 procentenheter. Relativ ökning är en annan beräkning.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "procentenheter",
+      "replaces": "matte-31-p5",
+      "newId": "matte-31-p5-r259",
+      "question": "En andel sjunker från 50 % till 40 %. Hur stor är minskningen i procentenheter?",
+      "answer": "10 procentenheter",
+      "options": [
+        "10 procentenheter",
+        "20 procentenheter",
+        "40 procentenheter",
+        "90 procentenheter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Skillnaden är 50 − 40 = 10 procentenheter. Relativt ursprunget är minskningen däremot 20 %.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "sannolikhet",
+      "replaces": "matte-45-p2",
+      "newId": "matte-45-p2-r259",
+      "question": "I en påse finns 3 röda, 2 blå och 5 gröna kulor. Vilken är sannolikheten att dra en blå kula?",
+      "answer": "1/5",
+      "options": [
+        "1/2",
+        "2/5",
+        "3/10",
+        "1/5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Det finns 10 kulor totalt och 2 är blå. Sannolikheten är 2/10 = 1/5.",
+      "difficulty": 3
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "concept": "sannolikhet",
+      "replaces": "matte-45-p3",
+      "newId": "matte-45-p3-r259",
+      "question": "Du kastar en vanlig sexsidig tärning två gånger. Vad är sannolikheten att båda gångerna få en sexa?",
+      "answer": "1/36",
+      "options": [
+        "1/36",
+        "1/6",
+        "1/12",
+        "1/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kasten är oberoende. Multiplicera 1/6 med 1/6 så får du 1/36.",
+      "difficulty": 3
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "multiplikation",
+      "replaces": "matte-2-p8",
+      "newId": "matte-2-p8-r259",
+      "question": "Tre bord har fyra stolar var. Hur många stolar finns det sammanlagt?",
+      "answer": "12",
+      "options": [
+        "12",
+        "7",
+        "10",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tre lika stora grupper med fyra stolar ger 3 × 4 = 12.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "multiplikation",
+      "replaces": "matte-g5-mirror-2-p-8",
+      "newId": "matte-g5-mirror-2-p-8-r259",
+      "question": "Tre bord har fyra stolar var. Hur många stolar finns det sammanlagt?",
+      "answer": "12",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tre lika stora grupper med fyra stolar ger 3 × 4 = 12.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "multiplikation",
+      "replaces": "matte-2-p9",
+      "newId": "matte-2-p9-r259",
+      "question": "Vilket uttryck betyder samma sak som 6 + 6 + 6 + 6?",
+      "answer": "4 × 6",
+      "options": [
+        "6 + 4",
+        "4 × 6",
+        "4 × 4",
+        "6 × 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Talet 6 läggs ihop fyra gånger. Det kan skrivas 4 × 6.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "multiplikation",
+      "replaces": "matte-g5-mirror-2-p-9",
+      "newId": "matte-g5-mirror-2-p-9-r259",
+      "question": "Vilket uttryck betyder samma sak som 6 + 6 + 6 + 6?",
+      "answer": "4 × 6",
+      "options": [
+        "6 + 4",
+        "4 × 4",
+        "6 × 6",
+        "4 × 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Talet 6 läggs ihop fyra gånger. Det kan skrivas 4 × 6.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "bråk",
+      "replaces": "matte-10-p6",
+      "newId": "matte-10-p6-r259",
+      "question": "En kaka delas i åtta lika stora bitar. Två bitar äts upp. Hur stor del av kakan har ätits?",
+      "answer": "2/8",
+      "options": [
+        "2/8",
+        "6/8",
+        "2/6",
+        "8/2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Två av åtta lika stora bitar är två åttondelar.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "bråk",
+      "replaces": "matte-g5-mirror-10-p-6",
+      "newId": "matte-g5-mirror-10-p-6-r259",
+      "question": "En kaka delas i åtta lika stora bitar. Två bitar äts upp. Hur stor del av kakan har ätits?",
+      "answer": "2/8",
+      "options": [
+        "6/8",
+        "2/6",
+        "2/8",
+        "8/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Två av åtta lika stora bitar är två åttondelar.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "bråk",
+      "replaces": "matte-10-p7",
+      "newId": "matte-10-p7-r259",
+      "question": "En chokladkaka delas i fyra lika stora delar. Du får hälften av kakan. Hur många delar får du?",
+      "answer": "2",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hälften av fyra delar är två delar.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "bråk",
+      "replaces": "matte-g5-mirror-10-p-7",
+      "newId": "matte-g5-mirror-10-p-7-r259",
+      "question": "En chokladkaka delas i fyra lika stora delar. Du får hälften av kakan. Hur många delar får du?",
+      "answer": "2",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hälften av fyra delar är två delar.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "avrundning",
+      "replaces": "matte-11-p1",
+      "newId": "matte-11-p1-r259",
+      "question": "Vilket tiotal ligger närmast 67?",
+      "answer": "70",
+      "options": [
+        "70",
+        "60",
+        "50",
+        "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "67 ligger tre steg från 70 men sju steg från 60.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "avrundning",
+      "replaces": "matte-g5-mirror-11-p-1",
+      "newId": "matte-g5-mirror-11-p-1-r259",
+      "question": "Vilket tiotal ligger närmast 67?",
+      "answer": "70",
+      "options": [
+        "60",
+        "50",
+        "70",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "67 ligger tre steg från 70 men sju steg från 60.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "avrundning",
+      "replaces": "matte-11-p2",
+      "newId": "matte-11-p2-r259",
+      "question": "Du har 48 kr och vill uppskatta hur mycket pengar det är till närmaste tiotal. Vad blir det?",
+      "answer": "50 kr",
+      "options": [
+        "40 kr",
+        "50 kr",
+        "45 kr",
+        "60 kr"
+      ],
+      "correctIndex": 1,
+      "explanation": "48 ligger närmare 50 än 40 och avrundas därför till 50.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "avrundning",
+      "replaces": "matte-g5-mirror-11-p-2",
+      "newId": "matte-g5-mirror-11-p-2-r259",
+      "question": "Du har 48 kr och vill uppskatta hur mycket pengar det är till närmaste tiotal. Vad blir det?",
+      "answer": "50 kr",
+      "options": [
+        "40 kr",
+        "45 kr",
+        "60 kr",
+        "50 kr"
+      ],
+      "correctIndex": 3,
+      "explanation": "48 ligger närmare 50 än 40 och avrundas därför till 50.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "symmetri",
+      "replaces": "matte-23-p5",
+      "newId": "matte-23-p5-r259",
+      "question": "En kvadrat viks längs en diagonal. Vad händer med de två halvorna?",
+      "answer": "De passar exakt på varandra.",
+      "options": [
+        "De passar exakt på varandra.",
+        "Den ena halvan blir större.",
+        "Båda halvorna blir cirklar.",
+        "Diagonalen delar inte kvadraten."
+      ],
+      "correctIndex": 0,
+      "explanation": "En diagonal i en kvadrat är en symmetrilinje. Halvorna är spegelbilder.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "symmetri",
+      "replaces": "matte-g5-mirror-15-p-5",
+      "newId": "matte-g5-mirror-15-p-5-r259",
+      "question": "En kvadrat viks längs en diagonal. Vad händer med de två halvorna?",
+      "answer": "De passar exakt på varandra.",
+      "options": [
+        "Den ena halvan blir större.",
+        "Båda halvorna blir cirklar.",
+        "De passar exakt på varandra.",
+        "Diagonalen delar inte kvadraten."
+      ],
+      "correctIndex": 2,
+      "explanation": "En diagonal i en kvadrat är en symmetrilinje. Halvorna är spegelbilder.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "symmetri",
+      "replaces": "matte-23-p6",
+      "newId": "matte-23-p6-r259",
+      "question": "Vilken bokstav har lodrät spegelsymmetri om den skrivs med raka linjer?",
+      "answer": "A",
+      "options": [
+        "F",
+        "A",
+        "L",
+        "R"
+      ],
+      "correctIndex": 1,
+      "explanation": "En lodrät linje genom mitten av ett symmetriskt skrivet A delar det i två spegelbilder.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "symmetri",
+      "replaces": "matte-g5-mirror-15-p-6",
+      "newId": "matte-g5-mirror-15-p-6-r259",
+      "question": "Vilken bokstav har lodrät spegelsymmetri om den skrivs med raka linjer?",
+      "answer": "A",
+      "options": [
+        "F",
+        "L",
+        "R",
+        "A"
+      ],
+      "correctIndex": 3,
+      "explanation": "En lodrät linje genom mitten av ett symmetriskt skrivet A delar det i två spegelbilder.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "kilogram",
+      "replaces": "matte-23-p10",
+      "newId": "matte-23-p10-r259",
+      "question": "En matkasse väger 3 kg och en annan 5 kg. Hur mycket väger de tillsammans?",
+      "answer": "8 kg",
+      "options": [
+        "8 kg",
+        "2 kg",
+        "15 kg",
+        "7 kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lägg ihop båda massorna: 3 + 5 = 8 kg.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "kilogram",
+      "replaces": "matte-g5-mirror-15-p-10",
+      "newId": "matte-g5-mirror-15-p-10-r259",
+      "question": "En matkasse väger 3 kg och en annan 5 kg. Hur mycket väger de tillsammans?",
+      "answer": "8 kg",
+      "options": [
+        "2 kg",
+        "15 kg",
+        "8 kg",
+        "7 kg"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lägg ihop båda massorna: 3 + 5 = 8 kg.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "kilogram",
+      "replaces": "matte-24-p1",
+      "newId": "matte-24-p1-r259",
+      "question": "Vilken massa är mest rimlig för en full liter vatten utan behållaren?",
+      "answer": "1 kg",
+      "options": [
+        "10 kg",
+        "1 kg",
+        "100 kg",
+        "1 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "En liter vatten har ungefär massan ett kilogram.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "kilogram",
+      "replaces": "matte-g5-mirror-16-p-1",
+      "newId": "matte-g5-mirror-16-p-1-r259",
+      "question": "Vilken massa är mest rimlig för en full liter vatten utan behållaren?",
+      "answer": "1 kg",
+      "options": [
+        "10 kg",
+        "100 kg",
+        "1 g",
+        "1 kg"
+      ],
+      "correctIndex": 3,
+      "explanation": "En liter vatten har ungefär massan ett kilogram.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "tabell",
+      "replaces": "matte-24-p5",
+      "newId": "matte-24-p5-r259",
+      "question": "I en tabell står måndag 5, tisdag 7 och onsdag 4 utlånade böcker. Vilken dag lånades flest böcker?",
+      "answer": "Tisdag",
+      "options": [
+        "Tisdag",
+        "Måndag",
+        "Onsdag",
+        "Alla lika"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jämför talen 5, 7 och 4. Sju är störst.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "tabell",
+      "replaces": "matte-g5-mirror-16-p-5",
+      "newId": "matte-g5-mirror-16-p-5-r259",
+      "question": "I en tabell står måndag 5, tisdag 7 och onsdag 4 utlånade böcker. Vilken dag lånades flest böcker?",
+      "answer": "Tisdag",
+      "options": [
+        "Måndag",
+        "Onsdag",
+        "Tisdag",
+        "Alla lika"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jämför talen 5, 7 och 4. Sju är störst.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "tabell",
+      "replaces": "matte-24-p6",
+      "newId": "matte-24-p6-r259",
+      "question": "En tabell visar 8 röda och 6 blå pennor. Hur många fler röda än blå pennor finns?",
+      "answer": "2",
+      "options": [
+        "14",
+        "2",
+        "6",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "För att hitta skillnaden subtraherar du 6 från 8.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "tabell",
+      "replaces": "matte-g5-mirror-16-p-6",
+      "newId": "matte-g5-mirror-16-p-6-r259",
+      "question": "En tabell visar 8 röda och 6 blå pennor. Hur många fler röda än blå pennor finns?",
+      "answer": "2",
+      "options": [
+        "14",
+        "6",
+        "8",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "För att hitta skillnaden subtraherar du 6 från 8.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "division",
+      "replaces": "matte-38-p3",
+      "newId": "matte-38-p3-r259",
+      "question": "Tolv äpplen delas lika mellan fyra barn. Hur många får varje barn?",
+      "answer": "3",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dela 12 i 4 lika stora grupper: 12 ÷ 4 = 3.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "division",
+      "replaces": "matte-g5-mirror-20-p-3",
+      "newId": "matte-g5-mirror-20-p-3-r259",
+      "question": "Tolv äpplen delas lika mellan fyra barn. Hur många får varje barn?",
+      "answer": "3",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dela 12 i 4 lika stora grupper: 12 ÷ 4 = 3.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "division",
+      "replaces": "matte-38-p4",
+      "newId": "matte-38-p4-r259",
+      "question": "Du har 18 pärlor och gör armband med sex pärlor i varje. Hur många armband räcker pärlorna till?",
+      "answer": "3",
+      "options": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "18 ÷ 6 = 3 hela armband.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "division",
+      "replaces": "matte-g5-mirror-20-p-4",
+      "newId": "matte-g5-mirror-20-p-4-r259",
+      "question": "Du har 18 pärlor och gör armband med sex pärlor i varje. Hur många armband räcker pärlorna till?",
+      "answer": "3",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "18 ÷ 6 = 3 hela armband.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "omkrets",
+      "replaces": "matte-41-p2",
+      "newId": "matte-41-p2-r259",
+      "question": "En kvadrat har sidor som är 6 cm långa. Vad är omkretsen?",
+      "answer": "24 cm",
+      "options": [
+        "24 cm",
+        "12 cm",
+        "18 cm",
+        "36 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Omkretsen är längden runt figuren: fyra sidor × 6 cm = 24 cm.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "omkrets",
+      "replaces": "matte-g5-mirror-23-p-2",
+      "newId": "matte-g5-mirror-23-p-2-r259",
+      "question": "En kvadrat har sidor som är 6 cm långa. Vad är omkretsen?",
+      "answer": "24 cm",
+      "options": [
+        "12 cm",
+        "18 cm",
+        "24 cm",
+        "36 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Omkretsen är längden runt figuren: fyra sidor × 6 cm = 24 cm.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "omkrets",
+      "replaces": "matte-41-p3",
+      "newId": "matte-41-p3-r259",
+      "question": "En rektangel har sidorna 7 m och 3 m. Hur långt är det runt rektangeln?",
+      "answer": "20 m",
+      "options": [
+        "10 m",
+        "20 m",
+        "21 m",
+        "14 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lägg ihop alla fyra sidor: 7 + 3 + 7 + 3 = 20 m.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "omkrets",
+      "replaces": "matte-g5-mirror-23-p-3",
+      "newId": "matte-g5-mirror-23-p-3-r259",
+      "question": "En rektangel har sidorna 7 m och 3 m. Hur långt är det runt rektangeln?",
+      "answer": "20 m",
+      "options": [
+        "10 m",
+        "21 m",
+        "14 m",
+        "20 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lägg ihop alla fyra sidor: 7 + 3 + 7 + 3 = 20 m.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "vinkel",
+      "replaces": "matte-41-p7",
+      "newId": "matte-41-p7-r259",
+      "question": "Vilken vinkel har hörnet på en vanlig rektangel?",
+      "answer": "90°",
+      "options": [
+        "90°",
+        "45°",
+        "180°",
+        "60°"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alla hörn i en rektangel är räta vinklar, alltså 90 grader.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "vinkel",
+      "replaces": "matte-g5-mirror-23-p-7",
+      "newId": "matte-g5-mirror-23-p-7-r259",
+      "question": "Vilken vinkel har hörnet på en vanlig rektangel?",
+      "answer": "90°",
+      "options": [
+        "45°",
+        "180°",
+        "90°",
+        "60°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alla hörn i en rektangel är räta vinklar, alltså 90 grader.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "vinkel",
+      "replaces": "matte-41-p8",
+      "newId": "matte-41-p8-r259",
+      "question": "En visare pekar rakt uppåt och en annan rakt åt höger. Vilken är den mindre vinkeln mellan dem?",
+      "answer": "90°",
+      "options": [
+        "45°",
+        "90°",
+        "180°",
+        "360°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Uppåt och åt höger bildar ett rätvinkligt hörn, 90 grader.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "vinkel",
+      "replaces": "matte-g5-mirror-23-p-8",
+      "newId": "matte-g5-mirror-23-p-8-r259",
+      "question": "En visare pekar rakt uppåt och en annan rakt åt höger. Vilken är den mindre vinkeln mellan dem?",
+      "answer": "90°",
+      "options": [
+        "45°",
+        "180°",
+        "360°",
+        "90°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uppåt och åt höger bildar ett rätvinkligt hörn, 90 grader.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "liter",
+      "replaces": "matte-42-p2",
+      "newId": "matte-42-p2-r259",
+      "question": "En flaska rymmer 1 liter. Du fyller tre sådana flaskor. Hur mycket vatten har du?",
+      "answer": "3 liter",
+      "options": [
+        "3 liter",
+        "1 liter",
+        "2 liter",
+        "6 liter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tre flaskor med en liter i varje ger tre liter.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "liter",
+      "replaces": "matte-g5-mirror-24-p-2",
+      "newId": "matte-g5-mirror-24-p-2-r259",
+      "question": "En flaska rymmer 1 liter. Du fyller tre sådana flaskor. Hur mycket vatten har du?",
+      "answer": "3 liter",
+      "options": [
+        "1 liter",
+        "2 liter",
+        "3 liter",
+        "6 liter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tre flaskor med en liter i varje ger tre liter.",
+      "difficulty": 2
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "concept": "liter",
+      "replaces": "matte-42-p3",
+      "newId": "matte-42-p3-r259",
+      "question": "Vilken mängd är störst?",
+      "answer": "2 liter",
+      "options": [
+        "15 deciliter",
+        "2 liter",
+        "10 deciliter",
+        "5 deciliter"
+      ],
+      "correctIndex": 1,
+      "explanation": "En liter är 10 deciliter. Två liter är därför 20 deciliter.",
+      "difficulty": 2
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "concept": "liter",
+      "replaces": "matte-g5-mirror-24-p-3",
+      "newId": "matte-g5-mirror-24-p-3-r259",
+      "question": "Vilken mängd är störst?",
+      "answer": "2 liter",
+      "options": [
+        "15 deciliter",
+        "10 deciliter",
+        "5 deciliter",
+        "2 liter"
+      ],
+      "correctIndex": 3,
+      "explanation": "En liter är 10 deciliter. Två liter är därför 20 deciliter.",
+      "difficulty": 2
+    }
+  ]
+}
