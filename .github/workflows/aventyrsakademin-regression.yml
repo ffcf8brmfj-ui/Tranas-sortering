@@ -47,6 +47,7 @@ jobs:
       - run: cmp apps/aventyrsakademin/tools/millionaire-255-migration-preview.sql apps/aventyrsakademin/supabase/migrations/20261224192950_aventyrsakademin_millionaire_255.sql
       - run: node apps/aventyrsakademin/tests/millionaire.cjs
       - run: python apps/aventyrsakademin/tools/audit-quality-259.py > /tmp/quality-259.json
+      - run: python apps/aventyrsakademin/tools/audit-curriculum-259.py --check
       - run: cmp /tmp/quality-259.json apps/aventyrsakademin/tools/quality-audit-259.json
       - run: python apps/aventyrsakademin/tools/build-quality-explanation-259.py
       - run: python apps/aventyrsakademin/tools/build-quality-concepts-259.py

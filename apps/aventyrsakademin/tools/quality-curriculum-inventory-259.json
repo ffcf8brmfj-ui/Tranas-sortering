@@ -1,0 +1,845 @@
+{
+  "20:allmanbildning": {
+    "block_labels": {
+      "Arkitektur och byggnadskonst": 1,
+      "Digital vardag och data": 1,
+      "Ekonomi och privatekonomiska begrepp": 1,
+      "Filosofi och argumentation": 1,
+      "Konst och bild": 1,
+      "Litteratur": 1,
+      "Material, hantverk och tillverkning": 1,
+      "Matkultur och processer": 1,
+      "Musik och scenkonst": 1,
+      "Språk och begrepp": 1,
+      "Sverige, kultur och institutioner": 1,
+      "Uppfinningar och teknik": 1
+    },
+    "levels": 12,
+    "records": 132,
+    "source_difficulty": {
+      "1": 22,
+      "2": 22,
+      "3": 22,
+      "4": 66
+    }
+  },
+  "20:biologi": {
+    "block_labels": {
+      "Cellen och dess funktioner": 1,
+      "Ekologi och näringsvävar": 1,
+      "Evolution och släktskap": 1,
+      "Forskningsmetod och biologiska data": 1,
+      "Genetik och ärftlighet": 1,
+      "Mikrobiologi och immunförsvar": 1,
+      "Människokroppens system": 1,
+      "Växtfysiologi och biokemi": 1
+    },
+    "levels": 8,
+    "records": 136,
+    "source_difficulty": {
+      "1": 34,
+      "2": 34,
+      "3": 34,
+      "4": 34
+    }
+  },
+  "20:engelska": {
+    "block_labels": {
+      "Advanced grammar – voice and clauses": 1,
+      "Conditionals and modals": 1,
+      "Connectives and logical relationships": 1,
+      "False friends and word choice": 1,
+      "Formal correspondence": 1,
+      "Phrasal verbs": 1,
+      "Prepositions and collocations": 1,
+      "Professional verbs": 1,
+      "Reading inference and idiomatic nuance": 1,
+      "Tenses – past and present": 1,
+      "Vocabulary – precision and nuance": 1,
+      "Vocabulary – work and meetings": 1
+    },
+    "levels": 12,
+    "records": 132,
+    "source_difficulty": {
+      "1": 44,
+      "2": 44,
+      "3": 44
+    }
+  },
+  "20:fysik": {
+    "block_labels": {
+      "Astronomi": 1,
+      "Atomfysik och modern fysik": 1,
+      "Elektricitet och kretsar": 1,
+      "Ljud, ljus och vågor": 1,
+      "Modeller och mätningar": 1,
+      "Rörelse och krafter": 1,
+      "Tryck och vätskor": 1,
+      "Värme och energi": 1
+    },
+    "levels": 8,
+    "records": 136,
+    "source_difficulty": {
+      "1": 34,
+      "2": 34,
+      "3": 34,
+      "4": 34
+    }
+  },
+  "20:geografi": {
+    "block_labels": {
+      "Afrika och Mellanöstern": 1,
+      "Amerika": 1,
+      "Asien och Oceanien": 1,
+      "Befolkning, resurser och samband": 1,
+      "Europa – platser och gränser": 1,
+      "Kartor och analys": 1,
+      "Klimat och jordens system": 1,
+      "Naturkrafter och landformer": 1
+    },
+    "levels": 8,
+    "records": 136,
+    "source_difficulty": {
+      "1": 34,
+      "2": 34,
+      "3": 34,
+      "4": 34
+    }
+  },
+  "20:historia": {
+    "block_labels": {
+      "1900-talets internationella historia": 1,
+      "Antiken och tidiga civilisationer": 1,
+      "Historisk metod och tolkning": 1,
+      "Makt, ekonomi och historiska samband": 1,
+      "Medeltid och handel": 1,
+      "Renässans, reformation och världshandel": 1,
+      "Revolutioner och industrialisering": 1,
+      "Svensk samhällsutveckling": 1
+    },
+    "levels": 8,
+    "records": 136,
+    "source_difficulty": {
+      "1": 34,
+      "2": 34,
+      "3": 34,
+      "4": 34
+    }
+  },
+  "20:kemi": {
+    "block_labels": {
+      "Analys och material": 1,
+      "Atomer och periodiska systemet": 1,
+      "Energi, kinetik och miljö": 1,
+      "Kemiska bindningar och struktur": 1,
+      "Organisk kemi": 1,
+      "Reaktioner och stökiometri": 1,
+      "Redox och elektrokemi": 1,
+      "Syror, baser och jämvikt": 1
+    },
+    "levels": 8,
+    "records": 136,
+    "source_difficulty": {
+      "1": 34,
+      "2": 34,
+      "3": 34,
+      "4": 34
+    }
+  },
+  "20:logik": {
+    "block_labels": {
+      "Geometriska följder": 1,
+      "Kodade symboler": 1,
+      "Kombinationer": 1,
+      "Mängder": 1,
+      "Mönster med veksel": 1,
+      "Optimering": 1,
+      "Ordning och placering": 1,
+      "Rest och delbarhet": 1,
+      "Sanningsvillkor": 1,
+      "Sannolikhetslogik": 1,
+      "Slutledning": 1,
+      "Talserier": 1,
+      "Tidslogik": 1,
+      "Villkorslogik": 1
+    },
+    "levels": 14,
+    "records": 154,
+    "source_difficulty": {
+      "1": 44,
+      "2": 44,
+      "3": 44,
+      "4": 22
+    }
+  },
+  "20:matte": {
+    "block_labels": {
+      "Andragradsekvationer": 1,
+      "Bråk och gemensam nämnare": 1,
+      "Derivata": 1,
+      "Ekvationer": 1,
+      "Geometrisk modellering": 1,
+      "Hastighet och tid": 1,
+      "Kombinatorik": 1,
+      "Linjära funktioner": 1,
+      "Median och sortering": 1,
+      "Procent i vardagen": 1,
+      "Pythagoras sats": 1,
+      "Räkneordning": 1,
+      "Ränta på ränta": 1,
+      "Sannolikhet": 1
+    },
+    "levels": 14,
+    "records": 154,
+    "source_difficulty": {
+      "1": 44,
+      "2": 44,
+      "3": 44,
+      "4": 22
+    }
+  },
+  "20:samhallskunskap": {
+    "block_labels": {
+      "Arbete och fördelning": 1,
+      "Demokrati och politiska institutioner": 1,
+      "Ekonomiska grundbegrepp": 1,
+      "Internationellt samarbete": 1,
+      "Medier, källkritik och påverkan": 1,
+      "Samhällsanalys och incitament": 1,
+      "Statistik och samhällsbeslut": 1,
+      "Sveriges samhällsnivåer": 1
+    },
+    "levels": 8,
+    "records": 136,
+    "source_difficulty": {
+      "1": 34,
+      "2": 34,
+      "3": 34,
+      "4": 34
+    }
+  },
+  "3:biologi": {
+    "block_labels": {
+      "Djur, växter och svampar omkring oss": 1,
+      "Från frö och ägg till vuxen": 1,
+      "Hjärta, lungor och mage": 1,
+      "Människans fem sinnen": 1,
+      "Naturdetektiven – undersök och upptäck": 1,
+      "Naturen under årets gång": 1,
+      "Olika livsmiljöer runt Tranås": 1,
+      "Skelett, muskler och kroppens skydd": 1,
+      "Vanor för kropp och välmående": 1,
+      "Vem äter vem i naturen?": 1,
+      "Växtens delar och vad den behöver": 1
+    },
+    "levels": 11,
+    "records": 121,
+    "source_difficulty": {
+      "1": 55,
+      "2": 66
+    }
+  },
+  "3:engelska": {
+    "block_labels": {
+      "Begrepp och problemlösning": 1,
+      "English in action – grammatik och meningar": 1,
+      "Everyday English – läsa och förstå": 1,
+      "Everyday English – ord och uttryck": 1,
+      "Grammatik och meningsbyggnad": 5,
+      "Ordförråd och uttryck": 4
+    },
+    "levels": 13,
+    "records": 135,
+    "source_difficulty": {
+      "1": 104,
+      "2": 9,
+      "3": 2,
+      "4": 1,
+      "None": 19
+    }
+  },
+  "3:fysik": {
+    "block_labels": {
+      "Balans, jämvikt och tyngdpunkt": 1,
+      "Energi och enkel batteri-el": 1,
+      "Friktion och grepp": 1,
+      "Ljud och hörsel": 1,
+      "Ljus, syn och skuggor": 1,
+      "Magneter och material i vatten": 1,
+      "Solen, månen och rymden": 1,
+      "Tyngdkraft och rörelse": 1,
+      "Upptäck, mät och jämför": 1,
+      "Värme och temperatur": 1
+    },
+    "levels": 10,
+    "records": 110,
+    "source_difficulty": {
+      "1": 49,
+      "2": 61
+    }
+  },
+  "3:geografi": {
+    "block_labels": {
+      "Begrepp och problemlösning": 1,
+      "Kartkunskap – väderstreck, skala och platser": 1,
+      "Kartor och rumsliga samband": 4,
+      "Klimat och naturresurser": 1,
+      "Natur och klimat": 2,
+      "Upptäck världen – hemorten, länder och världshav": 1
+    },
+    "levels": 10,
+    "records": 126,
+    "source_difficulty": {
+      "1": 45,
+      "2": 77,
+      "3": 1,
+      "4": 1,
+      "None": 2
+    }
+  },
+  "3:historia": {
+    "block_labels": {
+      "Begrepp och problemlösning": 2,
+      "Historiska samhällen och förändring": 3,
+      "Historiskt tänkande – tidslinjer och källor": 1,
+      "Nordens historia – samhällen och förändring": 1,
+      "Tidslinjer och historiska källor": 2,
+      "Tranås förr och nu – hemortens historia": 1
+    },
+    "levels": 10,
+    "records": 131,
+    "source_difficulty": {
+      "1": 60,
+      "2": 68,
+      "None": 3
+    }
+  },
+  "3:kemi": {
+    "block_labels": {
+      "Att skilja blandningar åt": 1,
+      "Blandningar och lösningar i köket": 1,
+      "Från råvara till produkt": 1,
+      "Kemi i hemmet och säkerhet": 1,
+      "Luft, bubblor och vattenånga": 1,
+      "Materialens egenskaper": 1,
+      "Materialval för vardagliga produkter": 1,
+      "Sortera, återbruka och återvinn": 1,
+      "Undersök och dokumentera": 1,
+      "Vatten i naturen": 1,
+      "Vattnets tre former": 1
+    },
+    "levels": 11,
+    "records": 121,
+    "source_difficulty": {
+      "1": 52,
+      "2": 67,
+      "3": 1,
+      "4": 1
+    }
+  },
+  "3:matte": {
+    "block_labels": {
+      "Addition – huvudräkning och uppställning": 3,
+      "Algebra – obekanta tal": 1,
+      "Algebra – talmönster": 1,
+      "Begrepp och problemlösning": 2,
+      "Bråk – delar av antal": 1,
+      "Division – dela lika och sambandet med multiplikation": 3,
+      "Geometri och mätning": 2,
+      "Geometri – area och omkrets": 1,
+      "Multiplikation – tabeller, grupper och problemlösning": 9,
+      "Programmering – instruktioner": 1,
+      "Samband – proportionalitet": 1,
+      "Sannolikhet – slump": 1,
+      "Statistik – undersökningar": 1,
+      "Subtraktion – skillnad och växel": 3,
+      "Tal och räknesätt": 2
+    },
+    "levels": 32,
+    "records": 339,
+    "source_difficulty": {
+      "1": 217,
+      "2": 80,
+      "3": 2,
+      "4": 1,
+      "None": 39
+    }
+  },
+  "3:religion": {
+    "block_labels": {
+      "Begrepp och problemlösning": 1,
+      "Buddhism – Buddha, läran och vägen": 1,
+      "Hinduism – traditioner och begrepp": 1,
+      "Islam – tro, praktik och högtider": 1,
+      "Judendom – berättelser, symboler och högtider": 1,
+      "Kristendom – berättelser, symboler och högtider": 1,
+      "Religioner och uttryck": 5
+    },
+    "levels": 11,
+    "records": 125,
+    "source_difficulty": {
+      "1": 54,
+      "2": 34,
+      "3": 34,
+      "None": 3
+    }
+  },
+  "3:samhallskunskap": {
+    "block_labels": {
+      "Barns rättigheter och lika värde": 1,
+      "Demokrati – beslut tillsammans": 1,
+      "Kommunen och vårt närområde": 1,
+      "Nyheter, fakta och reklam": 1,
+      "Pengar, köp och reklam": 1,
+      "Regler, ansvar och trygghet": 1,
+      "Samhällets hjälpare": 1,
+      "Trafik och säkra val": 1,
+      "Vardagsekonomi och miljöval": 1,
+      "Vänskap, olikheter och flytt": 1
+    },
+    "levels": 10,
+    "records": 110,
+    "source_difficulty": {
+      "1": 50,
+      "2": 60
+    }
+  },
+  "3:svenska": {
+    "block_labels": {
+      "Begrepp och problemlösning": 1,
+      "Läsförståelse och text": 2,
+      "Läsförståelse – budskap, texttyp och källor": 1,
+      "Läsförståelse – ledtrådar och slutsatser": 1,
+      "Skriva och bearbeta": 1,
+      "Språk och grammatik": 4,
+      "Språkbygget – ordklasser": 1,
+      "Språkbygget – stavning och uttryck": 1
+    },
+    "levels": 12,
+    "records": 123,
+    "source_difficulty": {
+      "1": 75,
+      "2": 27,
+      "3": 9,
+      "4": 1,
+      "None": 11
+    }
+  },
+  "5:biologi": {
+    "block_labels": {
+      "Arter, anpassningar och livets utveckling": 1,
+      "Biologen undersöker naturen": 1,
+      "Blodomloppet och andningen": 1,
+      "Ekosystem, samspel och naturens resurser": 1,
+      "Fotosyntes, cellandning och kretslopp": 1,
+      "Hälsa, immunförsvar och vardagliga sjukdomar": 1,
+      "Matens väg genom kroppen": 1,
+      "Muskler, skelett, nerver och sinnen": 1,
+      "Pubertet, utveckling och relationer": 1
+    },
+    "levels": 9,
+    "records": 99,
+    "source_difficulty": {
+      "2": 45,
+      "3": 54
+    }
+  },
+  "5:engelska": {
+    "block_labels": {
+      "Grammatik och meningsbyggnad": 5,
+      "Ordförråd och uttryck": 3,
+      "Reading English – meddelanden och vardagsberättelser": 1
+    },
+    "levels": 9,
+    "records": 87,
+    "source_difficulty": {
+      "2": 67,
+      "3": 8,
+      "4": 1,
+      "None": 11
+    }
+  },
+  "5:fysik": {
+    "block_labels": {
+      "Batterier och elektriska kretsar": 1,
+      "Energi och energikällor": 1,
+      "Jordens rörelser och solsystemet": 1,
+      "Krafter, fart och friktion": 1,
+      "Ljudvågor, toner och eko": 1,
+      "Ljusets väg och reflektion": 1,
+      "Väder, vatten och mätningar": 1,
+      "Värmeflöde och isolering": 1
+    },
+    "levels": 8,
+    "records": 88,
+    "source_difficulty": {
+      "2": 37,
+      "3": 49,
+      "None": 2
+    }
+  },
+  "5:geografi": {
+    "block_labels": {
+      "Begrepp och problemlösning": 2,
+      "Kartor och rumsliga samband": 2,
+      "Människor och hållbarhet": 1,
+      "Natur och klimat": 2,
+      "Sverige och Europa – landskap, länder och vatten": 1
+    },
+    "levels": 8,
+    "records": 102,
+    "source_difficulty": {
+      "2": 36,
+      "3": 62,
+      "None": 4
+    }
+  },
+  "5:historia": {
+    "block_labels": {
+      "Begrepp och problemlösning": 5,
+      "Historiska samhällen och förändring": 2,
+      "Norden 800–1500 – resor, handel och medeltidens vardag": 1,
+      "Tidslinjer och historiska källor": 1
+    },
+    "levels": 9,
+    "records": 112,
+    "source_difficulty": {
+      "2": 51,
+      "3": 56,
+      "None": 5
+    }
+  },
+  "5:kemi": {
+    "block_labels": {
+      "Blandningar och separationsmetoder": 1,
+      "Kemiska reaktioner i naturen": 1,
+      "Luft, hemkemikalier och miljö": 1,
+      "Löslighet, ledningsförmåga och pH": 1,
+      "Matens kemi och näringsämnen": 1,
+      "Metaller, papper, plast och återvinning": 1,
+      "Partiklar, ämnen och tillstånd": 1,
+      "Vattnets kretslopp och egenskaper": 1
+    },
+    "levels": 8,
+    "records": 88,
+    "source_difficulty": {
+      "2": 38,
+      "3": 50
+    }
+  },
+  "5:matte": {
+    "block_labels": {
+      "Addition – huvudräkning och uppställning": 3,
+      "Algebra – obekanta tal": 1,
+      "Algebra – talmönster": 1,
+      "Begrepp och problemlösning": 2,
+      "Bråk – delar av antal": 1,
+      "Division – dela lika och sambandet med multiplikation": 3,
+      "Geometri och mätning": 2,
+      "Geometri – area och omkrets": 1,
+      "Multiplikation – tabeller, grupper och problemlösning": 9,
+      "Programmering – instruktioner": 1,
+      "Samband – proportionalitet": 1,
+      "Sannolikhet – slump": 1,
+      "Statistik – undersökningar": 1,
+      "Subtraktion – skillnad och växel": 3,
+      "Tal och räknesätt": 2
+    },
+    "levels": 32,
+    "records": 319,
+    "source_difficulty": {
+      "1": 217,
+      "2": 60,
+      "3": 2,
+      "4": 1,
+      "None": 39
+    }
+  },
+  "5:religion": {
+    "block_labels": {
+      "Buddhism – Buddha, läran och traditioner": 1,
+      "Hinduism – traditioner och begrepp": 1,
+      "Islam – tro, praktik och högtider": 1,
+      "Judendom – texter, högtider och traditioner": 1,
+      "Kristendom – berättelser, symboler och högtider": 1,
+      "Livsåskådning och etik": 1,
+      "Religion i Sverige – kulturarv och medier": 1,
+      "Religioner och uttryck": 3
+    },
+    "levels": 10,
+    "records": 110,
+    "source_difficulty": {
+      "2": 37,
+      "3": 39,
+      "4": 28,
+      "None": 6
+    }
+  },
+  "5:samhallskunskap": {
+    "block_labels": {
+      "Demokrati, val och inflytande": 1,
+      "Gemenskap, stöd och jämställdhet": 1,
+      "Lagar, barnkonventionen och rättvisa": 1,
+      "Medier, källkritik och digitalt ansvar": 1,
+      "Nationella minoriteter och rättigheter": 1,
+      "Privatekonomi, reklam och konsumentval": 1,
+      "Riksdag, regering och offentlig verksamhet": 1,
+      "Skatter, arbete och offentlig ekonomi": 1
+    },
+    "levels": 8,
+    "records": 88,
+    "source_difficulty": {
+      "2": 32,
+      "3": 56
+    }
+  },
+  "5:svenska": {
+    "block_labels": {
+      "Begrepp och problemlösning": 2,
+      "Källkritik – söka, jämföra och spåra information": 1,
+      "Läsförståelse och text": 3,
+      "Skriva och bearbeta": 2,
+      "Språk och grammatik": 2
+    },
+    "levels": 10,
+    "records": 102,
+    "source_difficulty": {
+      "1": 3,
+      "2": 55,
+      "3": 21,
+      "4": 1,
+      "None": 22
+    }
+  },
+  "5:tyska": {
+    "block_labels": {
+      "Begrüßungen – språk och förståelse": 1,
+      "Essen und Trinken – språk och förståelse": 1,
+      "Familie – språk och förståelse": 1,
+      "Farben – språk och förståelse": 1,
+      "Präpositionen – språk och förståelse": 1,
+      "Schule – språk och förståelse": 1,
+      "Sich vorstellen – språk och förståelse": 1,
+      "Tage und Zeit – språk och förståelse": 1,
+      "Tiere – språk och förståelse": 1,
+      "Verben und Sätze – språk och förståelse": 1,
+      "Zahlen – språk och förståelse": 1,
+      "Zuhause – språk och förståelse": 1
+    },
+    "levels": 12,
+    "records": 237,
+    "source_difficulty": {
+      "1": 150,
+      "2": 72,
+      "3": 15
+    }
+  },
+  "6:biologi": {
+    "block_labels": {
+      "Arv, variation och biologisk mångfald": 1,
+      "Celler, växter och kroppens byggnad": 1,
+      "Ekosystem och energi": 1,
+      "Evolution och naturligt urval": 1,
+      "Hållbar natur och ekosystemtjänster": 1,
+      "Mikroorganismer, smitta och biologiska upptäckter": 1,
+      "Människokroppen och hälsa": 1,
+      "Naturvetenskapliga undersökningar": 1,
+      "Pubertet, reproduktion och kroppens utveckling": 1
+    },
+    "levels": 9,
+    "records": 99,
+    "source_difficulty": {
+      "3": 36,
+      "4": 63
+    }
+  },
+  "6:engelska": {
+    "block_labels": {
+      "Begrepp och problemlösning": 1,
+      "Grammatik och meningsbyggnad": 4,
+      "Ordförråd och uttryck": 3,
+      "Understanding English – budskap, perspektiv och kommunikation": 1
+    },
+    "levels": 9,
+    "records": 88,
+    "source_difficulty": {
+      "2": 43,
+      "3": 31,
+      "4": 2,
+      "None": 12
+    }
+  },
+  "6:franska": {
+    "block_labels": {
+      "Animaux – språk och förståelse": 1,
+      "Bonjour et salutations – språk och förståelse": 1,
+      "Couleurs – språk och förståelse": 1,
+      "Famille – språk och förståelse": 1,
+      "Maison – språk och förståelse": 1,
+      "Nombres – språk och förståelse": 1,
+      "Nourriture – språk och förståelse": 1,
+      "Prépositions – språk och förståelse": 1,
+      "Se présenter – språk och förståelse": 1,
+      "Temps et jours – språk och förståelse": 1,
+      "Verbes et phrases – språk och förståelse": 1,
+      "École – språk och förståelse": 1
+    },
+    "levels": 12,
+    "records": 236,
+    "source_difficulty": {
+      "1": 148,
+      "2": 73,
+      "3": 15
+    }
+  },
+  "6:fysik": {
+    "block_labels": {
+      "Atmosfär, vind och väderdata": 1,
+      "Energiomvandlingar och energianvändning": 1,
+      "Jordaxeln, himlakroppar och astronomi": 1,
+      "Kraftmätning, jämvikt och tillämpning": 1,
+      "Kretsar, spänning och magnetism": 1,
+      "Ljud, frekvens och ljusvågor": 1,
+      "Systematiska undersökningar och källkritik": 1,
+      "Värmeledning, strålning och mätning": 1
+    },
+    "levels": 8,
+    "records": 88,
+    "source_difficulty": {
+      "3": 29,
+      "4": 58,
+      "None": 1
+    }
+  },
+  "6:geografi": {
+    "block_labels": {
+      "Begrepp och problemlösning": 2,
+      "Geografisk verkstad – undersökningar och levnadsvillkor": 1,
+      "Kartor och rumsliga samband": 2,
+      "Människor och hållbarhet": 1,
+      "Natur och klimat": 2
+    },
+    "levels": 8,
+    "records": 101,
+    "source_difficulty": {
+      "2": 1,
+      "3": 34,
+      "4": 62,
+      "None": 4
+    }
+  },
+  "6:historia": {
+    "block_labels": {
+      "Begrepp och problemlösning": 3,
+      "Historiska samhällen och förändring": 2,
+      "Sverige 1500–1900 – makt, förändring och människors liv": 1,
+      "Tidslinjer och historiska källor": 2
+    },
+    "levels": 8,
+    "records": 105,
+    "source_difficulty": {
+      "3": 51,
+      "4": 50,
+      "None": 4
+    }
+  },
+  "6:kemi": {
+    "block_labels": {
+      "Atomer, molekyler och partikelmodeller": 1,
+      "Bränslen, kol och klimat": 1,
+      "Kemikalier, material och livscykler": 1,
+      "Kemiska reaktioner och massans bevarande": 1,
+      "Laboratoriets undersökningar och källkritik": 1,
+      "Luft och vatten ur ett kemiskt perspektiv": 1,
+      "Matens molekyler och kroppens kemi": 1,
+      "Syror, baser och kemiska egenskaper": 1
+    },
+    "levels": 8,
+    "records": 88,
+    "source_difficulty": {
+      "3": 31,
+      "4": 57
+    }
+  },
+  "6:matte": {
+    "block_labels": {
+      "Addition – huvudräkning och uppställning": 2,
+      "Algebra – obekanta tal": 1,
+      "Algebra – talmönster": 1,
+      "Begrepp och problemlösning": 1,
+      "Bråk – delar av antal": 1,
+      "Division – dela lika och sambandet med multiplikation": 1,
+      "Geometri och mätning": 1,
+      "Geometri – area och omkrets": 1,
+      "Multiplikation – tabeller, grupper och problemlösning": 1,
+      "Programmering – instruktioner": 1,
+      "Samband – proportionalitet": 1,
+      "Sannolikhet – slump": 1,
+      "Statistik och sannolikhet": 1,
+      "Statistik – undersökningar": 1,
+      "Subtraktion – skillnad och växel": 1,
+      "Tal och räknesätt": 3
+    },
+    "levels": 19,
+    "records": 203,
+    "source_difficulty": {
+      "1": 32,
+      "2": 57,
+      "3": 67,
+      "4": 3,
+      "None": 44
+    }
+  },
+  "6:religion": {
+    "block_labels": {
+      "Begrepp och problemlösning": 3,
+      "Livsåskådning och etik": 1,
+      "Religion och samhälle": 1,
+      "Religioner och uttryck": 3,
+      "Världsreligioner – jämför tro, tradition och etik": 1
+    },
+    "levels": 9,
+    "records": 99,
+    "source_difficulty": {
+      "3": 35,
+      "4": 34,
+      "5": 26,
+      "None": 4
+    }
+  },
+  "6:samhallskunskap": {
+    "block_labels": {
+      "Demokrati, beslutsnivåer och politiska val": 1,
+      "Hushållens ekonomi och ekonomiska samband": 1,
+      "Källkritik och samhällsdebatt": 1,
+      "Lagar, brott och mänskliga rättigheter": 1,
+      "Påverkan, intressegrupper och sociala normer": 1,
+      "Reklam, konsumtion och samhällsekonomi": 1,
+      "Samhällsfrågor ur flera perspektiv": 1,
+      "Välfärd och olika livsvillkor": 1
+    },
+    "levels": 8,
+    "records": 88,
+    "source_difficulty": {
+      "3": 32,
+      "4": 56
+    }
+  },
+  "6:svenska": {
+    "block_labels": {
+      "Argumentation – bemöta och anpassa språket": 1,
+      "Läsförståelse och text": 4,
+      "Skriva och bearbeta": 1,
+      "Språk och grammatik": 2
+    },
+    "levels": 8,
+    "records": 78,
+    "source_difficulty": {
+      "1": 3,
+      "2": 33,
+      "3": 28,
+      "4": 2,
+      "None": 12
+    }
+  }
+}
