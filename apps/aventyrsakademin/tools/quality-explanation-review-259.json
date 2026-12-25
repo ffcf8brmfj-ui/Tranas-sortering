@@ -1310,6 +1310,616 @@
       "answer": "fünfzehn",
       "oldExplanation": "Fünfzehn betyder femton.",
       "newExplanation": "Fünfzehn är talet 15. Repetera talföljden: vierzehn (14), fünfzehn (15), sechzehn (16). Ändelsen -zehn visar att talet ligger mellan 13 och 19."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-1-p7",
+      "question": "Vad betyder ”Danke”?",
+      "answer": "Tack",
+      "oldExplanation": "Danke betyder tack.",
+      "newExplanation": "Danke betyder tack. Du kan svara Danke schön när någon hjälper dig; Bitte kan betyda varsågod."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p10",
+      "question": "Vad betyder ”gestern”?",
+      "answer": "Igår",
+      "oldExplanation": "Gestern betyder igår.",
+      "newExplanation": "Gestern betyder igår. Gestern war ich zu Hause betyder Igår var jag hemma."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p2",
+      "question": "Vad betyder ”Dienstag”?",
+      "answer": "Tisdag",
+      "oldExplanation": "Dienstag betyder tisdag.",
+      "newExplanation": "Dienstag är tisdag, dagen efter Montag (måndag) och före Mittwoch (onsdag)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p3",
+      "question": "Vilken dag är ”Mittwoch”?",
+      "answer": "Onsdag",
+      "oldExplanation": "Mittwoch betyder onsdag.",
+      "newExplanation": "Mittwoch är onsdag. Mitt och Woche hör ihop med veckans mitt."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p4",
+      "question": "Vad betyder ”Donnerstag”?",
+      "answer": "Torsdag",
+      "oldExplanation": "Donnerstag betyder torsdag.",
+      "newExplanation": "Donnerstag är torsdag, mellan Mittwoch (onsdag) och Freitag (fredag)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p5",
+      "question": "Vilken veckodag är ”Freitag”?",
+      "answer": "Fredag",
+      "oldExplanation": "Freitag betyder fredag.",
+      "newExplanation": "Freitag är fredag, dagen före Samstag (lördag). Veckodagar skrivs med stor bokstav på tyska."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p6",
+      "question": "Vad betyder ”Samstag”?",
+      "answer": "Lördag",
+      "oldExplanation": "Samstag betyder lördag.",
+      "newExplanation": "Samstag är lördag. Das Wochenende omfattar Samstag och Sonntag."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p7",
+      "question": "Vilken dag betyder ”Sonntag”?",
+      "answer": "Söndag",
+      "oldExplanation": "Sonntag betyder söndag.",
+      "newExplanation": "Sonntag är söndag, dagen efter Samstag (lördag) och före Montag (måndag)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-10-p8",
+      "question": "Vad betyder ”heute”?",
+      "answer": "Idag",
+      "oldExplanation": "Heute betyder idag.",
+      "newExplanation": "Heute betyder idag. Heute ist Montag betyder Idag är det måndag."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-11-p10",
+      "question": "Vad betyder ”aber”?",
+      "answer": "Men",
+      "oldExplanation": "Aber betyder men.",
+      "newExplanation": "Aber betyder men och binder ihop motsatser: Ich bin müde, aber ich lerne (Jag är trött, men jag lär mig)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-12-p2",
+      "question": "Vad betyder ”auf”?",
+      "answer": "På",
+      "oldExplanation": "Auf betyder på.",
+      "newExplanation": "Auf betyder på, som i Das Buch liegt auf dem Tisch: Boken ligger på bordet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-12-p3",
+      "question": "Vad betyder ”unter”?",
+      "answer": "Under",
+      "oldExplanation": "Unter betyder under.",
+      "newExplanation": "Unter betyder under. Die Katze ist unter dem Tisch betyder Katten är under bordet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-12-p5",
+      "question": "Vad betyder ”hinter”?",
+      "answer": "Bakom",
+      "oldExplanation": "Hinter betyder bakom.",
+      "newExplanation": "Hinter betyder bakom. Hinter dem Haus betyder bakom huset."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-12-p6",
+      "question": "Vad betyder ”neben”?",
+      "answer": "Bredvid",
+      "oldExplanation": "Neben betyder bredvid.",
+      "newExplanation": "Neben betyder bredvid. Neben der Tür betyder bredvid dörren."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-12-p7",
+      "question": "Vad betyder ”zwischen”?",
+      "answer": "Mellan",
+      "oldExplanation": "Zwischen betyder mellan.",
+      "newExplanation": "Zwischen betyder mellan. Zwischen zwei Häusern betyder mellan två hus."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-4-p1",
+      "question": "Vilken färg betyder ”rot”?",
+      "answer": "Röd",
+      "oldExplanation": "Rot betyder röd.",
+      "newExplanation": "Rot betyder röd. Die Tomate ist rot betyder Tomaten är röd."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-4-p10",
+      "question": "Vad betyder ”grau”?",
+      "answer": "Grå",
+      "oldExplanation": "Grau betyder grå.",
+      "newExplanation": "Grau betyder grå. Der Himmel ist grau betyder Himlen är grå."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-4-p2",
+      "question": "Vad betyder ”blau”?",
+      "answer": "Blå",
+      "oldExplanation": "Blau betyder blå.",
+      "newExplanation": "Blau betyder blå. Der Himmel ist blau betyder Himlen är blå."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-4-p3",
+      "question": "Vilken färg är ”grün”?",
+      "answer": "Grön",
+      "oldExplanation": "Grün betyder grön.",
+      "newExplanation": "Grün betyder grön. Das Gras ist grün betyder Gräset är grönt. Lägg märke till ü."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-4-p4",
+      "question": "Vad betyder ”gelb”?",
+      "answer": "Gul",
+      "oldExplanation": "Gelb betyder gul.",
+      "newExplanation": "Gelb betyder gul. Die Banane ist gelb betyder Bananen är gul."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-4-p5",
+      "question": "Vilken färg betyder ”schwarz”?",
+      "answer": "Svart",
+      "oldExplanation": "Schwarz betyder svart.",
+      "newExplanation": "Schwarz betyder svart. Die Katze ist schwarz betyder Katten är svart."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-4-p6",
+      "question": "Vad betyder ”weiß”?",
+      "answer": "Vit",
+      "oldExplanation": "Weiß betyder vit.",
+      "newExplanation": "Weiß betyder vit. Der Schnee ist weiß betyder Snön är vit. Lägg märke till bokstaven ß."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-6-p10",
+      "question": "Vad betyder verbet ”schreiben”?",
+      "answer": "Skriva",
+      "oldExplanation": "Schreiben betyder skriva.",
+      "newExplanation": "Schreiben betyder skriva. Ich schreibe einen Brief betyder Jag skriver ett brev."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-6-p9",
+      "question": "Vad betyder verbet ”lesen”?",
+      "answer": "Läsa",
+      "oldExplanation": "Lesen betyder läsa.",
+      "newExplanation": "Lesen betyder läsa. Ich lese ein Buch betyder Jag läser en bok; lese är formen med ich."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p10",
+      "question": "Vad betyder ”hier”?",
+      "answer": "Igår",
+      "oldExplanation": "Hier betyder igår.",
+      "newExplanation": "Hier betyder igår. Hier, j'étais à l'école betyder Igår var jag i skolan."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p9",
+      "question": "Vad betyder ”demain” som tidsord?",
+      "answer": "Imorgon",
+      "oldExplanation": "Demain betyder imorgon.",
+      "newExplanation": "Demain betyder imorgon. À demain! betyder Vi ses imorgon!"
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-11-p10",
+      "question": "Vad betyder ”mais”?",
+      "answer": "Men",
+      "oldExplanation": "Mais betyder men.",
+      "newExplanation": "Mais betyder men och binder ihop två tankar som kontrasterar: Je suis fatigué, mais je travaille (Jag är trött, men jag arbetar)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-12-p2",
+      "question": "Vad betyder ”sur”?",
+      "answer": "På",
+      "oldExplanation": "Sur betyder på.",
+      "newExplanation": "Sur betyder på, till exempel Le livre est sur la table: Boken ligger på bordet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-12-p3",
+      "question": "Vad betyder ”sous”?",
+      "answer": "Under",
+      "oldExplanation": "Sous betyder under.",
+      "newExplanation": "Sous betyder under. Le chat est sous la chaise betyder Katten är under stolen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-12-p4",
+      "question": "Vad betyder ”devant”?",
+      "answer": "Framför",
+      "oldExplanation": "Devant betyder framför.",
+      "newExplanation": "Devant betyder framför. Je suis devant la maison betyder Jag är framför huset."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-12-p5",
+      "question": "Vad betyder ”derrière”?",
+      "answer": "Bakom",
+      "oldExplanation": "Derrière betyder bakom.",
+      "newExplanation": "Derrière betyder bakom. Le chien est derrière la porte betyder Hunden är bakom dörren."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-12-p7",
+      "question": "Vad betyder ”entre”?",
+      "answer": "Mellan",
+      "oldExplanation": "Entre betyder mellan.",
+      "newExplanation": "Entre betyder mellan. Entre deux maisons betyder mellan två hus."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-12-2-1-r46",
+      "question": "Vad betyder ”Le chat est sous la table”?",
+      "answer": "Katten är under bordet",
+      "oldExplanation": "Sous betyder under.",
+      "newExplanation": "Le chat är katten, est är är, sous betyder under och la table är bordet. Hela meningen blir Katten är under bordet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-12-1-0",
+      "question": "Vad betyder ”oberhalb”?",
+      "answer": "ovanför",
+      "oldExplanation": "oberhalb betyder ovanför.",
+      "newExplanation": "Oberhalb betyder ovanför, till exempel oberhalb der Stadt: ovanför staden. Motsatsen är unterhalb."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-12-2-0",
+      "question": "Vad betyder ”unterhalb”?",
+      "answer": "nedanför",
+      "oldExplanation": "unterhalb betyder nedanför.",
+      "newExplanation": "Unterhalb betyder nedanför, till exempel unterhalb der Brücke: nedanför bron. Motsatsen är oberhalb."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-12-5-0",
+      "question": "Vad betyder ”gegenüber”?",
+      "answer": "mittemot",
+      "oldExplanation": "gegenüber betyder mittemot.",
+      "newExplanation": "Gegenüber betyder mittemot. Gegenüber dem Bahnhof betyder mittemot stationen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-4-3-0",
+      "question": "Vad betyder ”braun”?",
+      "answer": "brun",
+      "oldExplanation": "braun betyder brun.",
+      "newExplanation": "Braun betyder brun. Der Hund ist braun betyder Hunden är brun."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-9-1-1-r46",
+      "question": "Vad betyder ”das Badezimmer”?",
+      "answer": "Badrummet",
+      "oldExplanation": "Badezimmer betyder badrum.",
+      "newExplanation": "Das Badezimmer är badrummet. Bad betyder bad och Zimmer betyder rum. Tyska substantiv skrivs med stor bokstav."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-9-2-1-r46",
+      "question": "Hur säger man ”vardagsrummet” på tyska?",
+      "answer": "das Wohnzimmer",
+      "oldExplanation": "Wohnzimmer betyder vardagsrum.",
+      "newExplanation": "Das Wohnzimmer betyder vardagsrummet. Zimmer betyder rum och wohnen betyder bo. Kom ihåg artikeln das."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-04-q10",
+      "question": "Vem lade fram en modell med naturligt urval i Om arternas uppkomst?",
+      "answer": "Charles Darwin",
+      "oldExplanation": "Boken publicerades 1859.",
+      "newExplanation": "Darwin beskrev naturligt urval i Om arternas uppkomst (1859). Ärftliga variationer som gynnar överlevnad och fortplantning kan bli vanligare över generationer."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-06-q07-r472",
+      "question": "Vad är allitteration?",
+      "answer": "Upprepning av inledande ljud",
+      "oldExplanation": "Exempelvis ”vinden viner”.",
+      "newExplanation": "Allitteration innebär att närliggande ord börjar med samma eller liknande ljud, som vinden viner. Det skiljer sig från slutrim, där ordens slutljud liknar varandra."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-08-q08",
+      "question": "Vad är en krypterad datas huvudsakliga egenskap?",
+      "answer": "Innehållet görs oläsbart utan lämplig nyckel",
+      "oldExplanation": "Kryptering skyddar konfidentialitet.",
+      "newExplanation": "Kryptering omvandlar läsbar klartext till chiffertext med hjälp av en algoritm och nyckel. En behörig mottagare med rätt nyckel kan återställa innehållet."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-10-q01",
+      "question": "Vad är amortering?",
+      "answer": "Återbetalning av kapitalbelopp",
+      "oldExplanation": "Amortering minskar skulden.",
+      "newExplanation": "Amortering är återbetalning av själva lånebeloppet, till skillnad från ränta som är kostnaden för lånet. Om du amorterar 1 000 kr minskar skulden med 1 000 kr."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-10-q05",
+      "question": "Vad är en resultaträkning?",
+      "answer": "Sammanställning av intäkter och kostnader under en period",
+      "oldExplanation": "Skillnaden ger resultatet.",
+      "newExplanation": "Resultaträkningen visar intäkter och kostnader under en period och hur skillnaden ger vinst eller förlust. Balansräkningen visar däremot tillgångar, skulder och eget kapital vid en viss tidpunkt."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-11-q06-r472",
+      "question": "Vilken institution delar ut Nobelpriset i litteratur?",
+      "answer": "Svenska Akademien",
+      "oldExplanation": "Akademien utser litteraturpristagaren.",
+      "newExplanation": "Svenska Akademien utser Nobelpristagaren i litteratur. Det är en annan prisutdelande institution än Kungliga Vetenskapsakademien, som utser pristagare i fysik och kemi."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-11-q10-r472",
+      "question": "Vilken svensk arkitekt är känd för Stockholms stadshus?",
+      "answer": "Ragnar Östberg",
+      "oldExplanation": "Stadshuset invigdes 1923.",
+      "newExplanation": "Ragnar Östberg var ansvarig arkitekt för Stockholms stadshus, som invigdes 1923. Byggnadens torn och läge vid vattnet är utmärkande delar av hans förslag."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "id": "adult-allmanbildning-12-q05",
+      "question": "Vad innebär härdning av stål i metallurgisk mening?",
+      "answer": "Värmebehandling som kan höja hårdheten genom förändrad mikrostruktur",
+      "oldExplanation": "Processen påverkar materialegenskaperna.",
+      "newExplanation": "Vid konventionell härdning av lämpliga stål värms materialet och kyls så att mikrostrukturen förändras, ofta till hård martensit. Efterföljande anlöpning kan förbättra segheten."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "biologi",
+      "grade": 20,
+      "id": "adult-biologi-06-q09-r472",
+      "question": "Vilken grupp av mikroorganismer omfattar jäst och mögel?",
+      "answer": "Svampar",
+      "oldExplanation": "Svampar är eukaryoter.",
+      "newExplanation": "Jäst och mögel hör till svampriket och har celler med cellkärna. Jäst är oftast encellig, medan mögelsvampar vanligen växer som trådar, hyfer."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "engelska",
+      "grade": 20,
+      "id": "adult-engelska-11-q02",
+      "question": "Choose: The woman ___ car was damaged contacted the company.",
+      "answer": "whose",
+      "oldExplanation": "Whose expresses possession.",
+      "newExplanation": "Whose är den relativa formen som anger ägande: the woman whose car was damaged, kvinnan vars bil skadades. Who syftar på personen, medan which normalt syftar på en sak."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "id": "adult-kemi-04-q06-a50",
+      "question": "Vad händer normalt med pH när en stark syra späds med vatten?",
+      "answer": "Det stiger mot neutralt pH",
+      "oldExplanation": "Utspädning minskar oxoniumjonkoncentrationen.",
+      "newExplanation": "När en stark syra späds minskar normalt oxoniumjonernas koncentration. Eftersom pH är den negativa logaritmen av vätejonaktiviteten stiger pH mot det neutrala värdet."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "id": "adult-kemi-05-q01",
+      "question": "Vad innebär oxidation i modern elektrokemi?",
+      "answer": "Avgivande av elektroner",
+      "oldExplanation": "Oxidationstalet ökar.",
+      "newExplanation": "Vid oxidation avges elektroner och oxidationstalet ökar. Exempel: Zn → Zn²⁺ + 2e⁻. Elektronerna kan tas upp av ett annat ämne som då reduceras."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "id": "adult-kemi-05-q02",
+      "question": "Vad innebär reduktion?",
+      "answer": "Upptagande av elektroner",
+      "oldExplanation": "Oxidationstalet minskar.",
+      "newExplanation": "Vid reduktion tas elektroner upp och oxidationstalet minskar. Exempel: Cu²⁺ + 2e⁻ → Cu. En oxidation och en reduktion sker tillsammans i en redoxreaktion."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "id": "adult-kemi-05-q05",
+      "question": "Vad är en elektrolyt?",
+      "answer": "Medium med rörliga joner",
+      "oldExplanation": "Joner transporterar laddning.",
+      "newExplanation": "En elektrolyt innehåller rörliga joner som kan transportera elektrisk laddning, till exempel en saltlösning. Elektronerna transporteras däremot i den yttre metalliska ledaren."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "id": "adult-kemi-06-q02-r472",
+      "question": "Vilken funktionell grupp innefattar karboxylsyror?",
+      "answer": "Karboxylgrupp",
+      "oldExplanation": "Gruppen skrivs COOH.",
+      "newExplanation": "Karboxylgruppen skrivs –COOH och består av en karbonylgrupp och en hydroxylgrupp på samma kolatom. Den kan avge en proton och bilda en karboxylatjon."
+    },
+    {
+      "source": "millionaire-catalog-v1.json",
+      "subject": "engelska",
+      "grade": 20,
+      "id": "mil-252-engelska-4-03",
+      "question": "Vilket ordval är korrekt: ”The evidence is ___ to establish causation.”?",
+      "answer": "insufficient",
+      "oldExplanation": "Insufficient betyder otillräcklig.",
+      "newExplanation": "Insufficient betyder otillräcklig. Meningen säger att bevisningen inte räcker för att fastställa orsakssamband. Sufficient skulle betyda att den räcker."
+    },
+    {
+      "source": "millionaire-catalog-v1.json",
+      "subject": "fysik",
+      "grade": 20,
+      "id": "mil-252-fysik-5-03",
+      "question": "En fotons våglängd halveras i vakuum. Hur ändras fotonens rörelsemängd?",
+      "answer": "Den fördubblas",
+      "oldExplanation": "p = h/λ.",
+      "newExplanation": "Fotonens rörelsemängd är p = h/λ, där h är Plancks konstant och λ våglängden. När λ halveras fördubblas kvoten och därmed rörelsemängden."
+    },
+    {
+      "source": "millionaire-catalog-v1.json",
+      "subject": "engelska",
+      "grade": 20,
+      "id": "mil-253-engelska-4-02",
+      "question": "Vilket ord är närmast motsatsen till ”meticulous”?",
+      "answer": "Careless",
+      "oldExplanation": "Careless betyder vårdslös.",
+      "newExplanation": "Meticulous betyder mycket noggrann, medan careless betyder slarvig eller vårdslös. Orden beskriver motsatta sätt att utföra en uppgift."
+    },
+    {
+      "source": "millionaire-catalog-v1.json",
+      "subject": "fysik",
+      "grade": 20,
+      "id": "mil-253-fysik-3-04",
+      "question": "Vad händer med vattnets tryck vid botten av en behållare om vattenhöjden fördubblas men ytans övertryck är noll?",
+      "answer": "Övertrycket fördubblas",
+      "oldExplanation": "p = ρgh.",
+      "newExplanation": "Det hydrostatiska övertrycket är ρgh, där ρ är densiteten, g tyngdaccelerationen och h vattendjupet. Om densiteten och g är konstanta ger dubblerad höjd dubbelt övertryck."
+    },
+    {
+      "source": "millionaire-catalog-v1.json",
+      "subject": "logik",
+      "grade": 20,
+      "id": "mil-253-logik-4-04",
+      "question": "En mängd S har 4 olika element. Hur många delmängder innehåller exakt två element?",
+      "answer": "6",
+      "oldExplanation": "C(4,2) = 6.",
+      "newExplanation": "Du kan välja det första elementet på fyra sätt och det andra på tre sätt. Varje oordnat par räknas två gånger, så 4 × 3 / 2 = 6."
+    },
+    {
+      "source": "millionaire-catalog-v1.json",
+      "subject": "matte",
+      "grade": 20,
+      "id": "mil-253-matte-3-04",
+      "question": "En cylinder har dubbelt så stor radie men halva höjden som en annan. Hur förhåller sig volymerna?",
+      "answer": "Den första har dubbla volymen",
+      "oldExplanation": "π(2r)²(h/2) = 2πr²h.",
+      "newExplanation": "Cylinderns volym är πr²h. Dubblerad radie ger fyra gånger basarean, medan halverad höjd ger faktorn 1/2. Totalt 4 × 1/2 = 2 gånger volymen."
+    },
+    {
+      "source": "millionaire-catalog-v1.json",
+      "subject": "historia",
+      "grade": 20,
+      "id": "mil-255-historia-4-02",
+      "question": "Vilket av följande årtal förknippas med den amerikanska självständighetsförklaringen?",
+      "answer": "1776",
+      "oldExplanation": "Självständighetsförklaringen antogs 1776.",
+      "newExplanation": "Självständighetsförklaringen antogs 1776 och förklarade de tretton koloniernas självständighet från Storbritannien. USA:s konstitution tillkom senare, 1787."
     }
   ]
 }

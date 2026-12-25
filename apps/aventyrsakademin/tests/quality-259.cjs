@@ -36,7 +36,7 @@ for(const row of review){
  const q=byID.get(row.id);
  if(q){assert.equal(q.question,row.question);assert.equal(q.answer,row.answer);assert.equal(q.explanation,row.newExplanation);publishedPoolMatches++}
 }
-assert.equal(review.length,131);assert(publishedPoolMatches>0);
+assert.equal(review.length,192);assert(publishedPoolMatches>0);
 console.log('PASS explanation overlay on',publishedPoolMatches,'local game catalogue IDs; original source records unchanged');
 const originalAliases=require('../tools/quality-audit-259.json').source_groups;
 let verifiedGroups=0;
