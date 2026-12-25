@@ -20,6 +20,7 @@ jobs:
       - run: node apps/aventyrsakademin/tests/wallet-auth.cjs
       - run: node apps/aventyrsakademin/tests/wallet-sync.cjs
       - run: node apps/aventyrsakademin/tests/wallet-recovery.cjs
+      - run: node apps/aventyrsakademin/tests/boss.cjs
       - run: node apps/aventyrsakademin/tests/duel.cjs
       - run: node apps/aventyrsakademin/tests/test-lab.cjs
       - run: node apps/aventyrsakademin/tests/reward-shop.cjs
@@ -64,6 +65,7 @@ jobs:
           node apps/aventyrsakademin/tests/millionaire-browser.cjs
           node apps/aventyrsakademin/tests/duel-browser.cjs
           node apps/aventyrsakademin/tests/family-browser.cjs
+          node apps/aventyrsakademin/tests/boss-browser.cjs
   mobile-webkit:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
@@ -82,6 +84,7 @@ jobs:
           node apps/aventyrsakademin/tests/mobile-browser.cjs
           node apps/aventyrsakademin/tests/duel-browser.cjs
           node apps/aventyrsakademin/tests/family-browser.cjs
+          node apps/aventyrsakademin/tests/boss-browser.cjs
   duel-db:
     runs-on: ubuntu-latest
     timeout-minutes: 8
