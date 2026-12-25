@@ -20,6 +20,7 @@ jobs:
       - run: node apps/aventyrsakademin/tests/wallet-auth.cjs
       - run: node apps/aventyrsakademin/tests/wallet-sync.cjs
       - run: node apps/aventyrsakademin/tests/wallet-recovery.cjs
+      - run: node apps/aventyrsakademin/tests/duel.cjs
       - run: node apps/aventyrsakademin/tests/test-lab.cjs
       - run: node apps/aventyrsakademin/tests/reward-shop.cjs
       - run: node apps/aventyrsakademin/tests/reward-shop-ui.cjs
@@ -61,6 +62,7 @@ jobs:
           fi
           node apps/aventyrsakademin/tests/mobile-browser.cjs
           node apps/aventyrsakademin/tests/millionaire-browser.cjs
+          node apps/aventyrsakademin/tests/duel-browser.cjs
   mobile-webkit:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
@@ -77,3 +79,37 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/aa-browser/node_modules"
           export AA_BROWSER=webkit
           node apps/aventyrsakademin/tests/mobile-browser.cjs
+          node apps/aventyrsakademin/tests/duel-browser.cjs
+  duel-db:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: duel-ci-only
+          POSTGRES_DB: aa_duel_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: duel-ci-only
+      PGDATABASE: aa_duel_ci
+      AA_DUEL_ISOLATED_TEST: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - run: python apps/aventyrsakademin/tools/build-duel-256.py
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-ci-scaffold.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/tools/duel-256-fixtures.sql
+      - run: cmp apps/aventyrsakademin/tools/duel-256-migration-preview.sql apps/aventyrsakademin/supabase/migrations/20261225140059_aventyrsakademin_duel_256.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/migrations/20261225140059_aventyrsakademin_duel_256.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-256.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-pool-exhaustion.sql
+      - run: python apps/aventyrsakademin/tests/duel-concurrency.py

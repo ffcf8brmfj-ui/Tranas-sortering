@@ -1,0 +1,26 @@
+const assert=require('node:assert/strict');
+const {createController,validSnapshot}=require('../duel-engine.js');
+const me='11111111-1111-4111-8111-111111111111',other='22222222-2222-4222-8222-222222222222',mid='33333333-3333-4333-8333-333333333333',req='44444444-4444-4444-8444-444444444444';
+const board=[{id:me,name:'Jag',avatar:'🦉',rating:1000,played:0,wins:0,place:1,division:'Silver',busy:false},{id:other,name:'Ann',avatar:'🐉',rating:1000,played:0,wins:0,place:1,division:'Silver',busy:false}];
+const q={position:1,id:'duel-question1',subject:'matte',tier:1,prompt:'En fråga?',options:['A','B','C','D']};
+const snap=(match=null)=>({member:me,me:board[0],group:'Test',server_time:new Date().toISOString(),active:match?.state==='active'?mid:null,board,matches:[],match});
+const match=(state,question=null,n=0)=>({id:mid,state,other:{id:other,name:'Ann',avatar:'🐉'},my_answered:n,their_answered:0,question,results:null,rating:null,scores:null});
+let result=snap(),calls=[],lose=false,changed=false;
+const rpc=async(action,payload)=>{calls.push({action,payload});if(changed){let e=Error('changed');e.code='session_changed';throw e}if(action==='answer'){result=snap(match('active',{...q,position:2,id:'duel-question2'},1));if(lose)throw Error('response lost')}return result};
+(async()=>{
+ assert(validSnapshot(result));assert(!validSnapshot({...result,member:'invalid'}));
+ assert(!validSnapshot(snap(match('active',{...q,answer:'A'}))));
+ assert(!validSnapshot(snap({...match('active',q),results:[]})));
+ assert(!validSnapshot(snap(match('active',{...q,position:4}))));
+ let c=createController({rpc,requestId:()=>req});assert(await c.refresh());assert.deepEqual(calls[0],{action:'status',payload:{}});
+ assert.strictEqual(c.invite(me),false);result=snap(match('invited'));assert(await c.invite(other));assert.deepEqual(calls.at(-1),{action:'invite',payload:{member:me,opponent:other,request:req}});
+ result=snap(match('active',q));assert(await c.act('accept'));assert.strictEqual(c.answer('bad option'),false);
+ lose=true;assert.equal(await c.answer('A'),false);assert(c.view().needsRefresh);assert.equal(c.view().state.match.my_answered,0);
+ assert.deepEqual(calls.at(-1),{action:'answer',payload:{member:me,match:mid,position:1,question:q.id,selected:'A',request:req}});
+ assert.equal(await c.answer('A'),false);assert.equal(calls.filter(x=>x.action==='answer').length,1);
+ assert(await c.refresh());assert.equal(c.view().state.match.my_answered,1);assert(!c.view().needsRefresh);
+ assert.equal(c.view().state.match.question.position,2);lose=false;assert(await c.answer('A'));
+ result=snap(match('expired',null,1));assert(await c.refresh());assert.strictEqual(c.answer('A'),false);assert.equal(c.view().state.match.rating,null);
+ changed=true;assert.equal(await c.refresh(),false);assert(c.view().closed);assert.equal(c.view().state,null);
+ console.log('PASS duel controller: identity, immutable server state, hidden answers, lost RPC response, refresh, expiry and account change');
+})().catch(e=>{console.error(e);process.exit(1)});
