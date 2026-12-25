@@ -23,7 +23,7 @@ begin
  select max(n) into max_groups from (select count(distinct d.family_key) n from aa_league.duel_catalog d join aa_league.weekly_pool p on p.id=d.source_id where d.active group by d.subject) q;
  create temporary table checked_weeks as select i,d.subject,d.family_key from generate_series(0,max_groups-1) i cross join lateral unnest(aa_league.weekly_question_ids(date '2026-12-28'+i*7)) p(id) join aa_league.duel_catalog d on d.source_id=p.id;
  for c in select d.subject,count(distinct d.family_key) n from aa_league.duel_catalog d join aa_league.weekly_pool p on p.id=d.source_id where d.active group by d.subject loop
-  select count(*),count(distinct d.family_key) into picked,unique_groups from checked_weeks w where w.subject=c.subject and w.i<c.n;
+  select count(*),count(distinct w.family_key) into picked,unique_groups from checked_weeks w where w.subject=c.subject and w.i<c.n;
   assert picked=c.n and unique_groups=c.n;
  end loop;
  assert not has_function_privilege('authenticated','aa_league.weekly_question_ids(date)','execute');
