@@ -13,3 +13,6 @@ Versionsindelning preliminär. Bevara användardata, historik, stabila ID:n, po�
 
 ## Status 25 december 2026
 2.59 implementerad och publicerad; huvudappens versionsetikett verifierad i Chrome. Slutlig fliktitelkorrigering main d22682dde3192a6301245bd0ee7b2a35d570a877. Inga nya spellägen. Se HANDOVER-20261225-259.md för det som är verifierat och kvarstår. 2.60 fortsätter innehållsarbete och djupare individuell granskning.
+
+## Snabb avslutning efter Mathias önskemål
+2.60 fokuserar på 42 riktade spelposter, bevarad datamodell och förbättrad testtäckning inklusive WebKit. Föreslagen underhållsfas efter stabil 2.60: inga kosmetiska ombyggnader eller nya spellägen bara för versionsnumrets skull. Frågor förbättras vidare vid faktiska rapporter; kvarstående fysiska familjetester dokumenteras. 3.0 ska inte påstå fullständig individuell faktagranskning eller verklig fler-enhetsverifiering som inte har genomförts.
