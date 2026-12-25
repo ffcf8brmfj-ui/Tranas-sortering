@@ -162,5 +162,9 @@ jobs:
       - run: python apps/aventyrsakademin/tools/build-quality-group-rotation-259.py > /tmp/quality-group-rotation-259.sql
       - run: cmp /tmp/quality-group-rotation-259.sql apps/aventyrsakademin/tools/quality-group-rotation-259.sql
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/quality-game-revision-259-ci.sql
+      - run: python apps/aventyrsakademin/tools/build-quality-combined-fixture-259.py > /tmp/aa259-combined-fixture.sql
+      - run: python apps/aventyrsakademin/tools/build-quality-combined-259.py > /tmp/quality-combined-259.sql
+      - run: cmp /tmp/quality-combined-259.sql apps/aventyrsakademin/tools/quality-combined-259.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/quality-combined-259-ci.sql
 
 

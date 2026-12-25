@@ -13,15 +13,17 @@ revoke all on function aa_league.weekly_question_ids(date) from public,anon,auth
 insert into aa_league.weekly_rounds values('2026-12-28',array['adult-historia-04-q01-a47']);
 \ir ../../tools/quality-group-rotation-259.sql
 do $test$
-declare c record; picked int; unique_groups int;
+declare c record; picked int; unique_groups int; max_groups int;
 begin
  assert aa_league.weekly_question_ids('2026-12-28')=array['adult-historia-04-q01-a47'];
  assert not exists(select from generate_series(date '2027-01-04',date '2027-12-27',interval '7 days') w where cardinality(aa_league.weekly_question_ids(w::date))<>10);
  assert not exists(select from generate_series(date '2027-01-04',date '2027-12-27',interval '7 days') w cross join lateral unnest(aa_league.weekly_question_ids(w::date)) p(id) join aa_league.quality_superseded_259 x on x.old_id=p.id);
  -- Unfreeze only this synthetic row and assert a complete concept cycle per subject, no premature repetition.
  delete from aa_league.weekly_rounds where week='2026-12-28';
+ select max(n) into max_groups from (select count(distinct d.family_key) n from aa_league.duel_catalog d join aa_league.weekly_pool p on p.id=d.source_id where d.active group by d.subject) q;
+ create temporary table checked_weeks as select i,d.subject,d.family_key from generate_series(0,max_groups-1) i cross join lateral unnest(aa_league.weekly_question_ids(date '2026-12-28'+i*7)) p(id) join aa_league.duel_catalog d on d.source_id=p.id;
  for c in select d.subject,count(distinct d.family_key) n from aa_league.duel_catalog d join aa_league.weekly_pool p on p.id=d.source_id where d.active group by d.subject loop
-  select count(*),count(distinct d.family_key) into picked,unique_groups from generate_series(0,c.n::integer-1) i cross join lateral unnest(aa_league.weekly_question_ids(date '2026-12-28'+i*7)) p(id) join aa_league.duel_catalog d on d.source_id=p.id where d.subject=c.subject;
+  select count(*),count(distinct d.family_key) into picked,unique_groups from checked_weeks w where w.subject=c.subject and w.i<c.n;
   assert picked=c.n and unique_groups=c.n;
  end loop;
  assert not has_function_privilege('authenticated','aa_league.weekly_question_ids(date)','execute');
