@@ -47,5 +47,5 @@ for(const [id,p] of Object.entries(E.PROFILES)){
 }
 for(const sid of Object.keys(cat.profiles['20']))for(const tier of [4,5])assert.equal(added.filter(q=>q.grade===20&&q.subject===sid&&q.tier===tier).length,2);
 const first=E.selectRound(pools.adult,"matte",{},rng);assert(first.slice(5,9).every(q=>q.id.startsWith("mil-253-")));
-const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8');for(const file of ['millionaire.html','millionaire.css?rev=2.52','millionaire.js?rev=2.55','millionaire-engine.js?rev=2.55','millionaire-catalog-v1.json?rev=2.55'])assert(sw.includes("'./"+file+"'"));
+const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8');for(const file of ['millionaire.html','millionaire.css?rev=2.52','millionaire.js?rev=2.59','millionaire-engine.js?rev=2.59','millionaire-catalog-v1.json?rev=2.55'])assert(sw.includes("'./"+file+"'"));
 console.log({rounds,nearTemplateFallbackRounds:dupes,poolCounts:Object.fromEntries(Object.entries(pools).map(([k,v])=>[k,v.length])),newAuthored:cat.authored.length});

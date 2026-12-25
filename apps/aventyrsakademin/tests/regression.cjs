@@ -3,6 +3,7 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const path=require('node:path');
 const appDir=path.resolve(__dirname,'..');
+const quality=process.env.AA259_TEST==='1'?require('../quality-revision-259.js'):null;
 const bank=JSON.parse(fs.readFileSync(path.join(appDir,'question-bank-teacher-review-v1.json'),'utf8'));
 // Check the browser's real diagnosis selections against the already deployed server allowlist.
 const checkpointRules={};
@@ -22,6 +23,11 @@ for(const [,sid,grade,checkpoint,id] of languageRulesSql.matchAll(/\('2\.46','([
 assert.equal(Object.keys(revisedRules).length,6);
 assert.equal(Object.values(revisedRules).reduce((n,s)=>n+s.size,0),473);
 Object.assign(checkpointRules,revisedRules);
+const activeBank=quality?quality.applyBank(JSON.parse(JSON.stringify(bank))):bank;
+if(quality)for(const [key,allowed] of Object.entries(checkpointRules)){
+ const [sid,grade]=key.split('|');if(!quality.affected.has(sid+'|'+grade))continue;
+ checkpointRules[key]=new Set([...allowed].map(id=>activeBank.__revisionReplacements[id]?.id||id));
+}
 
 
 
@@ -300,7 +306,7 @@ async function boot(file,stored=null){
   click(){if(!this.disabled)this.onclick?.()}
  }
  const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
- const context=vm.createContext({recoverWalletDiagnostics:require('../wallet-sync.js').recoverDiagnostics,AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),AALearningOverview:require('../learning-overview.js'),checkpointRules,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const context=vm.createContext({AAQualityRevision:quality||undefined,recoverWalletDiagnostics:require('../wallet-sync.js').recoverDiagnostics,AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),AALearningOverview:require('../learning-overview.js'),checkpointRules,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
  const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
  vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();'),context);await context.ready;
  const run=code=>vm.runInContext(code,context);
@@ -540,7 +546,7 @@ async function boot(file,stored=null){
  assert.equal(proof.localKey,'9');assert.equal(proof.subject,'matte');assert.equal(proof.answers.length,5);
  assert.equal(new Set(proof.answers.map(a=>a.id)).size,5);
  assert(proof.answers.every(a=>checkpointRules['matte|3|'+proof.checkpoint].has(a.id)));
- const source=bank.subjects.matte.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
+ const source=activeBank.subjects.matte.blocks.flatMap(b=>[...b.practiceQuestions,...b.diagnostic.questions]);
  assert.equal(proof.answers.filter(a=>source.find(q=>q.id===a.id)?.answer===a.selected).length,4);
  assert.match(reloaded.node('feedback').textContent,/väntar på serverns bekräftelse/);
 

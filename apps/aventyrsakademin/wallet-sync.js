@@ -12,7 +12,7 @@ function validAnswers(a){return Array.isArray(a)&&a.length===5&&a.every(x=>x&&ty
 /* Recover only a completed checkpoint with all five real, consecutive local answers
    after the current device was paired. No answer is inferred from a score or invented. */
 function textKey(value){return String(value||'').normalize('NFKC').toLowerCase().replace(/[“”‘’]/g,"'").replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
-function validRevision(revision,subject){return revision===REVISION||(revision==='2.46'&&['franska','tyska'].includes(subject))}
+function validRevision(revision,subject){return revision===REVISION||revision==='2.59'||(revision==='2.46'&&['franska','tyska'].includes(subject))}
 function pairedTime(value){const t=typeof value==='string'?Date.parse(value):NaN;return Number.isFinite(t)?t:null}
 function recoverDiagnostics({bank,progress,localKey,pairedAt,now=Date.now()}){
  const grade=PROFILES[localKey],since=pairedTime(pairedAt),out=[];
@@ -20,8 +20,9 @@ function recoverDiagnostics({bank,progress,localKey,pairedAt,now=Date.now()}){
  for(const [subject,p] of Object.entries(progress)){
   const blocks=bank.subjects[subject]?.blocks?.filter(b=>b.grade===grade)||[],pool=bank.__candidatePools?.[subject];
   if(!blocks.length||!Array.isArray(p?.history)||!Array.isArray(p.completed))continue;
-  const records=pool?[...pool.byBlock.values()].flat().filter(r=>r.block.grade===grade||(subject==='matte'&&[3,5].includes(grade)&&[3,5].includes(r.block.grade))):bank.subjects[subject].blocks.filter(b=>b.grade===grade||(subject==='matte'&&[3,5].includes(grade)&&[3,5].includes(b.grade))).flatMap(block=>[...(block.practiceQuestions||[]),...(block.diagnostic?.questions||[])].map(q=>({q,block})));
-  const byId=new Map(records.map(r=>[r.q.id,r]));
+  const activeRecords=pool?[...pool.byBlock.values()].flat().filter(r=>r.block.grade===grade||(subject==='matte'&&[3,5].includes(grade)&&[3,5].includes(r.block.grade))):bank.subjects[subject].blocks.filter(b=>b.grade===grade||(subject==='matte'&&[3,5].includes(grade)&&[3,5].includes(b.grade))).flatMap(block=>[...(block.practiceQuestions||[]),...(block.diagnostic?.questions||[])].map(q=>({q,block})));
+  const records=[...activeRecords,...(bank.__legacyRecords?.[subject]||[]).filter(r=>r.block.grade===grade||(subject==='matte'&&[3,5].includes(grade)&&[3,5].includes(r.block.grade)))];
+  const byId=new Map();for(const r of records){const id=r.q.id;if(!byId.has(id))byId.set(id,[]);byId.get(id).push(r)}
   const candidates=new Map();
   for(let i=0;i<p.history.length;){
    const first=p.history[i];if(first?.mode!=='diagnostic'){i++;continue}
@@ -33,8 +34,8 @@ function recoverDiagnostics({bank,progress,localKey,pairedAt,now=Date.now()}){
    const topics=new Set(blocks.slice(index-index%5,index+1).map(b=>b.title));
    const answers=[],revisions=new Set(),seen=new Set();let correct=0;
    for(const h of run){
-    const same=r=>r&&textKey(r.q.question)===h.textKey&&r.q.answer===h.correctAnswer&&r.q.options?.includes(h.selectedAnswer)&&h.ok===(h.selectedAnswer===r.q.answer)&&(!h.bankRevision||h.bankRevision===(r.q.bankRevision||REVISION));
-    let record=byId.get(h.sourceQuestionId||h.id);
+    const same=r=>r&&textKey(r.q.question)===h.textKey&&r.q.answer===h.correctAnswer&&r.q.options?.includes(h.selectedAnswer)&&h.ok===(h.selectedAnswer===r.q.answer)&&(h.bankRevision?h.bankRevision===(r.q.bankRevision||REVISION):(r.q.bankRevision||REVISION)!=='2.59');
+    const matching=(byId.get(h.sourceQuestionId||h.id)||[]).filter(same);let record=matching.length===1?matching[0]:null;
     // Older normalized runtime slots lacked source IDs. Only a unique matching
     // question/answer/selected option in the original topic can identify one.
     if(!record&&!h.sourceQuestionId&&typeof h.id==='string'&&h.id.startsWith('runtime-')&&typeof h.sourceTopic==='string'){

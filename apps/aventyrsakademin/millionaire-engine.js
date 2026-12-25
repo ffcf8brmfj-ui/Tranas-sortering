@@ -30,25 +30,28 @@ function buildPool(cat,bank,grade){
  }
  // Union the existing catalog group with explicitly reviewed paraphrase groups.
  // Keep original group IDs unchanged for saved snapshots and other catalogs.
+ const previous=Object.fromEntries(Object.entries(bank.__revisionReplacements||{}).filter(([,e])=>e.equivalent).map(([id,e])=>[e.id,id]));
+ for(const q of pool)if(previous[q.id])q.previousId=previous[q.id];
  const parent=new Map(),find=k=>{if(!parent.has(k))parent.set(k,k);let p=parent.get(k);while(p!==parent.get(p))p=parent.get(p);parent.set(k,p);return p};
  const join=(a,b)=>{a=find(a);b=find(b);if(a!==b)parent.set(a<b?b:a,a<b?a:b)};
- for(const q of pool){const alias=reviewedConceptAliases259[q.id];if(alias)join(q.subject+'|'+q.group,q.subject+'|review:'+alias)}
+ for(const q of pool){const alias=reviewedConceptAliases259[q.id]||reviewedConceptAliases259[q.previousId];if(alias)join(q.subject+'|'+q.group,q.subject+'|review:'+alias)}
  for(const q of pool)q.conceptGroup=find(q.subject+'|'+q.group);
  return pool;
 }
 const conceptGroup=q=>q.conceptGroup||q.subject+'|'+q.group;
 function snapshot(q,rng){return {...q,options:shuffle(q.options,rng)}}
 // Derive group history from existing per-ID records; no storage migration or lost history.
+function latestSeen(q,seen){const a=seen[q.id],b=q.previousId&&seen[q.previousId];return b&&(!a||b.at>a.at)?b:a}
 function groupHistory(pool,seen){
  const groups=new Map();
- for(const q of pool){const item=seen[q.id];if(!item||!Number.isFinite(item.at))continue;
+ for(const q of pool){const item=latestSeen(q,seen);if(!item||!Number.isFinite(item.at))continue;
   const key=conceptGroup(q),old=groups.get(key);
   if(!old||item.at>old.at)groups.set(key,item);
  }
  return groups;
 }
 function ranked(pool,seen,rng,now,groups){
- const own=q=>seen[q.id],group=q=>groups.get(conceptGroup(q));
+ const own=q=>latestSeen(q,seen),group=q=>groups.get(conceptGroup(q));
  // First truly new concepts, then wrong answers due for review, then unused
  // variants of a previously seen concept, then least recently seen repeats.
  const rank=q=>!group(q)?0:own(q)?.wrong&&now-own(q).at>=86400000?1:!own(q)?2:3;
@@ -136,7 +139,7 @@ function lifeline(state,type,pool,rng=Math.random,now=Date.now()){
   // Disallow swapping after a wrong answer or after another lifeline altered this question.
   if(r.excluded.length||r.hint)return false;
   const oldIDs=new Set([...r.questions.map(x=>x.id),...r.swaps]),byId=new Map(pool.map(x=>[x.id,x])),groups=new Set(r.questions.map(x=>conceptGroup(byId.get(x.id)||x)));
-  const candidates=ranked(pool.filter(x=>x.tier===q.tier&&(r.mode==='mixed'||x.subject===r.mode)&&!oldIDs.has(x.id)),state.seen,rng,now,groupHistory(pool,state.seen));
+  const candidates=ranked(pool.filter(x=>x.tier===q.tier&&(r.mode==='mixed'||x.subject===r.mode)&&!oldIDs.has(x.id)&&!oldIDs.has(x.previousId)),state.seen,rng,now,groupHistory(pool,state.seen));
   const replacement=candidates.find(x=>!groups.has(conceptGroup(x)))||candidates[0];if(!replacement)return false;
   r.swaps.push(q.id);mark(state,q,false,now);r.questions[r.index]=snapshot(replacement,rng);
  }

@@ -17,6 +17,7 @@ jobs:
         with:
           node-version: '22'
       - run: node apps/aventyrsakademin/tests/regression.cjs
+      - run: AA259_TEST=1 node apps/aventyrsakademin/tests/regression.cjs
       - run: node apps/aventyrsakademin/tests/wallet-auth.cjs
       - run: node apps/aventyrsakademin/tests/wallet-sync.cjs
       - run: node apps/aventyrsakademin/tests/wallet-recovery.cjs
@@ -58,6 +59,9 @@ jobs:
       - run: node apps/aventyrsakademin/tests/quality-preview-259.cjs /tmp/aa259-preview
       - run: git diff --exit-code -- apps/aventyrsakademin/index.html apps/aventyrsakademin/millionaire-engine.js
       - run: node apps/aventyrsakademin/tests/quality-259.cjs
+      - run: python apps/aventyrsakademin/tools/build-quality-revision-client-259.py > /tmp/quality-revision-259.js
+      - run: cmp /tmp/quality-revision-259.js apps/aventyrsakademin/quality-revision-259.js
+      - run: node apps/aventyrsakademin/tests/quality-client-259.cjs
   mobile-browser:
     runs-on: ubuntu-latest
     timeout-minutes: 8
