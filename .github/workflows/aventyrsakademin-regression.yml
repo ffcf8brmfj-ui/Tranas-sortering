@@ -159,6 +159,8 @@ jobs:
       - run: cmp /tmp/quality-catalog-plan-259.json apps/aventyrsakademin/tools/quality-catalog-plan-259.json
       - run: python apps/aventyrsakademin/tools/build-quality-game-revision-259.py > /tmp/quality-game-revision-259.sql
       - run: cmp /tmp/quality-game-revision-259.sql apps/aventyrsakademin/tools/quality-game-revision-259.sql
+      - run: python apps/aventyrsakademin/tools/build-quality-group-rotation-259.py > /tmp/quality-group-rotation-259.sql
+      - run: cmp /tmp/quality-group-rotation-259.sql apps/aventyrsakademin/tools/quality-group-rotation-259.sql
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/quality-game-revision-259-ci.sql
 
 

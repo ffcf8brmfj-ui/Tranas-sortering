@@ -18,6 +18,7 @@ begin
  assert (select count(*) from aa_private.fm_catalog where not active)=81;
  assert not exists(select from before_game_acl b join pg_proc p using(oid) where b.proacl is distinct from p.proacl or b.prosecdef<>p.prosecdef or b.proconfig is distinct from p.proconfig);
 end $test$;
+\ir quality-group-rotation-259-ci.sql
 do $test$
 declare a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid(); g uuid:=gen_random_uuid(); mid uuid:=gen_random_uuid(); e quality_game_edits_259%rowtype;
 begin
