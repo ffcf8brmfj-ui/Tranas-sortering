@@ -320,6 +320,506 @@
       "answer": "must",
       "oldExplanation": "Must expresses obligation.",
       "newExplanation": "Must expresses a strong obligation: the deadline is compulsory. May expresses permission or possibility, and might expresses possibility."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 3,
+      "id": "svenska-25-p6",
+      "question": "Vilket ord är ett räkneord?",
+      "answer": "sju",
+      "oldExplanation": "Sju anger antal.",
+      "newExplanation": "Sju talar om hur många det finns, till exempel sju äpplen. Ord som anger antal eller ordning kallas räkneord."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-1-p3",
+      "question": "What does “between” mean?",
+      "answer": "mellan",
+      "oldExplanation": "Between betyder mellan.",
+      "newExplanation": "Between betyder mellan: The ball is between two chairs betyder att bollen är mellan två stolar."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-2-p8-r29",
+      "question": "Which sentence describes a car that is moving slowly?",
+      "answer": "The car is slow.",
+      "oldExplanation": "Slow betyder långsam.",
+      "newExplanation": "Slow beskriver något långsamt. The car is slow betyder att bilen är långsam. The car is fast betyder motsatsen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-3-p2-r29",
+      "question": "Which one is used for cutting paper?",
+      "answer": "scissors",
+      "oldExplanation": "Scissors betyder sax.",
+      "newExplanation": "Scissors betyder sax. På engelska används oftast pluralformen: a pair of scissors är en sax."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-3-p7-r29",
+      "question": "Read: “Eva has a little brown rabbit.” What animal does Eva have?",
+      "answer": "A rabbit",
+      "oldExplanation": "Rabbit betyder kanin.",
+      "newExplanation": "I meningen är rabbit djuret, medan little och brown berättar hur det ser ut. Eva har alltså en liten brun kanin."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-3-p8-r29",
+      "question": "Which sentence tells you the weather is windy?",
+      "answer": "It is windy.",
+      "oldExplanation": "Windy betyder blåsigt.",
+      "newExplanation": "Wind betyder vind och windy beskriver att det blåser. It is windy betyder att det är blåsigt."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-5-p7-r29",
+      "question": "Read the sign “OPEN”. What does it mean?",
+      "answer": "Öppet",
+      "oldExplanation": "Open betyder öppet.",
+      "newExplanation": "OPEN på en skylt betyder att det är öppet. Motsatsen är CLOSED, alltså stängt."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-6-p2",
+      "question": "Choose the correct word: “They ___ playing football.”",
+      "answer": "are",
+      "oldExplanation": "They använder are.",
+      "newExplanation": "Med they använder du are: They are playing football, de spelar fotboll just nu. I använder am och he eller she använder is."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-6-p8-r29",
+      "question": "Which word means “päron”?",
+      "answer": "pear",
+      "oldExplanation": "Pear betyder päron.",
+      "newExplanation": "Pear är päron. Apple är äpple och peach är persika."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-9-p2",
+      "question": "Which word means a group of people related to each other, such as parents and children?",
+      "answer": "family",
+      "oldExplanation": "Family betyder familj.",
+      "newExplanation": "Family betyder familj, till exempel föräldrar och barn. Relatives betyder släktingar."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-9-p7-r29",
+      "question": "Which word means “hundvalp”?",
+      "answer": "puppy",
+      "oldExplanation": "Puppy betyder hundvalp.",
+      "newExplanation": "Puppy är en hundvalp. Kitten är en kattunge och dog betyder hund."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-9-p9-r29",
+      "question": "What do you put on your feet before your shoes?",
+      "answer": "socks",
+      "oldExplanation": "Socks betyder strumpor.",
+      "newExplanation": "Socks är strumpor. Du har dem på fötterna under skorna. Shoes betyder skor."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-9-p10-r29",
+      "question": "The message says “See you on Sunday!” On which day will you meet?",
+      "answer": "Söndag",
+      "oldExplanation": "Sunday betyder söndag.",
+      "newExplanation": "Sunday betyder söndag. See you on Sunday betyder vi ses på söndag."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-23-p6-r29",
+      "question": "What does “I'm hungry” mean?",
+      "answer": "Jag är hungrig.",
+      "oldExplanation": "Hungry betyder hungrig.",
+      "newExplanation": "I'm är kort för I am och hungry betyder hungrig. Hela meningen blir jag är hungrig."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-27-p3-r29",
+      "question": "The shop sign says “EXIT”. What does it mean?",
+      "answer": "Utgång",
+      "oldExplanation": "Exit betyder utgång.",
+      "newExplanation": "EXIT visar vägen ut ur en byggnad. ENTRANCE betyder ingång."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-27-p5",
+      "question": "What does “careful” mean?",
+      "answer": "försiktig",
+      "oldExplanation": "Careful means försiktig.",
+      "newExplanation": "Careful betyder försiktig eller noggrann. Be careful! betyder Var försiktig!"
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-27-p7-r29",
+      "question": "Which word means “långsam”?",
+      "answer": "slow",
+      "oldExplanation": "Slow betyder långsam.",
+      "newExplanation": "Slow betyder långsam. Fast betyder snabb. A slow train är ett långsamt tåg."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-27-p8-r29",
+      "question": "What does “Turn left” mean?",
+      "answer": "Sväng vänster",
+      "oldExplanation": "Left betyder vänster.",
+      "newExplanation": "Turn betyder sväng och left betyder vänster. Turn right är sväng höger."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-28-p6",
+      "question": "Choose the connector: “I was tired, ___ I finished.”",
+      "answer": "but",
+      "oldExplanation": "But signals contrast.",
+      "newExplanation": "But betyder men och visar en motsats: personen var trött men gjorde klart uppgiften ändå."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 3,
+      "id": "engelska-28-p7-r29",
+      "question": "Read: “Anna takes her umbrella when it rains.” What does she take?",
+      "answer": "An umbrella",
+      "oldExplanation": "Umbrella betyder paraply.",
+      "newExplanation": "Umbrella är paraply. When it rains berättar när Anna tar det, alltså när det regnar."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 5,
+      "id": "engelska-14-p7-r29",
+      "question": "Which word fits: “My old bike is heavier; this new one is ___.”",
+      "answer": "lighter",
+      "oldExplanation": "Lighter betyder lättare.",
+      "newExplanation": "Heavy betyder tung och heavier tyngre. Lighter betyder lättare och passar när den nya cykeln väger mindre."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 5,
+      "id": "engelska-14-p10-r29",
+      "question": "Which word completes: “The teacher explained it ___, so everyone understood.”",
+      "answer": "clearly",
+      "oldExplanation": "Clearly betyder tydligt.",
+      "newExplanation": "Clearly betyder tydligt och beskriver hur läraren förklarade. Clear är adjektivet, clearly är adverbet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 5,
+      "id": "engelska-25-p4-r29",
+      "question": "“The forecast says it will be foggy.” What may be difficult?",
+      "answer": "Seeing far ahead",
+      "oldExplanation": "Foggy betyder dimmigt.",
+      "newExplanation": "Foggy betyder dimmigt. Små vattendroppar i luften gör att det blir svårare att se långt framför sig."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 6,
+      "id": "engelska-16-p1",
+      "question": "What does “reliable source” mean?",
+      "answer": "en pålitlig källa",
+      "oldExplanation": "Reliable betyder pålitlig.",
+      "newExplanation": "Reliable betyder pålitlig och source betyder källa. En pålitlig källa ger uppgifter som går att lita på efter granskning."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 5,
+      "id": "geografi-block-9-d3-r30",
+      "question": "Hur kan träd och gräs bidra till att minska jorderosion?",
+      "answer": "Rötterna håller ihop jorden",
+      "oldExplanation": "Rötter stabiliserar marken.",
+      "newExplanation": "Rötter binder jordpartiklarna och vegetation bromsar vatten och vind. Därför kan mindre jord föras bort."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 5,
+      "id": "biologi-20-p4-r34",
+      "question": "Varför kan en växt inte tillverka lika mycket socker genom fotosyntes i mörker?",
+      "answer": "Utan ljus saknas energikällan för processen",
+      "oldExplanation": "Fotosyntes behöver ljusenergi.",
+      "newExplanation": "Fotosyntesen använder ljusenergi för att omvandla vatten och koldioxid till socker och syre. I mörker saknas energin för denna process."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-1-p7",
+      "question": "Vilket ord betyder ”ja” på franska?",
+      "answer": "Oui",
+      "oldExplanation": "Oui betyder ja.",
+      "newExplanation": "Oui betyder ja. Om någon frågar Tu parles français ? (Talar du franska?) kan du svara Oui."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-1-p8",
+      "question": "Vad betyder ”Non”?",
+      "answer": "Nej",
+      "oldExplanation": "Non betyder nej.",
+      "newExplanation": "Non betyder nej. Det är motsatsen till oui, som betyder ja."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p1",
+      "question": "Hur mycket är 2 + 3?",
+      "answer": "5",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 2 och räkna 3 steg framåt. Då hamnar du på 5. Alltså är 2 + 3 = 5."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p2",
+      "question": "Hur mycket är 3 + 5?",
+      "answer": "8",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 3 och räkna 5 steg framåt. Då hamnar du på 8. Alltså är 3 + 5 = 8."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p3",
+      "question": "Hur mycket är 4 + 7?",
+      "answer": "11",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 7 i 6 och 1. 4 + 6 blir 10. Lägg till 1 så får du 11."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p4",
+      "question": "Hur mycket är 5 + 9?",
+      "answer": "14",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 9 i 5 och 4. 5 + 5 blir 10. Lägg till 4 så får du 14."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p5",
+      "question": "Hur mycket är 6 + 3?",
+      "answer": "9",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 6 och räkna 3 steg framåt. Då hamnar du på 9. Alltså är 6 + 3 = 9."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p6",
+      "question": "Hur mycket är 7 + 5?",
+      "answer": "12",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 5 i 3 och 2. 7 + 3 blir 10. Lägg till 2 så får du 12."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p7",
+      "question": "Hur mycket är 8 + 7?",
+      "answer": "15",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 7 i 2 och 5. 8 + 2 blir 10. Lägg till 5 så får du 15."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p8",
+      "question": "Hur mycket är 9 + 9?",
+      "answer": "18",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 9 i 1 och 8. 9 + 1 blir 10. Lägg till 8 så får du 18."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p9",
+      "question": "Hur mycket är 10 + 3?",
+      "answer": "13",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 10 och räkna 3 steg framåt. Då hamnar du på 13. Alltså är 10 + 3 = 13."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-32-p10",
+      "question": "Hur mycket är 11 + 5?",
+      "answer": "16",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 11 och räkna 5 steg framåt. Då hamnar du på 16. Alltså är 11 + 5 = 16."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 3,
+      "id": "matte-33-p1",
+      "question": "Vad är 3 + 2?",
+      "answer": "5",
+      "oldExplanation": "Addera talen.",
+      "newExplanation": "Börja på 3 och räkna 2 steg framåt. Då hamnar du på 5. Alltså är 3 + 2 = 5."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-1",
+      "question": "Hur mycket är 2 + 3?",
+      "answer": "5",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 2 och räkna 3 steg framåt. Då hamnar du på 5. Alltså är 2 + 3 = 5."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-2",
+      "question": "Hur mycket är 3 + 5?",
+      "answer": "8",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 3 och räkna 5 steg framåt. Då hamnar du på 8. Alltså är 3 + 5 = 8."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-3",
+      "question": "Hur mycket är 4 + 7?",
+      "answer": "11",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 7 i 6 och 1. 4 + 6 blir 10. Lägg till 1 så får du 11."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-4",
+      "question": "Hur mycket är 5 + 9?",
+      "answer": "14",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 9 i 5 och 4. 5 + 5 blir 10. Lägg till 4 så får du 14."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-5",
+      "question": "Hur mycket är 6 + 3?",
+      "answer": "9",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 6 och räkna 3 steg framåt. Då hamnar du på 9. Alltså är 6 + 3 = 9."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-6",
+      "question": "Hur mycket är 7 + 5?",
+      "answer": "12",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 5 i 3 och 2. 7 + 3 blir 10. Lägg till 2 så får du 12."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-7",
+      "question": "Hur mycket är 8 + 7?",
+      "answer": "15",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 7 i 2 och 5. 8 + 2 blir 10. Lägg till 5 så får du 15."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-8",
+      "question": "Hur mycket är 9 + 9?",
+      "answer": "18",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Dela 9 i 1 och 8. 9 + 1 blir 10. Lägg till 8 så får du 18."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-9",
+      "question": "Hur mycket är 10 + 3?",
+      "answer": "13",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 10 och räkna 3 steg framåt. Då hamnar du på 13. Alltså är 10 + 3 = 13."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-17-p-10",
+      "question": "Hur mycket är 11 + 5?",
+      "answer": "16",
+      "oldExplanation": "Lägg ihop talen.",
+      "newExplanation": "Börja på 11 och räkna 5 steg framåt. Då hamnar du på 16. Alltså är 11 + 5 = 16."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "matte",
+      "grade": 5,
+      "id": "matte-g5-mirror-18-p-1",
+      "question": "Vad är 3 + 2?",
+      "answer": "5",
+      "oldExplanation": "Addera talen.",
+      "newExplanation": "Börja på 3 och räkna 2 steg framåt. Då hamnar du på 5. Alltså är 3 + 2 = 5."
     }
   ]
 }
