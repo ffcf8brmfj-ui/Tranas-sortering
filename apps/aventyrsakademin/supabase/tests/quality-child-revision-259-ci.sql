@@ -35,4 +35,5 @@ begin
  assert (select count(distinct new_id) from quality_child_edits_259)=132;
 end $test$;
 select 'PASS isolated additive child revision: old rows unchanged, 132 new IDs / 172 grade mappings, same checkpoint counts and 3/5 mirror' as result;
+\ir quality-wallet-revisions-259-ci.sql
 rollback;
