@@ -820,6 +820,496 @@
       "answer": "5",
       "oldExplanation": "Addera talen.",
       "newExplanation": "Börja på 3 och räkna 2 steg framåt. Då hamnar du på 5. Alltså är 3 + 2 = 5."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p10",
+      "question": "Vad betyder ”zehn”?",
+      "answer": "Tio",
+      "oldExplanation": "Zehn betyder tio.",
+      "newExplanation": "Zehn är talet 10. Repetera talföljden: neun (9), zehn (10), elf (11)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p2",
+      "question": "Vad betyder ”zwei”?",
+      "answer": "Två",
+      "oldExplanation": "Zwei betyder två.",
+      "newExplanation": "Zwei är talet 2. Repetera talföljden: eins (1), zwei (2), drei (3)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p3",
+      "question": "Vilket tal betyder ”drei”?",
+      "answer": "Tre",
+      "oldExplanation": "Drei betyder tre.",
+      "newExplanation": "Drei är talet 3. Repetera talföljden: zwei (2), drei (3), vier (4)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p4",
+      "question": "Vad betyder ”vier”?",
+      "answer": "Fyra",
+      "oldExplanation": "Vier betyder fyra.",
+      "newExplanation": "Vier är talet 4. Repetera talföljden: drei (3), vier (4), fünf (5)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p5",
+      "question": "Vilket tal är ”fünf”?",
+      "answer": "Fem",
+      "oldExplanation": "Fünf betyder fem.",
+      "newExplanation": "Fünf är talet 5. Repetera talföljden: vier (4), fünf (5), sechs (6)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p6",
+      "question": "Vad betyder ”sechs”?",
+      "answer": "Sex",
+      "oldExplanation": "Sechs betyder sex.",
+      "newExplanation": "Sechs är talet 6. Repetera talföljden: fünf (5), sechs (6), sieben (7)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p7",
+      "question": "Vilket tal betyder ”sieben”?",
+      "answer": "Sju",
+      "oldExplanation": "Sieben betyder sju.",
+      "newExplanation": "Sieben är talet 7. Repetera talföljden: sechs (6), sieben (7), acht (8)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p8",
+      "question": "Vad betyder ”acht”?",
+      "answer": "Åtta",
+      "oldExplanation": "Acht betyder åtta.",
+      "newExplanation": "Acht är talet 8. Repetera talföljden: sieben (7), acht (8), neun (9)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "de-3-p9",
+      "question": "Vilket tal är ”neun”?",
+      "answer": "Nio",
+      "oldExplanation": "Neun betyder nio.",
+      "newExplanation": "Neun är talet 9. Repetera talföljden: acht (8), neun (9), zehn (10)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p2",
+      "question": "Vad betyder ”mardi”?",
+      "answer": "Tisdag",
+      "oldExplanation": "Mardi betyder tisdag.",
+      "newExplanation": "Mardi är tisdag, dagen efter lundi (måndag) och före mercredi (onsdag)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p3",
+      "question": "Vilken dag är ”mercredi”?",
+      "answer": "Onsdag",
+      "oldExplanation": "Mercredi betyder onsdag.",
+      "newExplanation": "Mercredi är onsdag. Den kommer efter mardi (tisdag) och före jeudi (torsdag)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p4",
+      "question": "Vad betyder ”jeudi”?",
+      "answer": "Torsdag",
+      "oldExplanation": "Jeudi betyder torsdag.",
+      "newExplanation": "Jeudi är torsdag, mellan mercredi (onsdag) och vendredi (fredag)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p5",
+      "question": "Vilken veckodag är ”vendredi”?",
+      "answer": "Fredag",
+      "oldExplanation": "Vendredi betyder fredag.",
+      "newExplanation": "Vendredi är fredag, dagen före samedi (lördag). På franska skrivs veckodagar normalt med liten bokstav."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p6",
+      "question": "Vad betyder ”samedi”?",
+      "answer": "Lördag",
+      "oldExplanation": "Samedi betyder lördag.",
+      "newExplanation": "Samedi är lördag. Helgen heter le week-end och omfattar samedi och dimanche."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p7",
+      "question": "Vilken dag betyder ”dimanche”?",
+      "answer": "Söndag",
+      "oldExplanation": "Dimanche betyder söndag.",
+      "newExplanation": "Dimanche är söndag, dagen efter samedi (lördag) och före lundi (måndag)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-10-p8",
+      "question": "Vad betyder ”aujourd'hui”?",
+      "answer": "Idag",
+      "oldExplanation": "Aujourd'hui betyder idag.",
+      "newExplanation": "Aujourd'hui betyder idag. Aujourd'hui, il fait beau betyder Idag är det fint väder."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p10",
+      "question": "Vilket tal betyder ”dix”?",
+      "answer": "Tio",
+      "oldExplanation": "Dix betyder tio.",
+      "newExplanation": "Dix är talet 10. Repetera talföljden: neuf (9), dix (10), onze (11)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p2",
+      "question": "Vilket tal betyder ”deux”?",
+      "answer": "Två",
+      "oldExplanation": "Deux betyder två.",
+      "newExplanation": "Deux är talet 2. Repetera talföljden: un (1), deux (2), trois (3)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p3",
+      "question": "Vad betyder ”trois”?",
+      "answer": "Tre",
+      "oldExplanation": "Trois betyder tre.",
+      "newExplanation": "Trois är talet 3. Repetera talföljden: deux (2), trois (3), quatre (4)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p4",
+      "question": "Vilket franskt ord betyder fyra?",
+      "answer": "Quatre",
+      "oldExplanation": "Quatre betyder fyra.",
+      "newExplanation": "Quatre är talet 4. Repetera talföljden: trois (3), quatre (4), cinq (5)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p5",
+      "question": "Vad betyder ”cinq”?",
+      "answer": "Fem",
+      "oldExplanation": "Cinq betyder fem.",
+      "newExplanation": "Cinq är talet 5. Repetera talföljden: quatre (4), cinq (5), six (6)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p6",
+      "question": "Vilket tal är ”six”?",
+      "answer": "Sex",
+      "oldExplanation": "Six betyder sex.",
+      "newExplanation": "Six är talet 6. Repetera talföljden: cinq (5), six (6), sept (7)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p7",
+      "question": "Vad betyder ”sept”?",
+      "answer": "Sju",
+      "oldExplanation": "Sept betyder sju.",
+      "newExplanation": "Sept är talet 7. Repetera talföljden: six (6), sept (7), huit (8)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-3-p8",
+      "question": "Vilket franskt ord betyder åtta?",
+      "answer": "Huit",
+      "oldExplanation": "Huit betyder åtta.",
+      "newExplanation": "Huit är talet 8. Repetera talföljden: sept (7), huit (8), neuf (9)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-4-p1",
+      "question": "Vilken färg betyder ”rouge”?",
+      "answer": "Röd",
+      "oldExplanation": "Rouge betyder röd.",
+      "newExplanation": "Rouge betyder röd. Une pomme rouge är ett rött äpple; ordet rouge har samma form här oavsett genus."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-4-p4",
+      "question": "Vad betyder ”jaune”?",
+      "answer": "Gul",
+      "oldExplanation": "Jaune betyder gul.",
+      "newExplanation": "Jaune betyder gul. Un citron jaune är en gul citron. Adjektivet står här efter substantivet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-6-p10",
+      "question": "Vad betyder verbet ”lire”?",
+      "answer": "Läsa",
+      "oldExplanation": "Lire betyder läsa.",
+      "newExplanation": "Lire betyder läsa. Je lis un livre betyder Jag läser en bok; lis är formen med je."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "fr-6-p9",
+      "question": "Vad betyder verbet ”écouter”?",
+      "answer": "Lyssna",
+      "oldExplanation": "Écouter betyder lyssna.",
+      "newExplanation": "Écouter betyder lyssna på. J'écoute de la musique betyder Jag lyssnar på musik."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-1-4-0",
+      "question": "Vad betyder ”Bienvenue”?",
+      "answer": "Välkommen",
+      "oldExplanation": "Bienvenue betyder välkommen.",
+      "newExplanation": "Bienvenue betyder välkommen. Du kan säga Bienvenue à Paris!, alltså Välkommen till Paris!"
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-1-0",
+      "question": "Vad betyder ”seize”?",
+      "answer": "sexton",
+      "oldExplanation": "seize betyder sexton.",
+      "newExplanation": "Seize är talet 16. Repetera talföljden: quinze (15), seize (16), dix-sept (17)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-1-1-r46",
+      "question": "Hur skrivs talet 11 på franska?",
+      "answer": "onze",
+      "oldExplanation": "Onze är elva.",
+      "newExplanation": "Onze är talet 11. Repetera talföljden: dix (10), onze (11), douze (12)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-2-0",
+      "question": "Vad betyder ”dix-sept”?",
+      "answer": "sjutton",
+      "oldExplanation": "dix-sept betyder sjutton.",
+      "newExplanation": "Dix-sept är talet 17. Repetera talföljden: seize (16), dix-sept (17), dix-huit (18). Här bildas talet med dix (10) och sept (7)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-2-1-r46",
+      "question": "Vilket franskt tal är 12?",
+      "answer": "douze",
+      "oldExplanation": "Douze är tolv.",
+      "newExplanation": "Douze är talet 12. Repetera talföljden: onze (11), douze (12), treize (13)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-3-0",
+      "question": "Vad betyder ”dix-huit”?",
+      "answer": "arton",
+      "oldExplanation": "dix-huit betyder arton.",
+      "newExplanation": "Dix-huit är talet 18. Repetera talföljden: dix-sept (17), dix-huit (18), dix-neuf (19). Här bildas talet med dix (10) och huit (8)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-3-1-r46",
+      "question": "Vad betyder ”treize”?",
+      "answer": "Tretton",
+      "oldExplanation": "Treize är tretton.",
+      "newExplanation": "Treize är talet 13. Repetera talföljden: douze (12), treize (13), quatorze (14)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-4-0",
+      "question": "Vad betyder ”dix-neuf”?",
+      "answer": "nitton",
+      "oldExplanation": "dix-neuf betyder nitton.",
+      "newExplanation": "Dix-neuf är talet 19. Repetera talföljden: dix-huit (18), dix-neuf (19), vingt (20). Här bildas talet med dix (10) och neuf (9)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-4-1-r46",
+      "question": "Du ser priset 14 euro. Vilket är talet på franska?",
+      "answer": "quatorze",
+      "oldExplanation": "Quatorze betyder fjorton.",
+      "newExplanation": "Quatorze är talet 14. Repetera talföljden: treize (13), quatorze (14), quinze (15)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-5-0",
+      "question": "Vad betyder ”vingt”?",
+      "answer": "tjugo",
+      "oldExplanation": "vingt betyder tjugo.",
+      "newExplanation": "Vingt är talet 20. Repetera talföljden: dix-neuf (19), vingt (20), vingt-et-un (21)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "franska",
+      "grade": 6,
+      "id": "franska-extra-223-3-5-1-r46",
+      "question": "Hur skrivs talet 15 på franska?",
+      "answer": "quinze",
+      "oldExplanation": "Quinze betyder femton.",
+      "newExplanation": "Quinze är talet 15. Repetera talföljden: quatorze (14), quinze (15), seize (16)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-1-0",
+      "question": "Vad betyder ”sechzehn”?",
+      "answer": "sexton",
+      "oldExplanation": "sechzehn betyder sexton.",
+      "newExplanation": "Sechzehn är talet 16. Repetera talföljden: fünfzehn (15), sechzehn (16), siebzehn (17). Observera den förkortade stammen före -zehn."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-1-1-r46",
+      "question": "Hur skrivs talet 11 på tyska?",
+      "answer": "elf",
+      "oldExplanation": "Elf är elva.",
+      "newExplanation": "Elf är talet 11. Repetera talföljden: zehn (10), elf (11), zwölf (12)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-2-0",
+      "question": "Vad betyder ”siebzehn”?",
+      "answer": "sjutton",
+      "oldExplanation": "siebzehn betyder sjutton.",
+      "newExplanation": "Siebzehn är talet 17. Repetera talföljden: sechzehn (16), siebzehn (17), achtzehn (18). Observera den förkortade stammen före -zehn."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-2-1-r46",
+      "question": "Vilket tyskt tal är 12?",
+      "answer": "zwölf",
+      "oldExplanation": "Zwölf betyder tolv.",
+      "newExplanation": "Zwölf är talet 12. Repetera talföljden: elf (11), zwölf (12), dreizehn (13)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-3-0",
+      "question": "Vad betyder ”achtzehn”?",
+      "answer": "arton",
+      "oldExplanation": "achtzehn betyder arton.",
+      "newExplanation": "Achtzehn är talet 18. Repetera talföljden: siebzehn (17), achtzehn (18), neunzehn (19). Ändelsen -zehn visar att talet ligger mellan 13 och 19."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-3-1-r46",
+      "question": "Vad betyder ”dreizehn”?",
+      "answer": "Tretton",
+      "oldExplanation": "Dreizehn betyder tretton.",
+      "newExplanation": "Dreizehn är talet 13. Repetera talföljden: zwölf (12), dreizehn (13), vierzehn (14). Ändelsen -zehn visar att talet ligger mellan 13 och 19."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-4-0",
+      "question": "Vad betyder ”neunzehn”?",
+      "answer": "nitton",
+      "oldExplanation": "neunzehn betyder nitton.",
+      "newExplanation": "Neunzehn är talet 19. Repetera talföljden: achtzehn (18), neunzehn (19), zwanzig (20). Ändelsen -zehn visar att talet ligger mellan 13 och 19."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-4-1-r46",
+      "question": "Du ser priset 14 euro. Vilket är talet på tyska?",
+      "answer": "vierzehn",
+      "oldExplanation": "Vierzehn är fjorton.",
+      "newExplanation": "Vierzehn är talet 14. Repetera talföljden: dreizehn (13), vierzehn (14), fünfzehn (15). Ändelsen -zehn visar att talet ligger mellan 13 och 19."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-5-0",
+      "question": "Vad betyder ”zwanzig”?",
+      "answer": "tjugo",
+      "oldExplanation": "zwanzig betyder tjugo.",
+      "newExplanation": "Zwanzig är talet 20. Repetera talföljden: neunzehn (19), zwanzig (20), einundzwanzig (21)."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "tyska",
+      "grade": 5,
+      "id": "tyska-extra-223-3-5-1-r46",
+      "question": "Hur skrivs talet 15 på tyska?",
+      "answer": "fünfzehn",
+      "oldExplanation": "Fünfzehn betyder femton.",
+      "newExplanation": "Fünfzehn är talet 15. Repetera talföljden: vierzehn (14), fünfzehn (15), sechzehn (16). Ändelsen -zehn visar att talet ligger mellan 13 och 19."
     }
   ]
 }
