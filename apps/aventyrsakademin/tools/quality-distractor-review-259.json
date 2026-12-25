@@ -1,0 +1,856 @@
+{
+  "status": "reviewed draft; not yet active; new IDs require catalog and checkpoint migration; preserve old IDs and snapshots",
+  "edits": [
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 6,
+      "replaces": "svenska-16-p4",
+      "newId": "svenska-16-p4-r259",
+      "question": "Vad är syftet med att ange källor i en faktatext?",
+      "answer": "Att visa var uppgifterna kommer ifrån så de kan kontrolleras",
+      "oldOptions": [
+        "Att göra texten längre",
+        "Att visa var uppgifterna kommer ifrån så de kan kontrolleras",
+        "Att dölja författaren",
+        "Att göra åsikter till fakta"
+      ],
+      "options": [
+        "Att visa vilka ord som är svåra så de kan förklaras",
+        "Att visa var uppgifterna kommer ifrån så de kan kontrolleras",
+        "Att visa vilken del av texten som är tänkt som inledning",
+        "Att visa vilken personlig åsikt författaren vill övertyga om"
+      ],
+      "correctIndex": 1,
+      "explanation": "Källhänvisningar gör uppgifter möjliga att kontrollera."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 6,
+      "replaces": "svenska-30-p10",
+      "newId": "svenska-30-p10-r259",
+      "question": "En elev säger: ”Alla tycker att vi ska byta matsedel.” Vilken följdfråga hjälper gruppen att granska argumentet?",
+      "answer": "Hur vet vi att alla håller med, och har vi frågat olika elever?",
+      "oldOptions": [
+        "Hur vet vi att alla håller med, och har vi frågat olika elever?",
+        "Vad har du för skostorlek?",
+        "Var köpte du din penna?",
+        "Vilken färg har tavlan?"
+      ],
+      "options": [
+        "Hur vet vi att alla håller med, och har vi frågat olika elever?",
+        "Hur länge har vi haft den nuvarande matsedeln och när ändrades den?",
+        "Vilka maträtter skulle vi vilja lägga till på den nya matsedeln?",
+        "Hur skulle vi kunna presentera vårt förslag för skolans kök?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Följdfrågan undersöker om påståendet verkligen har stöd i vad eleverna tycker."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "engelska",
+      "grade": 5,
+      "replaces": "engelska-24-p7-r29",
+      "newId": "engelska-24-p7-r29-r259",
+      "question": "Which reply best answers “Why are you learning English?”",
+      "answer": "Because I want to talk to people in other countries.",
+      "oldOptions": [
+        "At half past three.",
+        "In the school library.",
+        "Because I want to talk to people in other countries.",
+        "Two books, please."
+      ],
+      "options": [
+        "I practise with my classmates every Tuesday afternoon.",
+        "I have studied English for about three years now.",
+        "Because I want to talk to people in other countries.",
+        "I usually work on my English in the school library."
+      ],
+      "correctIndex": 2,
+      "explanation": "Why frågar varför; because inleder ett skäl."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 3,
+      "replaces": "geografi-3-p5",
+      "newId": "geografi-3-p5-r259",
+      "question": "Vad är skillnaden mellan kartans titel och teckenförklaring?",
+      "answer": "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+      "oldOptions": [
+        "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+        "De betyder exakt samma sak",
+        "Titeln visar alltid skalan",
+        "Teckenförklaringen visar bara norr"
+      ],
+      "options": [
+        "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+        "Titeln visar symbolernas betydelse; teckenförklaringen visar kartans skala.",
+        "Titeln visar kartans väderstreck; teckenförklaringen visar vilket område den täcker.",
+        "Titeln visar kartans avstånd; teckenförklaringen visar vilka årtal den gäller."
+      ],
+      "correctIndex": 0,
+      "explanation": "Titel och teckenförklaring hjälper läsaren att tolka kartans innehåll."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 3,
+      "replaces": "geografi-23-p1",
+      "newId": "geografi-23-p1-r259",
+      "question": "Vad är skillnaden mellan väder och klimat?",
+      "answer": "Väder är kortsiktigt; klimat beskriver mönster över lång tid",
+      "oldOptions": [
+        "Väder är kortsiktigt; klimat beskriver mönster över lång tid",
+        "De betyder samma sak",
+        "Klimat ändras varje minut",
+        "Väder beskriver bara vind"
+      ],
+      "options": [
+        "Väder är kortsiktigt; klimat beskriver mönster över lång tid",
+        "Väder beskriver mönster över lång tid; klimat beskriver vad som händer just nu.",
+        "Väder beskriver enbart nederbörd; klimat beskriver enbart temperatur.",
+        "Väder gäller bara städer; klimat gäller bara stora hav och kontinenter."
+      ],
+      "correctIndex": 0,
+      "explanation": "Klimat bygger på vädermönster under lång tid."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 6,
+      "replaces": "geografi-6-p1",
+      "newId": "geografi-6-p1-r259",
+      "question": "Vad betyder ett samhälles sårbarhet inför en naturfara?",
+      "answer": "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+      "oldOptions": [
+        "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+        "Hur många kartor samhället äger",
+        "Hur långt landet är från ekvatorn",
+        "Hur många berg som finns"
+      ],
+      "options": [
+        "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+        "Hur sannolikt det är att själva naturfenomenet uppstår på en viss plats.",
+        "Hur stor den totala befolkningen är oberoende av var människorna bor.",
+        "Hur stark naturhändelsen blir oberoende av människors möjligheter att skydda sig."
+      ],
+      "correctIndex": 0,
+      "explanation": "Sårbarhet påverkas bland annat av byggnader, beredskap, ekonomi och människors möjligheter."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 6,
+      "replaces": "geografi-6-p4",
+      "newId": "geografi-6-p4-r259",
+      "question": "Vad är skillnaden mellan naturfara och katastrof?",
+      "answer": "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+      "oldOptions": [
+        "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+        "De betyder alltid exakt samma sak",
+        "En katastrof är alltid ofarlig",
+        "En naturfara kan aldrig förutses"
+      ],
+      "options": [
+        "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+        "En naturfara beskriver redan inträffade skador; en katastrof beskriver enbart risken för framtida skador.",
+        "En naturfara kan bara drabba obebodda områden; en katastrof kan bara drabba städer.",
+        "En naturfara är alltid långsam; en katastrof är alltid plötslig, oavsett vilka följder den får."
+      ],
+      "correctIndex": 0,
+      "explanation": "Konsekvenserna beror bland annat på exponering, sårbarhet och beredskap."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 6,
+      "replaces": "geografi-7-p2",
+      "newId": "geografi-7-p2-r259",
+      "question": "Vad innebär hållbar utveckling?",
+      "answer": "Att möta dagens behov utan att försämra framtida generationers möjligheter",
+      "oldOptions": [
+        "Att använda alla resurser snabbt",
+        "Att bara tänka på pengar",
+        "Att stoppa allt jordbruk",
+        "Att möta dagens behov utan att försämra framtida generationers möjligheter"
+      ],
+      "options": [
+        "Att prioritera dagens ekonomiska tillväxt utan att väga in miljöns framtida tillstånd.",
+        "Att bevara naturresurser genom att bortse från människors grundläggande behov.",
+        "Att lösa framtidens problem genom att skjuta upp dagens sociala och miljömässiga beslut.",
+        "Att möta dagens behov utan att försämra framtida generationers möjligheter"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hållbar utveckling tar hänsyn till miljö, samhälle och ekonomi."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 5,
+      "replaces": "geografi-13-p5",
+      "newId": "geografi-13-p5-r259",
+      "question": "Vad visar en tematisk karta?",
+      "answer": "Ett särskilt tema, till exempel nederbörd eller befolkning",
+      "oldOptions": [
+        "Endast nationsflaggor",
+        "Alla detaljer samtidigt",
+        "Ett särskilt tema, till exempel nederbörd eller befolkning",
+        "Bara vägar"
+      ],
+      "options": [
+        "Hur man hittar den kortaste vägen mellan två valfria adresser.",
+        "Hur kartbladet är tillverkat och vilket papper som använts.",
+        "Ett särskilt tema, till exempel nederbörd eller befolkning",
+        "Hur alla kartor i en kartbok är ordnade efter sidnummer."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tematiska kartor visar geografisk information om ett utvalt ämne."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 5,
+      "replaces": "historia-14-p5",
+      "newId": "historia-14-p5-r259",
+      "question": "Varför är det ofta svårt att förklara en stor historisk händelse med bara en orsak?",
+      "answer": "Historiska händelser påverkas ofta av flera samverkande faktorer",
+      "oldOptions": [
+        "Historiska händelser påverkas ofta av flera samverkande faktorer",
+        "Det finns aldrig orsaker",
+        "Alla källor visar samma sak",
+        "Händelser sker bara av slump"
+      ],
+      "options": [
+        "Historiska händelser påverkas ofta av flera samverkande faktorer",
+        "Den händelse som ligger närmast i tid är alltid den verkliga orsaken.",
+        "Den mest kända personens beslut är alltid tillräckligt för att förklara händelsen.",
+        "Den första bevarade källan ger alltid en fullständig förklaring."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ekonomi, politik, idéer och andra faktorer kan samverka."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 5,
+      "replaces": "historia-block-14-d4-r31",
+      "newId": "historia-block-14-d4-r31-r259",
+      "question": "En kyrkbok visar att en familj flyttade 1887. Vad behöver du mer för att förstå varför?",
+      "answer": "Källor som berättar om familjens omständigheter",
+      "oldOptions": [
+        "Bara samma årtal igen",
+        "Källor som berättar om familjens omständigheter",
+        "Ett modernt gatunamn",
+        "En karta utan datum"
+      ],
+      "options": [
+        "En annan kyrkbok som bara återger samma flyttdatum.",
+        "Källor som berättar om familjens omständigheter",
+        "En karta som enbart visar avståndet mellan de två orterna.",
+        "En lista över vilka veckodagar som inföll under året 1887."
+      ],
+      "correctIndex": 1,
+      "explanation": "Flyttdatum berättar när, men inte alltid varför."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 3,
+      "replaces": "historia-13-p1",
+      "newId": "historia-13-p1-r259",
+      "question": "Vad betyder generation?",
+      "answer": "En grupp människor födda ungefär under samma tidsperiod",
+      "oldOptions": [
+        "En grupp människor födda ungefär under samma tidsperiod",
+        "En sorts gammal byggnad",
+        "En handelsvara",
+        "En tidslinje över kungar"
+      ],
+      "options": [
+        "En grupp människor födda ungefär under samma tidsperiod",
+        "En grupp människor som bor på samma ort vid en viss tidpunkt.",
+        "En grupp människor som har samma yrke men kan vara olika gamla.",
+        "En grupp människor som går i samma förening oberoende av ålder."
+      ],
+      "correctIndex": 0,
+      "explanation": "En generation används ofta om människor som är ungefär jämnåriga eller tillhör samma led."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 3,
+      "replaces": "historia-22-p4",
+      "newId": "historia-22-p4-r259",
+      "question": "Vilka förändringar kan uppstå när ett samhälle producerar mer mat än det behöver direkt?",
+      "answer": "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+      "oldOptions": [
+        "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+        "Alla måste sluta samarbeta",
+        "Ingen behöver längre planera",
+        "Samhället försvinner"
+      ],
+      "options": [
+        "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+        "Fler människor måste sluta med hantverk eftersom all mat genast måste ätas upp.",
+        "Samhället måste alltid använda hela skörden till utsäde i stället för att byta varor.",
+        "Alla kan bara fortsätta med exakt samma arbetsuppgifter som tidigare."
+      ],
+      "correctIndex": 0,
+      "explanation": "Överskott kan stödja specialiserade yrken och handel, men utfallet varierade."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-16-p1",
+      "newId": "historia-16-p1-r259",
+      "question": "Vad var reformationen i Europa på 1500-talet?",
+      "answer": "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+      "oldOptions": [
+        "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+        "En uppfinning av ångmaskinen",
+        "En period utan några kyrkor",
+        "En ny typ av jordbruk"
+      ],
+      "options": [
+        "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+        "En politisk rörelse som införde allmän rösträtt i Europas stater.",
+        "En vetenskaplig rörelse som organiserade universitetens forskning i kemi.",
+        "En ekonomisk rörelse som industrialiserade Europas verkstäder på 1500-talet."
+      ],
+      "correctIndex": 0,
+      "explanation": "Reformationen förändrade kyrkan och ledde till att protestantiska kyrkor växte fram."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-17-p3",
+      "newId": "historia-17-p3-r259",
+      "question": "Vad var en viktig skillnad mellan ståndssamhälle och demokratiskt medborgarskap?",
+      "answer": "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+      "oldOptions": [
+        "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+        "Ståndssamhället hade allmän rösträtt",
+        "Demokrati innebär att bara adeln röstar",
+        "Det fanns ingen skillnad"
+      ],
+      "options": [
+        "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+        "Ståndssamhället gav alla lika politiska rättigheter, medan demokrati ger rättigheter enbart efter yrke.",
+        "Ståndssamhället byggde på val av stånd varje år, medan demokrati bygger på ärvda stånd.",
+        "Ståndssamhället och demokrati innebar att politiska rättigheter alltid bestämdes av familjens ställning."
+      ],
+      "correctIndex": 0,
+      "explanation": "Utvecklingen mot demokrati innebar bland annat kamp för bredare politiska rättigheter."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-18-p7",
+      "newId": "historia-18-p7-r259",
+      "question": "Varför spelar tidssamband roll när man bedömer en källa?",
+      "answer": "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+      "oldOptions": [
+        "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+        "En ny källa är alltid sann",
+        "En gammal källa är alltid värdelös",
+        "Datum behöver aldrig kontrolleras"
+      ],
+      "options": [
+        "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+        "En källa som skrevs först är alltid neutral och behöver inte granskas.",
+        "En källa som skrevs långt senare måste alltid ha bättre tillgång till förstahandsuppgifter.",
+        "En källa som ligger nära händelsen i tid kan aldrig vara beroende av andra personer."
+      ],
+      "correctIndex": 0,
+      "explanation": "Närhet i tid kan vara viktig, men gör inte en källa automatiskt tillförlitlig."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-19-p6",
+      "newId": "historia-19-p6-r259",
+      "question": "Vad innebär att en källa är beroende av en annan källa?",
+      "answer": "Den återger information från den andra i stället för att vara ett oberoende belägg",
+      "oldOptions": [
+        "Den återger information från den andra i stället för att vara ett oberoende belägg",
+        "Den är alltid äldre",
+        "Den är automatiskt mer trovärdig",
+        "Den saknar alltid datum"
+      ],
+      "options": [
+        "Den återger information från den andra i stället för att vara ett oberoende belägg",
+        "Den handlar om samma händelse men bygger på en självständig observation.",
+        "Den är skriven under samma år men av en person som inte kände den andra källan.",
+        "Den beskriver samma plats men en helt annan händelse än den andra källan."
+      ],
+      "correctIndex": 0,
+      "explanation": "Om flera texter bygger på samma ursprungskälla är de inte flera oberoende bekräftelser."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-1-p3",
+      "newId": "religion-1-p3-r259",
+      "question": "Vad är en tradition?",
+      "answer": "Något människor brukar göra och föra vidare",
+      "oldOptions": [
+        "Enbart en lag",
+        "Något människor brukar göra och föra vidare",
+        "En sorts väderkarta",
+        "En matematisk regel"
+      ],
+      "options": [
+        "Något som en person gör en enda gång utan att föra det vidare.",
+        "Något människor brukar göra och föra vidare",
+        "Något som måste bestämmas i lag innan en familj får göra det.",
+        "Något som människor alltid gör på exakt samma sätt i alla länder."
+      ],
+      "correctIndex": 1,
+      "explanation": "Traditioner kan föras vidare i familjer, grupper och samhällen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-2-p2-r32",
+      "newId": "religion-2-p2-r32-r259",
+      "question": "Vad är en gudstjänst?",
+      "answer": "En religiös samling där människor exempelvis ber eller sjunger",
+      "oldOptions": [
+        "En religiös samling där människor exempelvis ber eller sjunger",
+        "Enbart en fotbollstävling",
+        "Ett möte om väder",
+        "En skolrast"
+      ],
+      "options": [
+        "En religiös samling där människor exempelvis ber eller sjunger",
+        "En samling där elever redovisar en skoluppgift för sin klass.",
+        "En samling där en domare leder en match mellan två lag.",
+        "En samling där en förening röstar om vem som ska bli kassör."
+      ],
+      "correctIndex": 0,
+      "explanation": "Gudstjänster kan innehålla bland annat bön, musik och läsning."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-14-p1-r32",
+      "newId": "religion-14-p1-r32-r259",
+      "question": "Vad betyder ordet samvete?",
+      "answer": "Känslan eller tanken om vad som är rätt och fel",
+      "oldOptions": [
+        "En typ av skolbänk",
+        "Känslan eller tanken om vad som är rätt och fel",
+        "Bara en reglerad rast",
+        "Namnet på en högtid"
+      ],
+      "options": [
+        "Förmågan att komma ihåg viktiga datum från förr.",
+        "Känslan eller tanken om vad som är rätt och fel",
+        "Känslan av att vara trött efter att ha sprungit länge.",
+        "Förmågan att avgöra hur långt det är till en plats."
+      ],
+      "correctIndex": 1,
+      "explanation": "Samvetet kan hjälpa oss fundera över våra handlingar."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 5,
+      "replaces": "religion-6-p2",
+      "newId": "religion-6-p2-r259",
+      "question": "Vad menas med en livsåskådning?",
+      "answer": "Tankar om livet, människan och vad som är viktigt",
+      "oldOptions": [
+        "En sorts karta",
+        "Ett väderstreck",
+        "En matematisk formel",
+        "Tankar om livet, människan och vad som är viktigt"
+      ],
+      "options": [
+        "En lista över de regler som gäller på en viss skola.",
+        "En beskrivning av hur olika länder delar in sina årstider.",
+        "En samling fakta om hur kroppens olika organ fungerar.",
+        "Tankar om livet, människan och vad som är viktigt"
+      ],
+      "correctIndex": 3,
+      "explanation": "Livsåskådningar kan vara religiösa eller icke-religiösa."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 5,
+      "replaces": "religion-13-p1",
+      "newId": "religion-13-p1-r259",
+      "question": "Vad är ett etiskt dilemma?",
+      "answer": "Ett svårt val där viktiga värden står mot varandra",
+      "oldOptions": [
+        "Att välja favoritfärg",
+        "Ett svårt val där viktiga värden står mot varandra",
+        "Att läsa en karta",
+        "Att lösa 2 + 2"
+      ],
+      "options": [
+        "Ett val där båda alternativen har exakt samma konsekvenser för alla.",
+        "Ett svårt val där viktiga värden står mot varandra",
+        "Ett val där det bara gäller att räkna fram ett numeriskt svar.",
+        "Ett val där en regel redan avgör saken utan konflikt mellan värden."
+      ],
+      "correctIndex": 1,
+      "explanation": "Etiska dilemman kräver att man väger värden och konsekvenser."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 6,
+      "replaces": "religion-10-p2",
+      "newId": "religion-10-p2-r259",
+      "question": "En klasskamrat beskriver sin tro på ett sätt du inte känner igen. Vad är bäst?",
+      "answer": "Lyssna respektfullt och komma ihåg att människor inom samma religion kan tänka olika",
+      "oldOptions": [
+        "Lyssna respektfullt och komma ihåg att människor inom samma religion kan tänka olika",
+        "Säga att personen har fel direkt",
+        "Anta att alla andra tror likadant",
+        "Göra narr av personen"
+      ],
+      "options": [
+        "Lyssna respektfullt och komma ihåg att människor inom samma religion kan tänka olika",
+        "Utgå från att klasskamraten måste ha missförstått sin egen tro.",
+        "Avbryt och förklara att alla som tillhör religionen måste tycka likadant.",
+        "Undvik att lyssna eftersom bara det du tidigare lärt dig kan vara korrekt."
+      ],
+      "correctIndex": 0,
+      "explanation": "Det finns ofta stor variation i hur människor tolkar och praktiserar religion."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 3,
+      "replaces": "biology-repeatfix-g3-1",
+      "newId": "biology-repeatfix-g3-1-r259",
+      "question": "Vad visar en enkel näringskedja?",
+      "answer": "Hur energi förs vidare när organismer äter varandra",
+      "oldOptions": [
+        "Hur berg bildas",
+        "Hur vatten kokar",
+        "Hur månen rör sig",
+        "Hur energi förs vidare när organismer äter varandra"
+      ],
+      "options": [
+        "Hur olika djur är ordnade efter hur stora de är.",
+        "Hur vatten rör sig mellan hav, moln och land.",
+        "Hur olika växter är ordnade efter när de blommar.",
+        "Hur energi förs vidare när organismer äter varandra"
+      ],
+      "correctIndex": 3,
+      "explanation": "En näringskedja visar hur energi förs vidare mellan organismer."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 6,
+      "replaces": "bio6-v23-b6-q6",
+      "newId": "bio6-v23-b6-q6-r259",
+      "question": "Vad är antibiotikaresistens?",
+      "answer": "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+      "oldOptions": [
+        "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+        "När virus blir till svampar",
+        "När alla bakterier slutar dela sig",
+        "När kroppen blir resistent mot vatten"
+      ],
+      "options": [
+        "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+        "När en människas kropp vänjer sig vid antibiotika så att alla bakterier blir okänsliga.",
+        "När en bakterie förökar sig snabbt utan att dess känslighet för antibiotika ändras.",
+        "När ett antibiotikum förstörs i en förpackning innan det används."
+      ],
+      "correctIndex": 0,
+      "explanation": "Resistens gäller bakterier som inte längre påverkas tillräckligt av vissa antibiotika."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 5,
+      "replaces": "biologi-15-p10-r34",
+      "newId": "biologi-15-p10-r34-r259",
+      "question": "Vad betyder det att mat innehåller kostfiber?",
+      "answer": "Den innehåller ämnen som inte bryts ner helt av våra egna matsmältningsenzymer",
+      "oldOptions": [
+        "Den innehåller ämnen som inte bryts ner helt av våra egna matsmältningsenzymer",
+        "Den innehåller benvävnad",
+        "Den ger automatiskt alla vitaminer",
+        "Den består endast av vatten"
+      ],
+      "options": [
+        "Den innehåller ämnen som inte bryts ner helt av våra egna matsmältningsenzymer",
+        "Den innehåller ämnen som alltid bryts ned fullständigt till aminosyror i magsäcken.",
+        "Den innehåller endast fetter som snabbt tas upp från tunntarmen.",
+        "Den innehåller kolhydrater som alltid omvandlas helt till glukos av våra enzymer."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fibrer påverkar bland annat tarmens funktion och kan användas av vissa tarmbakterier."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 6,
+      "replaces": "fysik-20-p3-r35",
+      "newId": "fysik-20-p3-r35-r259",
+      "question": "Vad anger strömstyrkan i en krets?",
+      "answer": "Hur mycket elektrisk laddning som passerar per sekund",
+      "oldOptions": [
+        "Hur fort ljus färdas",
+        "Hur mycket elektrisk laddning som passerar per sekund",
+        "Hur stor lampan är",
+        "Hur varmt batteriet är"
+      ],
+      "options": [
+        "Hur mycket energi som överförs per elektrisk laddning i kretsen.",
+        "Hur mycket elektrisk laddning som passerar per sekund",
+        "Hur mycket elektrisk energi som omvandlas per sekund i kretsen.",
+        "Hur stort motstånd kretsen har mot en elektrisk ström."
+      ],
+      "correctIndex": 1,
+      "explanation": "Strömstyrka beskriver laddningsflöde och mäts i ampere."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 5,
+      "replaces": "kemi-8-p1-r36",
+      "newId": "kemi-8-p1-r36-r259",
+      "question": "Vad är en legering, till exempel brons?",
+      "answer": "Ett metalliskt material av minst två grundämnen",
+      "oldOptions": [
+        "Ett lager av papper",
+        "En typ av rent vatten",
+        "En ren gas",
+        "Ett metalliskt material av minst två grundämnen"
+      ],
+      "options": [
+        "Ett rent grundämne som alltid består av bara en sorts atomer.",
+        "Ett material där metallbitar ligger bredvid varandra utan att bilda ett gemensamt material.",
+        "Ett ämne som måste bestå av exakt två ickemetaller.",
+        "Ett metalliskt material av minst två grundämnen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Legeringar kan kombineras för att få önskade materialegenskaper."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 6,
+      "replaces": "kemi-19-p5-r36",
+      "newId": "kemi-19-p5-r36-r259",
+      "question": "Varför är växande träd en del av kolets kretslopp?",
+      "answer": "De kan ta upp koldioxid genom fotosyntesen och lagra kol i biomassa",
+      "oldOptions": [
+        "De tar bort jordens alla gaser",
+        "De kan ta upp koldioxid genom fotosyntesen och lagra kol i biomassa",
+        "De kan inte innehålla kol",
+        "De består enbart av vattenånga"
+      ],
+      "options": [
+        "De kan ta upp kvävgas genom fotosyntesen och omvandla den till kol.",
+        "De kan ta upp koldioxid genom fotosyntesen och lagra kol i biomassa",
+        "De kan omvandla syre från luften direkt till nya kolatomer i veden.",
+        "De kan ta upp vatten ur jorden och låta allt kol försvinna ur kretsloppet."
+      ],
+      "correctIndex": 1,
+      "explanation": "Fotosyntes bygger kolhaltiga ämnen från bland annat koldioxid."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "samhallskunskap",
+      "grade": 6,
+      "replaces": "samhallskunskap-21-p4-r33",
+      "newId": "samhallskunskap-21-p4-r33-r259",
+      "question": "Hur skiljer sig ett politiskt vallöfte från ett fattat beslut?",
+      "answer": "Ett löfte beskriver föreslagen politik, ett beslut har antagits enligt beslutsgången",
+      "oldOptions": [
+        "Ett beslut saknar alltid konsekvenser",
+        "Ett vallöfte är alltid en ny lag",
+        "Ett löfte beskriver föreslagen politik, ett beslut har antagits enligt beslutsgången",
+        "Ett löfte kan aldrig ändras"
+      ],
+      "options": [
+        "Ett löfte har redan blivit en bindande lag, medan ett beslut fortfarande bara är ett förslag.",
+        "Ett löfte antas alltid i riksdagen, medan ett beslut bara får fattas under en valkampanj.",
+        "Ett löfte beskriver föreslagen politik, ett beslut har antagits enligt beslutsgången",
+        "Ett löfte och ett beslut innebär båda att förslaget genast är genomfört i praktiken."
+      ],
+      "correctIndex": 2,
+      "explanation": "Politiska förslag måste behandlas innan de blir beslut."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "kemi",
+      "grade": 20,
+      "replaces": "adult-kemi-04-q01",
+      "newId": "adult-kemi-04-q01-r259",
+      "question": "Vad betecknar pH ungefär i en utspädd vattenlösning?",
+      "answer": "Negativa tiologaritmen av vätejonaktiviteten",
+      "oldOptions": [
+        "Protonmottagare",
+        "Negativa tiologaritmen av vätejonaktiviteten",
+        "Amfolyt",
+        "pH sjunker en enhet"
+      ],
+      "options": [
+        "Negativa tiologaritmen av hydroxidjonaktiviteten",
+        "Negativa tiologaritmen av vätejonaktiviteten",
+        "Tiologaritmen av förhållandet mellan vätejonaktivitet och hydroxidjonaktivitet",
+        "Negativa naturliga logaritmen av vätejonaktiviteten"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lägre pH betyder högre vätejonaktivitet."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "biologi",
+      "grade": 20,
+      "replaces": "adult-biologi-02-q02",
+      "newId": "adult-biologi-02-q02-r259",
+      "question": "Vad är genotyp?",
+      "answer": "En individs genetiska sammansättning vid ett eller flera loci",
+      "oldOptions": [
+        "En individs genetiska sammansättning vid ett eller flera loci",
+        "Mutation",
+        "RNA bildas med DNA som mall",
+        "Heterozygot"
+      ],
+      "options": [
+        "En individs genetiska sammansättning vid ett eller flera loci",
+        "En individs observerbara egenskaper till följd av gener och miljö",
+        "En populations fördelning av allelfrekvenser över flera generationer",
+        "En förändring i DNA-sekvensen vid ett eller flera loci"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fenotypen påverkas ofta också av miljön."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "biologi",
+      "grade": 20,
+      "replaces": "adult-biologi-06-q01",
+      "newId": "adult-biologi-06-q01-r259",
+      "question": "Vad skiljer bakterier från typiska eukaryota celler?",
+      "answer": "Bakterier saknar membranomsluten cellkärna",
+      "oldOptions": [
+        "Bakterier saknar membranomsluten cellkärna",
+        "Kapsel",
+        "Svampar",
+        "En värdcell"
+      ],
+      "options": [
+        "Bakterier saknar membranomsluten cellkärna",
+        "Bakterier saknar alltid ribosomer för att tillverka protein",
+        "Bakterier har alltid arvsmassa innesluten i mitokondrier",
+        "Bakterier har alltid flera membranomslutna cellkärnor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Deras DNA finns i cytoplasmans nukleoid."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "biologi",
+      "grade": 20,
+      "replaces": "adult-biologi-07-q11",
+      "newId": "adult-biologi-07-q11-r259",
+      "question": "Varför är fosfolipider amfifila?",
+      "answer": "De har både hydrofil och hydrofob del",
+      "oldOptions": [
+        "Klyvöppningar",
+        "Glykolys",
+        "De har både hydrofil och hydrofob del",
+        "ATP"
+      ],
+      "options": [
+        "De har två vattenlösliga delar och saknar opolära kedjor",
+        "De är helt opolära och saknar laddningsbara eller polära grupper",
+        "De har både hydrofil och hydrofob del",
+        "De består enbart av hydrofila sockergrupper utan lipidkedjor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Det möjliggör spontana membranstrukturer."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "biologi",
+      "grade": 20,
+      "replaces": "adult-biologi-08-q05",
+      "newId": "adult-biologi-08-q05-r259",
+      "question": "Vad är en confounder?",
+      "answer": "En bakomliggande faktor som kan förvränga sambandet",
+      "oldOptions": [
+        "Hypotes",
+        "Placebogrupp",
+        "Gelelektrofores",
+        "En bakomliggande faktor som kan förvränga sambandet"
+      ],
+      "options": [
+        "En mellanliggande faktor som ligger i orsakskedjan från exponering till utfall",
+        "En effektmodifierare som ändrar sambandet mellan exponering och utfall",
+        "Ett slumpmässigt mätfel som uppstår oberoende av både exponering och utfall",
+        "En bakomliggande faktor som kan förvränga sambandet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Den kan vara kopplad till både exponering och utfall."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "samhallskunskap",
+      "grade": 20,
+      "replaces": "adult-samhallskunskap-05-q01-a47",
+      "newId": "adult-samhallskunskap-05-q01-a47-r259",
+      "question": "Vilken skillnad finns mellan Europeiska rådet och Europeiska unionens råd?",
+      "answer": "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar",
+      "oldOptions": [
+        "Det senare är en europeisk domstol",
+        "Det förra beslutar om FN:s budget",
+        "Båda består av exakt samma personer",
+        "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar"
+      ],
+      "options": [
+        "Det förra samlar medlemsstaternas ministrar, det senare stats- och regeringscheferna",
+        "Det förra består av EU-domstolens domare, det senare av Europaparlamentets ledamöter",
+        "Det förra samlar EU-kommissionens ledamöter, det senare medlemsstaternas centralbankschefer",
+        "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar"
+      ],
+      "correctIndex": 3,
+      "explanation": "Organen har olika deltagare och uppgifter även om namnen liknar varandra."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "allmanbildning",
+      "grade": 20,
+      "replaces": "adult-allmanbildning-12-q08",
+      "newId": "adult-allmanbildning-12-q08-r259",
+      "question": "Vad är ett skjutmått främst avsett för?",
+      "answer": "Mätning av bland annat yttre, inre och djupmått",
+      "oldOptions": [
+        "Beläggning med zink",
+        "Fräsning",
+        "Svarvning",
+        "Mätning av bland annat yttre, inre och djupmått"
+      ],
+      "options": [
+        "Mätning av ytjämnhet och mikroskopiska repor på material",
+        "Mätning av vinkelavvikelser och vinkellägen hos plana ytor",
+        "Mätning av vridmoment och rotationskraft hos skruvförband",
+        "Mätning av bland annat yttre, inre och djupmått"
+      ],
+      "correctIndex": 3,
+      "explanation": "Verktyget har käftar och ofta en djupmätare."
+    }
+  ]
+}
