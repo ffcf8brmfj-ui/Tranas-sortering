@@ -99,5 +99,62 @@ async function audit(page,label,selector){
    console.log('Browser layouts passed:',width+'×'+height);
   }finally{await context.close()}
  }
+
+ // End-to-end recovery: a real child page completes a diagnosis before a
+ // delayed server snapshot arrives. All accounts and RPCs are synthetic.
+ const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block',hasTouch:true,isMobile:true});
+ const uid='11111111-1111-4111-8111-111111111111';
+ const fakeWalletSdk=String.raw`
+ window.supabase={createClient(){
+  const user={id:'11111111-1111-4111-8111-111111111111',is_anonymous:true},ok=data=>({data,error:null});
+  return {auth:{getSession:async()=>ok({session:{user}}),getUser:async()=>ok({user})},rpc:async(fn,args)=>{
+   if(fn==='aa_wallet_snapshot'){
+    while(!window.allowWalletSnapshot)await new Promise(r=>setTimeout(r,25));
+    const paid=Number(localStorage.getItem('mock-wallet-paid')||0);
+    return ok({role:'child',profiles:[{id:'33333333-3333-4333-8333-333333333333',local_key:'11',grade:5,earned:paid,available:paid,reserved:0,spent:0}],paired_at:new Date(Date.now()-86400000).toISOString()});
+   }
+   if(fn==='aa_claim_diagnostic'){
+    const n=Number(localStorage.getItem('mock-wallet-calls')||0);localStorage.setItem('mock-wallet-calls',String(n+1));localStorage.setItem('mock-wallet-proof',JSON.stringify(args));
+    if(localStorage.getItem('mock-wallet-paid'))return ok({status:'already_credited',correct:5,stars:0});
+    localStorage.setItem('mock-wallet-paid','5');return ok({status:'credited',correct:5,stars:5});
+   }
+   return {error:{code:'22023',message:'Unrelated synthetic RPC'}};
+  }};
+ }};
+`;
+ await context.addInitScript(({uid})=>{
+  localStorage.setItem('aventyrsakademin-wallet-auth-v1',JSON.stringify({user:{id:uid,is_anonymous:true}}));
+  window.allowWalletSnapshot=localStorage.getItem('mock-wallet-release')==='yes';
+ },{uid});
+ await context.route('**/*',route=>{
+  if(route.request().url().startsWith(origin+'/'))return route.continue();
+  if(route.request().url().startsWith('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@'))return route.fulfill({contentType:'text/javascript',body:fakeWalletSdk});
+  return route.abort();
+ });
+ const walletPage=await context.newPage();
+ try{
+  await walletPage.goto(origin+'/');await walletPage.locator('#answers .answer').first().waitFor();
+  await walletPage.evaluate(()=>{
+   data.active='11';data.subject='tyska';const p=progress();p.blockIndex=4;p.questionIndex=0;p.questionSet=null;
+   renderAll();showQuestion();p.questionIndex=6;showQuestion();startDiagnostic();
+  });
+  for(let i=0;i<5;i++){
+   const correct=await walletPage.evaluate(()=>currentQuestion.correctIndex);
+   await walletPage.locator('[data-diag="'+correct+'"]').click();await walletPage.locator('#next').click();
+  }
+  assert.match(await walletPage.locator('#question').textContent(),/Godkänt! 5\/5/);
+  assert.equal(await walletPage.evaluate(()=>localStorage.getItem('mock-wallet-calls')),null);
+  const learned=await walletPage.evaluate(()=>JSON.parse(localStorage.getItem('aventyrsakademin-block-v1')).profiles['11']);
+  await walletPage.evaluate(()=>{localStorage.setItem('mock-wallet-release','yes');window.allowWalletSnapshot=true;});
+  await walletPage.waitForFunction(()=>document.querySelector('#walletAmount')?.textContent==='⭐ 5');
+  const sent=await walletPage.evaluate(()=>JSON.parse(localStorage.getItem('mock-wallet-proof')));
+  assert.equal(sent.p_subject,'tyska');assert.equal(sent.p_checkpoint,'tyska-block-5');assert.equal(sent.p_revision,'2.46');assert.equal(sent.p_answers.length,5);
+  assert.deepEqual(await walletPage.evaluate(()=>JSON.parse(localStorage.getItem('aventyrsakademin-block-v1')).profiles['11']),learned);
+  await walletPage.reload();await walletPage.waitForFunction(()=>document.querySelector('#walletAmount')?.textContent==='⭐ 5');
+  await walletPage.evaluate(()=>wallet.sync());
+  assert.equal(await walletPage.evaluate(()=>localStorage.getItem('mock-wallet-calls')),'1');
+  console.log('Browser wallet recovery passed: delayed binding, actual German diagnosis, 5 confirmed stars, reload and retry, unchanged learning progress.');
+ }finally{await context.close()}
+
  }finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exitCode=1}).finally(()=>server.close());

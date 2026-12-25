@@ -16,7 +16,7 @@
 - wallet-recovery.cjs: 120 kontroller, samtliga 83 checkpoints, 12 ämnen, årskurs 3/5/6.
 - regression.cjs: verklig språkdiagnos i simulerad DOM; kvitto återhämtas från färdig sparad historik när initial bindning inte var klar.
 - supabase/tests/wallet-recovery-2551.sql: syntetiska profiler och enheter, 344 scenarier, 83 checkpoints med 3/5 avvisat, 4/5 ger fem stjärnor, retry ger noll, saldo samt avkopplad enhet, egen pairing-tid. Transaktionen rullas alltid tillbaka. Genomfört före och efter migrationen; efter migration: 344 godkända, pairing_time_tested=true. Inga verkliga resultat eller femstjärneposter skapades.
-- Fullständiga CI- och livekontroller krävs före publicering.
+- mobile-browser.cjs: extra verkligt Chromium-flöde med syntetiskt SDK, fördröjd kopplingsverifiering, godkänd tysk diagnos, 5 bekräftade stjärnor och ingen ombokning efter reload. Fullständiga CI- och livekontroller krävs före publicering.
 
 ## Verifiering hos användaren
 Öppna samma webapp på samma kopplade mobil, utan att nollställa eller koppla om. Version 2.55.1, tryck synka. Enbart verifierbara historiska svar från tiden efter just den enhetens koppling kan återhämtas. Kontrollera fem bokförda stjärnor och att omladdning inte ger dubbelbelöning. Om de inte dyker upp behövs ytterligare undersökning av verklig svarshistorik; gör inte om diagnosen eller radera data innan dess.
