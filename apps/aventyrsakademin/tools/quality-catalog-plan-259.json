@@ -1,0 +1,3931 @@
+{
+  "status": "Replacement plan, not deployed; all snapshots must remain valid",
+  "counts": {
+    "client": 140,
+    "family": 81,
+    "duel": 8,
+    "millionaireServer": 8
+  },
+  "rows": [
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-2-p8",
+      "newId": "matte-2-p8-r259",
+      "tier": 1,
+      "oldGroup": "407d9cb6646a3064",
+      "newGroup": "r259-04aaaf8f8700ab27",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Multiplikation betyder att lika stora grupper läggs ihop. Vilket begrepp menas?",
+      "oldAnswer": "multiplikation",
+      "oldOptions": [
+        "addition",
+        "multiplikation",
+        "division",
+        "subtraktion"
+      ],
+      "newPrompt": "Tre bord har fyra stolar var. Hur många stolar finns det sammanlagt?",
+      "newAnswer": "12",
+      "newOptions": [
+        "12",
+        "7",
+        "10",
+        "16"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-2-p9",
+      "newId": "matte-2-p9-r259",
+      "tier": 1,
+      "oldGroup": "00da7152d8261335",
+      "newGroup": "r259-53774ffa94ce1e48",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Multiplikation betyder att lika stora grupper läggs ihop.",
+      "oldAnswer": "multiplikation",
+      "oldOptions": [
+        "subtraktion",
+        "addition",
+        "division",
+        "multiplikation"
+      ],
+      "newPrompt": "Vilket uttryck betyder samma sak som 6 + 6 + 6 + 6?",
+      "newAnswer": "4 × 6",
+      "newOptions": [
+        "6 + 4",
+        "4 × 6",
+        "4 × 4",
+        "6 × 6"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-10-p6",
+      "newId": "matte-10-p6-r259",
+      "tier": 2,
+      "oldGroup": "b96925bc33506563",
+      "newGroup": "r259-70abed93bc27e9f1",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Ett tal som visar delar av en helhet kallas … Vilket begrepp menas?",
+      "oldAnswer": "bråk",
+      "oldOptions": [
+        "decimal",
+        "bråk",
+        "produkt",
+        "kvot"
+      ],
+      "newPrompt": "En kaka delas i åtta lika stora bitar. Två bitar äts upp. Hur stor del av kakan har ätits?",
+      "newAnswer": "2/8",
+      "newOptions": [
+        "2/8",
+        "6/8",
+        "2/6",
+        "8/2"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-10-p7",
+      "newId": "matte-10-p7-r259",
+      "tier": 2,
+      "oldGroup": "bb5bf2cf5abe59fa",
+      "newGroup": "r259-6185a77482fb7e1c",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Ett tal som visar delar av en helhet kallas …",
+      "oldAnswer": "bråk",
+      "oldOptions": [
+        "kvot",
+        "decimal",
+        "produkt",
+        "bråk"
+      ],
+      "newPrompt": "En chokladkaka delas i fyra lika stora delar. Du får hälften av kakan. Hur många delar får du?",
+      "newAnswer": "2",
+      "newOptions": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-11-p1",
+      "newId": "matte-11-p1-r259",
+      "tier": 2,
+      "oldGroup": "1c3ec64cd1b1ac03",
+      "newGroup": "r259-7c6fd1b49ecbee84",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Att ersätta ett tal med ett närliggande enklare tal kallas … Vilket begrepp menas?",
+      "oldAnswer": "avrundning",
+      "oldOptions": [
+        "multiplikation",
+        "avrundning",
+        "symmetri",
+        "division"
+      ],
+      "newPrompt": "Vilket tiotal ligger närmast 67?",
+      "newAnswer": "70",
+      "newOptions": [
+        "70",
+        "60",
+        "50",
+        "80"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-11-p2",
+      "newId": "matte-11-p2-r259",
+      "tier": 2,
+      "oldGroup": "214ebda0a83d76af",
+      "newGroup": "r259-1162df979d423caf",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Att ersätta ett tal med ett närliggande enklare tal kallas …",
+      "oldAnswer": "avrundning",
+      "oldOptions": [
+        "division",
+        "multiplikation",
+        "symmetri",
+        "avrundning"
+      ],
+      "newPrompt": "Du har 48 kr och vill uppskatta hur mycket pengar det är till närmaste tiotal. Vad blir det?",
+      "newAnswer": "50 kr",
+      "newOptions": [
+        "40 kr",
+        "50 kr",
+        "45 kr",
+        "60 kr"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-23-p10",
+      "newId": "matte-23-p10-r259",
+      "tier": 2,
+      "oldGroup": "1dd312bd6c41b8db",
+      "newGroup": "r259-18593776924ba016",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Enheten som ofta används för att mäta en vuxens massa är … Vilket begrepp menas?",
+      "oldAnswer": "kilogram",
+      "oldOptions": [
+        "meter",
+        "minut",
+        "liter",
+        "kilogram"
+      ],
+      "newPrompt": "En matkasse väger 3 kg och en annan 5 kg. Hur mycket väger de tillsammans?",
+      "newAnswer": "8 kg",
+      "newOptions": [
+        "8 kg",
+        "2 kg",
+        "15 kg",
+        "7 kg"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-23-p5",
+      "newId": "matte-23-p5-r259",
+      "tier": 2,
+      "oldGroup": "fb41fa16d6ac8a2c",
+      "newGroup": "r259-e9ad492045b44e55",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: En figur som kan delas i spegelbildslika delar har … Vilket begrepp menas?",
+      "oldAnswer": "symmetri",
+      "oldOptions": [
+        "volym",
+        "skala",
+        "omkrets",
+        "symmetri"
+      ],
+      "newPrompt": "En kvadrat viks längs en diagonal. Vad händer med de två halvorna?",
+      "newAnswer": "De passar exakt på varandra.",
+      "newOptions": [
+        "De passar exakt på varandra.",
+        "Den ena halvan blir större.",
+        "Båda halvorna blir cirklar.",
+        "Diagonalen delar inte kvadraten."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-23-p6",
+      "newId": "matte-23-p6-r259",
+      "tier": 2,
+      "oldGroup": "e194ed6d0d6d0c4f",
+      "newGroup": "r259-3ac9771e28ab0540",
+      "oldPrompt": "Vilket ämnesord beskriver följande? En figur som kan delas i spegelbildslika delar har …",
+      "oldAnswer": "symmetri",
+      "oldOptions": [
+        "volym",
+        "symmetri",
+        "skala",
+        "omkrets"
+      ],
+      "newPrompt": "Vilken bokstav har lodrät spegelsymmetri om den skrivs med raka linjer?",
+      "newAnswer": "A",
+      "newOptions": [
+        "F",
+        "A",
+        "L",
+        "R"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-24-p1",
+      "newId": "matte-24-p1-r259",
+      "tier": 2,
+      "oldGroup": "95abd12a03ac5a47",
+      "newGroup": "r259-28312284e7747b5b",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Enheten som ofta används för att mäta en vuxens massa är …",
+      "oldAnswer": "kilogram",
+      "oldOptions": [
+        "meter",
+        "kilogram",
+        "minut",
+        "liter"
+      ],
+      "newPrompt": "Vilken massa är mest rimlig för en full liter vatten utan behållaren?",
+      "newAnswer": "1 kg",
+      "newOptions": [
+        "10 kg",
+        "1 kg",
+        "100 kg",
+        "1 g"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-24-p5",
+      "newId": "matte-24-p5-r259",
+      "tier": 3,
+      "oldGroup": "92f5c5d9251fc194",
+      "newGroup": "r259-c39d56f39405065d",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: En ordnad uppställning av uppgifter i rader och kolumner är en … Vilket begrepp menas?",
+      "oldAnswer": "tabell",
+      "oldOptions": [
+        "tabell",
+        "bråk",
+        "skala",
+        "vinkel"
+      ],
+      "newPrompt": "I en tabell står måndag 5, tisdag 7 och onsdag 4 utlånade böcker. Vilken dag lånades flest böcker?",
+      "newAnswer": "Tisdag",
+      "newOptions": [
+        "Tisdag",
+        "Måndag",
+        "Onsdag",
+        "Alla lika"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-24-p6",
+      "newId": "matte-24-p6-r259",
+      "tier": 3,
+      "oldGroup": "3284b7f33e0d7d1b",
+      "newGroup": "r259-6c2dd4ef954724e3",
+      "oldPrompt": "Vilket ämnesord beskriver följande? En ordnad uppställning av uppgifter i rader och kolumner är en …",
+      "oldAnswer": "tabell",
+      "oldOptions": [
+        "vinkel",
+        "bråk",
+        "tabell",
+        "skala"
+      ],
+      "newPrompt": "En tabell visar 8 röda och 6 blå pennor. Hur många fler röda än blå pennor finns?",
+      "newAnswer": "2",
+      "newOptions": [
+        "14",
+        "2",
+        "6",
+        "8"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-38-p3",
+      "newId": "matte-38-p3-r259",
+      "tier": 3,
+      "oldGroup": "72017ce31638b7df",
+      "newGroup": "r259-1f110d12f0c15fee",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Division används för att dela lika stora delar. Vilket begrepp menas?",
+      "oldAnswer": "division",
+      "oldOptions": [
+        "division",
+        "omkrets",
+        "bråk",
+        "multiplikation"
+      ],
+      "newPrompt": "Tolv äpplen delas lika mellan fyra barn. Hur många får varje barn?",
+      "newAnswer": "3",
+      "newOptions": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-38-p4",
+      "newId": "matte-38-p4-r259",
+      "tier": 3,
+      "oldGroup": "bc84f2438998d9bb",
+      "newGroup": "r259-ded6794bd77f1f6f",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Division används för att dela lika stora delar.",
+      "oldAnswer": "division",
+      "oldOptions": [
+        "multiplikation",
+        "omkrets",
+        "division",
+        "bråk"
+      ],
+      "newPrompt": "Du har 18 pärlor och gör armband med sex pärlor i varje. Hur många armband räcker pärlorna till?",
+      "newAnswer": "3",
+      "newOptions": [
+        "6",
+        "3",
+        "9",
+        "12"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-41-p2",
+      "newId": "matte-41-p2-r259",
+      "tier": 4,
+      "oldGroup": "37f16134456c1c4f",
+      "newGroup": "r259-039c99156ac31617",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Omkrets är längden runt en figur. Vilket begrepp menas?",
+      "oldAnswer": "omkrets",
+      "oldOptions": [
+        "omkrets",
+        "volym",
+        "vinkel",
+        "area"
+      ],
+      "newPrompt": "En kvadrat har sidor som är 6 cm långa. Vad är omkretsen?",
+      "newAnswer": "24 cm",
+      "newOptions": [
+        "24 cm",
+        "12 cm",
+        "18 cm",
+        "36 cm"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-41-p3",
+      "newId": "matte-41-p3-r259",
+      "tier": 4,
+      "oldGroup": "e1b83827af43b563",
+      "newGroup": "r259-35d46738d72931b4",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Omkrets är längden runt en figur.",
+      "oldAnswer": "omkrets",
+      "oldOptions": [
+        "area",
+        "volym",
+        "omkrets",
+        "vinkel"
+      ],
+      "newPrompt": "En rektangel har sidorna 7 m och 3 m. Hur långt är det runt rektangeln?",
+      "newAnswer": "20 m",
+      "newOptions": [
+        "10 m",
+        "20 m",
+        "21 m",
+        "14 m"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-41-p7",
+      "newId": "matte-41-p7-r259",
+      "tier": 4,
+      "oldGroup": "cbd9cf94b112cc75",
+      "newGroup": "r259-7255628e00559cda",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Måttet mellan två strålar som möts kallas … Vilket begrepp menas?",
+      "oldAnswer": "vinkel",
+      "oldOptions": [
+        "vinkel",
+        "yta",
+        "bråk",
+        "sida"
+      ],
+      "newPrompt": "Vilken vinkel har hörnet på en vanlig rektangel?",
+      "newAnswer": "90°",
+      "newOptions": [
+        "90°",
+        "45°",
+        "180°",
+        "60°"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-41-p8",
+      "newId": "matte-41-p8-r259",
+      "tier": 4,
+      "oldGroup": "fc24d1a50fec300a",
+      "newGroup": "r259-736a4e9d726c4240",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Måttet mellan två strålar som möts kallas …",
+      "oldAnswer": "vinkel",
+      "oldOptions": [
+        "sida",
+        "yta",
+        "vinkel",
+        "bråk"
+      ],
+      "newPrompt": "En visare pekar rakt uppåt och en annan rakt åt höger. Vilken är den mindre vinkeln mellan dem?",
+      "newAnswer": "90°",
+      "newOptions": [
+        "45°",
+        "90°",
+        "180°",
+        "360°"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-42-p2",
+      "newId": "matte-42-p2-r259",
+      "tier": 4,
+      "oldGroup": "2c3b59ada54bda34",
+      "newGroup": "r259-989a05b44cd0cda4",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Enheten som passar för mängden mjölk i ett paket är … Vilket begrepp menas?",
+      "oldAnswer": "liter",
+      "oldOptions": [
+        "liter",
+        "centimeter",
+        "grad",
+        "kilogram"
+      ],
+      "newPrompt": "En flaska rymmer 1 liter. Du fyller tre sådana flaskor. Hur mycket vatten har du?",
+      "newAnswer": "3 liter",
+      "newOptions": [
+        "3 liter",
+        "1 liter",
+        "2 liter",
+        "6 liter"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "matte",
+      "oldId": "matte-42-p3",
+      "newId": "matte-42-p3-r259",
+      "tier": 4,
+      "oldGroup": "632bf8ccdb34d85b",
+      "newGroup": "r259-1e4070a155c3124c",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Enheten som passar för mängden mjölk i ett paket är …",
+      "oldAnswer": "liter",
+      "oldOptions": [
+        "kilogram",
+        "centimeter",
+        "liter",
+        "grad"
+      ],
+      "newPrompt": "Vilken mängd är störst?",
+      "newAnswer": "2 liter",
+      "newOptions": [
+        "15 deciliter",
+        "2 liter",
+        "10 deciliter",
+        "5 deciliter"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "svenska",
+      "oldId": "svenska-22-p3-r28",
+      "newId": "svenska-22-p3-r28-r259",
+      "tier": 5,
+      "oldGroup": "d9c5f752731cbba0",
+      "newGroup": "d9c5f752731cbba0",
+      "oldPrompt": "Vilken mening kan delas i två hela meningar utan att ändra innehållet?",
+      "oldAnswer": "Det snöar och vi tar på oss vinterkläder.",
+      "oldOptions": [
+        "Det snöar och vi tar på oss vinterkläder.",
+        "När det snöar",
+        "De varma kläderna",
+        "I den vita snön"
+      ],
+      "newPrompt": "Vilken mening kan delas i två hela meningar utan att ändra innehållet?",
+      "newAnswer": "Det snöar och vi tar på oss vinterkläder.",
+      "newOptions": [
+        "Det snöar och vi tar på oss vinterkläder.",
+        "När snön börjar falla över den lilla byn.",
+        "Med varma kläder på väg till skolan.",
+        "De stora snöflingorna på den vita marken."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "geografi",
+      "oldId": "geografi-3-p5",
+      "newId": "geografi-3-p5-r259",
+      "tier": 1,
+      "oldGroup": "ab366820447fc416",
+      "newGroup": "ab366820447fc416",
+      "oldPrompt": "Vad är skillnaden mellan kartans titel och teckenförklaring?",
+      "oldAnswer": "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+      "oldOptions": [
+        "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+        "De betyder exakt samma sak",
+        "Titeln visar alltid skalan",
+        "Teckenförklaringen visar bara norr"
+      ],
+      "newPrompt": "Vad är skillnaden mellan kartans titel och teckenförklaring?",
+      "newAnswer": "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+      "newOptions": [
+        "Titeln berättar vad kartan handlar om; teckenförklaringen visar symbolernas betydelse",
+        "Titeln visar symbolernas betydelse; teckenförklaringen visar kartans skala.",
+        "Titeln visar kartans väderstreck; teckenförklaringen visar vilket område den täcker.",
+        "Titeln visar kartans avstånd; teckenförklaringen visar vilka årtal den gäller."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "geografi",
+      "oldId": "geografi-23-p1",
+      "newId": "geografi-23-p1-r259",
+      "tier": 2,
+      "oldGroup": "348626081ed2afb3",
+      "newGroup": "348626081ed2afb3",
+      "oldPrompt": "Vad är skillnaden mellan väder och klimat?",
+      "oldAnswer": "Väder är kortsiktigt; klimat beskriver mönster över lång tid",
+      "oldOptions": [
+        "Väder är kortsiktigt; klimat beskriver mönster över lång tid",
+        "De betyder samma sak",
+        "Klimat ändras varje minut",
+        "Väder beskriver bara vind"
+      ],
+      "newPrompt": "Vad är skillnaden mellan väder och klimat?",
+      "newAnswer": "Väder är kortsiktigt; klimat beskriver mönster över lång tid",
+      "newOptions": [
+        "Väder är kortsiktigt; klimat beskriver mönster över lång tid",
+        "Väder beskriver mönster över lång tid; klimat beskriver vad som händer just nu.",
+        "Väder beskriver enbart nederbörd; klimat beskriver enbart temperatur.",
+        "Väder gäller bara städer; klimat gäller bara stora hav och kontinenter."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "geografi",
+      "oldId": "geografi-block-2-d2-r30",
+      "newId": "geografi-block-2-d2-r30-r259",
+      "tier": 3,
+      "oldGroup": "a1cddb0bcf2bbab2",
+      "newGroup": "a1cddb0bcf2bbab2",
+      "oldPrompt": "En kartpil pekar åt norr men kartan hålls upp och ned. Vad måste du göra?",
+      "oldAnswer": "Vända kartan så pilen stämmer med riktningen",
+      "oldOptions": [
+        "Rita om alla hus",
+        "Byta namn på norr",
+        "Ignorera pilen",
+        "Vända kartan så pilen stämmer med riktningen"
+      ],
+      "newPrompt": "En kartpil pekar åt norr men kartan hålls upp och ned. Vad måste du göra?",
+      "newAnswer": "Vända kartan så pilen stämmer med riktningen",
+      "newOptions": [
+        "Vända kartan så att pilen pekar mot söder",
+        "Hålla kartan så att närmaste väg alltid pekar uppåt",
+        "Vända kartan så att pilen pekar åt det håll du går",
+        "Vända kartan så pilen stämmer med riktningen"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "historia",
+      "oldId": "historia-13-p1",
+      "newId": "historia-13-p1-r259",
+      "tier": 1,
+      "oldGroup": "8f0b52c17dc42810",
+      "newGroup": "8f0b52c17dc42810",
+      "oldPrompt": "Vad betyder generation?",
+      "oldAnswer": "En grupp människor födda ungefär under samma tidsperiod",
+      "oldOptions": [
+        "En grupp människor födda ungefär under samma tidsperiod",
+        "En sorts gammal byggnad",
+        "En handelsvara",
+        "En tidslinje över kungar"
+      ],
+      "newPrompt": "Vad betyder generation?",
+      "newAnswer": "En grupp människor födda ungefär under samma tidsperiod",
+      "newOptions": [
+        "En grupp människor födda ungefär under samma tidsperiod",
+        "En grupp människor som bor på samma ort vid en viss tidpunkt.",
+        "En grupp människor som har samma yrke men kan vara olika gamla.",
+        "En grupp människor som går i samma förening oberoende av ålder."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "historia",
+      "oldId": "historia-22-p2-r31",
+      "newId": "historia-22-p2-r31-r259",
+      "tier": 2,
+      "oldGroup": "c0be31d89f7c6a75",
+      "newGroup": "c0be31d89f7c6a75",
+      "oldPrompt": "Vilken uppgift kunde en bonde utföra på våren före moderna traktorer?",
+      "oldAnswer": "Så frön och plöja med hjälp av djur eller handredskap",
+      "oldOptions": [
+        "Programmera en robot",
+        "Sälja tågbiljetter",
+        "Tillverka mobiltelefoner",
+        "Så frön och plöja med hjälp av djur eller handredskap"
+      ],
+      "newPrompt": "Vilken uppgift kunde en bonde utföra på våren före moderna traktorer?",
+      "newAnswer": "Så frön och plöja med hjälp av djur eller handredskap",
+      "newOptions": [
+        "Skörda trädens mogna äpplen och lägga dem i vinterförråd",
+        "Tröska hela årets mogna säd och packa den i säckar",
+        "Bärga årets mogna råg från åkern inför vinterförvaringen",
+        "Så frön och plöja med hjälp av djur eller handredskap"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "historia",
+      "oldId": "historia-22-p4",
+      "newId": "historia-22-p4-r259",
+      "tier": 2,
+      "oldGroup": "60b7596d26e73081",
+      "newGroup": "60b7596d26e73081",
+      "oldPrompt": "Vilka förändringar kan uppstå när ett samhälle producerar mer mat än det behöver direkt?",
+      "oldAnswer": "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+      "oldOptions": [
+        "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+        "Alla måste sluta samarbeta",
+        "Ingen behöver längre planera",
+        "Samhället försvinner"
+      ],
+      "newPrompt": "Vilka förändringar kan uppstå när ett samhälle producerar mer mat än det behöver direkt?",
+      "newAnswer": "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+      "newOptions": [
+        "Vissa människor kan arbeta med andra uppgifter och utbyte kan öka",
+        "Fler människor måste sluta med hantverk eftersom all mat genast måste ätas upp.",
+        "Samhället måste alltid använda hela skörden till utsäde i stället för att byta varor.",
+        "Alla kan bara fortsätta med exakt samma arbetsuppgifter som tidigare."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "historia",
+      "oldId": "historia-24-p2-r31",
+      "newId": "historia-24-p2-r31-r259",
+      "tier": 3,
+      "oldGroup": "8909ba807e596a05",
+      "newGroup": "8909ba807e596a05",
+      "oldPrompt": "Varför kunde vikingatidens båtar användas både på hav och i vissa floder?",
+      "oldAnswer": "Många var byggda för att kunna färdas även på grunt vatten",
+      "oldOptions": [
+        "De hade moderna motorer",
+        "De flög över vattnet",
+        "De behövde järnvägsspår",
+        "Många var byggda för att kunna färdas även på grunt vatten"
+      ],
+      "newPrompt": "Varför kunde vikingatidens båtar användas både på hav och i vissa floder?",
+      "newAnswer": "Många var byggda för att kunna färdas även på grunt vatten",
+      "newOptions": [
+        "Många hade djup köl som krävde djupa vatten hela vägen",
+        "Många behövde hamnar längs varje flod för att kunna flyta",
+        "Många var byggda för att enbart kunna segla på öppet hav",
+        "Många var byggda för att kunna färdas även på grunt vatten"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-2-p2-r32",
+      "newId": "religion-2-p2-r32-r259",
+      "tier": 1,
+      "oldGroup": "370e9fc97bbcf694",
+      "newGroup": "370e9fc97bbcf694",
+      "oldPrompt": "Vad är en gudstjänst?",
+      "oldAnswer": "En religiös samling där människor exempelvis ber eller sjunger",
+      "oldOptions": [
+        "En religiös samling där människor exempelvis ber eller sjunger",
+        "Enbart en fotbollstävling",
+        "Ett möte om väder",
+        "En skolrast"
+      ],
+      "newPrompt": "Vad är en gudstjänst?",
+      "newAnswer": "En religiös samling där människor exempelvis ber eller sjunger",
+      "newOptions": [
+        "En religiös samling där människor exempelvis ber eller sjunger",
+        "En samling där elever redovisar en skoluppgift för sin klass.",
+        "En samling där en domare leder en match mellan två lag.",
+        "En samling där en förening röstar om vem som ska bli kassör."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-14-p1-r32",
+      "newId": "religion-14-p1-r32-r259",
+      "tier": 1,
+      "oldGroup": "8c9647d33d2a5d36",
+      "newGroup": "8c9647d33d2a5d36",
+      "oldPrompt": "Vad betyder ordet samvete?",
+      "oldAnswer": "Känslan eller tanken om vad som är rätt och fel",
+      "oldOptions": [
+        "En typ av skolbänk",
+        "Känslan eller tanken om vad som är rätt och fel",
+        "Bara en reglerad rast",
+        "Namnet på en högtid"
+      ],
+      "newPrompt": "Vad betyder ordet samvete?",
+      "newAnswer": "Känslan eller tanken om vad som är rätt och fel",
+      "newOptions": [
+        "Förmågan att komma ihåg viktiga datum från förr.",
+        "Känslan eller tanken om vad som är rätt och fel",
+        "Känslan av att vara trött efter att ha sprungit länge.",
+        "Förmågan att avgöra hur långt det är till en plats."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-15-p4-r32",
+      "newId": "religion-15-p4-r32-r259",
+      "tier": 2,
+      "oldGroup": "59285d54c132941c",
+      "newGroup": "59285d54c132941c",
+      "oldPrompt": "Vad symboliserar vattnet ofta vid ett kristet dop?",
+      "oldAnswer": "En början och tillhörighet till den kristna gemenskapen",
+      "oldOptions": [
+        "Att vinna ett lopp",
+        "Att mäta havets djup",
+        "En början och tillhörighet till den kristna gemenskapen",
+        "Att skörda spannmål"
+      ],
+      "newPrompt": "Vad symboliserar vattnet ofta vid ett kristet dop?",
+      "newAnswer": "En början och tillhörighet till den kristna gemenskapen",
+      "newOptions": [
+        "Att personen har blivit utsedd att leda alla gudstjänster",
+        "Att personen automatiskt har fått en ny namnteckning",
+        "En början och tillhörighet till den kristna gemenskapen",
+        "Att personen lovar att aldrig mer besöka en annan kyrkobyggnad"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-25-p7",
+      "newId": "religion-25-p7-r259",
+      "tier": 2,
+      "oldGroup": "fca2c91d55a1b354",
+      "newGroup": "fca2c91d55a1b354",
+      "oldPrompt": "Vilket påstående om muslimer är mest korrekt?",
+      "oldAnswer": "Muslimer har olika traditioner och sätt att praktisera sin tro",
+      "oldOptions": [
+        "Alla lever exakt likadant",
+        "Ingen muslim ber",
+        "Alla bor i samma land",
+        "Muslimer har olika traditioner och sätt att praktisera sin tro"
+      ],
+      "newPrompt": "Vilket påstående om muslimer är mest korrekt?",
+      "newAnswer": "Muslimer har olika traditioner och sätt att praktisera sin tro",
+      "newOptions": [
+        "Muslimer över hela världen firar alla högtider på exakt samma sätt",
+        "Muslimer i alla länder använder samma språk i alla vardagssamtal",
+        "Muslimer måste tillhöra samma religiösa inriktning över hela världen",
+        "Muslimer har olika traditioner och sätt att praktisera sin tro"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-1-p1",
+      "newId": "religion-1-p1-r259",
+      "tier": 3,
+      "oldGroup": "cd56b251fd9666a6",
+      "newGroup": "cd56b251fd9666a6",
+      "oldPrompt": "Vad kan en religiös högtid vara?",
+      "oldAnswer": "En särskild dag som firas inom en religion",
+      "oldOptions": [
+        "En karta över vägar",
+        "En sorts väder",
+        "En matematisk regel",
+        "En särskild dag som firas inom en religion"
+      ],
+      "newPrompt": "Vad kan en religiös högtid vara?",
+      "newAnswer": "En särskild dag som firas inom en religion",
+      "newOptions": [
+        "En vanlig skoldag med den vanliga undervisningen",
+        "En regel om hur man räknar tiden i en kalender",
+        "En dag som bara betecknar början på en ny månad",
+        "En särskild dag som firas inom en religion"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-1-p3",
+      "newId": "religion-1-p3-r259",
+      "tier": 3,
+      "oldGroup": "94c13cf1b626c171",
+      "newGroup": "94c13cf1b626c171",
+      "oldPrompt": "Vad är en tradition?",
+      "oldAnswer": "Något människor brukar göra och föra vidare",
+      "oldOptions": [
+        "Enbart en lag",
+        "Något människor brukar göra och föra vidare",
+        "En sorts väderkarta",
+        "En matematisk regel"
+      ],
+      "newPrompt": "Vad är en tradition?",
+      "newAnswer": "Något människor brukar göra och föra vidare",
+      "newOptions": [
+        "Något som en person gör en enda gång utan att föra det vidare.",
+        "Något människor brukar göra och föra vidare",
+        "Något som måste bestämmas i lag innan en familj får göra det.",
+        "Något som människor alltid gör på exakt samma sätt i alla länder."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-4-p6-r32",
+      "newId": "religion-4-p6-r32-r259",
+      "tier": 3,
+      "oldGroup": "849d6d049495bcf6",
+      "newGroup": "849d6d049495bcf6",
+      "oldPrompt": "Vad är en myt i religionskunskap?",
+      "oldAnswer": "En traditionell berättelse om exempelvis gudar eller världens ursprung",
+      "oldOptions": [
+        "En traditionell berättelse om exempelvis gudar eller världens ursprung",
+        "En vanlig inköpslista",
+        "Enbart en tidningsannons",
+        "Ett räknesätt"
+      ],
+      "newPrompt": "Vad är en myt i religionskunskap?",
+      "newAnswer": "En traditionell berättelse om exempelvis gudar eller världens ursprung",
+      "newOptions": [
+        "En traditionell berättelse om exempelvis gudar eller världens ursprung",
+        "En lista över historiska datum som inte berättar något om deras innebörd",
+        "En instruktion som enbart visar hur en viss byggnad ska konstrueras",
+        "En tabell över vilka dagar som har flest timmar med solljus"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-5-p5-r32",
+      "newId": "religion-5-p5-r32-r259",
+      "tier": 3,
+      "oldGroup": "cd9f3ac3c4d21dd4",
+      "newGroup": "cd9f3ac3c4d21dd4",
+      "oldPrompt": "Vad är en noaidi eller nåjd i äldre samiska traditioner?",
+      "oldAnswer": "En person med en särskild religiös roll",
+      "oldOptions": [
+        "En sorts byggnad",
+        "En person med en särskild religiös roll",
+        "En högtidsmåltid",
+        "Ett årstidstecken"
+      ],
+      "newPrompt": "Vad är en noaidi eller nåjd i äldre samiska traditioner?",
+      "newAnswer": "En person med en särskild religiös roll",
+      "newOptions": [
+        "En grupp släktingar som samlas vid ett gemensamt fiske",
+        "En person med en särskild religiös roll",
+        "En särskild sorts redskap som används för att sy kläder",
+        "En benämning på ett område där en familj bor"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "religion",
+      "oldId": "religion-15-p6-r32",
+      "newId": "religion-15-p6-r32-r259",
+      "tier": 4,
+      "oldGroup": "1a1f0a000d7e264e",
+      "newGroup": "1a1f0a000d7e264e",
+      "oldPrompt": "Vad är en liknelse när Jesus berättar en sådan?",
+      "oldAnswer": "En kort berättelse som hjälper lyssnaren förstå ett budskap",
+      "oldOptions": [
+        "En exakt karta",
+        "En kort berättelse som hjälper lyssnaren förstå ett budskap",
+        "En lista över kungar",
+        "En sång utan ord"
+      ],
+      "newPrompt": "Vad är en liknelse när Jesus berättar en sådan?",
+      "newAnswer": "En kort berättelse som hjälper lyssnaren förstå ett budskap",
+      "newOptions": [
+        "En uppräkning av alla orter Jesus besökte under sina resor",
+        "En kort berättelse som hjälper lyssnaren förstå ett budskap",
+        "En instruktion för att mäta längden på en väg mellan två städer",
+        "En lista över namn utan någon berättelse eller lärdom"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "biologi",
+      "oldId": "biology-repeatfix-g3-1",
+      "newId": "biology-repeatfix-g3-1-r259",
+      "tier": 1,
+      "oldGroup": "c4b6c04dfbad911b",
+      "newGroup": "c4b6c04dfbad911b",
+      "oldPrompt": "Vad visar en enkel näringskedja?",
+      "oldAnswer": "Hur energi förs vidare när organismer äter varandra",
+      "oldOptions": [
+        "Hur berg bildas",
+        "Hur vatten kokar",
+        "Hur månen rör sig",
+        "Hur energi förs vidare när organismer äter varandra"
+      ],
+      "newPrompt": "Vad visar en enkel näringskedja?",
+      "newAnswer": "Hur energi förs vidare när organismer äter varandra",
+      "newOptions": [
+        "Hur olika djur är ordnade efter hur stora de är.",
+        "Hur vatten rör sig mellan hav, moln och land.",
+        "Hur olika växter är ordnade efter när de blommar.",
+        "Hur energi förs vidare när organismer äter varandra"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "fysik",
+      "oldId": "fysik-21-r35-extra-11",
+      "newId": "fysik-21-r35-extra-11-r259",
+      "tier": 5,
+      "oldGroup": "63f7cc2ecb2b693c",
+      "newGroup": "63f7cc2ecb2b693c",
+      "oldPrompt": "Vilken slutsats passar när ett träblock flyter men en lika stor järnbit sjunker?",
+      "oldAnswer": "Materialets egenskaper spelar roll för om föremålet flyter",
+      "oldOptions": [
+        "Storlek ensam avgör alltid",
+        "Materialets egenskaper spelar roll för om föremålet flyter",
+        "Trä har ingen vikt",
+        "Vattnet drar bara i järn"
+      ],
+      "newPrompt": "Vilken slutsats passar när ett träblock flyter men en lika stor järnbit sjunker?",
+      "newAnswer": "Materialets egenskaper spelar roll för om föremålet flyter",
+      "newOptions": [
+        "Materialets färg bestämmer alltid om föremålet sjunker eller flyter",
+        "Materialets egenskaper spelar roll för om föremålet flyter",
+        "Föremålets volym ensam avgör om föremålet sjunker eller flyter",
+        "Vattnet påverkar bara metaller och ger ingen lyftkraft åt trä"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "fysik",
+      "oldId": "fysik-21-r35-extra-9",
+      "newId": "fysik-21-r35-extra-9-r259",
+      "tier": 5,
+      "oldGroup": "a4d5c2741f1281c8",
+      "newGroup": "a4d5c2741f1281c8",
+      "oldPrompt": "Hur tar du reda på om en metallbricka är magnetisk?",
+      "oldAnswer": "Håll en magnet nära och observera om den dras dit",
+      "oldOptions": [
+        "Se om den är blank",
+        "Håll en magnet nära och observera om den dras dit",
+        "Mät brickans bredd",
+        "Känn om den är kall"
+      ],
+      "newPrompt": "Hur tar du reda på om en metallbricka är magnetisk?",
+      "newAnswer": "Håll en magnet nära och observera om den dras dit",
+      "newOptions": [
+        "Håll en linjal nära och se om brickans längd förändras",
+        "Håll en magnet nära och observera om den dras dit",
+        "Håll en lampa nära och se om brickan reflekterar ljuset",
+        "Håll brickan bredvid en träbit och jämför deras färger"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "fysik",
+      "oldId": "fysik-22-r35-extra-10",
+      "newId": "fysik-22-r35-extra-10-r259",
+      "tier": 5,
+      "oldGroup": "0db056c4ce43751b",
+      "newGroup": "0db056c4ce43751b",
+      "oldPrompt": "Vilket slags el är lämpligt när barn provar en enkel lampkrets med en vuxen?",
+      "oldAnswer": "En lågspänningskrets med batteri avsedd för försök",
+      "oldOptions": [
+        "En lågspänningskrets med batteri avsedd för försök",
+        "Ett vägguttag",
+        "En skadad elkabel",
+        "En öppnad nätadapter"
+      ],
+      "newPrompt": "Vilket slags el är lämpligt när barn provar en enkel lampkrets med en vuxen?",
+      "newAnswer": "En lågspänningskrets med batteri avsedd för försök",
+      "newOptions": [
+        "En lågspänningskrets med batteri avsedd för försök",
+        "En strömlös modellkrets för att enbart visa symbolerna",
+        "En bild av en lampkrets som inte innehåller någon strömkälla",
+        "En leksakslampa utan tillgång till någon strömkälla"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "kemi",
+      "oldId": "kemi-4-p2-r36",
+      "newId": "kemi-4-p2-r36-r259",
+      "tier": 1,
+      "oldGroup": "a6f9230536e7a479",
+      "newGroup": "a6f9230536e7a479",
+      "oldPrompt": "Vad gör du först om du vill veta om ett material flyter?",
+      "oldAnswer": "Formulera vad du vill undersöka och observera materialet i vatten med en vuxen",
+      "oldOptions": [
+        "Skriv ett resultat utan att testa",
+        "Formulera vad du vill undersöka och observera materialet i vatten med en vuxen",
+        "Bestäm att alla saker flyter",
+        "Mät materialets färg med en linjal"
+      ],
+      "newPrompt": "Vad gör du först om du vill veta om ett material flyter?",
+      "newAnswer": "Formulera vad du vill undersöka och observera materialet i vatten med en vuxen",
+      "newOptions": [
+        "Bestämma i förväg att alla material flyter och sedan skriva det som resultat",
+        "Formulera vad du vill undersöka och observera materialet i vatten med en vuxen",
+        "Jämföra materialens färg och anta att föremål med lika färg flyter på samma sätt",
+        "Mäta materialets längd och bestämma att längre föremål alltid flyter på vatten"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "kemi",
+      "oldId": "kemi-13-p2-r36",
+      "newId": "kemi-13-p2-r36-r259",
+      "tier": 2,
+      "oldGroup": "f7b180b6640c5482",
+      "newGroup": "f7b180b6640c5482",
+      "oldPrompt": "Vilket material behöver man bearbeta för att framställa en järnprodukt?",
+      "oldAnswer": "Järnhaltig malm eller återvunnet järn",
+      "oldOptions": [
+        "Järnhaltig malm eller återvunnet järn",
+        "Vattenånga",
+        "Rent sandpapper",
+        "Torrt bröd"
+      ],
+      "newPrompt": "Vilket material behöver man bearbeta för att framställa en järnprodukt?",
+      "newAnswer": "Järnhaltig malm eller återvunnet järn",
+      "newOptions": [
+        "Järnhaltig malm eller återvunnet järn",
+        "Kopparhaltig malm eller återvunnen ren koppar",
+        "Aluminiumhaltig malm eller återvunnet rent aluminium",
+        "Zinkhaltig malm eller återvunnen ren zink"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "kemi",
+      "oldId": "kemi-14-p8-r36",
+      "newId": "kemi-14-p8-r36-r259",
+      "tier": 5,
+      "oldGroup": "1032073f5cbda196",
+      "newGroup": "1032073f5cbda196",
+      "oldPrompt": "Vilket material passar ofta som botten på en lätt engångspapperspåse?",
+      "oldAnswer": "Stadigt papper anpassat för belastningen",
+      "oldOptions": [
+        "Lös jord",
+        "Stadigt papper anpassat för belastningen",
+        "Torrt salt",
+        "Vattenånga"
+      ],
+      "newPrompt": "Vilket material passar ofta som botten på en lätt engångspapperspåse?",
+      "newAnswer": "Stadigt papper anpassat för belastningen",
+      "newOptions": [
+        "Tunt silkespapper som lätt går sönder vid belastning",
+        "Stadigt papper anpassat för belastningen",
+        "Löst pappersdamm som inte håller ihop vid belastning",
+        "Mjukt papper som redan har rivits i små lösa bitar"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 3,
+      "subject": "samhallskunskap",
+      "oldId": "samhällskunskap-1-p10",
+      "newId": "samhällskunskap-1-p10-r259",
+      "tier": 3,
+      "oldGroup": "6358082eab5563ea",
+      "newGroup": "6358082eab5563ea",
+      "oldPrompt": "Vad bör den som leder klassrådet göra när två elever vill tala?",
+      "oldAnswer": "Ge båda möjlighet att tala i tur och ordning",
+      "oldOptions": [
+        "Bara välja sin vän",
+        "Rösta åt dem",
+        "Ge båda möjlighet att tala i tur och ordning",
+        "Avbryta båda direkt"
+      ],
+      "newPrompt": "Vad bör den som leder klassrådet göra när två elever vill tala?",
+      "newAnswer": "Ge båda möjlighet att tala i tur och ordning",
+      "newOptions": [
+        "Ge den som pratar högst hela tiden resten av ordet",
+        "Ge bara en av eleverna ordet eftersom två bad om det",
+        "Ge båda möjlighet att tala i tur och ordning",
+        "Låta båda prata samtidigt även om ingen hör vad de säger"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-2-p-8",
+      "newId": "matte-g5-mirror-2-p-8-r259",
+      "tier": 1,
+      "oldGroup": "407d9cb6646a3064",
+      "newGroup": "r259-04aaaf8f8700ab27",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Multiplikation betyder att lika stora grupper läggs ihop. Vilket begrepp menas?",
+      "oldAnswer": "multiplikation",
+      "oldOptions": [
+        "addition",
+        "multiplikation",
+        "division",
+        "subtraktion"
+      ],
+      "newPrompt": "Tre bord har fyra stolar var. Hur många stolar finns det sammanlagt?",
+      "newAnswer": "12",
+      "newOptions": [
+        "7",
+        "10",
+        "12",
+        "16"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-2-p-9",
+      "newId": "matte-g5-mirror-2-p-9-r259",
+      "tier": 1,
+      "oldGroup": "00da7152d8261335",
+      "newGroup": "r259-53774ffa94ce1e48",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Multiplikation betyder att lika stora grupper läggs ihop.",
+      "oldAnswer": "multiplikation",
+      "oldOptions": [
+        "subtraktion",
+        "addition",
+        "division",
+        "multiplikation"
+      ],
+      "newPrompt": "Vilket uttryck betyder samma sak som 6 + 6 + 6 + 6?",
+      "newAnswer": "4 × 6",
+      "newOptions": [
+        "6 + 4",
+        "4 × 4",
+        "6 × 6",
+        "4 × 6"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-10-p-6",
+      "newId": "matte-g5-mirror-10-p-6-r259",
+      "tier": 2,
+      "oldGroup": "b96925bc33506563",
+      "newGroup": "r259-70abed93bc27e9f1",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Ett tal som visar delar av en helhet kallas … Vilket begrepp menas?",
+      "oldAnswer": "bråk",
+      "oldOptions": [
+        "decimal",
+        "bråk",
+        "produkt",
+        "kvot"
+      ],
+      "newPrompt": "En kaka delas i åtta lika stora bitar. Två bitar äts upp. Hur stor del av kakan har ätits?",
+      "newAnswer": "2/8",
+      "newOptions": [
+        "6/8",
+        "2/6",
+        "2/8",
+        "8/2"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-10-p-7",
+      "newId": "matte-g5-mirror-10-p-7-r259",
+      "tier": 2,
+      "oldGroup": "bb5bf2cf5abe59fa",
+      "newGroup": "r259-6185a77482fb7e1c",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Ett tal som visar delar av en helhet kallas …",
+      "oldAnswer": "bråk",
+      "oldOptions": [
+        "kvot",
+        "decimal",
+        "produkt",
+        "bråk"
+      ],
+      "newPrompt": "En chokladkaka delas i fyra lika stora delar. Du får hälften av kakan. Hur många delar får du?",
+      "newAnswer": "2",
+      "newOptions": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-11-p-1",
+      "newId": "matte-g5-mirror-11-p-1-r259",
+      "tier": 2,
+      "oldGroup": "1c3ec64cd1b1ac03",
+      "newGroup": "r259-7c6fd1b49ecbee84",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Att ersätta ett tal med ett närliggande enklare tal kallas … Vilket begrepp menas?",
+      "oldAnswer": "avrundning",
+      "oldOptions": [
+        "multiplikation",
+        "avrundning",
+        "symmetri",
+        "division"
+      ],
+      "newPrompt": "Vilket tiotal ligger närmast 67?",
+      "newAnswer": "70",
+      "newOptions": [
+        "60",
+        "50",
+        "70",
+        "80"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-11-p-2",
+      "newId": "matte-g5-mirror-11-p-2-r259",
+      "tier": 2,
+      "oldGroup": "214ebda0a83d76af",
+      "newGroup": "r259-1162df979d423caf",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Att ersätta ett tal med ett närliggande enklare tal kallas …",
+      "oldAnswer": "avrundning",
+      "oldOptions": [
+        "division",
+        "multiplikation",
+        "symmetri",
+        "avrundning"
+      ],
+      "newPrompt": "Du har 48 kr och vill uppskatta hur mycket pengar det är till närmaste tiotal. Vad blir det?",
+      "newAnswer": "50 kr",
+      "newOptions": [
+        "40 kr",
+        "45 kr",
+        "60 kr",
+        "50 kr"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-15-p-10",
+      "newId": "matte-g5-mirror-15-p-10-r259",
+      "tier": 2,
+      "oldGroup": "1dd312bd6c41b8db",
+      "newGroup": "r259-18593776924ba016",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Enheten som ofta används för att mäta en vuxens massa är … Vilket begrepp menas?",
+      "oldAnswer": "kilogram",
+      "oldOptions": [
+        "meter",
+        "minut",
+        "liter",
+        "kilogram"
+      ],
+      "newPrompt": "En matkasse väger 3 kg och en annan 5 kg. Hur mycket väger de tillsammans?",
+      "newAnswer": "8 kg",
+      "newOptions": [
+        "2 kg",
+        "15 kg",
+        "8 kg",
+        "7 kg"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-15-p-5",
+      "newId": "matte-g5-mirror-15-p-5-r259",
+      "tier": 3,
+      "oldGroup": "fb41fa16d6ac8a2c",
+      "newGroup": "r259-e9ad492045b44e55",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: En figur som kan delas i spegelbildslika delar har … Vilket begrepp menas?",
+      "oldAnswer": "symmetri",
+      "oldOptions": [
+        "volym",
+        "skala",
+        "omkrets",
+        "symmetri"
+      ],
+      "newPrompt": "En kvadrat viks längs en diagonal. Vad händer med de två halvorna?",
+      "newAnswer": "De passar exakt på varandra.",
+      "newOptions": [
+        "Den ena halvan blir större.",
+        "Båda halvorna blir cirklar.",
+        "De passar exakt på varandra.",
+        "Diagonalen delar inte kvadraten."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-15-p-6",
+      "newId": "matte-g5-mirror-15-p-6-r259",
+      "tier": 3,
+      "oldGroup": "e194ed6d0d6d0c4f",
+      "newGroup": "r259-3ac9771e28ab0540",
+      "oldPrompt": "Vilket ämnesord beskriver följande? En figur som kan delas i spegelbildslika delar har …",
+      "oldAnswer": "symmetri",
+      "oldOptions": [
+        "volym",
+        "symmetri",
+        "skala",
+        "omkrets"
+      ],
+      "newPrompt": "Vilken bokstav har lodrät spegelsymmetri om den skrivs med raka linjer?",
+      "newAnswer": "A",
+      "newOptions": [
+        "F",
+        "L",
+        "R",
+        "A"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-16-p-1",
+      "newId": "matte-g5-mirror-16-p-1-r259",
+      "tier": 3,
+      "oldGroup": "95abd12a03ac5a47",
+      "newGroup": "r259-28312284e7747b5b",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Enheten som ofta används för att mäta en vuxens massa är …",
+      "oldAnswer": "kilogram",
+      "oldOptions": [
+        "meter",
+        "kilogram",
+        "minut",
+        "liter"
+      ],
+      "newPrompt": "Vilken massa är mest rimlig för en full liter vatten utan behållaren?",
+      "newAnswer": "1 kg",
+      "newOptions": [
+        "10 kg",
+        "100 kg",
+        "1 g",
+        "1 kg"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-16-p-5",
+      "newId": "matte-g5-mirror-16-p-5-r259",
+      "tier": 3,
+      "oldGroup": "92f5c5d9251fc194",
+      "newGroup": "r259-c39d56f39405065d",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: En ordnad uppställning av uppgifter i rader och kolumner är en … Vilket begrepp menas?",
+      "oldAnswer": "tabell",
+      "oldOptions": [
+        "tabell",
+        "bråk",
+        "skala",
+        "vinkel"
+      ],
+      "newPrompt": "I en tabell står måndag 5, tisdag 7 och onsdag 4 utlånade böcker. Vilken dag lånades flest böcker?",
+      "newAnswer": "Tisdag",
+      "newOptions": [
+        "Måndag",
+        "Onsdag",
+        "Tisdag",
+        "Alla lika"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-16-p-6",
+      "newId": "matte-g5-mirror-16-p-6-r259",
+      "tier": 3,
+      "oldGroup": "3284b7f33e0d7d1b",
+      "newGroup": "r259-6c2dd4ef954724e3",
+      "oldPrompt": "Vilket ämnesord beskriver följande? En ordnad uppställning av uppgifter i rader och kolumner är en …",
+      "oldAnswer": "tabell",
+      "oldOptions": [
+        "vinkel",
+        "bråk",
+        "tabell",
+        "skala"
+      ],
+      "newPrompt": "En tabell visar 8 röda och 6 blå pennor. Hur många fler röda än blå pennor finns?",
+      "newAnswer": "2",
+      "newOptions": [
+        "14",
+        "6",
+        "8",
+        "2"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-20-p-3",
+      "newId": "matte-g5-mirror-20-p-3-r259",
+      "tier": 3,
+      "oldGroup": "72017ce31638b7df",
+      "newGroup": "r259-1f110d12f0c15fee",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Division används för att dela lika stora delar. Vilket begrepp menas?",
+      "oldAnswer": "division",
+      "oldOptions": [
+        "division",
+        "omkrets",
+        "bråk",
+        "multiplikation"
+      ],
+      "newPrompt": "Tolv äpplen delas lika mellan fyra barn. Hur många får varje barn?",
+      "newAnswer": "3",
+      "newOptions": [
+        "4",
+        "6",
+        "3",
+        "8"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-20-p-4",
+      "newId": "matte-g5-mirror-20-p-4-r259",
+      "tier": 3,
+      "oldGroup": "bc84f2438998d9bb",
+      "newGroup": "r259-ded6794bd77f1f6f",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Division används för att dela lika stora delar.",
+      "oldAnswer": "division",
+      "oldOptions": [
+        "multiplikation",
+        "omkrets",
+        "division",
+        "bråk"
+      ],
+      "newPrompt": "Du har 18 pärlor och gör armband med sex pärlor i varje. Hur många armband räcker pärlorna till?",
+      "newAnswer": "3",
+      "newOptions": [
+        "6",
+        "9",
+        "12",
+        "3"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-23-p-2",
+      "newId": "matte-g5-mirror-23-p-2-r259",
+      "tier": 4,
+      "oldGroup": "37f16134456c1c4f",
+      "newGroup": "r259-039c99156ac31617",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Omkrets är längden runt en figur. Vilket begrepp menas?",
+      "oldAnswer": "omkrets",
+      "oldOptions": [
+        "omkrets",
+        "volym",
+        "vinkel",
+        "area"
+      ],
+      "newPrompt": "En kvadrat har sidor som är 6 cm långa. Vad är omkretsen?",
+      "newAnswer": "24 cm",
+      "newOptions": [
+        "12 cm",
+        "18 cm",
+        "24 cm",
+        "36 cm"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-23-p-3",
+      "newId": "matte-g5-mirror-23-p-3-r259",
+      "tier": 4,
+      "oldGroup": "e1b83827af43b563",
+      "newGroup": "r259-35d46738d72931b4",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Omkrets är längden runt en figur.",
+      "oldAnswer": "omkrets",
+      "oldOptions": [
+        "area",
+        "volym",
+        "omkrets",
+        "vinkel"
+      ],
+      "newPrompt": "En rektangel har sidorna 7 m och 3 m. Hur långt är det runt rektangeln?",
+      "newAnswer": "20 m",
+      "newOptions": [
+        "10 m",
+        "21 m",
+        "14 m",
+        "20 m"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-23-p-7",
+      "newId": "matte-g5-mirror-23-p-7-r259",
+      "tier": 4,
+      "oldGroup": "cbd9cf94b112cc75",
+      "newGroup": "r259-7255628e00559cda",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Måttet mellan två strålar som möts kallas … Vilket begrepp menas?",
+      "oldAnswer": "vinkel",
+      "oldOptions": [
+        "vinkel",
+        "yta",
+        "bråk",
+        "sida"
+      ],
+      "newPrompt": "Vilken vinkel har hörnet på en vanlig rektangel?",
+      "newAnswer": "90°",
+      "newOptions": [
+        "45°",
+        "180°",
+        "90°",
+        "60°"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-23-p-8",
+      "newId": "matte-g5-mirror-23-p-8-r259",
+      "tier": 4,
+      "oldGroup": "fc24d1a50fec300a",
+      "newGroup": "r259-736a4e9d726c4240",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Måttet mellan två strålar som möts kallas …",
+      "oldAnswer": "vinkel",
+      "oldOptions": [
+        "sida",
+        "yta",
+        "vinkel",
+        "bråk"
+      ],
+      "newPrompt": "En visare pekar rakt uppåt och en annan rakt åt höger. Vilken är den mindre vinkeln mellan dem?",
+      "newAnswer": "90°",
+      "newOptions": [
+        "45°",
+        "180°",
+        "360°",
+        "90°"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-24-p-2",
+      "newId": "matte-g5-mirror-24-p-2-r259",
+      "tier": 4,
+      "oldGroup": "2c3b59ada54bda34",
+      "newGroup": "r259-989a05b44cd0cda4",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Enheten som passar för mängden mjölk i ett paket är … Vilket begrepp menas?",
+      "oldAnswer": "liter",
+      "oldOptions": [
+        "liter",
+        "centimeter",
+        "grad",
+        "kilogram"
+      ],
+      "newPrompt": "En flaska rymmer 1 liter. Du fyller tre sådana flaskor. Hur mycket vatten har du?",
+      "newAnswer": "3 liter",
+      "newOptions": [
+        "1 liter",
+        "2 liter",
+        "3 liter",
+        "6 liter"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "matte",
+      "oldId": "matte-g5-mirror-24-p-3",
+      "newId": "matte-g5-mirror-24-p-3-r259",
+      "tier": 4,
+      "oldGroup": "632bf8ccdb34d85b",
+      "newGroup": "r259-1e4070a155c3124c",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Enheten som passar för mängden mjölk i ett paket är …",
+      "oldAnswer": "liter",
+      "oldOptions": [
+        "kilogram",
+        "centimeter",
+        "liter",
+        "grad"
+      ],
+      "newPrompt": "Vilken mängd är störst?",
+      "newAnswer": "2 liter",
+      "newOptions": [
+        "15 deciliter",
+        "10 deciliter",
+        "5 deciliter",
+        "2 liter"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "svenska",
+      "oldId": "svenska-10-p1",
+      "newId": "svenska-10-p1-r259",
+      "tier": 1,
+      "oldGroup": "c5fb5fd61eee8e04",
+      "newGroup": "c5fb5fd61eee8e04",
+      "oldPrompt": "Vad är en synonym till ”modig”?",
+      "oldAnswer": "tappert",
+      "oldOptions": [
+        "försiktig",
+        "rädd",
+        "tappert",
+        "trött"
+      ],
+      "newPrompt": "Vad är en synonym till ”modig”?",
+      "newAnswer": "tapper",
+      "newOptions": [
+        "försiktig",
+        "rädd",
+        "tapper",
+        "trött"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "engelska",
+      "oldId": "engelska-24-p7-r29",
+      "newId": "engelska-24-p7-r29-r259",
+      "tier": 4,
+      "oldGroup": "b20b4008536327dc",
+      "newGroup": "b20b4008536327dc",
+      "oldPrompt": "Which reply best answers “Why are you learning English?”",
+      "oldAnswer": "Because I want to talk to people in other countries.",
+      "oldOptions": [
+        "At half past three.",
+        "In the school library.",
+        "Because I want to talk to people in other countries.",
+        "Two books, please."
+      ],
+      "newPrompt": "Which reply best answers “Why are you learning English?”",
+      "newAnswer": "Because I want to talk to people in other countries.",
+      "newOptions": [
+        "I practise with my classmates every Tuesday afternoon.",
+        "I have studied English for about three years now.",
+        "Because I want to talk to people in other countries.",
+        "I usually work on my English in the school library."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "geografi",
+      "oldId": "geografi-13-p5",
+      "newId": "geografi-13-p5-r259",
+      "tier": 1,
+      "oldGroup": "df3daf99e62e5c24",
+      "newGroup": "df3daf99e62e5c24",
+      "oldPrompt": "Vad visar en tematisk karta?",
+      "oldAnswer": "Ett särskilt tema, till exempel nederbörd eller befolkning",
+      "oldOptions": [
+        "Endast nationsflaggor",
+        "Alla detaljer samtidigt",
+        "Ett särskilt tema, till exempel nederbörd eller befolkning",
+        "Bara vägar"
+      ],
+      "newPrompt": "Vad visar en tematisk karta?",
+      "newAnswer": "Ett särskilt tema, till exempel nederbörd eller befolkning",
+      "newOptions": [
+        "Hur man hittar den kortaste vägen mellan två valfria adresser.",
+        "Hur kartbladet är tillverkat och vilket papper som använts.",
+        "Ett särskilt tema, till exempel nederbörd eller befolkning",
+        "Hur alla kartor i en kartbok är ordnade efter sidnummer."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "geografi",
+      "oldId": "geografi-17-p4",
+      "newId": "geografi-17-p4-r259",
+      "tier": 2,
+      "oldGroup": "5f043e85336b16d3",
+      "newGroup": "5f043e85336b16d3",
+      "oldPrompt": "Varför behöver städer planera grönområden?",
+      "oldAnswer": "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+      "oldOptions": [
+        "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+        "De gör kollektivtrafik omöjlig",
+        "De stoppar all växtlighet",
+        "De behövs bara på kartor"
+      ],
+      "newPrompt": "Varför behöver städer planera grönområden?",
+      "newAnswer": "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+      "newOptions": [
+        "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+        "De kan ersätta all annan dagvattenhantering oavsett mark och nederbörd",
+        "De gör att staden inte längre behöver planera gångvägar och mötesplatser",
+        "De kan användas för att leda allt regnvatten direkt till gator och torg"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "historia",
+      "oldId": "historia-14-p5",
+      "newId": "historia-14-p5-r259",
+      "tier": 2,
+      "oldGroup": "b8e7bfbc4c40e9d8",
+      "newGroup": "b8e7bfbc4c40e9d8",
+      "oldPrompt": "Varför är det ofta svårt att förklara en stor historisk händelse med bara en orsak?",
+      "oldAnswer": "Historiska händelser påverkas ofta av flera samverkande faktorer",
+      "oldOptions": [
+        "Historiska händelser påverkas ofta av flera samverkande faktorer",
+        "Det finns aldrig orsaker",
+        "Alla källor visar samma sak",
+        "Händelser sker bara av slump"
+      ],
+      "newPrompt": "Varför är det ofta svårt att förklara en stor historisk händelse med bara en orsak?",
+      "newAnswer": "Historiska händelser påverkas ofta av flera samverkande faktorer",
+      "newOptions": [
+        "Historiska händelser påverkas ofta av flera samverkande faktorer",
+        "Den händelse som ligger närmast i tid är alltid den verkliga orsaken.",
+        "Den mest kända personens beslut är alltid tillräckligt för att förklara händelsen.",
+        "Den första bevarade källan ger alltid en fullständig förklaring."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "historia",
+      "oldId": "historia-block-14-d4-r31",
+      "newId": "historia-block-14-d4-r31-r259",
+      "tier": 5,
+      "oldGroup": "ca1577e557ee1854",
+      "newGroup": "ca1577e557ee1854",
+      "oldPrompt": "En kyrkbok visar att en familj flyttade 1887. Vad behöver du mer för att förstå varför?",
+      "oldAnswer": "Källor som berättar om familjens omständigheter",
+      "oldOptions": [
+        "Bara samma årtal igen",
+        "Källor som berättar om familjens omständigheter",
+        "Ett modernt gatunamn",
+        "En karta utan datum"
+      ],
+      "newPrompt": "En kyrkbok visar att en familj flyttade 1887. Vad behöver du mer för att förstå varför?",
+      "newAnswer": "Källor som berättar om familjens omständigheter",
+      "newOptions": [
+        "En annan kyrkbok som bara återger samma flyttdatum.",
+        "Källor som berättar om familjens omständigheter",
+        "En karta som enbart visar avståndet mellan de två orterna.",
+        "En lista över vilka veckodagar som inföll under året 1887."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "religion",
+      "oldId": "religion-6-p6",
+      "newId": "religion-6-p6-r259",
+      "tier": 1,
+      "oldGroup": "94c13cf1b626c171",
+      "newGroup": "94c13cf1b626c171",
+      "oldPrompt": "Vad är en tradition?",
+      "oldAnswer": "Något människor brukar göra och föra vidare",
+      "oldOptions": [
+        "En väderkarta",
+        "En matematisk regel",
+        "Något människor brukar göra och föra vidare",
+        "Enbart en lag"
+      ],
+      "newPrompt": "Vad är en tradition?",
+      "newAnswer": "Något människor brukar göra och föra vidare",
+      "newOptions": [
+        "Något som händer en enda gång utan att någon vill upprepa det",
+        "Något som betyder att alla människor måste ha samma åsikt",
+        "Något människor brukar göra och föra vidare",
+        "Något som aldrig får förändras när en ny generation tar över"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "religion",
+      "oldId": "religion-6-p8",
+      "newId": "religion-6-p8-r259",
+      "tier": 1,
+      "oldGroup": "f9199b060b490baa",
+      "newGroup": "f9199b060b490baa",
+      "oldPrompt": "Vad är en helig byggnad?",
+      "oldAnswer": "En plats med särskild religiös betydelse",
+      "oldOptions": [
+        "En räkneoperation",
+        "En vanlig vägskylt",
+        "En plats med särskild religiös betydelse",
+        "Ett väderfenomen"
+      ],
+      "newPrompt": "Vad är en helig byggnad?",
+      "newAnswer": "En plats med särskild religiös betydelse",
+      "newOptions": [
+        "En plats som automatiskt blir helig för att huset är mycket gammalt",
+        "En plats där varje besökare måste tycka precis samma sak",
+        "En plats med särskild religiös betydelse",
+        "En plats som alltid är helig för att många människor bor där"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "religion",
+      "oldId": "religion-13-p1",
+      "newId": "religion-13-p1-r259",
+      "tier": 1,
+      "oldGroup": "08ccf574ac7d8ee0",
+      "newGroup": "08ccf574ac7d8ee0",
+      "oldPrompt": "Vad är ett etiskt dilemma?",
+      "oldAnswer": "Ett svårt val där viktiga värden står mot varandra",
+      "oldOptions": [
+        "Att välja favoritfärg",
+        "Ett svårt val där viktiga värden står mot varandra",
+        "Att läsa en karta",
+        "Att lösa 2 + 2"
+      ],
+      "newPrompt": "Vad är ett etiskt dilemma?",
+      "newAnswer": "Ett svårt val där viktiga värden står mot varandra",
+      "newOptions": [
+        "Ett val där båda alternativen har exakt samma konsekvenser för alla.",
+        "Ett svårt val där viktiga värden står mot varandra",
+        "Ett val där det bara gäller att räkna fram ett numeriskt svar.",
+        "Ett val där en regel redan avgör saken utan konflikt mellan värden."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "religion",
+      "oldId": "religion-6-p2",
+      "newId": "religion-6-p2-r259",
+      "tier": 2,
+      "oldGroup": "b78d5d43b2979aac",
+      "newGroup": "b78d5d43b2979aac",
+      "oldPrompt": "Vad menas med en livsåskådning?",
+      "oldAnswer": "Tankar om livet, människan och vad som är viktigt",
+      "oldOptions": [
+        "En sorts karta",
+        "Ett väderstreck",
+        "En matematisk formel",
+        "Tankar om livet, människan och vad som är viktigt"
+      ],
+      "newPrompt": "Vad menas med en livsåskådning?",
+      "newAnswer": "Tankar om livet, människan och vad som är viktigt",
+      "newOptions": [
+        "En lista över de regler som gäller på en viss skola.",
+        "En beskrivning av hur olika länder delar in sina årstider.",
+        "En samling fakta om hur kroppens olika organ fungerar.",
+        "Tankar om livet, människan och vad som är viktigt"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "religion",
+      "oldId": "religion-6-p11-v32",
+      "newId": "religion-6-p11-v32-r259",
+      "tier": 4,
+      "oldGroup": "59c9b4ddad15a996",
+      "newGroup": "59c9b4ddad15a996",
+      "oldPrompt": "Vilket exempel visar en icke-religiös tradition?",
+      "oldAnswer": "En familj träffas varje år på en födelsedag utan religiösa inslag",
+      "oldOptions": [
+        "En muslim ber salat",
+        "En familj träffas varje år på en födelsedag utan religiösa inslag",
+        "En kristen tar nattvard",
+        "En hindu gör puja"
+      ],
+      "newPrompt": "Vilket exempel visar en icke-religiös tradition?",
+      "newAnswer": "En familj träffas varje år på en födelsedag utan religiösa inslag",
+      "newOptions": [
+        "En muslim ber salat varje dag som en del av sin religiösa praktik",
+        "En familj träffas varje år på en födelsedag utan religiösa inslag",
+        "En kristen deltar i nattvarden varje år som en del av sin tro",
+        "En hindu utför puja vid ett altare som en del av sin tro"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "biologi",
+      "oldId": "biologi-14-r34-extra-11",
+      "newId": "biologi-14-r34-extra-11-r259",
+      "tier": 3,
+      "oldGroup": "6b44500b2e4bda91",
+      "newGroup": "6b44500b2e4bda91",
+      "oldPrompt": "Var sitter människans hjärta i förhållande till lungorna?",
+      "oldAnswer": "I bröstkorgen mellan lungorna, något åt vänster",
+      "oldOptions": [
+        "I bröstkorgen mellan lungorna, något åt vänster",
+        "Längst upp i huvudet",
+        "Under urinblåsan",
+        "Bakom knäna"
+      ],
+      "newPrompt": "Var sitter människans hjärta i förhållande till lungorna?",
+      "newAnswer": "I bröstkorgen mellan lungorna, något åt vänster",
+      "newOptions": [
+        "I bröstkorgen mellan lungorna, något åt vänster",
+        "I bröstkorgen utanför höger lunga nära kroppens högra sida",
+        "I bukhålan under diafragman mellan magsäcken och levern",
+        "I bröstkorgen inne i den vänstra lungan bakom dess vävnad"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "biologi",
+      "oldId": "biologi-15-p10-r34",
+      "newId": "biologi-15-p10-r34-r259",
+      "tier": 3,
+      "oldGroup": "326daeb0f45dbbba",
+      "newGroup": "326daeb0f45dbbba",
+      "oldPrompt": "Vad betyder det att mat innehåller kostfiber?",
+      "oldAnswer": "Den innehåller ämnen som inte bryts ner helt av våra egna matsmältningsenzymer",
+      "oldOptions": [
+        "Den innehåller ämnen som inte bryts ner helt av våra egna matsmältningsenzymer",
+        "Den innehåller benvävnad",
+        "Den ger automatiskt alla vitaminer",
+        "Den består endast av vatten"
+      ],
+      "newPrompt": "Vad betyder det att mat innehåller kostfiber?",
+      "newAnswer": "Den innehåller ämnen som inte bryts ner helt av våra egna matsmältningsenzymer",
+      "newOptions": [
+        "Den innehåller ämnen som inte bryts ner helt av våra egna matsmältningsenzymer",
+        "Den innehåller ämnen som alltid bryts ned fullständigt till aminosyror i magsäcken.",
+        "Den innehåller endast fetter som snabbt tas upp från tunntarmen.",
+        "Den innehåller kolhydrater som alltid omvandlas helt till glukos av våra enzymer."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "biologi",
+      "oldId": "biologi-16-r34-extra-11",
+      "newId": "biologi-16-r34-extra-11-r259",
+      "tier": 4,
+      "oldGroup": "554e201377856967",
+      "newGroup": "554e201377856967",
+      "oldPrompt": "Vad skiljer frivilliga rörelser från många inre organfunktioner?",
+      "oldAnswer": "Vi kan medvetet bestämma många skelettmuskelrörelser, medan flera organfunktioner sköts automatiskt",
+      "oldOptions": [
+        "Vi måste medvetet styra varje hjärtslag",
+        "Skelettmuskler har aldrig kontakt med nerver",
+        "Vi kan medvetet bestämma många skelettmuskelrörelser, medan flera organfunktioner sköts automatiskt",
+        "Alla organ styrs alltid med viljan"
+      ],
+      "newPrompt": "Vad skiljer frivilliga rörelser från många inre organfunktioner?",
+      "newAnswer": "Vi kan medvetet bestämma många skelettmuskelrörelser, medan flera organfunktioner sköts automatiskt",
+      "newOptions": [
+        "Vi bestämmer medvetet varje hjärtslag, medan skelettmusklerna aldrig påverkas av viljan",
+        "Vi styr alla rörelser och organfunktioner med viljan även när vi sover djupt",
+        "Vi kan medvetet bestämma många skelettmuskelrörelser, medan flera organfunktioner sköts automatiskt",
+        "Vi har ingen medveten kontroll över skelettmusklerna, men styr varje matsmältningsrörelse själva"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "fysik",
+      "oldId": "fysik-10-p8-r35",
+      "newId": "fysik-10-p8-r35-r259",
+      "tier": 4,
+      "oldGroup": "1814e10b4e742eac",
+      "newGroup": "1814e10b4e742eac",
+      "oldPrompt": "Vad visar en ljusfläck som flyttas när en spegel vrids?",
+      "oldAnswer": "Reflekterat ljus byter riktning när spegelns vinkel ändras",
+      "oldOptions": [
+        "Reflekterat ljus byter riktning när spegelns vinkel ändras",
+        "Ljushastigheten fördubblas",
+        "Rummet ändrar form",
+        "Spegeln blir ett batteri"
+      ],
+      "newPrompt": "Vad visar en ljusfläck som flyttas när en spegel vrids?",
+      "newAnswer": "Reflekterat ljus byter riktning när spegelns vinkel ändras",
+      "newOptions": [
+        "Reflekterat ljus byter riktning när spegelns vinkel ändras",
+        "Ljusets fart i luften ökar enbart när spegelns vinkel ändras",
+        "Ljusets färg ändras alltid till blått när spegelns vinkel ändras",
+        "Ljuskällans läge ändras fysiskt när spegelns vinkel ändras"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "fysik",
+      "oldId": "fysik-13-p6-r35",
+      "newId": "fysik-13-p6-r35-r259",
+      "tier": 5,
+      "oldGroup": "8ec984f89dcf3c34",
+      "newGroup": "8ec984f89dcf3c34",
+      "oldPrompt": "Varför inträffar solförmörkelse bara ibland vid nymåne?",
+      "oldAnswer": "Månens bana lutar så den oftast passerar över eller under solen sett från jorden",
+      "oldOptions": [
+        "Månen blir genomskinlig varje månad",
+        "Solen slocknar slumpmässigt",
+        "Jorden upphör att rotera",
+        "Månens bana lutar så den oftast passerar över eller under solen sett från jorden"
+      ],
+      "newPrompt": "Varför inträffar solförmörkelse bara ibland vid nymåne?",
+      "newAnswer": "Månens bana lutar så den oftast passerar över eller under solen sett från jorden",
+      "newOptions": [
+        "Månens bana ligger exakt i samma plan men månen är osynlig när den passerar solen",
+        "Månens bana lutar så att jorden alltid hamnar mellan månen och solen vid nymåne",
+        "Månens bana är exakt cirkulär och varje nymåne inträffar därför bakom jorden",
+        "Månens bana lutar så den oftast passerar över eller under solen sett från jorden"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "fysik",
+      "oldId": "fysik-25-r35-extra-11",
+      "newId": "fysik-25-r35-extra-11-r259",
+      "tier": 5,
+      "oldGroup": "c44999e2c34931f8",
+      "newGroup": "c44999e2c34931f8",
+      "oldPrompt": "Två väderprognoser för samma dag skiljer sig. Hur bör du bedöma dem?",
+      "oldAnswer": "Jämför tidpunkt, osäkerhet och vilka modeller eller observationer de bygger på",
+      "oldOptions": [
+        "Jämför tidpunkt, osäkerhet och vilka modeller eller observationer de bygger på",
+        "Radera alla mätdata",
+        "Anta att båda är exakta",
+        "Välj alltid den som visar mest sol"
+      ],
+      "newPrompt": "Två väderprognoser för samma dag skiljer sig. Hur bör du bedöma dem?",
+      "newAnswer": "Jämför tidpunkt, osäkerhet och vilka modeller eller observationer de bygger på",
+      "newOptions": [
+        "Jämför tidpunkt, osäkerhet och vilka modeller eller observationer de bygger på",
+        "Välj den som har flest decimaler och anta att den därför alltid har minst osäkerhet",
+        "Jämför endast prognosernas färger och utgå från att den ljusaste alltid stämmer",
+        "Gör ett medelvärde av prognoserna och anta att det måste bli exakt rätt värde"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "kemi",
+      "oldId": "kemi-8-p1-r36",
+      "newId": "kemi-8-p1-r36-r259",
+      "tier": 2,
+      "oldGroup": "8187889722301c85",
+      "newGroup": "8187889722301c85",
+      "oldPrompt": "Vad är en legering, till exempel brons?",
+      "oldAnswer": "Ett metalliskt material av minst två grundämnen",
+      "oldOptions": [
+        "Ett lager av papper",
+        "En typ av rent vatten",
+        "En ren gas",
+        "Ett metalliskt material av minst två grundämnen"
+      ],
+      "newPrompt": "Vad är en legering, till exempel brons?",
+      "newAnswer": "Ett metalliskt material av minst två grundämnen",
+      "newOptions": [
+        "Ett rent grundämne som alltid består av bara en sorts atomer.",
+        "Ett material där metallbitar ligger bredvid varandra utan att bilda ett gemensamt material.",
+        "Ett ämne som måste bestå av exakt två ickemetaller.",
+        "Ett metalliskt material av minst två grundämnen"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "kemi",
+      "oldId": "kemi-8-p5-r36",
+      "newId": "kemi-8-p5-r36-r259",
+      "tier": 2,
+      "oldGroup": "3479846793af269f",
+      "newGroup": "3479846793af269f",
+      "oldPrompt": "Vad tillverkas många vanliga plaster huvudsakligen av?",
+      "oldAnswer": "Råvaror baserade på olja eller naturgas, ibland biomassa",
+      "oldOptions": [
+        "Råvaror baserade på olja eller naturgas, ibland biomassa",
+        "Enbart järnmalm",
+        "Enbart vanligt vatten",
+        "Enbart bordssalt"
+      ],
+      "newPrompt": "Vad tillverkas många vanliga plaster huvudsakligen av?",
+      "newAnswer": "Råvaror baserade på olja eller naturgas, ibland biomassa",
+      "newOptions": [
+        "Råvaror baserade på olja eller naturgas, ibland biomassa",
+        "Råvaror baserade på malm som enbart innehåller metallen järn",
+        "Råvaror bestående av rent bordssalt utan andra ingredienser",
+        "Råvaror bestående av rent vatten utan kolhaltiga ämnen"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 5,
+      "subject": "kemi",
+      "oldId": "kemi-26-r36-extra-11",
+      "newId": "kemi-26-r36-extra-11-r259",
+      "tier": 5,
+      "oldGroup": "edb73f3de2b26af4",
+      "newGroup": "edb73f3de2b26af4",
+      "oldPrompt": "Hur kan en elev på ett säkert sätt jämföra två okända etiketter i kemin?",
+      "oldAnswer": "Läsa och jämföra de tryckta säkerhetsuppgifterna utan att öppna produkterna",
+      "oldOptions": [
+        "Smaka en droppe från varje",
+        "Läsa och jämföra de tryckta säkerhetsuppgifterna utan att öppna produkterna",
+        "Öppna båda och lukta",
+        "Blanda deras innehåll"
+      ],
+      "newPrompt": "Hur kan en elev på ett säkert sätt jämföra två okända etiketter i kemin?",
+      "newAnswer": "Läsa och jämföra de tryckta säkerhetsuppgifterna utan att öppna produkterna",
+      "newOptions": [
+        "Läsa förpackningarnas färgnamn och jämföra dem utan att kontrollera säkerhetsuppgifterna",
+        "Läsa och jämföra de tryckta säkerhetsuppgifterna utan att öppna produkterna",
+        "Läsa produktnamnen och anta att två liknande namn alltid har samma säkerhetsrisker",
+        "Räkna antalet ord på förpackningarna utan att läsa vad varningstexterna betyder"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-18-p10",
+      "newId": "matte-18-p10-r259",
+      "tier": 4,
+      "oldGroup": "e499a7cfa4fab26e",
+      "newGroup": "r259-fa309d77ce47d6a0",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Ett tal mindre än noll kallas …",
+      "oldAnswer": "negativt tal",
+      "oldOptions": [
+        "bråkform",
+        "negativt tal",
+        "positivt tal",
+        "primtal"
+      ],
+      "newPrompt": "Vilket tal ligger mellan −9 och −5 på tallinjen?",
+      "newAnswer": "−7",
+      "newOptions": [
+        "−7",
+        "−10",
+        "−4",
+        "7"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-18-p9",
+      "newId": "matte-18-p9-r259",
+      "tier": 4,
+      "oldGroup": "932b7e754e89d61e",
+      "newGroup": "r259-5e6f61600533a5d9",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Ett tal mindre än noll kallas … Vilket begrepp menas?",
+      "oldAnswer": "negativt tal",
+      "oldOptions": [
+        "negativt tal",
+        "bråkform",
+        "positivt tal",
+        "primtal"
+      ],
+      "newPrompt": "Temperaturen är −4 °C. Den stiger 7 grader och sjunker sedan 5 grader. Vad visar termometern?",
+      "newAnswer": "−2 °C",
+      "newOptions": [
+        "−6 °C",
+        "2 °C",
+        "8 °C",
+        "−2 °C"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-block-18-d4",
+      "newId": "matte-block-18-d4-r259",
+      "tier": 4,
+      "oldGroup": "c65df23d82d0681e",
+      "newGroup": "r259-ed66447f4720c34b",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: När två storheter ökar i samma förhållande talar man om … Vilket begrepp menas?",
+      "oldAnswer": "proportionalitet",
+      "oldOptions": [
+        "proportionalitet",
+        "symmetri",
+        "medelvärde",
+        "omkrets"
+      ],
+      "newPrompt": "En cyklist håller samma fart. På 20 minuter cyklar hon 6 km. Hur långt cyklar hon på 50 minuter?",
+      "newAnswer": "15 km",
+      "newOptions": [
+        "12 km",
+        "18 km",
+        "30 km",
+        "15 km"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-block-18-d5",
+      "newId": "matte-block-18-d5-r259",
+      "tier": 4,
+      "oldGroup": "78748fec82f8d084",
+      "newGroup": "r259-7de5888f4451aff5",
+      "oldPrompt": "Vilket ämnesord beskriver följande? När två storheter ökar i samma förhållande talar man om …",
+      "oldAnswer": "proportionalitet",
+      "oldOptions": [
+        "symmetri",
+        "medelvärde",
+        "proportionalitet",
+        "omkrets"
+      ],
+      "newPrompt": "Tre likadana pennor kostar tillsammans 27 kr. Vilken beräkning ger priset för åtta pennor?",
+      "newAnswer": "27 ÷ 3 × 8",
+      "newOptions": [
+        "27 ÷ 3 × 8",
+        "27 × 3 ÷ 8",
+        "27 ÷ 8 × 3",
+        "27 + 8 − 3"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-19-p10",
+      "newId": "matte-19-p10-r259",
+      "tier": 4,
+      "oldGroup": "2e4e3789ed7a997d",
+      "newGroup": "r259-48f3997996891840",
+      "oldPrompt": "Vilket ämnesord beskriver följande? En bokstav som står för ett okänt eller varierande tal är en …",
+      "oldAnswer": "variabel",
+      "oldOptions": [
+        "koefficient",
+        "vinkel",
+        "variabel",
+        "kvot"
+      ],
+      "newPrompt": "En biobiljett kostar 95 kr. Vilket uttryck anger priset för x biljetter?",
+      "newAnswer": "95x",
+      "newOptions": [
+        "95x",
+        "95 + x",
+        "95 ÷ x",
+        "x − 95"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-19-p9",
+      "newId": "matte-19-p9-r259",
+      "tier": 4,
+      "oldGroup": "161fed441131aaee",
+      "newGroup": "r259-4bf3e360b8879426",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: En bokstav som står för ett okänt eller varierande tal är en … Vilket begrepp menas?",
+      "oldAnswer": "variabel",
+      "oldOptions": [
+        "vinkel",
+        "kvot",
+        "koefficient",
+        "variabel"
+      ],
+      "newPrompt": "Uttrycket 4n + 3 beskriver antalet pärlor i ett mönster. Hur många pärlor finns om n = 5?",
+      "newAnswer": "23",
+      "newOptions": [
+        "15",
+        "20",
+        "35",
+        "23"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-block-19-d4",
+      "newId": "matte-block-19-d4-r259",
+      "tier": 4,
+      "oldGroup": "2d3e7d46f5189e9d",
+      "newGroup": "r259-9139f3b5300ce815",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett … Vilket begrepp menas?",
+      "oldAnswer": "primtal",
+      "oldOptions": [
+        "sammansatt tal",
+        "decimaltal",
+        "primtal",
+        "kvadrattal"
+      ],
+      "newPrompt": "Vilket tal har exakt två positiva delare, 1 och talet självt?",
+      "newAnswer": "29",
+      "newOptions": [
+        "21",
+        "27",
+        "33",
+        "29"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-block-19-d5",
+      "newId": "matte-block-19-d5-r259",
+      "tier": 4,
+      "oldGroup": "2224f83d44180215",
+      "newGroup": "r259-0d64a7c806dc2da1",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Ett heltal större än 1 som bara är delbart med 1 och sig självt är ett …",
+      "oldAnswer": "primtal",
+      "oldOptions": [
+        "primtal",
+        "decimaltal",
+        "kvadrattal",
+        "sammansatt tal"
+      ],
+      "newPrompt": "Varför är talet 49 inte ett primtal?",
+      "newAnswer": "Det är delbart med 7.",
+      "newOptions": [
+        "Det är delbart med 7.",
+        "Det är udda.",
+        "Det är större än 10.",
+        "Det slutar på 9."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-block-20-d4",
+      "newId": "matte-block-20-d4-r259",
+      "tier": 5,
+      "oldGroup": "851a2293b01e0a78",
+      "newGroup": "r259-11c206ed6c87b1e8",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Ett påstående med likhet och ett okänt tal kallas … Vilket begrepp menas?",
+      "oldAnswer": "ekvation",
+      "oldOptions": [
+        "diagram",
+        "skala",
+        "ekvation",
+        "tabell"
+      ],
+      "newPrompt": "Vilket värde på x gör likheten 3x + 5 = 26 sann?",
+      "newAnswer": "7",
+      "newOptions": [
+        "5",
+        "9",
+        "13",
+        "7"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-block-20-d5",
+      "newId": "matte-block-20-d5-r259",
+      "tier": 5,
+      "oldGroup": "f236e0a51f649e67",
+      "newGroup": "r259-84e51d0c3fb0a0bc",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Ett påstående med likhet och ett okänt tal kallas …",
+      "oldAnswer": "ekvation",
+      "oldOptions": [
+        "ekvation",
+        "skala",
+        "tabell",
+        "diagram"
+      ],
+      "newPrompt": "Vilken ekvation beskriver att tre lika dyra böcker och en frakt på 40 kr tillsammans kostar 250 kr?",
+      "newAnswer": "3x + 40 = 250",
+      "newOptions": [
+        "3x + 40 = 250",
+        "x + 3 + 40 = 250",
+        "3(x + 40) = 250",
+        "3x − 40 = 250"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-26-p10",
+      "newId": "matte-26-p10-r259",
+      "tier": 5,
+      "oldGroup": "b6cb6b412b7ee933",
+      "newGroup": "r259-86b7f74e2762f15b",
+      "oldPrompt": "Vilket ämnesord beskriver följande? En kubiksida med sidan 1 cm har volymen en kubik …",
+      "oldAnswer": "centimeter",
+      "oldOptions": [
+        "liter",
+        "centimeter",
+        "kilogram",
+        "meter"
+      ],
+      "newPrompt": "Vilken enhet är lämplig när du anger volymen av en liten kub som har sidan 2 cm?",
+      "newAnswer": "cm³",
+      "newOptions": [
+        "cm³",
+        "cm²",
+        "cm",
+        "g"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-26-p4",
+      "newId": "matte-26-p4-r259",
+      "tier": 5,
+      "oldGroup": "c07e296963391af9",
+      "newGroup": "r259-4f71ef6ddcb725f5",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Att skriva 1,5 meter som 150 centimeter är en … Vilket begrepp menas?",
+      "oldAnswer": "enhetsomvandling",
+      "oldOptions": [
+        "enhetsomvandling",
+        "ekvation",
+        "uppskattning",
+        "avrundning"
+      ],
+      "newPrompt": "En ledning är 2,4 m lång. Du klipper bort 65 cm. Hur lång är resten i centimeter?",
+      "newAnswer": "175 cm",
+      "newOptions": [
+        "185 cm",
+        "235 cm",
+        "305 cm",
+        "175 cm"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-26-p5",
+      "newId": "matte-26-p5-r259",
+      "tier": 5,
+      "oldGroup": "5107511e6c8806b8",
+      "newGroup": "r259-6c1e5e8b5a8f4cfd",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Att skriva 1,5 meter som 150 centimeter är en …",
+      "oldAnswer": "enhetsomvandling",
+      "oldOptions": [
+        "avrundning",
+        "ekvation",
+        "enhetsomvandling",
+        "uppskattning"
+      ],
+      "newPrompt": "En dunk innehåller 1,75 liter vatten. Hur många milliliter är det?",
+      "newAnswer": "1 750 ml",
+      "newOptions": [
+        "1 750 ml",
+        "175 ml",
+        "17 500 ml",
+        "1 075 ml"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-26-p9",
+      "newId": "matte-26-p9-r259",
+      "tier": 5,
+      "oldGroup": "1be4f3fc1da45360",
+      "newGroup": "r259-62e8496eb456c209",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: En kubiksida med sidan 1 cm har volymen en kubik … Vilket begrepp menas?",
+      "oldAnswer": "centimeter",
+      "oldOptions": [
+        "kilogram",
+        "meter",
+        "centimeter",
+        "liter"
+      ],
+      "newPrompt": "En låda är 5 cm lång, 3 cm bred och 2 cm hög. Vilken volym har den?",
+      "newAnswer": "30 cm³",
+      "newOptions": [
+        "10 cm³",
+        "16 cm³",
+        "60 cm³",
+        "30 cm³"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-31-p4",
+      "newId": "matte-31-p4-r259",
+      "tier": 5,
+      "oldGroup": "e887da201a9917a2",
+      "newGroup": "r259-ef86a57fa9f864ee",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Skillnaden mellan 20 % och 25 % är 5 … Vilket begrepp menas?",
+      "oldAnswer": "procentenheter",
+      "oldOptions": [
+        "procent",
+        "procentenheter",
+        "decimaler",
+        "tiondelar"
+      ],
+      "newPrompt": "Andelen som cyklar till skolan ökar från 30 % till 42 %. Hur många procentenheter ökar andelen?",
+      "newAnswer": "12 procentenheter",
+      "newOptions": [
+        "40 procentenheter",
+        "72 procentenheter",
+        "28 procentenheter",
+        "12 procentenheter"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-31-p5",
+      "newId": "matte-31-p5-r259",
+      "tier": 5,
+      "oldGroup": "025b5aaf14a289f3",
+      "newGroup": "r259-a371f3b6ef3dee73",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Skillnaden mellan 20 % och 25 % är 5 …",
+      "oldAnswer": "procentenheter",
+      "oldOptions": [
+        "tiondelar",
+        "procent",
+        "decimaler",
+        "procentenheter"
+      ],
+      "newPrompt": "En andel sjunker från 50 % till 40 %. Hur stor är minskningen i procentenheter?",
+      "newAnswer": "10 procentenheter",
+      "newOptions": [
+        "10 procentenheter",
+        "20 procentenheter",
+        "40 procentenheter",
+        "90 procentenheter"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-45-p2",
+      "newId": "matte-45-p2-r259",
+      "tier": 5,
+      "oldGroup": "a12f627fc91e5e22",
+      "newGroup": "r259-a40c41dd4a87851a",
+      "oldPrompt": "Du ska förklara detta för en klasskamrat: Hur stor chans det är att något inträffar beskrivs med … Vilket begrepp menas?",
+      "oldAnswer": "sannolikhet",
+      "oldOptions": [
+        "sannolikhet",
+        "omkrets",
+        "area",
+        "proportionalitet"
+      ],
+      "newPrompt": "I en påse finns 3 röda, 2 blå och 5 gröna kulor. Vilken är sannolikheten att dra en blå kula?",
+      "newAnswer": "1/5",
+      "newOptions": [
+        "1/2",
+        "2/5",
+        "3/10",
+        "1/5"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "matte",
+      "oldId": "matte-45-p3",
+      "newId": "matte-45-p3-r259",
+      "tier": 5,
+      "oldGroup": "7f6b301b2bd800a8",
+      "newGroup": "r259-342b5082f85feb40",
+      "oldPrompt": "Vilket ämnesord beskriver följande? Hur stor chans det är att något inträffar beskrivs med …",
+      "oldAnswer": "sannolikhet",
+      "oldOptions": [
+        "proportionalitet",
+        "omkrets",
+        "sannolikhet",
+        "area"
+      ],
+      "newPrompt": "Du kastar en vanlig sexsidig tärning två gånger. Vad är sannolikheten att båda gångerna få en sexa?",
+      "newAnswer": "1/36",
+      "newOptions": [
+        "1/36",
+        "1/6",
+        "1/12",
+        "1/3"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "svenska",
+      "oldId": "svenska-15-p4-r28",
+      "newId": "svenska-15-p4-r28-r259",
+      "tier": 1,
+      "oldGroup": "c8795a59e90c7b3b",
+      "newGroup": "c8795a59e90c7b3b",
+      "oldPrompt": "Du vill övertyga skolan om att införa en läshörna. Vilket argument ger bäst stöd åt förslaget?",
+      "oldAnswer": "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+      "oldOptions": [
+        "Hörnan kan ligga var som helst.",
+        "Många stolar är blå.",
+        "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+        "Vissa böcker har långa titlar."
+      ],
+      "newPrompt": "Du vill övertyga skolan om att införa en läshörna. Vilket argument ger bäst stöd åt förslaget?",
+      "newAnswer": "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+      "newOptions": [
+        "En läshörna kan få samma färg som skolans andra möbler.",
+        "En läshörna kan ha ett namn som liknar skolans andra rum.",
+        "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+        "En läshörna kan ligga där en tidigare hylla har stått."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "svenska",
+      "oldId": "svenska-15-p7-r28",
+      "newId": "svenska-15-p7-r28-r259",
+      "tier": 2,
+      "oldGroup": "ef51f9a0d3c3127e",
+      "newGroup": "ef51f9a0d3c3127e",
+      "oldPrompt": "Vilken mening skiljer tydligast ett argument från själva förslaget?",
+      "oldAnswer": "Skolan bör ha fler vattenstationer eftersom elever behöver kunna dricka under dagen.",
+      "oldOptions": [
+        "Det finns vatten och skola.",
+        "Skolan bör ha fler vattenstationer eftersom elever behöver kunna dricka under dagen.",
+        "Vatten är vatten.",
+        "En vattenstation står i en korridor."
+      ],
+      "newPrompt": "Vilken mening skiljer tydligast ett argument från själva förslaget?",
+      "newAnswer": "Skolan bör ha fler vattenstationer eftersom elever behöver kunna dricka under dagen.",
+      "newOptions": [
+        "Skolan bör ha fler vattenstationer och även måla om korridorerna.",
+        "Skolan bör ha fler vattenstationer eftersom elever behöver kunna dricka under dagen.",
+        "Skolan bör ha fler vattenstationer på två av skolans våningar.",
+        "Skolan bör ha fler vattenstationer, helst med blå och gröna detaljer."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "svenska",
+      "oldId": "svenska-30-p5",
+      "newId": "svenska-30-p5-r259",
+      "tier": 3,
+      "oldGroup": "671fef71124c7b56",
+      "newGroup": "671fef71124c7b56",
+      "oldPrompt": "Vilken formulering passar bäst i ett mejl till rektorn om ett önskat klassbesök?",
+      "oldAnswer": "Hej! Skulle vi kunna boka ett besök på museet som en del av undervisningen?",
+      "oldOptions": [
+        "Hej! Skulle vi kunna boka ett besök på museet som en del av undervisningen?",
+        "Tja! Fixa museum åt oss nu!",
+        "Museum!!! NU!!!",
+        "Asså, typ dra dit va?"
+      ],
+      "newPrompt": "Vilken formulering passar bäst i ett mejl till rektorn om ett önskat klassbesök?",
+      "newAnswer": "Hej! Skulle vi kunna boka ett besök på museet som en del av undervisningen?",
+      "newOptions": [
+        "Hej! Skulle vi kunna boka ett besök på museet som en del av undervisningen?",
+        "Hej! Jag skriver för att meddela att vi redan har bestämt datum för museibesöket.",
+        "Hej! Du får ordna besöket på museet direkt utan att fråga oss om datum.",
+        "Hej! Jag undrar om du kan boka någon aktivitet, men jag tänker inte berätta vilken."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "svenska",
+      "oldId": "svenska-16-p4",
+      "newId": "svenska-16-p4-r259",
+      "tier": 4,
+      "oldGroup": "f5cc84a8a6da4275",
+      "newGroup": "f5cc84a8a6da4275",
+      "oldPrompt": "Vad är syftet med att ange källor i en faktatext?",
+      "oldAnswer": "Att visa var uppgifterna kommer ifrån så de kan kontrolleras",
+      "oldOptions": [
+        "Att göra texten längre",
+        "Att visa var uppgifterna kommer ifrån så de kan kontrolleras",
+        "Att dölja författaren",
+        "Att göra åsikter till fakta"
+      ],
+      "newPrompt": "Vad är syftet med att ange källor i en faktatext?",
+      "newAnswer": "Att visa var uppgifterna kommer ifrån så de kan kontrolleras",
+      "newOptions": [
+        "Att visa vilka ord som är svåra så de kan förklaras",
+        "Att visa var uppgifterna kommer ifrån så de kan kontrolleras",
+        "Att visa vilken del av texten som är tänkt som inledning",
+        "Att visa vilken personlig åsikt författaren vill övertyga om"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "svenska",
+      "oldId": "svenska-30-p10",
+      "newId": "svenska-30-p10-r259",
+      "tier": 5,
+      "oldGroup": "969aae7f4b336a0a",
+      "newGroup": "969aae7f4b336a0a",
+      "oldPrompt": "En elev säger: ”Alla tycker att vi ska byta matsedel.” Vilken följdfråga hjälper gruppen att granska argumentet?",
+      "oldAnswer": "Hur vet vi att alla håller med, och har vi frågat olika elever?",
+      "oldOptions": [
+        "Hur vet vi att alla håller med, och har vi frågat olika elever?",
+        "Vad har du för skostorlek?",
+        "Var köpte du din penna?",
+        "Vilken färg har tavlan?"
+      ],
+      "newPrompt": "En elev säger: ”Alla tycker att vi ska byta matsedel.” Vilken följdfråga hjälper gruppen att granska argumentet?",
+      "newAnswer": "Hur vet vi att alla håller med, och har vi frågat olika elever?",
+      "newOptions": [
+        "Hur vet vi att alla håller med, och har vi frågat olika elever?",
+        "Hur länge har vi haft den nuvarande matsedeln och när ändrades den?",
+        "Vilka maträtter skulle vi vilja lägga till på den nya matsedeln?",
+        "Hur skulle vi kunna presentera vårt förslag för skolans kök?"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "geografi",
+      "oldId": "geografi-7-p2",
+      "newId": "geografi-7-p2-r259",
+      "tier": 1,
+      "oldGroup": "e66880d925f427fb",
+      "newGroup": "e66880d925f427fb",
+      "oldPrompt": "Vad innebär hållbar utveckling?",
+      "oldAnswer": "Att möta dagens behov utan att försämra framtida generationers möjligheter",
+      "oldOptions": [
+        "Att använda alla resurser snabbt",
+        "Att bara tänka på pengar",
+        "Att stoppa allt jordbruk",
+        "Att möta dagens behov utan att försämra framtida generationers möjligheter"
+      ],
+      "newPrompt": "Vad innebär hållbar utveckling?",
+      "newAnswer": "Att möta dagens behov utan att försämra framtida generationers möjligheter",
+      "newOptions": [
+        "Att prioritera dagens ekonomiska tillväxt utan att väga in miljöns framtida tillstånd.",
+        "Att bevara naturresurser genom att bortse från människors grundläggande behov.",
+        "Att lösa framtidens problem genom att skjuta upp dagens sociala och miljömässiga beslut.",
+        "Att möta dagens behov utan att försämra framtida generationers möjligheter"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "geografi",
+      "oldId": "geografi-6-p1",
+      "newId": "geografi-6-p1-r259",
+      "tier": 1,
+      "oldGroup": "5255482bee9dd36c",
+      "newGroup": "5255482bee9dd36c",
+      "oldPrompt": "Vad betyder ett samhälles sårbarhet inför en naturfara?",
+      "oldAnswer": "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+      "oldOptions": [
+        "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+        "Hur många kartor samhället äger",
+        "Hur långt landet är från ekvatorn",
+        "Hur många berg som finns"
+      ],
+      "newPrompt": "Vad betyder ett samhälles sårbarhet inför en naturfara?",
+      "newAnswer": "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+      "newOptions": [
+        "Hur lätt samhället kan drabbas och hur svårt det är att hantera följderna",
+        "Hur sannolikt det är att själva naturfenomenet uppstår på en viss plats.",
+        "Hur stor den totala befolkningen är oberoende av var människorna bor.",
+        "Hur stark naturhändelsen blir oberoende av människors möjligheter att skydda sig."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "geografi",
+      "oldId": "geografi-6-p2",
+      "newId": "geografi-6-p2-r259",
+      "tier": 1,
+      "oldGroup": "cdebc93d8d2b78e3",
+      "newGroup": "cdebc93d8d2b78e3",
+      "oldPrompt": "Varför kan översvämningar få större följder i vissa områden?",
+      "oldAnswer": "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+      "oldOptions": [
+        "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+        "Alla områden har samma risk",
+        "Vatten påverkar aldrig vägar",
+        "Översvämningar sker bara i öknar"
+      ],
+      "newPrompt": "Varför kan översvämningar få större följder i vissa områden?",
+      "newAnswer": "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+      "newOptions": [
+        "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+        "Lika högt vatten ger alltid lika stora skador oavsett hur området används",
+        "Områden med färre invånare får alltid störst skador oavsett skydd",
+        "Endast mängden regn avgör följderna, inte var hus och vägar ligger"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "geografi",
+      "oldId": "geografi-6-p4",
+      "newId": "geografi-6-p4-r259",
+      "tier": 1,
+      "oldGroup": "4271efd4cee3c0dd",
+      "newGroup": "4271efd4cee3c0dd",
+      "oldPrompt": "Vad är skillnaden mellan naturfara och katastrof?",
+      "oldAnswer": "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+      "oldOptions": [
+        "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+        "De betyder alltid exakt samma sak",
+        "En katastrof är alltid ofarlig",
+        "En naturfara kan aldrig förutses"
+      ],
+      "newPrompt": "Vad är skillnaden mellan naturfara och katastrof?",
+      "newAnswer": "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+      "newOptions": [
+        "En naturfara kan orsaka skada; katastrof beskriver mycket allvarliga följder för människor och samhällen",
+        "En naturfara beskriver redan inträffade skador; en katastrof beskriver enbart risken för framtida skador.",
+        "En naturfara kan bara drabba obebodda områden; en katastrof kan bara drabba städer.",
+        "En naturfara är alltid långsam; en katastrof är alltid plötslig, oavsett vilka följder den får."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "geografi",
+      "oldId": "geografi-6-p6",
+      "newId": "geografi-6-p6-r259",
+      "tier": 1,
+      "oldGroup": "462e0575b0fa06b8",
+      "newGroup": "462e0575b0fa06b8",
+      "oldPrompt": "Hur kan klimatförändringar påverka människors sårbarhet?",
+      "oldAnswer": "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+      "oldOptions": [
+        "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+        "De påverkar aldrig samhällen",
+        "De gör alla platser lika torra",
+        "De stoppar all migration"
+      ],
+      "newPrompt": "Hur kan klimatförändringar påverka människors sårbarhet?",
+      "newAnswer": "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+      "newOptions": [
+        "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+        "Varmare klimat innebär att risken blir densamma i alla delar av världen",
+        "Samhällets sårbarhet minskar automatiskt när årsmedeltemperaturen stiger",
+        "Väderrelaterad sårbarhet påverkas endast av hur många som bor i landet"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-11-p2",
+      "newId": "historia-11-p2-r259",
+      "tier": 1,
+      "oldGroup": "bbb77dd1c52d1548",
+      "newGroup": "bbb77dd1c52d1548",
+      "oldPrompt": "Vilket exempel visar förändrade levnadsvillkor?",
+      "oldAnswer": "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+      "oldOptions": [
+        "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+        "En gammal sten ligger kvar",
+        "En flod har samma namn",
+        "Ett årtal skrivs på en tidslinje"
+      ],
+      "newPrompt": "Vilket exempel visar förändrade levnadsvillkor?",
+      "newAnswer": "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+      "newOptions": [
+        "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+        "En familj har fortsatt att hämta vatten i samma brunn på samma sätt",
+        "En familj använder fortfarande samma arbetstider och redskap som förr",
+        "En familj bor kvar med samma vattenförsörjning och samma uppvärmning"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-16-p1",
+      "newId": "historia-16-p1-r259",
+      "tier": 2,
+      "oldGroup": "65cfba4c1745042c",
+      "newGroup": "65cfba4c1745042c",
+      "oldPrompt": "Vad var reformationen i Europa på 1500-talet?",
+      "oldAnswer": "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+      "oldOptions": [
+        "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+        "En uppfinning av ångmaskinen",
+        "En period utan några kyrkor",
+        "En ny typ av jordbruk"
+      ],
+      "newPrompt": "Vad var reformationen i Europa på 1500-talet?",
+      "newAnswer": "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+      "newOptions": [
+        "En religiös rörelse som ledde till stora förändringar inom kristendomen",
+        "En politisk rörelse som införde allmän rösträtt i Europas stater.",
+        "En vetenskaplig rörelse som organiserade universitetens forskning i kemi.",
+        "En ekonomisk rörelse som industrialiserade Europas verkstäder på 1500-talet."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-17-p3",
+      "newId": "historia-17-p3-r259",
+      "tier": 2,
+      "oldGroup": "366ea6161853d970",
+      "newGroup": "366ea6161853d970",
+      "oldPrompt": "Vad var en viktig skillnad mellan ståndssamhälle och demokratiskt medborgarskap?",
+      "oldAnswer": "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+      "oldOptions": [
+        "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+        "Ståndssamhället hade allmän rösträtt",
+        "Demokrati innebär att bara adeln röstar",
+        "Det fanns ingen skillnad"
+      ],
+      "newPrompt": "Vad var en viktig skillnad mellan ståndssamhälle och demokratiskt medborgarskap?",
+      "newAnswer": "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+      "newOptions": [
+        "Ståndssamhället gav olika grupper olika rättigheter, medan demokrati bygger på politisk jämlikhet som ideal",
+        "Ståndssamhället gav alla lika politiska rättigheter, medan demokrati ger rättigheter enbart efter yrke.",
+        "Ståndssamhället byggde på val av stånd varje år, medan demokrati bygger på ärvda stånd.",
+        "Ståndssamhället och demokrati innebar att politiska rättigheter alltid bestämdes av familjens ställning."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-17-p4",
+      "newId": "historia-17-p4-r259",
+      "tier": 2,
+      "oldGroup": "3ade564c24b889da",
+      "newGroup": "3ade564c24b889da",
+      "oldPrompt": "Hur kan ett arkeologiskt fynd dateras?",
+      "oldAnswer": "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+      "oldOptions": [
+        "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+        "Genom att fråga föremålet",
+        "Enbart genom att gissa dess färg",
+        "Alla fynd dateras till samma år"
+      ],
+      "newPrompt": "Hur kan ett arkeologiskt fynd dateras?",
+      "newAnswer": "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+      "newOptions": [
+        "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+        "Genom att bedöma föremålets skönhet och anta att dekorerade fynd alltid är äldre",
+        "Genom att mäta fyndets vikt och anta att alla tunga föremål hör till samma tid",
+        "Genom att utgå från dagens marknivå utan att jämföra fyndets sammanhang"
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-18-p7",
+      "newId": "historia-18-p7-r259",
+      "tier": 3,
+      "oldGroup": "8cfc7ba66146264f",
+      "newGroup": "8cfc7ba66146264f",
+      "oldPrompt": "Varför spelar tidssamband roll när man bedömer en källa?",
+      "oldAnswer": "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+      "oldOptions": [
+        "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+        "En ny källa är alltid sann",
+        "En gammal källa är alltid värdelös",
+        "Datum behöver aldrig kontrolleras"
+      ],
+      "newPrompt": "Varför spelar tidssamband roll när man bedömer en källa?",
+      "newAnswer": "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+      "newOptions": [
+        "En källa nära händelsen kan ha direkt information, men kan ändå vara vinklad",
+        "En källa som skrevs först är alltid neutral och behöver inte granskas.",
+        "En källa som skrevs långt senare måste alltid ha bättre tillgång till förstahandsuppgifter.",
+        "En källa som ligger nära händelsen i tid kan aldrig vara beroende av andra personer."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-19-p6",
+      "newId": "historia-19-p6-r259",
+      "tier": 3,
+      "oldGroup": "f882a117de9f3ad3",
+      "newGroup": "f882a117de9f3ad3",
+      "oldPrompt": "Vad innebär att en källa är beroende av en annan källa?",
+      "oldAnswer": "Den återger information från den andra i stället för att vara ett oberoende belägg",
+      "oldOptions": [
+        "Den återger information från den andra i stället för att vara ett oberoende belägg",
+        "Den är alltid äldre",
+        "Den är automatiskt mer trovärdig",
+        "Den saknar alltid datum"
+      ],
+      "newPrompt": "Vad innebär att en källa är beroende av en annan källa?",
+      "newAnswer": "Den återger information från den andra i stället för att vara ett oberoende belägg",
+      "newOptions": [
+        "Den återger information från den andra i stället för att vara ett oberoende belägg",
+        "Den handlar om samma händelse men bygger på en självständig observation.",
+        "Den är skriven under samma år men av en person som inte kände den andra källan.",
+        "Den beskriver samma plats men en helt annan händelse än den andra källan."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-block-16-d3-r31",
+      "newId": "historia-block-16-d3-r31-r259",
+      "tier": 4,
+      "oldGroup": "1ee5c53685c294b3",
+      "newGroup": "1ee5c53685c294b3",
+      "oldPrompt": "Vad innebar indelningsverket i det äldre Sverige?",
+      "oldAnswer": "En organisation för att ordna bland annat soldaters försörjning genom gårdar och torp",
+      "oldOptions": [
+        "Ett system för att mäta stjärnor",
+        "Ett sätt att välja allmän riksdag",
+        "En järnvägsreform",
+        "En organisation för att ordna bland annat soldaters försörjning genom gårdar och torp"
+      ],
+      "newPrompt": "Vad innebar indelningsverket i det äldre Sverige?",
+      "newAnswer": "En organisation för att ordna bland annat soldaters försörjning genom gårdar och torp",
+      "newOptions": [
+        "En organisation där städer valde kungens efterträdare genom allmänna val",
+        "En organisation för att bygga järnvägar med arbetskraft från gårdar och torp",
+        "En organisation där socknar tog ut avgifter för att driva handelshamnar",
+        "En organisation för att ordna bland annat soldaters försörjning genom gårdar och torp"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "historia",
+      "oldId": "historia-27-p7-v31",
+      "newId": "historia-27-p7-v31-r259",
+      "tier": 5,
+      "oldGroup": "9918fa2cd1f7e2da",
+      "newGroup": "9918fa2cd1f7e2da",
+      "oldPrompt": "Hur kunde 1800-talets industrialisering påverka kvinnors arbete?",
+      "oldAnswer": "Vissa fick nya lönearbeten samtidigt som många fortsatte med obetalt arbete i hemmet",
+      "oldOptions": [
+        "Vissa fick nya lönearbeten samtidigt som många fortsatte med obetalt arbete i hemmet",
+        "Alla kvinnor gjorde exakt samma arbete",
+        "Hemarbete upphörde genast",
+        "Löneskillnader försvann automatiskt"
+      ],
+      "newPrompt": "Hur kunde 1800-talets industrialisering påverka kvinnors arbete?",
+      "newAnswer": "Vissa fick nya lönearbeten samtidigt som många fortsatte med obetalt arbete i hemmet",
+      "newOptions": [
+        "Vissa fick nya lönearbeten samtidigt som många fortsatte med obetalt arbete i hemmet",
+        "Fabriksarbete ersatte omedelbart alla kvinnors omsorgsarbete och hushållssysslor",
+        "Alla kvinnor utestängdes från lönearbete när de nya fabrikerna började byggas",
+        "Kvinnors och mäns löner blev omedelbart lika inom alla industrins yrken"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "religion",
+      "oldId": "religion-11-p1",
+      "newId": "religion-11-p1-r259",
+      "tier": 1,
+      "oldGroup": "b78d5d43b2979aac",
+      "newGroup": "b78d5d43b2979aac",
+      "oldPrompt": "Vad menas med en livsåskådning?",
+      "oldAnswer": "Tankar om livet, människan och vad som är viktigt",
+      "oldOptions": [
+        "Tankar om livet, människan och vad som är viktigt",
+        "En matematisk formel",
+        "Ett väderstreck",
+        "En sorts karta"
+      ],
+      "newPrompt": "Vad menas med en livsåskådning?",
+      "newAnswer": "Tankar om livet, människan och vad som är viktigt",
+      "newOptions": [
+        "Tankar om livet, människan och vad som är viktigt",
+        "Tankar om hur ett lands vägnät kan planeras för att minska trängsel",
+        "Regler för hur datum ska skrivas likadant i alla officiella dokument",
+        "Uppgifter om en persons födelseort utan tankar om livet eller värden"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "religion",
+      "oldId": "religion-9-p1",
+      "newId": "religion-9-p1-r259",
+      "tier": 2,
+      "oldGroup": "08ccf574ac7d8ee0",
+      "newGroup": "08ccf574ac7d8ee0",
+      "oldPrompt": "Vad är ett etiskt dilemma?",
+      "oldAnswer": "Två viktiga värden står mot varandra i ett svårt val",
+      "oldOptions": [
+        "Att välja favoritfärg",
+        "Att läsa en väderkarta",
+        "Att lösa 2 + 2",
+        "Två viktiga värden står mot varandra i ett svårt val"
+      ],
+      "newPrompt": "Vad är ett etiskt dilemma?",
+      "newAnswer": "Två viktiga värden står mot varandra i ett svårt val",
+      "newOptions": [
+        "Två enkla sätt att välja samma rättvisa lösning utan konflikt",
+        "Två påståenden där det ena kan motbevisas med en enkel mätning",
+        "Två likvärdiga färger där inget val påverkar något viktigt värde",
+        "Två viktiga värden står mot varandra i ett svårt val"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "religion",
+      "oldId": "religion-10-p2",
+      "newId": "religion-10-p2-r259",
+      "tier": 3,
+      "oldGroup": "fe741c80dd1b7df4",
+      "newGroup": "fe741c80dd1b7df4",
+      "oldPrompt": "En klasskamrat beskriver sin tro på ett sätt du inte känner igen. Vad är bäst?",
+      "oldAnswer": "Lyssna respektfullt och komma ihåg att människor inom samma religion kan tänka olika",
+      "oldOptions": [
+        "Lyssna respektfullt och komma ihåg att människor inom samma religion kan tänka olika",
+        "Säga att personen har fel direkt",
+        "Anta att alla andra tror likadant",
+        "Göra narr av personen"
+      ],
+      "newPrompt": "En klasskamrat beskriver sin tro på ett sätt du inte känner igen. Vad är bäst?",
+      "newAnswer": "Lyssna respektfullt och komma ihåg att människor inom samma religion kan tänka olika",
+      "newOptions": [
+        "Lyssna respektfullt och komma ihåg att människor inom samma religion kan tänka olika",
+        "Utgå från att klasskamraten måste ha missförstått sin egen tro.",
+        "Avbryt och förklara att alla som tillhör religionen måste tycka likadant.",
+        "Undvik att lyssna eftersom bara det du tidigare lärt dig kan vara korrekt."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "religion",
+      "oldId": "religion-21-p10-r32",
+      "newId": "religion-21-p10-r32-r259",
+      "tier": 5,
+      "oldGroup": "d377480714dce398",
+      "newGroup": "d377480714dce398",
+      "oldPrompt": "Vad visar att hinduism och buddhism har både gemensamma och olika tankar?",
+      "oldAnswer": "Båda har kretsloppsföreställningar men olika syn på exempelvis jaget och befrielse",
+      "oldOptions": [
+        "Båda har kretsloppsföreställningar men olika syn på exempelvis jaget och befrielse",
+        "De har helt samma lära",
+        "De saknar alla historiska samband",
+        "De delar exakt samma heliga skrifter"
+      ],
+      "newPrompt": "Vad visar att hinduism och buddhism har både gemensamma och olika tankar?",
+      "newAnswer": "Båda har kretsloppsföreställningar men olika syn på exempelvis jaget och befrielse",
+      "newOptions": [
+        "Båda har kretsloppsföreställningar men olika syn på exempelvis jaget och befrielse",
+        "Båda lär att en oföränderlig själ har exakt samma roll i varje religiös riktning",
+        "Båda har samma syn på befrielse och föreskriver alltid identiska religiösa handlingar",
+        "Båda saknar föreställningar om återfödelse och betonar endast ett enda jordeliv"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "biologi",
+      "oldId": "bio6-v23-b6-q6",
+      "newId": "bio6-v23-b6-q6-r259",
+      "tier": 4,
+      "oldGroup": "d72d709095b01c93",
+      "newGroup": "d72d709095b01c93",
+      "oldPrompt": "Vad är antibiotikaresistens?",
+      "oldAnswer": "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+      "oldOptions": [
+        "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+        "När virus blir till svampar",
+        "När alla bakterier slutar dela sig",
+        "När kroppen blir resistent mot vatten"
+      ],
+      "newPrompt": "Vad är antibiotikaresistens?",
+      "newAnswer": "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+      "newOptions": [
+        "När bakterier kan överleva eller växa trots ett antibiotikum som tidigare fungerade",
+        "När en människas kropp vänjer sig vid antibiotika så att alla bakterier blir okänsliga.",
+        "När en bakterie förökar sig snabbt utan att dess känslighet för antibiotika ändras.",
+        "När ett antibiotikum förstörs i en förpackning innan det används."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "fysik",
+      "oldId": "fysik-20-p3-r35",
+      "newId": "fysik-20-p3-r35-r259",
+      "tier": 2,
+      "oldGroup": "e00fe8a9411f6172",
+      "newGroup": "e00fe8a9411f6172",
+      "oldPrompt": "Vad anger strömstyrkan i en krets?",
+      "oldAnswer": "Hur mycket elektrisk laddning som passerar per sekund",
+      "oldOptions": [
+        "Hur fort ljus färdas",
+        "Hur mycket elektrisk laddning som passerar per sekund",
+        "Hur stor lampan är",
+        "Hur varmt batteriet är"
+      ],
+      "newPrompt": "Vad anger strömstyrkan i en krets?",
+      "newAnswer": "Hur mycket elektrisk laddning som passerar per sekund",
+      "newOptions": [
+        "Hur mycket energi som överförs per elektrisk laddning i kretsen.",
+        "Hur mycket elektrisk laddning som passerar per sekund",
+        "Hur mycket elektrisk energi som omvandlas per sekund i kretsen.",
+        "Hur stort motstånd kretsen har mot en elektrisk ström."
+      ],
+      "family": false,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "kemi",
+      "oldId": "kemi-16-p3-r36",
+      "newId": "kemi-16-p3-r36-r259",
+      "tier": 1,
+      "oldGroup": "100144f5327bae07",
+      "newGroup": "100144f5327bae07",
+      "oldPrompt": "Vilken är reaktionsprodukten när järn reagerar med syre och vatten vid rostning?",
+      "oldAnswer": "Rost, en blandning av järnets oxider och närstående föreningar",
+      "oldOptions": [
+        "Rent vatten enbart",
+        "Rost, en blandning av järnets oxider och närstående föreningar",
+        "Bordssalt",
+        "Rent aluminium"
+      ],
+      "newPrompt": "Vilken är reaktionsprodukten när järn reagerar med syre och vatten vid rostning?",
+      "newAnswer": "Rost, en blandning av järnets oxider och närstående föreningar",
+      "newOptions": [
+        "En blandning av kopparoxider och deras närstående föreningar",
+        "Rost, en blandning av järnets oxider och närstående föreningar",
+        "Rent metalliskt järn utan några syre- eller vattenhaltiga föreningar",
+        "En blandning av aluminiumoxider och deras närstående föreningar"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "kemi",
+      "oldId": "kemi-16-p6-r36",
+      "newId": "kemi-16-p6-r36-r259",
+      "tier": 3,
+      "oldGroup": "0ad3f8c9d21a6026",
+      "newGroup": "0ad3f8c9d21a6026",
+      "oldPrompt": "Hur kan massans bevarande undersökas i en säker lärarledd jämförelse?",
+      "oldAnswer": "Jämför den sammanlagda massan före och efter och räkna med alla ämnen som lämnar eller tillförs",
+      "oldOptions": [
+        "Väg bara den synliga resten",
+        "Väg enbart den ena reaktanten",
+        "Jämför den sammanlagda massan före och efter och räkna med alla ämnen som lämnar eller tillförs",
+        "Jämför färgen i stället för massan"
+      ],
+      "newPrompt": "Hur kan massans bevarande undersökas i en säker lärarledd jämförelse?",
+      "newAnswer": "Jämför den sammanlagda massan före och efter och räkna med alla ämnen som lämnar eller tillförs",
+      "newOptions": [
+        "Jämför massan före och efter men bortse från alla ämnen som lämnar försöksbehållaren",
+        "Jämför endast den största fasta bitens massa och utelämna andra ämnen i jämförelsen",
+        "Jämför den sammanlagda massan före och efter och räkna med alla ämnen som lämnar eller tillförs",
+        "Jämför endast volymen före och efter och anta att lika volym alltid betyder lika massa"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "kemi",
+      "oldId": "kemi-19-p5-r36",
+      "newId": "kemi-19-p5-r36-r259",
+      "tier": 4,
+      "oldGroup": "2e85ab2e9b5dfb3b",
+      "newGroup": "2e85ab2e9b5dfb3b",
+      "oldPrompt": "Varför är växande träd en del av kolets kretslopp?",
+      "oldAnswer": "De kan ta upp koldioxid genom fotosyntesen och lagra kol i biomassa",
+      "oldOptions": [
+        "De tar bort jordens alla gaser",
+        "De kan ta upp koldioxid genom fotosyntesen och lagra kol i biomassa",
+        "De kan inte innehålla kol",
+        "De består enbart av vattenånga"
+      ],
+      "newPrompt": "Varför är växande träd en del av kolets kretslopp?",
+      "newAnswer": "De kan ta upp koldioxid genom fotosyntesen och lagra kol i biomassa",
+      "newOptions": [
+        "De kan ta upp kvävgas genom fotosyntesen och omvandla den till kol.",
+        "De kan ta upp koldioxid genom fotosyntesen och lagra kol i biomassa",
+        "De kan omvandla syre från luften direkt till nya kolatomer i veden.",
+        "De kan ta upp vatten ur jorden och låta allt kol försvinna ur kretsloppet."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "kemi",
+      "oldId": "kemi-20-r36-extra-11",
+      "newId": "kemi-20-r36-extra-11-r259",
+      "tier": 5,
+      "oldGroup": "d666ce1f58d085b9",
+      "newGroup": "d666ce1f58d085b9",
+      "oldPrompt": "Vad kan hända med jästens näringsämnen när jäst arbetar i en deg?",
+      "oldAnswer": "Socker kan omvandlas och bilda bland annat koldioxid som får degen att jäsa",
+      "oldOptions": [
+        "Alla partiklar slutar röra sig",
+        "Socker kan omvandlas och bilda bland annat koldioxid som får degen att jäsa",
+        "Jästen gör degen till ren metall",
+        "Allt mjöl försvinner"
+      ],
+      "newPrompt": "Vad kan hända med jästens näringsämnen när jäst arbetar i en deg?",
+      "newAnswer": "Socker kan omvandlas och bilda bland annat koldioxid som får degen att jäsa",
+      "newOptions": [
+        "Socker kan enbart lösas upp utan att jästens ämnesomsättning bildar några nya ämnen",
+        "Socker kan omvandlas och bilda bland annat koldioxid som får degen att jäsa",
+        "Socker kan omvandlas till rent syre som förbrukas direkt när degen expanderar",
+        "Socker kan enbart omvandlas till orörliga fasta partiklar utan att någon gas bildas"
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 6,
+      "subject": "samhallskunskap",
+      "oldId": "samhallskunskap-21-p4-r33",
+      "newId": "samhallskunskap-21-p4-r33-r259",
+      "tier": 2,
+      "oldGroup": "0f38d583479489d3",
+      "newGroup": "0f38d583479489d3",
+      "oldPrompt": "Hur skiljer sig ett politiskt vallöfte från ett fattat beslut?",
+      "oldAnswer": "Ett löfte beskriver föreslagen politik, ett beslut har antagits enligt beslutsgången",
+      "oldOptions": [
+        "Ett beslut saknar alltid konsekvenser",
+        "Ett vallöfte är alltid en ny lag",
+        "Ett löfte beskriver föreslagen politik, ett beslut har antagits enligt beslutsgången",
+        "Ett löfte kan aldrig ändras"
+      ],
+      "newPrompt": "Hur skiljer sig ett politiskt vallöfte från ett fattat beslut?",
+      "newAnswer": "Ett löfte beskriver föreslagen politik, ett beslut har antagits enligt beslutsgången",
+      "newOptions": [
+        "Ett löfte har redan blivit en bindande lag, medan ett beslut fortfarande bara är ett förslag.",
+        "Ett löfte antas alltid i riksdagen, medan ett beslut bara får fattas under en valkampanj.",
+        "Ett löfte beskriver föreslagen politik, ett beslut har antagits enligt beslutsgången",
+        "Ett löfte och ett beslut innebär båda att förslaget genast är genomfört i praktiken."
+      ],
+      "family": true,
+      "duel": false,
+      "millionaireServer": false
+    },
+    {
+      "grade": 20,
+      "subject": "historia",
+      "oldId": "adult-historia-04-q01-a47",
+      "newId": "adult-historia-04-q01-a47-r259",
+      "tier": 2,
+      "oldGroup": "937f3039d3f1557b",
+      "newGroup": "937f3039d3f1557b",
+      "oldPrompt": "Vilket dokument antogs 1789 under franska revolutionen och formulerade medborgerliga rättigheter?",
+      "oldAnswer": "Förklaringen om människans och medborgarens rättigheter",
+      "oldOptions": [
+        "Förklaringen om människans och medborgarens rättigheter",
+        "Wienkongressens slutakt",
+        "Magna Carta",
+        "Versaillesfördraget"
+      ],
+      "newPrompt": "Vilket dokument antogs 1789 under franska revolutionen och formulerade medborgerliga rättigheter?",
+      "newAnswer": "Förklaringen om människans och medborgarens rättigheter",
+      "newOptions": [
+        "Förklaringen om människans och medborgarens rättigheter",
+        "Förklaringen om kvinnans och medborgarinnans rättigheter",
+        "Deklarationen om den amerikanska självständigheten",
+        "Förenta staternas tillägg om medborgerliga rättigheter"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    },
+    {
+      "grade": 20,
+      "subject": "kemi",
+      "oldId": "adult-kemi-04-q01",
+      "newId": "adult-kemi-04-q01-r259",
+      "tier": 2,
+      "oldGroup": "dd052b819283c396",
+      "newGroup": "dd052b819283c396",
+      "oldPrompt": "Vad betecknar pH ungefär i en utspädd vattenlösning?",
+      "oldAnswer": "Negativa tiologaritmen av vätejonaktiviteten",
+      "oldOptions": [
+        "Protonmottagare",
+        "Negativa tiologaritmen av vätejonaktiviteten",
+        "Amfolyt",
+        "pH sjunker en enhet"
+      ],
+      "newPrompt": "Vad betecknar pH ungefär i en utspädd vattenlösning?",
+      "newAnswer": "Negativa tiologaritmen av vätejonaktiviteten",
+      "newOptions": [
+        "Negativa tiologaritmen av hydroxidjonaktiviteten",
+        "Negativa tiologaritmen av vätejonaktiviteten",
+        "Tiologaritmen av förhållandet mellan vätejonaktivitet och hydroxidjonaktivitet",
+        "Negativa naturliga logaritmen av vätejonaktiviteten"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    },
+    {
+      "grade": 20,
+      "subject": "biologi",
+      "oldId": "adult-biologi-02-q02",
+      "newId": "adult-biologi-02-q02-r259",
+      "tier": 1,
+      "oldGroup": "7a331d7ae416b43f",
+      "newGroup": "7a331d7ae416b43f",
+      "oldPrompt": "Vad är genotyp?",
+      "oldAnswer": "En individs genetiska sammansättning vid ett eller flera loci",
+      "oldOptions": [
+        "En individs genetiska sammansättning vid ett eller flera loci",
+        "Mutation",
+        "RNA bildas med DNA som mall",
+        "Heterozygot"
+      ],
+      "newPrompt": "Vad är genotyp?",
+      "newAnswer": "En individs genetiska sammansättning vid ett eller flera loci",
+      "newOptions": [
+        "En individs genetiska sammansättning vid ett eller flera loci",
+        "En individs observerbara egenskaper till följd av gener och miljö",
+        "En populations fördelning av allelfrekvenser över flera generationer",
+        "En förändring i DNA-sekvensen vid ett eller flera loci"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    },
+    {
+      "grade": 20,
+      "subject": "biologi",
+      "oldId": "adult-biologi-06-q01",
+      "newId": "adult-biologi-06-q01-r259",
+      "tier": 3,
+      "oldGroup": "8961ed5c2a00a85a",
+      "newGroup": "8961ed5c2a00a85a",
+      "oldPrompt": "Vad skiljer bakterier från typiska eukaryota celler?",
+      "oldAnswer": "Bakterier saknar membranomsluten cellkärna",
+      "oldOptions": [
+        "Bakterier saknar membranomsluten cellkärna",
+        "Kapsel",
+        "Svampar",
+        "En värdcell"
+      ],
+      "newPrompt": "Vad skiljer bakterier från typiska eukaryota celler?",
+      "newAnswer": "Bakterier saknar membranomsluten cellkärna",
+      "newOptions": [
+        "Bakterier saknar membranomsluten cellkärna",
+        "Bakterier saknar alltid ribosomer för att tillverka protein",
+        "Bakterier har alltid arvsmassa innesluten i mitokondrier",
+        "Bakterier har alltid flera membranomslutna cellkärnor"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    },
+    {
+      "grade": 20,
+      "subject": "biologi",
+      "oldId": "adult-biologi-07-q11",
+      "newId": "adult-biologi-07-q11-r259",
+      "tier": 3,
+      "oldGroup": "d29413e71a9249fa",
+      "newGroup": "d29413e71a9249fa",
+      "oldPrompt": "Varför är fosfolipider amfifila?",
+      "oldAnswer": "De har både hydrofil och hydrofob del",
+      "oldOptions": [
+        "Klyvöppningar",
+        "Glykolys",
+        "De har både hydrofil och hydrofob del",
+        "ATP"
+      ],
+      "newPrompt": "Varför är fosfolipider amfifila?",
+      "newAnswer": "De har både hydrofil och hydrofob del",
+      "newOptions": [
+        "De har två vattenlösliga delar och saknar opolära kedjor",
+        "De är helt opolära och saknar laddningsbara eller polära grupper",
+        "De har både hydrofil och hydrofob del",
+        "De består enbart av hydrofila sockergrupper utan lipidkedjor"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    },
+    {
+      "grade": 20,
+      "subject": "biologi",
+      "oldId": "adult-biologi-08-q05",
+      "newId": "adult-biologi-08-q05-r259",
+      "tier": 3,
+      "oldGroup": "525914af2cb9afda",
+      "newGroup": "525914af2cb9afda",
+      "oldPrompt": "Vad är en confounder?",
+      "oldAnswer": "En bakomliggande faktor som kan förvränga sambandet",
+      "oldOptions": [
+        "Hypotes",
+        "Placebogrupp",
+        "Gelelektrofores",
+        "En bakomliggande faktor som kan förvränga sambandet"
+      ],
+      "newPrompt": "Vad är en confounder?",
+      "newAnswer": "En bakomliggande faktor som kan förvränga sambandet",
+      "newOptions": [
+        "En mellanliggande faktor som ligger i orsakskedjan från exponering till utfall",
+        "En effektmodifierare som ändrar sambandet mellan exponering och utfall",
+        "Ett slumpmässigt mätfel som uppstår oberoende av både exponering och utfall",
+        "En bakomliggande faktor som kan förvränga sambandet"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    },
+    {
+      "grade": 20,
+      "subject": "samhallskunskap",
+      "oldId": "adult-samhallskunskap-05-q01-a47",
+      "newId": "adult-samhallskunskap-05-q01-a47-r259",
+      "tier": 3,
+      "oldGroup": "ffdb6a9723d50955",
+      "newGroup": "ffdb6a9723d50955",
+      "oldPrompt": "Vilken skillnad finns mellan Europeiska rådet och Europeiska unionens råd?",
+      "oldAnswer": "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar",
+      "oldOptions": [
+        "Det senare är en europeisk domstol",
+        "Det förra beslutar om FN:s budget",
+        "Båda består av exakt samma personer",
+        "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar"
+      ],
+      "newPrompt": "Vilken skillnad finns mellan Europeiska rådet och Europeiska unionens råd?",
+      "newAnswer": "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar",
+      "newOptions": [
+        "Det förra samlar medlemsstaternas ministrar, det senare stats- och regeringscheferna",
+        "Det förra består av EU-domstolens domare, det senare av Europaparlamentets ledamöter",
+        "Det förra samlar EU-kommissionens ledamöter, det senare medlemsstaternas centralbankschefer",
+        "Det förra samlar stats- och regeringschefer, det senare medlemsstaternas ministrar"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    },
+    {
+      "grade": 20,
+      "subject": "allmanbildning",
+      "oldId": "adult-allmanbildning-12-q08",
+      "newId": "adult-allmanbildning-12-q08-r259",
+      "tier": 3,
+      "oldGroup": "ed285b9fba8521db",
+      "newGroup": "ed285b9fba8521db",
+      "oldPrompt": "Vad är ett skjutmått främst avsett för?",
+      "oldAnswer": "Mätning av bland annat yttre, inre och djupmått",
+      "oldOptions": [
+        "Beläggning med zink",
+        "Fräsning",
+        "Svarvning",
+        "Mätning av bland annat yttre, inre och djupmått"
+      ],
+      "newPrompt": "Vad är ett skjutmått främst avsett för?",
+      "newAnswer": "Mätning av bland annat yttre, inre och djupmått",
+      "newOptions": [
+        "Mätning av ytjämnhet och mikroskopiska repor på material",
+        "Mätning av vinkelavvikelser och vinkellägen hos plana ytor",
+        "Mätning av vridmoment och rotationskraft hos skruvförband",
+        "Mätning av bland annat yttre, inre och djupmått"
+      ],
+      "family": true,
+      "duel": true,
+      "millionaireServer": true
+    }
+  ]
+}
