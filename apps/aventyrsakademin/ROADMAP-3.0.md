@@ -10,3 +10,6 @@ Beslut av Mathias 25 december 2026. Skattjakten, Bygg ditt kungarike och Escape 
 - 3.0: först efter relevanta kvalitetskrav är uppfyllda.
 
 Versionsindelning preliminär. Bevara användardata, historik, stabila ID:n, poängregler och frysta frågor. Ingen betaltjänst. För 2.59 utgår arbetet från main 35ea30aff9e00db117ab1c12714b6e5d121a85e9; publicera endast efter godkända kontroller. Kvarstående fysiska tester från 2.58 kvarstår.
+
+## Status 25 december 2026
+2.59 implementerad och publicerad; huvudappens versionsetikett verifierad i Chrome. Slutlig fliktitelkorrigering main d22682dde3192a6301245bd0ee7b2a35d570a877. Inga nya spellägen. Se HANDOVER-20261225-259.md för det som är verifierat och kvarstår. 2.60 fortsätter innehållsarbete och djupare individuell granskning.
