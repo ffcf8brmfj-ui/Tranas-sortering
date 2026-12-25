@@ -27,3 +27,14 @@ assert.equal(difficulty({difficulty:5}),5);
 assert.equal(difficulty({difficulty:null}),null);
 assert.equal(difficulty({difficulty:6}),null);
 console.log('PASS group novelty, due wrong answers, legacy history, and difficulty 5');
+const review=require('../tools/quality-explanation-review-259.json').edits;
+const catalog=require('../millionaire-catalog-v1.json'),child=require('../question-bank-teacher-review-v1.json'),adult=require('../adult-question-bank-v1.json');
+const byID=new Map();
+for(const grade of [3,5,6,20])for(const q of E.buildPool(catalog,grade===20?adult:child,grade))byID.set(q.id,q);
+let publishedPoolMatches=0;
+for(const row of review){
+ const q=byID.get(row.id);
+ if(q){assert.equal(q.question,row.question);assert.equal(q.answer,row.answer);assert.equal(q.explanation,row.newExplanation);publishedPoolMatches++}
+}
+assert.equal(review.length,32);assert(publishedPoolMatches>0);
+console.log('PASS explanation overlay on',publishedPoolMatches,'local game catalogue IDs; original source records unchanged');

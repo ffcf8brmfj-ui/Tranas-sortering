@@ -1,5 +1,5 @@
 {
-  "status": "reviewed draft; not yet applied to live banks; preserve question, answers, IDs and snapshots",
+  "status": "reviewed explanation-only layer applied in local learning and game selection on development branch; not production or server catalogs",
   "edits": [
     {
       "source": "question-bank-teacher-review-v1.json",
