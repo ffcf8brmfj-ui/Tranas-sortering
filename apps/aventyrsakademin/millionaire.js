@@ -80,7 +80,7 @@ async function init(){
   $('back').href=league?'./?mode=adult&league=1':profile==='adult'?'./?mode=adult':'./';
   const [cat,a,c]=await Promise.all([json('./millionaire-catalog-v1.json?rev=2.55'),json('./adult-question-bank-v1.json?rev=2.51'),json('./question-bank-teacher-review-v1.json?rev=2.46')]);
   if(typeof AAQualityRevision!=='undefined'){AAQualityRevision.applyCatalog(cat);AAQualityRevision.applyBank(a,true);AAQualityRevision.applyBank(c,false)}
-  catalog=cat;for(const [id,p] of Object.entries(E.PROFILES))pools[id]=E.buildPool(cat,p.grade===20?a:c,p.grade);
+  if(typeof AAClosing260!=='undefined')AAClosing260.apply(cat);catalog=cat;for(const [id,p] of Object.entries(E.PROFILES))pools[id]=E.buildPool(cat,p.grade===20?a:c,p.grade);
   if(league){profile='adult';cloud=await connect()}
   selectProfile(profile);if(state.round&&!state.round.done){paused=false;E.expire(state);save();render()}else if(state.round?.done&&league&&!state.round.submitted)result();
   status('');

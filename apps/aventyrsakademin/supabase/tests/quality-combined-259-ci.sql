@@ -28,4 +28,22 @@ begin
  assert aa_league.weekly_question_ids('2026-12-21')=(select question_ids from before_weekly_combined where week='2026-12-21');
 end $test$;
 select 'PASS integrated release SQL on exact historical catalogs, unchanged data and ACL, active counts and future week coverage';
+create temporary table before260_fm as select * from aa_private.fm_catalog;
+create temporary table before260_duel as select * from aa_league.duel_catalog;
+create temporary table before260_mil as select * from aa_league.millionaire_catalog;
+\ir ../../tools/closing-260.sql
+do $test$
+begin
+ assert not exists((select * from before260_fm) except (select * from aa_private.fm_catalog));
+ assert not exists((select * from before260_duel) except (select * from aa_league.duel_catalog));
+ assert not exists((select * from before260_mil) except (select * from aa_league.millionaire_catalog));
+ assert (select count(*) from aa_private.fm_catalog where id like 'fm-mil-260-%')=42;
+ assert (select count(*) from aa_league.duel_catalog where source_id like 'mil-260-%')=10;
+ assert (select count(*) from aa_league.millionaire_catalog where id like 'mil-260-%')=10;
+ assert not exists(select from aa_private.fm_catalog where id like 'fm-mil-260-%' and (not active or cardinality(options)<>4 or not answer=any(options)));
+ assert not exists(select from aa_league.duel_catalog where source_id like 'mil-260-%' and (not active or cardinality(options)<>4 or not answer=any(options)));
+ assert aa_league.weekly_question_ids('2026-12-21')=(select question_ids from before_weekly_combined where week='2026-12-21');
+ assert not has_table_privilege('authenticated','aa_private.fm_catalog','select');
+end $test$;
+select 'PASS 2.60 additive game catalog extension and historical rows preserved';
 rollback;

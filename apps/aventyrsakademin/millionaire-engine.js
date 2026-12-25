@@ -26,7 +26,7 @@ function buildPool(cat,bank,grade){
  const pool=[];
  for(const [sid,entries] of Object.entries(profile))for(const [id,tier,group] of entries){
   const source=src.get(id),q=source&&reviewedExplanation259(source);if(!q||q.subject!==sid||q.options?.length!==4||!q.options.includes(q.answer))throw Error('Frågeversionen matchar inte: '+id);
-  pool.push({id,subject:sid,tier,group,question:q.question,options:[...q.options],answer:q.answer,explanation:q.explanation,hint:q.hint||null,topic:q.topic||LABELS[sid],fresh:['new-authored-2.53','new-authored-2.55'].includes(q.source)});
+  pool.push({id,subject:sid,tier,group,question:q.question,options:[...q.options],answer:q.answer,explanation:q.explanation,hint:q.hint||null,topic:q.topic||LABELS[sid],fresh:['new-authored-2.53','new-authored-2.55','new-authored-2.60'].includes(q.source),...(q.replacesGameId?{previousId:q.replacesGameId}:{})});
  }
  // Union the existing catalog group with explicitly reviewed paraphrase groups.
  // Keep original group IDs unchanged for saved snapshots and other catalogs.

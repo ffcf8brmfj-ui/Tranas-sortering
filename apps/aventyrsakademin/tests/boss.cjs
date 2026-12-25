@@ -27,5 +27,5 @@ for(const [profile,p] of Object.entries(B.PROFILES)){
 }
 const keys=Object.keys(B.PROFILES).map(B.key);assert.equal(new Set(keys).size,4);assert.throws(()=>B.key('constructor'));assert.throws(()=>B.key('unknown'));
 const root=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8'),sw=read('sw.js'),html=read('index.html');
-for(const f of ['boss.html','boss.css?rev=2.59.1','boss.js?rev=2.59','boss-engine.js?rev=2.59','boss-atlas.webp','millionaire-engine.js?rev=2.59','millionaire-catalog-v1.json?rev=2.55','adult-question-bank-v1.json?rev=2.51','question-bank-teacher-review-v1.json?rev=2.46'])assert(sw.includes("'./"+f+"'"),f);
+for(const f of ['boss.html','boss.css?rev=2.59.1','boss.js?rev=2.60','boss-engine.js?rev=2.59','boss-atlas.webp','millionaire-engine.js?rev=2.60','millionaire-catalog-v1.json?rev=2.55','adult-question-bank-v1.json?rev=2.51','question-bank-teacher-review-v1.json?rev=2.46'])assert(sw.includes("'./"+f+"'"),f);
 assert(sw.includes("url.pathname.endsWith('/boss.html')?caches.match('./boss.html')"));assert(html.includes('id="bossLink"'));assert(html.includes("boss.html?profile='+encodeURIComponent(data.active)"));assert(html.includes('boss.html?profile=adult'));assert(!/supabase|wallet|league-auth|reward-shop/i.test(read('boss.js')));console.log('PASS profile isolation, offline assets, navigation, no backend access');

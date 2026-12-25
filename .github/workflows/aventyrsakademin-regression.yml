@@ -63,6 +63,8 @@ jobs:
       - run: python apps/aventyrsakademin/tools/build-quality-revision-client-259.py > /tmp/quality-revision-259.js
       - run: cmp /tmp/quality-revision-259.js apps/aventyrsakademin/quality-revision-259.js
       - run: node apps/aventyrsakademin/tests/quality-client-259.cjs
+      - run: python apps/aventyrsakademin/tools/build-closing-260.py --check
+      - run: node apps/aventyrsakademin/tests/closing-260.cjs
   mobile-browser:
     runs-on: ubuntu-latest
     timeout-minutes: 8
