@@ -38,3 +38,14 @@ for(const row of review){
 }
 assert.equal(review.length,32);assert(publishedPoolMatches>0);
 console.log('PASS explanation overlay on',publishedPoolMatches,'local game catalogue IDs; original source records unchanged');
+const originalAliases=require('../tools/quality-audit-259.json').source_groups;
+let verifiedGroups=0;
+for(const grade of [3,5,6]){
+ const p=E.buildPool(catalog,child,grade),by=new Map(p.map(q=>[q.id,q]));
+ for(const [key,entry] of Object.entries(originalAliases))if(key===grade+':matte')for(const ids of entry.concept_candidate_ids){
+  const found=ids.map(id=>by.get(id)).filter(Boolean);
+  if(found.length>1){assert.equal(new Set(found.map(q=>q.conceptGroup)).size,1);verifiedGroups++}
+ }
+}
+assert(verifiedGroups>20);
+console.log('PASS',verifiedGroups,'verified semantic groups recognized without changing historic raw group IDs');

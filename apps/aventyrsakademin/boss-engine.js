@@ -25,7 +25,11 @@ function preparePool(pool,profile){const grade=PROFILES[profile]?.grade;check(gr
 function offers(s,pool,rng){
  const a=s.active,[,tier,weak]=phase(a),grade=PROFILES[s.profile].grade;
  const eligible=pool.filter(q=>q.grade===grade&&q.tier===tier);
- const pick=(xs)=>{check(xs.length,'Det saknas frågor för den här fasen.');return {...shuffle(xs,rng).sort((x,y)=>Number(a.usedGroups.includes(group(x)))-Number(a.usedGroups.includes(group(y)))||Number(a.usedIds.includes(x.id))-Number(a.usedIds.includes(y.id))||(s.seen[group(x)]||0)-(s.seen[group(y)]||0)||(a.subjectCounts[x.subject]||0)-(a.subjectCounts[y.subject]||0))[0]}};
+ // Aggregate legacy group counts through reviewed aliases without changing saved keys.
+ const canonical=q=>q.conceptGroup||group(q),rawToCanonical=new Map(pool.map(q=>[group(q),canonical(q)])),counts=new Map();
+ for(const [raw,n] of Object.entries(s.seen)){const c=rawToCanonical.get(raw)||raw;counts.set(c,(counts.get(c)||0)+n)}
+ const used=new Set(a.usedGroups.map(raw=>rawToCanonical.get(raw)||raw));
+ const pick=(xs)=>{check(xs.length,'Det saknas frågor för den här fasen.');return {...shuffle(xs,rng).sort((x,y)=>Number(used.has(canonical(x)))-Number(used.has(canonical(y)))||Number(a.usedIds.includes(x.id))-Number(a.usedIds.includes(y.id))||(counts.get(canonical(x))||0)-(counts.get(canonical(y))||0)||(a.subjectCounts[x.subject]||0)-(a.subjectCounts[y.subject]||0))[0]}};
  const first=pick(eligible.filter(q=>weak.includes(q.subject)));
  const second=pick(eligible.filter(q=>!weak.includes(q.subject)&&q.subject!==first.subject));
  a.offers=shuffle([first,second].map(q=>({...q,options:shuffle(q.options,rng)})),rng);a.selected=null;a.feedback=null;a.stage='offer';a.turn=++s.seq;
