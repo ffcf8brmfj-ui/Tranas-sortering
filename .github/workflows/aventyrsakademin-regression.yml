@@ -63,6 +63,7 @@ jobs:
           node apps/aventyrsakademin/tests/mobile-browser.cjs
           node apps/aventyrsakademin/tests/millionaire-browser.cjs
           node apps/aventyrsakademin/tests/duel-browser.cjs
+          node apps/aventyrsakademin/tests/family-browser.cjs
   mobile-webkit:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
@@ -80,6 +81,7 @@ jobs:
           export AA_BROWSER=webkit
           node apps/aventyrsakademin/tests/mobile-browser.cjs
           node apps/aventyrsakademin/tests/duel-browser.cjs
+          node apps/aventyrsakademin/tests/family-browser.cjs
   duel-db:
     runs-on: ubuntu-latest
     timeout-minutes: 8
@@ -113,3 +115,10 @@ jobs:
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-256.sql
       - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/duel-pool-exhaustion.sql
       - run: python apps/aventyrsakademin/tests/duel-concurrency.py
+      - run: python apps/aventyrsakademin/tools/build-family-257.py
+      - run: cmp apps/aventyrsakademin/tools/family-257-migration-preview.sql apps/aventyrsakademin/supabase/migrations/20261225142049_aventyrsakademin_family_257.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/family-ci-scaffold.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/migrations/20261225142049_aventyrsakademin_family_257.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/tools/family-257-adult-fixture.sql
+      - run: psql -v ON_ERROR_STOP=1 -f apps/aventyrsakademin/supabase/tests/family-257.sql
+      - run: python apps/aventyrsakademin/tests/family-concurrency.py
