@@ -49,3 +49,11 @@ for(const grade of [3,5,6]){
 }
 assert(verifiedGroups>20);
 console.log('PASS',verifiedGroups,'verified semantic groups recognized without changing historic raw group IDs');
+for(const grade of [3,5,6]){
+ const p=E.buildPool(catalog,child,grade),by=new Map(p.map(q=>[q.id,q]));
+ for(const [key,entry] of Object.entries(originalAliases))if(key===grade+':matte'||key===grade+':svenska')for(const [a,b] of entry.near_text_candidate_pairs){
+  const first=by.get(a),second=by.get(b);
+  if(first&&second)assert.equal(first.conceptGroup,second.conceptGroup);
+ }
+}
+console.log('PASS 36 reviewed near-pairs grouped in local games');

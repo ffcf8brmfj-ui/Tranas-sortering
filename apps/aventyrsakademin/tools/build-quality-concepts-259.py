@@ -13,6 +13,19 @@ for key,entry in audit['source_groups'].items():
    assert i not in aliases
    aliases[i]=ids[0]
 assert len(aliases)==160 and len(set(aliases.values()))==29
+# All 35 math near-pairs are the same comparison with only numerical counts varied.
+# The one Swedish source-criticism pair is the same question with 'först' added.
+# The 16 adult logic pairs have genuinely different Boolean expressions and are retained.
+for key,entry in audit['source_groups'].items():
+ pairs=entry['near_text_candidate_pairs']
+ if not pairs or key=='20:logik':continue
+ assert key in ('3:matte','5:matte','6:matte','6:svenska'),key
+ ids=sorted({x for pair in pairs for x in pair})
+ assert len({(src[x][0],src[x][1],src[x][2]['answer']) for x in ids})==1
+ for x in ids:
+  assert x not in aliases
+  aliases[x]=ids[0]
+assert len(aliases)==178 and len(set(aliases.values()))==33
 p=root/'millionaire-engine.js';s=p.read_text()
 block='// BEGIN GENERATED CONCEPT ALIASES 2.59\nconst reviewedConceptAliases259='+json.dumps(aliases,ensure_ascii=False,separators=(',',':'))+';\n// END GENERATED CONCEPT ALIASES 2.59'
 if '// BEGIN GENERATED CONCEPT ALIASES 2.59' in s:
