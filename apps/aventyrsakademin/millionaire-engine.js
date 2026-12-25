@@ -24,18 +24,31 @@ function buildPool(cat,bank,grade){
  return pool;
 }
 function snapshot(q,rng){return {...q,options:shuffle(q.options,rng)}}
-function ranked(pool,seen,rng,now){
- return shuffle(pool,rng).sort((a,b)=>{
-  const rank=q=>{const s=seen[q.id];if(!s)return 0;return s.wrong&&now-s.at>=86400000?1:2};
-  return rank(a)-rank(b)||(rank(a)===0?Number(b.fresh)-Number(a.fresh):0)||(seen[a.id]?.at||0)-(seen[b.id]?.at||0);
- });
+// Derive group history from existing per-ID records; no storage migration or lost history.
+function groupHistory(pool,seen){
+ const groups=new Map();
+ for(const q of pool){const item=seen[q.id];if(!item||!Number.isFinite(item.at))continue;
+  const key=q.subject+'|'+q.group,old=groups.get(key);
+  if(!old||item.at>old.at)groups.set(key,item);
+ }
+ return groups;
+}
+function ranked(pool,seen,rng,now,groups){
+ const own=q=>seen[q.id],group=q=>groups.get(q.subject+'|'+q.group);
+ // First truly new concepts, then wrong answers due for review, then unused
+ // variants of a previously seen concept, then least recently seen repeats.
+ const rank=q=>!group(q)?0:own(q)?.wrong&&now-own(q).at>=86400000?1:!own(q)?2:3;
+ return shuffle(pool,rng).sort((a,b)=>rank(a)-rank(b)
+  ||(rank(a)===0?Number(b.fresh)-Number(a.fresh):0)
+  ||(group(a)?.at??0)-(group(b)?.at??0)
+  ||(own(a)?.at??0)-(own(b)?.at??0));
 }
 function selectRound(pool,mode,seen={},rng=Math.random,now=Date.now()){
  const candidates=pool.filter(q=>mode==='mixed'||q.subject===mode);
- const picked=[],ids=new Set(),groups=new Set(),subjects={};
+ const picked=[],ids=new Set(),groups=new Set(),subjects={},history=groupHistory(pool,seen);
  // Select across tiers with limited repetition of mathematical templates and balanced mixed subjects.
  for(const tier of TIERS){
-  let eligible=ranked(candidates.filter(q=>q.tier===tier&&!ids.has(q.id)),seen,rng,now);
+  let eligible=ranked(candidates.filter(q=>q.tier===tier&&!ids.has(q.id)),seen,rng,now,history);
   const unique=eligible.filter(q=>!groups.has(q.group));if(unique.length)eligible=unique;
   if(mode==='mixed')eligible.sort((a,b)=>(subjects[a.subject]||0)-(subjects[b.subject]||0));
   const q=eligible[0];if(!q)throw Error('För få distinkta frågor i området.');
@@ -109,7 +122,7 @@ function lifeline(state,type,pool,rng=Math.random,now=Date.now()){
   // Disallow swapping after a wrong answer or after another lifeline altered this question.
   if(r.excluded.length||r.hint)return false;
   const oldIDs=new Set([...r.questions.map(x=>x.id),...r.swaps]),groups=new Set(r.questions.map(x=>x.group));
-  const candidates=ranked(pool.filter(x=>x.tier===q.tier&&(r.mode==='mixed'||x.subject===r.mode)&&!oldIDs.has(x.id)),state.seen,rng,now);
+  const candidates=ranked(pool.filter(x=>x.tier===q.tier&&(r.mode==='mixed'||x.subject===r.mode)&&!oldIDs.has(x.id)),state.seen,rng,now,groupHistory(pool,state.seen));
   const replacement=candidates.find(x=>!groups.has(x.group))||candidates[0];if(!replacement)return false;
   r.swaps.push(q.id);mark(state,q,false,now);r.questions[r.index]=snapshot(replacement,rng);
  }

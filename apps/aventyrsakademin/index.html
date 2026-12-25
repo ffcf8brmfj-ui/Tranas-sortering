@@ -366,7 +366,7 @@ function normalizeQuestionBank(bank){
 }
 // Use only the child's own subject history. No server, no inferred difficulty labels.
 function questionDifficulty(q){
- const value=q?.difficulty;if(typeof value==='number'&&Number.isFinite(value)&&value>=1&&value<=4)return value;
+ const value=q?.difficulty;if(typeof value==='number'&&Number.isFinite(value)&&value>=1&&value<=5)return value;
  return ({grundläggande:1,medel:2,fördjupning:3})[value]??null;
 }
 function sourceTopicForHistory(item,sid,grade){
@@ -412,6 +412,12 @@ function selectQuestionSetForProfile(block,profileProgress){
  const stats=adaptiveTopicStats(combinedHistory(profileProgress),sid,grade);
  const keyOf=item=>questionTextKey(item.textKey||bank.__questionTextById[item.id]||'');
  const seenKeys=new Set(history.map(keyOf).filter(Boolean)),recentKeys=new Set(history.slice(-50).map(keyOf).filter(Boolean)),recentBlockKeys=new Set(history.slice(-10).map(keyOf).filter(Boolean));
+ // Prefer a new concept, not merely a different wording of a previously seen question.
+ // Resolve legacy history by its original text key, never by a mutable runtime slot ID.
+ const conceptsByText=new Map(all.map(r=>[questionTextKey(r.q.question),questionConceptKey(r.q.question)]));
+ const historyConcept=item=>conceptsByText.get(keyOf(item))||null;
+ const recentConcepts=new Set(history.slice(-50).map(historyConcept).filter(Boolean));
+
  const answerHistory=new Set(history.slice(-20).map(item=>questionTextKey(item.answer||item.correctAnswer||'')).filter(Boolean));
  const selectedTexts=new Set(),selectedConcepts=new Set(),selectedAnswers=new Set(),chosen=[];
  const topicRecords=title=>all.filter(r=>r.block.title===title);
@@ -431,9 +437,9 @@ function selectQuestionSetForProfile(block,profileProgress){
    if(da===null||db===null)return da===db?0:da===null?1:-1;
    return direction==='easier'?da-db:db-da;
   }));
-  for(const [avoid,distinctConcept,freshAnswer,avoidAnswer] of passes){
+  for(const avoidRecentConcept of [true,false])for(const [avoid,distinctConcept,freshAnswer,avoidAnswer] of passes){
    for(const tier of ordered){const found=tier.find(record=>{const q=record.q,key=questionTextKey(q.question),concept=questionConceptKey(q.question),answerKey=questionTextKey(q.answer);
-    return key&&!selectedTexts.has(key)&&!recentBlockKeys.has(key)&&!avoid.has(key)&&(!distinctConcept||!selectedConcepts.has(concept))&&(!freshAnswer||!selectedAnswers.has(answerKey))&&(!avoidAnswer||!answerHistory.has(answerKey))&&Array.isArray(q.options)&&q.options.length===4&&new Set(q.options).size===4&&Number.isInteger(q.correctIndex)&&q.correctIndex>=0&&q.correctIndex<4&&q.options[q.correctIndex]===q.answer;
+    return key&&!selectedTexts.has(key)&&!recentBlockKeys.has(key)&&!avoid.has(key)&&(!avoidRecentConcept||!recentConcepts.has(concept))&&(!distinctConcept||!selectedConcepts.has(concept))&&(!freshAnswer||!selectedAnswers.has(answerKey))&&(!avoidAnswer||!answerHistory.has(answerKey))&&Array.isArray(q.options)&&q.options.length===4&&new Set(q.options).size===4&&Number.isInteger(q.correctIndex)&&q.correctIndex>=0&&q.correctIndex<4&&q.options[q.correctIndex]===q.answer;
    });if(found)return found}
   }
   return null;

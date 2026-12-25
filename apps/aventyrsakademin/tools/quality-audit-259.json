@@ -1,6 +1,68 @@
 {
   "source_groups": {
     "6:matte": {
+      "near_text_candidate_pairs": [
+        [
+          "matte-bredd-6-4-0",
+          "matte-bredd-6-4-2"
+        ],
+        [
+          "matte-bredd-6-4-0",
+          "matte-bredd-6-4-4"
+        ],
+        [
+          "matte-bredd-6-4-0",
+          "matte-bredd-6-4-6"
+        ],
+        [
+          "matte-bredd-6-4-0",
+          "matte-bredd-6-4-8"
+        ],
+        [
+          "matte-bredd-6-4-0",
+          "matte-bredd-6-4-10"
+        ],
+        [
+          "matte-bredd-6-4-2",
+          "matte-bredd-6-4-4"
+        ],
+        [
+          "matte-bredd-6-4-2",
+          "matte-bredd-6-4-6"
+        ],
+        [
+          "matte-bredd-6-4-2",
+          "matte-bredd-6-4-8"
+        ],
+        [
+          "matte-bredd-6-4-2",
+          "matte-bredd-6-4-10"
+        ],
+        [
+          "matte-bredd-6-4-4",
+          "matte-bredd-6-4-6"
+        ],
+        [
+          "matte-bredd-6-4-4",
+          "matte-bredd-6-4-8"
+        ],
+        [
+          "matte-bredd-6-4-4",
+          "matte-bredd-6-4-10"
+        ],
+        [
+          "matte-bredd-6-4-6",
+          "matte-bredd-6-4-8"
+        ],
+        [
+          "matte-bredd-6-4-6",
+          "matte-bredd-6-4-10"
+        ],
+        [
+          "matte-bredd-6-4-8",
+          "matte-bredd-6-4-10"
+        ]
+      ],
       "records": 203,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -124,6 +186,48 @@
       ]
     },
     "3:matte": {
+      "near_text_candidate_pairs": [
+        [
+          "matte-bredd-3-4-1",
+          "matte-bredd-3-4-3"
+        ],
+        [
+          "matte-bredd-3-4-1",
+          "matte-bredd-3-4-5"
+        ],
+        [
+          "matte-bredd-3-4-1",
+          "matte-bredd-3-4-7"
+        ],
+        [
+          "matte-bredd-3-4-1",
+          "matte-bredd-3-4-9"
+        ],
+        [
+          "matte-bredd-3-4-3",
+          "matte-bredd-3-4-5"
+        ],
+        [
+          "matte-bredd-3-4-3",
+          "matte-bredd-3-4-7"
+        ],
+        [
+          "matte-bredd-3-4-3",
+          "matte-bredd-3-4-9"
+        ],
+        [
+          "matte-bredd-3-4-5",
+          "matte-bredd-3-4-7"
+        ],
+        [
+          "matte-bredd-3-4-5",
+          "matte-bredd-3-4-9"
+        ],
+        [
+          "matte-bredd-3-4-7",
+          "matte-bredd-3-4-9"
+        ]
+      ],
       "records": 339,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -272,6 +376,48 @@
       ]
     },
     "5:matte": {
+      "near_text_candidate_pairs": [
+        [
+          "matte-bredd-5-4-1",
+          "matte-bredd-5-4-3"
+        ],
+        [
+          "matte-bredd-5-4-1",
+          "matte-bredd-5-4-5"
+        ],
+        [
+          "matte-bredd-5-4-1",
+          "matte-bredd-5-4-7"
+        ],
+        [
+          "matte-bredd-5-4-1",
+          "matte-bredd-5-4-9"
+        ],
+        [
+          "matte-bredd-5-4-3",
+          "matte-bredd-5-4-5"
+        ],
+        [
+          "matte-bredd-5-4-3",
+          "matte-bredd-5-4-7"
+        ],
+        [
+          "matte-bredd-5-4-3",
+          "matte-bredd-5-4-9"
+        ],
+        [
+          "matte-bredd-5-4-5",
+          "matte-bredd-5-4-7"
+        ],
+        [
+          "matte-bredd-5-4-5",
+          "matte-bredd-5-4-9"
+        ],
+        [
+          "matte-bredd-5-4-7",
+          "matte-bredd-5-4-9"
+        ]
+      ],
       "records": 319,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -420,6 +566,7 @@
       ]
     },
     "3:svenska": {
+      "near_text_candidate_pairs": [],
       "records": 123,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -459,6 +606,7 @@
       "concept_candidate_ids": []
     },
     "5:svenska": {
+      "near_text_candidate_pairs": [],
       "records": 102,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -495,6 +643,12 @@
       "concept_candidate_ids": []
     },
     "6:svenska": {
+      "near_text_candidate_pairs": [
+        [
+          "svenska-16-p6",
+          "svenska-16-p9"
+        ]
+      ],
       "records": 78,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -529,6 +683,7 @@
       "concept_candidate_ids": []
     },
     "3:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 135,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -585,6 +740,7 @@
       "concept_candidate_ids": []
     },
     "5:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 87,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -620,6 +776,7 @@
       "concept_candidate_ids": []
     },
     "6:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 88,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -650,6 +807,7 @@
       "concept_candidate_ids": []
     },
     "3:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 126,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -676,6 +834,7 @@
       "concept_candidate_ids": []
     },
     "6:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 101,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -702,6 +861,7 @@
       "concept_candidate_ids": []
     },
     "5:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 102,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -729,6 +889,7 @@
       "concept_candidate_ids": []
     },
     "5:historia": {
+      "near_text_candidate_pairs": [],
       "records": 112,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -757,6 +918,7 @@
       "concept_candidate_ids": []
     },
     "3:historia": {
+      "near_text_candidate_pairs": [],
       "records": 131,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -781,6 +943,7 @@
       "concept_candidate_ids": []
     },
     "6:historia": {
+      "near_text_candidate_pairs": [],
       "records": 105,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -810,6 +973,7 @@
       "concept_candidate_ids": []
     },
     "3:religion": {
+      "near_text_candidate_pairs": [],
       "records": 125,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -843,6 +1007,7 @@
       "concept_candidate_ids": []
     },
     "5:religion": {
+      "near_text_candidate_pairs": [],
       "records": 110,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -871,6 +1036,7 @@
       "concept_candidate_ids": []
     },
     "6:religion": {
+      "near_text_candidate_pairs": [],
       "records": 99,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -925,6 +1091,7 @@
       "concept_candidate_ids": []
     },
     "3:biologi": {
+      "near_text_candidate_pairs": [],
       "records": 121,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -940,6 +1107,7 @@
       "concept_candidate_ids": []
     },
     "6:biologi": {
+      "near_text_candidate_pairs": [],
       "records": 99,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -955,6 +1123,7 @@
       "concept_candidate_ids": []
     },
     "5:biologi": {
+      "near_text_candidate_pairs": [],
       "records": 99,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -976,6 +1145,7 @@
       "concept_candidate_ids": []
     },
     "3:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 110,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -993,6 +1163,7 @@
       "concept_candidate_ids": []
     },
     "5:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 88,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1015,6 +1186,7 @@
       "concept_candidate_ids": []
     },
     "6:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 88,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1034,6 +1206,7 @@
       "concept_candidate_ids": []
     },
     "5:kemi": {
+      "near_text_candidate_pairs": [],
       "records": 88,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1051,6 +1224,7 @@
       "concept_candidate_ids": []
     },
     "3:kemi": {
+      "near_text_candidate_pairs": [],
       "records": 121,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1068,6 +1242,7 @@
       "concept_candidate_ids": []
     },
     "6:kemi": {
+      "near_text_candidate_pairs": [],
       "records": 88,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1086,6 +1261,7 @@
       "concept_candidate_ids": []
     },
     "3:samhallskunskap": {
+      "near_text_candidate_pairs": [],
       "records": 110,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1101,6 +1277,7 @@
       "concept_candidate_ids": []
     },
     "5:samhallskunskap": {
+      "near_text_candidate_pairs": [],
       "records": 88,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1110,6 +1287,7 @@
       "concept_candidate_ids": []
     },
     "6:samhallskunskap": {
+      "near_text_candidate_pairs": [],
       "records": 88,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1125,6 +1303,7 @@
       "concept_candidate_ids": []
     },
     "6:franska": {
+      "near_text_candidate_pairs": [],
       "records": 236,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1181,6 +1360,7 @@
       "concept_candidate_ids": []
     },
     "5:tyska": {
+      "near_text_candidate_pairs": [],
       "records": 237,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1245,6 +1425,7 @@
       "concept_candidate_ids": []
     },
     "20:matte": {
+      "near_text_candidate_pairs": [],
       "records": 154,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1254,6 +1435,72 @@
       "concept_candidate_ids": []
     },
     "20:logik": {
+      "near_text_candidate_pairs": [
+        [
+          "adult-logik-10-q01-r49",
+          "adult-logik-10-q04-r49"
+        ],
+        [
+          "adult-logik-10-q01-r49",
+          "adult-logik-10-q07-r49"
+        ],
+        [
+          "adult-logik-10-q01-r49",
+          "adult-logik-10-q08-r49"
+        ],
+        [
+          "adult-logik-10-q01-r49",
+          "adult-logik-10-q11-r49"
+        ],
+        [
+          "adult-logik-10-q04-r49",
+          "adult-logik-10-q07-r49"
+        ],
+        [
+          "adult-logik-10-q04-r49",
+          "adult-logik-10-q08-r49"
+        ],
+        [
+          "adult-logik-10-q04-r49",
+          "adult-logik-10-q11-r49"
+        ],
+        [
+          "adult-logik-10-q07-r49",
+          "adult-logik-10-q08-r49"
+        ],
+        [
+          "adult-logik-10-q07-r49",
+          "adult-logik-10-q11-r49"
+        ],
+        [
+          "adult-logik-10-q08-r49",
+          "adult-logik-10-q11-r49"
+        ],
+        [
+          "adult-logik-10-q02-r49",
+          "adult-logik-10-q03-r49"
+        ],
+        [
+          "adult-logik-10-q02-r49",
+          "adult-logik-10-q05-r49"
+        ],
+        [
+          "adult-logik-10-q02-r49",
+          "adult-logik-10-q06-r49"
+        ],
+        [
+          "adult-logik-10-q03-r49",
+          "adult-logik-10-q05-r49"
+        ],
+        [
+          "adult-logik-10-q03-r49",
+          "adult-logik-10-q06-r49"
+        ],
+        [
+          "adult-logik-10-q05-r49",
+          "adult-logik-10-q06-r49"
+        ]
+      ],
       "records": 154,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1263,6 +1510,7 @@
       "concept_candidate_ids": []
     },
     "20:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 136,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1272,6 +1520,7 @@
       "concept_candidate_ids": []
     },
     "20:historia": {
+      "near_text_candidate_pairs": [],
       "records": 136,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1291,6 +1540,7 @@
       "concept_candidate_ids": []
     },
     "20:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 136,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1307,6 +1557,7 @@
       "concept_candidate_ids": []
     },
     "20:kemi": {
+      "near_text_candidate_pairs": [],
       "records": 136,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1331,6 +1582,7 @@
       "concept_candidate_ids": []
     },
     "20:biologi": {
+      "near_text_candidate_pairs": [],
       "records": 136,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1354,6 +1606,7 @@
       "concept_candidate_ids": []
     },
     "20:samhallskunskap": {
+      "near_text_candidate_pairs": [],
       "records": 136,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1369,6 +1622,7 @@
       "concept_candidate_ids": []
     },
     "20:allmanbildning": {
+      "near_text_candidate_pairs": [],
       "records": 132,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -1396,6 +1650,7 @@
       "concept_candidate_ids": []
     },
     "20:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 132,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2185,6 +2440,7 @@
   ],
   "authored_groups": {
     "20:matte": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2200,6 +2456,7 @@
       "concept_candidate_ids": []
     },
     "20:logik": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2215,6 +2472,7 @@
       "concept_candidate_ids": []
     },
     "20:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2231,6 +2489,7 @@
       "concept_candidate_ids": []
     },
     "20:allmanbildning": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2240,6 +2499,7 @@
       "concept_candidate_ids": []
     },
     "20:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2249,6 +2509,7 @@
       "concept_candidate_ids": []
     },
     "20:historia": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2264,6 +2525,7 @@
       "concept_candidate_ids": []
     },
     "20:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2280,6 +2542,7 @@
       "concept_candidate_ids": []
     },
     "20:kemi": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2289,6 +2552,7 @@
       "concept_candidate_ids": []
     },
     "20:biologi": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2298,6 +2562,7 @@
       "concept_candidate_ids": []
     },
     "20:samhallskunskap": {
+      "near_text_candidate_pairs": [],
       "records": 24,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2307,6 +2572,7 @@
       "concept_candidate_ids": []
     },
     "3:matte": {
+      "near_text_candidate_pairs": [],
       "records": 2,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2316,6 +2582,7 @@
       "concept_candidate_ids": []
     },
     "3:svenska": {
+      "near_text_candidate_pairs": [],
       "records": 2,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2325,6 +2592,7 @@
       "concept_candidate_ids": []
     },
     "3:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 2,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2334,6 +2602,7 @@
       "concept_candidate_ids": []
     },
     "3:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2343,6 +2612,7 @@
       "concept_candidate_ids": []
     },
     "3:biologi": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2352,6 +2622,7 @@
       "concept_candidate_ids": []
     },
     "3:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2361,6 +2632,7 @@
       "concept_candidate_ids": []
     },
     "3:samhallskunskap": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2370,6 +2642,7 @@
       "concept_candidate_ids": []
     },
     "5:matte": {
+      "near_text_candidate_pairs": [],
       "records": 2,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2379,6 +2652,7 @@
       "concept_candidate_ids": []
     },
     "5:svenska": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2388,6 +2662,7 @@
       "concept_candidate_ids": []
     },
     "5:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2397,6 +2672,7 @@
       "concept_candidate_ids": []
     },
     "5:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2406,6 +2682,7 @@
       "concept_candidate_ids": []
     },
     "5:historia": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2415,6 +2692,7 @@
       "concept_candidate_ids": []
     },
     "5:religion": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2424,6 +2702,7 @@
       "concept_candidate_ids": []
     },
     "5:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2433,6 +2712,7 @@
       "concept_candidate_ids": []
     },
     "5:kemi": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2442,6 +2722,7 @@
       "concept_candidate_ids": []
     },
     "5:tyska": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2451,6 +2732,7 @@
       "concept_candidate_ids": []
     },
     "6:matte": {
+      "near_text_candidate_pairs": [],
       "records": 2,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2460,6 +2742,7 @@
       "concept_candidate_ids": []
     },
     "6:svenska": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2469,6 +2752,7 @@
       "concept_candidate_ids": []
     },
     "6:engelska": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2478,6 +2762,7 @@
       "concept_candidate_ids": []
     },
     "6:geografi": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2487,6 +2772,7 @@
       "concept_candidate_ids": []
     },
     "6:historia": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2496,6 +2782,7 @@
       "concept_candidate_ids": []
     },
     "6:biologi": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2505,6 +2792,7 @@
       "concept_candidate_ids": []
     },
     "6:fysik": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2514,6 +2802,7 @@
       "concept_candidate_ids": []
     },
     "6:kemi": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
@@ -2523,6 +2812,7 @@
       "concept_candidate_ids": []
     },
     "6:franska": {
+      "near_text_candidate_pairs": [],
       "records": 1,
       "exact_duplicate_groups": 0,
       "conflicting_answer_groups": 0,
