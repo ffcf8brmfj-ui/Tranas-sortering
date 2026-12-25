@@ -27,6 +27,8 @@ for r in d:
  assert len(r['answer'])<=1.5*max(map(len,(x for x in r['options'] if x!=r['answer'])))
 m=json.loads((root/'tools/quality-math-replacements-259.json').read_text())['edits']
 audit=json.loads((root/'tools/quality-audit-259.json').read_text())
+length_ids={i for v in [*audit['source_groups'].values(),*audit['authored_groups'].values()] for i in v['flag_ids'].get('long_answer_cue',[])}
+assert length_ids=={r['replaces'] for r in d} and len(d)==81
 candidate_ids={x for v in audit['source_groups'].values() for group in v['concept_candidate_ids'] for x in group[1:]}
 for r in m:
  q=validate(r)

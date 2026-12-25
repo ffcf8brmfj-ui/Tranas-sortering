@@ -851,6 +851,1018 @@
       ],
       "correctIndex": 3,
       "explanation": "Verktyget har käftar och ofta en djupmätare."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 3,
+      "replaces": "svenska-22-p3-r28",
+      "newId": "svenska-22-p3-r28-r259",
+      "question": "Vilken mening kan delas i två hela meningar utan att ändra innehållet?",
+      "answer": "Det snöar och vi tar på oss vinterkläder.",
+      "oldOptions": [
+        "Det snöar och vi tar på oss vinterkläder.",
+        "När det snöar",
+        "De varma kläderna",
+        "I den vita snön"
+      ],
+      "options": [
+        "Det snöar och vi tar på oss vinterkläder.",
+        "När snön börjar falla över den lilla byn.",
+        "Med varma kläder på väg till skolan.",
+        "De stora snöflingorna på den vita marken."
+      ],
+      "correctIndex": 0,
+      "explanation": "Det snöar. Vi tar på oss vinterkläder. Båda kan stå för sig själva."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 6,
+      "replaces": "svenska-15-p4-r28",
+      "newId": "svenska-15-p4-r28-r259",
+      "question": "Du vill övertyga skolan om att införa en läshörna. Vilket argument ger bäst stöd åt förslaget?",
+      "answer": "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+      "oldOptions": [
+        "Hörnan kan ligga var som helst.",
+        "Många stolar är blå.",
+        "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+        "Vissa böcker har långa titlar."
+      ],
+      "options": [
+        "En läshörna kan få samma färg som skolans andra möbler.",
+        "En läshörna kan ha ett namn som liknar skolans andra rum.",
+        "En lugn plats kan hjälpa fler elever att koncentrera sig på läsningen.",
+        "En läshörna kan ligga där en tidigare hylla har stått."
+      ],
+      "correctIndex": 2,
+      "explanation": "Argumentet kopplar förslaget till en konkret möjlig nytta."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 6,
+      "replaces": "svenska-15-p7-r28",
+      "newId": "svenska-15-p7-r28-r259",
+      "question": "Vilken mening skiljer tydligast ett argument från själva förslaget?",
+      "answer": "Skolan bör ha fler vattenstationer eftersom elever behöver kunna dricka under dagen.",
+      "oldOptions": [
+        "Det finns vatten och skola.",
+        "Skolan bör ha fler vattenstationer eftersom elever behöver kunna dricka under dagen.",
+        "Vatten är vatten.",
+        "En vattenstation står i en korridor."
+      ],
+      "options": [
+        "Skolan bör ha fler vattenstationer och även måla om korridorerna.",
+        "Skolan bör ha fler vattenstationer eftersom elever behöver kunna dricka under dagen.",
+        "Skolan bör ha fler vattenstationer på två av skolans våningar.",
+        "Skolan bör ha fler vattenstationer, helst med blå och gröna detaljer."
+      ],
+      "correctIndex": 1,
+      "explanation": "Första delen är förslaget; eftersom introducerar ett skäl."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "svenska",
+      "grade": 6,
+      "replaces": "svenska-30-p5",
+      "newId": "svenska-30-p5-r259",
+      "question": "Vilken formulering passar bäst i ett mejl till rektorn om ett önskat klassbesök?",
+      "answer": "Hej! Skulle vi kunna boka ett besök på museet som en del av undervisningen?",
+      "oldOptions": [
+        "Hej! Skulle vi kunna boka ett besök på museet som en del av undervisningen?",
+        "Tja! Fixa museum åt oss nu!",
+        "Museum!!! NU!!!",
+        "Asså, typ dra dit va?"
+      ],
+      "options": [
+        "Hej! Skulle vi kunna boka ett besök på museet som en del av undervisningen?",
+        "Hej! Jag skriver för att meddela att vi redan har bestämt datum för museibesöket.",
+        "Hej! Du får ordna besöket på museet direkt utan att fråga oss om datum.",
+        "Hej! Jag undrar om du kan boka någon aktivitet, men jag tänker inte berätta vilken."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ett artigt och tydligt språk fungerar väl när man framför en önskan i ett formellt sammanhang."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 3,
+      "replaces": "geografi-block-2-d2-r30",
+      "newId": "geografi-block-2-d2-r30-r259",
+      "question": "En kartpil pekar åt norr men kartan hålls upp och ned. Vad måste du göra?",
+      "answer": "Vända kartan så pilen stämmer med riktningen",
+      "oldOptions": [
+        "Rita om alla hus",
+        "Byta namn på norr",
+        "Ignorera pilen",
+        "Vända kartan så pilen stämmer med riktningen"
+      ],
+      "options": [
+        "Vända kartan så att pilen pekar mot söder",
+        "Hålla kartan så att närmaste väg alltid pekar uppåt",
+        "Vända kartan så att pilen pekar åt det håll du går",
+        "Vända kartan så pilen stämmer med riktningen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kartans riktning måste kopplas till verkligheten."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 6,
+      "replaces": "geografi-6-p2",
+      "newId": "geografi-6-p2-r259",
+      "question": "Varför kan översvämningar få större följder i vissa områden?",
+      "answer": "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+      "oldOptions": [
+        "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+        "Alla områden har samma risk",
+        "Vatten påverkar aldrig vägar",
+        "Översvämningar sker bara i öknar"
+      ],
+      "options": [
+        "Bebyggelse och bristande skydd kan göra fler människor och byggnader utsatta",
+        "Lika högt vatten ger alltid lika stora skador oavsett hur området används",
+        "Områden med färre invånare får alltid störst skador oavsett skydd",
+        "Endast mängden regn avgör följderna, inte var hus och vägar ligger"
+      ],
+      "correctIndex": 0,
+      "explanation": "Risk beror både på faran och hur utsatta och förberedda människor är."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 6,
+      "replaces": "geografi-6-p6",
+      "newId": "geografi-6-p6-r259",
+      "question": "Hur kan klimatförändringar påverka människors sårbarhet?",
+      "answer": "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+      "oldOptions": [
+        "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+        "De påverkar aldrig samhällen",
+        "De gör alla platser lika torra",
+        "De stoppar all migration"
+      ],
+      "options": [
+        "Värme, torka eller översvämningar kan bli svårare att hantera i vissa områden",
+        "Varmare klimat innebär att risken blir densamma i alla delar av världen",
+        "Samhällets sårbarhet minskar automatiskt när årsmedeltemperaturen stiger",
+        "Väderrelaterad sårbarhet påverkas endast av hur många som bor i landet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Effekterna varierar regionalt och påverkas av både naturförhållanden och samhällets resurser."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "geografi",
+      "grade": 5,
+      "replaces": "geografi-17-p4",
+      "newId": "geografi-17-p4-r259",
+      "question": "Varför behöver städer planera grönområden?",
+      "answer": "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+      "oldOptions": [
+        "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+        "De gör kollektivtrafik omöjlig",
+        "De stoppar all växtlighet",
+        "De behövs bara på kartor"
+      ],
+      "options": [
+        "De kan ge rekreation, skugga och hjälpa till att ta hand om regnvatten",
+        "De kan ersätta all annan dagvattenhantering oavsett mark och nederbörd",
+        "De gör att staden inte längre behöver planera gångvägar och mötesplatser",
+        "De kan användas för att leda allt regnvatten direkt till gator och torg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grönområden kan bidra till hälsa, biologisk mångfald och hantering av skyfall."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 3,
+      "replaces": "historia-22-p2-r31",
+      "newId": "historia-22-p2-r31-r259",
+      "question": "Vilken uppgift kunde en bonde utföra på våren före moderna traktorer?",
+      "answer": "Så frön och plöja med hjälp av djur eller handredskap",
+      "oldOptions": [
+        "Programmera en robot",
+        "Sälja tågbiljetter",
+        "Tillverka mobiltelefoner",
+        "Så frön och plöja med hjälp av djur eller handredskap"
+      ],
+      "options": [
+        "Skörda trädens mogna äpplen och lägga dem i vinterförråd",
+        "Tröska hela årets mogna säd och packa den i säckar",
+        "Bärga årets mogna råg från åkern inför vinterförvaringen",
+        "Så frön och plöja med hjälp av djur eller handredskap"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bönder förberedde jorden och sådde för att få skörd."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 3,
+      "replaces": "historia-24-p2-r31",
+      "newId": "historia-24-p2-r31-r259",
+      "question": "Varför kunde vikingatidens båtar användas både på hav och i vissa floder?",
+      "answer": "Många var byggda för att kunna färdas även på grunt vatten",
+      "oldOptions": [
+        "De hade moderna motorer",
+        "De flög över vattnet",
+        "De behövde järnvägsspår",
+        "Många var byggda för att kunna färdas även på grunt vatten"
+      ],
+      "options": [
+        "Många hade djup köl som krävde djupa vatten hela vägen",
+        "Många behövde hamnar längs varje flod för att kunna flyta",
+        "Många var byggda för att enbart kunna segla på öppet hav",
+        "Många var byggda för att kunna färdas även på grunt vatten"
+      ],
+      "correctIndex": 3,
+      "explanation": "Båtar med grunt djupgående gjorde flera handelsvägar möjliga."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-11-p2",
+      "newId": "historia-11-p2-r259",
+      "question": "Vilket exempel visar förändrade levnadsvillkor?",
+      "answer": "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+      "oldOptions": [
+        "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+        "En gammal sten ligger kvar",
+        "En flod har samma namn",
+        "Ett årtal skrivs på en tidslinje"
+      ],
+      "options": [
+        "En familj får rinnande vatten där de tidigare hämtade vatten i en brunn",
+        "En familj har fortsatt att hämta vatten i samma brunn på samma sätt",
+        "En familj använder fortfarande samma arbetstider och redskap som förr",
+        "En familj bor kvar med samma vattenförsörjning och samma uppvärmning"
+      ],
+      "correctIndex": 0,
+      "explanation": "Levnadsvillkor handlar bland annat om hur människor bor, arbetar och klarar vardagen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-block-16-d3-r31",
+      "newId": "historia-block-16-d3-r31-r259",
+      "question": "Vad innebar indelningsverket i det äldre Sverige?",
+      "answer": "En organisation för att ordna bland annat soldaters försörjning genom gårdar och torp",
+      "oldOptions": [
+        "Ett system för att mäta stjärnor",
+        "Ett sätt att välja allmän riksdag",
+        "En järnvägsreform",
+        "En organisation för att ordna bland annat soldaters försörjning genom gårdar och torp"
+      ],
+      "options": [
+        "En organisation där städer valde kungens efterträdare genom allmänna val",
+        "En organisation för att bygga järnvägar med arbetskraft från gårdar och torp",
+        "En organisation där socknar tog ut avgifter för att driva handelshamnar",
+        "En organisation för att ordna bland annat soldaters försörjning genom gårdar och torp"
+      ],
+      "correctIndex": 3,
+      "explanation": "Indelningsverket knöt delar av militärens försörjning till samhällets resurser."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-17-p4",
+      "newId": "historia-17-p4-r259",
+      "question": "Hur kan ett arkeologiskt fynd dateras?",
+      "answer": "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+      "oldOptions": [
+        "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+        "Genom att fråga föremålet",
+        "Enbart genom att gissa dess färg",
+        "Alla fynd dateras till samma år"
+      ],
+      "options": [
+        "Genom metoder som jämför material, lager eller radioaktiva ämnens sönderfall",
+        "Genom att bedöma föremålets skönhet och anta att dekorerade fynd alltid är äldre",
+        "Genom att mäta fyndets vikt och anta att alla tunga föremål hör till samma tid",
+        "Genom att utgå från dagens marknivå utan att jämföra fyndets sammanhang"
+      ],
+      "correctIndex": 0,
+      "explanation": "Arkeologer använder olika metoder beroende på material och fyndets sammanhang."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "historia",
+      "grade": 6,
+      "replaces": "historia-27-p7-v31",
+      "newId": "historia-27-p7-v31-r259",
+      "question": "Hur kunde 1800-talets industrialisering påverka kvinnors arbete?",
+      "answer": "Vissa fick nya lönearbeten samtidigt som många fortsatte med obetalt arbete i hemmet",
+      "oldOptions": [
+        "Vissa fick nya lönearbeten samtidigt som många fortsatte med obetalt arbete i hemmet",
+        "Alla kvinnor gjorde exakt samma arbete",
+        "Hemarbete upphörde genast",
+        "Löneskillnader försvann automatiskt"
+      ],
+      "options": [
+        "Vissa fick nya lönearbeten samtidigt som många fortsatte med obetalt arbete i hemmet",
+        "Fabriksarbete ersatte omedelbart alla kvinnors omsorgsarbete och hushållssysslor",
+        "Alla kvinnor utestängdes från lönearbete när de nya fabrikerna började byggas",
+        "Kvinnors och mäns löner blev omedelbart lika inom alla industrins yrken"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nya arbeten förändrade möjligheter men gamla arbetsmönster bestod ofta."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-1-p1",
+      "newId": "religion-1-p1-r259",
+      "question": "Vad kan en religiös högtid vara?",
+      "answer": "En särskild dag som firas inom en religion",
+      "oldOptions": [
+        "En karta över vägar",
+        "En sorts väder",
+        "En matematisk regel",
+        "En särskild dag som firas inom en religion"
+      ],
+      "options": [
+        "En vanlig skoldag med den vanliga undervisningen",
+        "En regel om hur man räknar tiden i en kalender",
+        "En dag som bara betecknar början på en ny månad",
+        "En särskild dag som firas inom en religion"
+      ],
+      "correctIndex": 3,
+      "explanation": "Religiösa högtider kan ha särskild betydelse för dem som firar dem."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-4-p6-r32",
+      "newId": "religion-4-p6-r32-r259",
+      "question": "Vad är en myt i religionskunskap?",
+      "answer": "En traditionell berättelse om exempelvis gudar eller världens ursprung",
+      "oldOptions": [
+        "En traditionell berättelse om exempelvis gudar eller världens ursprung",
+        "En vanlig inköpslista",
+        "Enbart en tidningsannons",
+        "Ett räknesätt"
+      ],
+      "options": [
+        "En traditionell berättelse om exempelvis gudar eller världens ursprung",
+        "En lista över historiska datum som inte berättar något om deras innebörd",
+        "En instruktion som enbart visar hur en viss byggnad ska konstrueras",
+        "En tabell över vilka dagar som har flest timmar med solljus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Myter kan ha religiös och kulturell betydelse."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-5-p5-r32",
+      "newId": "religion-5-p5-r32-r259",
+      "question": "Vad är en noaidi eller nåjd i äldre samiska traditioner?",
+      "answer": "En person med en särskild religiös roll",
+      "oldOptions": [
+        "En sorts byggnad",
+        "En person med en särskild religiös roll",
+        "En högtidsmåltid",
+        "Ett årstidstecken"
+      ],
+      "options": [
+        "En grupp släktingar som samlas vid ett gemensamt fiske",
+        "En person med en särskild religiös roll",
+        "En särskild sorts redskap som används för att sy kläder",
+        "En benämning på ett område där en familj bor"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nåjden förknippas med religiösa handlingar i äldre samisk religion."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-15-p4-r32",
+      "newId": "religion-15-p4-r32-r259",
+      "question": "Vad symboliserar vattnet ofta vid ett kristet dop?",
+      "answer": "En början och tillhörighet till den kristna gemenskapen",
+      "oldOptions": [
+        "Att vinna ett lopp",
+        "Att mäta havets djup",
+        "En början och tillhörighet till den kristna gemenskapen",
+        "Att skörda spannmål"
+      ],
+      "options": [
+        "Att personen har blivit utsedd att leda alla gudstjänster",
+        "Att personen automatiskt har fått en ny namnteckning",
+        "En början och tillhörighet till den kristna gemenskapen",
+        "Att personen lovar att aldrig mer besöka en annan kyrkobyggnad"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dopet har olika tolkningar men är en viktig kristen ritual."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-15-p6-r32",
+      "newId": "religion-15-p6-r32-r259",
+      "question": "Vad är en liknelse när Jesus berättar en sådan?",
+      "answer": "En kort berättelse som hjälper lyssnaren förstå ett budskap",
+      "oldOptions": [
+        "En exakt karta",
+        "En kort berättelse som hjälper lyssnaren förstå ett budskap",
+        "En lista över kungar",
+        "En sång utan ord"
+      ],
+      "options": [
+        "En uppräkning av alla orter Jesus besökte under sina resor",
+        "En kort berättelse som hjälper lyssnaren förstå ett budskap",
+        "En instruktion för att mäta längden på en väg mellan två städer",
+        "En lista över namn utan någon berättelse eller lärdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jesus använder liknelser för att förmedla tankar om livet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 3,
+      "replaces": "religion-25-p7",
+      "newId": "religion-25-p7-r259",
+      "question": "Vilket påstående om muslimer är mest korrekt?",
+      "answer": "Muslimer har olika traditioner och sätt att praktisera sin tro",
+      "oldOptions": [
+        "Alla lever exakt likadant",
+        "Ingen muslim ber",
+        "Alla bor i samma land",
+        "Muslimer har olika traditioner och sätt att praktisera sin tro"
+      ],
+      "options": [
+        "Muslimer över hela världen firar alla högtider på exakt samma sätt",
+        "Muslimer i alla länder använder samma språk i alla vardagssamtal",
+        "Muslimer måste tillhöra samma religiösa inriktning över hela världen",
+        "Muslimer har olika traditioner och sätt att praktisera sin tro"
+      ],
+      "correctIndex": 3,
+      "explanation": "Muslimer är en mångfacetterad grupp."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 5,
+      "replaces": "religion-6-p6",
+      "newId": "religion-6-p6-r259",
+      "question": "Vad är en tradition?",
+      "answer": "Något människor brukar göra och föra vidare",
+      "oldOptions": [
+        "En väderkarta",
+        "En matematisk regel",
+        "Något människor brukar göra och föra vidare",
+        "Enbart en lag"
+      ],
+      "options": [
+        "Något som händer en enda gång utan att någon vill upprepa det",
+        "Något som betyder att alla människor måste ha samma åsikt",
+        "Något människor brukar göra och föra vidare",
+        "Något som aldrig får förändras när en ny generation tar över"
+      ],
+      "correctIndex": 2,
+      "explanation": "Traditioner förs vidare i familjer, grupper och samhällen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 5,
+      "replaces": "religion-6-p8",
+      "newId": "religion-6-p8-r259",
+      "question": "Vad är en helig byggnad?",
+      "answer": "En plats med särskild religiös betydelse",
+      "oldOptions": [
+        "En räkneoperation",
+        "En vanlig vägskylt",
+        "En plats med särskild religiös betydelse",
+        "Ett väderfenomen"
+      ],
+      "options": [
+        "En plats som automatiskt blir helig för att huset är mycket gammalt",
+        "En plats där varje besökare måste tycka precis samma sak",
+        "En plats med särskild religiös betydelse",
+        "En plats som alltid är helig för att många människor bor där"
+      ],
+      "correctIndex": 2,
+      "explanation": "Olika religioner har olika heliga byggnader och platser."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 5,
+      "replaces": "religion-6-p11-v32",
+      "newId": "religion-6-p11-v32-r259",
+      "question": "Vilket exempel visar en icke-religiös tradition?",
+      "answer": "En familj träffas varje år på en födelsedag utan religiösa inslag",
+      "oldOptions": [
+        "En muslim ber salat",
+        "En familj träffas varje år på en födelsedag utan religiösa inslag",
+        "En kristen tar nattvard",
+        "En hindu gör puja"
+      ],
+      "options": [
+        "En muslim ber salat varje dag som en del av sin religiösa praktik",
+        "En familj träffas varje år på en födelsedag utan religiösa inslag",
+        "En kristen deltar i nattvarden varje år som en del av sin tro",
+        "En hindu utför puja vid ett altare som en del av sin tro"
+      ],
+      "correctIndex": 1,
+      "explanation": "Traditioner kan vara religiösa, kulturella eller personliga."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 6,
+      "replaces": "religion-9-p1",
+      "newId": "religion-9-p1-r259",
+      "question": "Vad är ett etiskt dilemma?",
+      "answer": "Två viktiga värden står mot varandra i ett svårt val",
+      "oldOptions": [
+        "Att välja favoritfärg",
+        "Att läsa en väderkarta",
+        "Att lösa 2 + 2",
+        "Två viktiga värden står mot varandra i ett svårt val"
+      ],
+      "options": [
+        "Två enkla sätt att välja samma rättvisa lösning utan konflikt",
+        "Två påståenden där det ena kan motbevisas med en enkel mätning",
+        "Två likvärdiga färger där inget val påverkar något viktigt värde",
+        "Två viktiga värden står mot varandra i ett svårt val"
+      ],
+      "correctIndex": 3,
+      "explanation": "Etiska dilemman kräver att man väger värden och konsekvenser."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 6,
+      "replaces": "religion-11-p1",
+      "newId": "religion-11-p1-r259",
+      "question": "Vad menas med en livsåskådning?",
+      "answer": "Tankar om livet, människan och vad som är viktigt",
+      "oldOptions": [
+        "Tankar om livet, människan och vad som är viktigt",
+        "En matematisk formel",
+        "Ett väderstreck",
+        "En sorts karta"
+      ],
+      "options": [
+        "Tankar om livet, människan och vad som är viktigt",
+        "Tankar om hur ett lands vägnät kan planeras för att minska trängsel",
+        "Regler för hur datum ska skrivas likadant i alla officiella dokument",
+        "Uppgifter om en persons födelseort utan tankar om livet eller värden"
+      ],
+      "correctIndex": 0,
+      "explanation": "Livsåskådningar kan vara religiösa eller icke-religiösa."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "religion",
+      "grade": 6,
+      "replaces": "religion-21-p10-r32",
+      "newId": "religion-21-p10-r32-r259",
+      "question": "Vad visar att hinduism och buddhism har både gemensamma och olika tankar?",
+      "answer": "Båda har kretsloppsföreställningar men olika syn på exempelvis jaget och befrielse",
+      "oldOptions": [
+        "Båda har kretsloppsföreställningar men olika syn på exempelvis jaget och befrielse",
+        "De har helt samma lära",
+        "De saknar alla historiska samband",
+        "De delar exakt samma heliga skrifter"
+      ],
+      "options": [
+        "Båda har kretsloppsföreställningar men olika syn på exempelvis jaget och befrielse",
+        "Båda lär att en oföränderlig själ har exakt samma roll i varje religiös riktning",
+        "Båda har samma syn på befrielse och föreskriver alltid identiska religiösa handlingar",
+        "Båda saknar föreställningar om återfödelse och betonar endast ett enda jordeliv"
+      ],
+      "correctIndex": 0,
+      "explanation": "Religionerna har historiska samband men skiljer sig i centrala föreställningar."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 5,
+      "replaces": "biologi-14-r34-extra-11",
+      "newId": "biologi-14-r34-extra-11-r259",
+      "question": "Var sitter människans hjärta i förhållande till lungorna?",
+      "answer": "I bröstkorgen mellan lungorna, något åt vänster",
+      "oldOptions": [
+        "I bröstkorgen mellan lungorna, något åt vänster",
+        "Längst upp i huvudet",
+        "Under urinblåsan",
+        "Bakom knäna"
+      ],
+      "options": [
+        "I bröstkorgen mellan lungorna, något åt vänster",
+        "I bröstkorgen utanför höger lunga nära kroppens högra sida",
+        "I bukhålan under diafragman mellan magsäcken och levern",
+        "I bröstkorgen inne i den vänstra lungan bakom dess vävnad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hjärtat ligger i bröstkorgen och skyddas bland annat av revbenen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "biologi",
+      "grade": 5,
+      "replaces": "biologi-16-r34-extra-11",
+      "newId": "biologi-16-r34-extra-11-r259",
+      "question": "Vad skiljer frivilliga rörelser från många inre organfunktioner?",
+      "answer": "Vi kan medvetet bestämma många skelettmuskelrörelser, medan flera organfunktioner sköts automatiskt",
+      "oldOptions": [
+        "Vi måste medvetet styra varje hjärtslag",
+        "Skelettmuskler har aldrig kontakt med nerver",
+        "Vi kan medvetet bestämma många skelettmuskelrörelser, medan flera organfunktioner sköts automatiskt",
+        "Alla organ styrs alltid med viljan"
+      ],
+      "options": [
+        "Vi bestämmer medvetet varje hjärtslag, medan skelettmusklerna aldrig påverkas av viljan",
+        "Vi styr alla rörelser och organfunktioner med viljan även när vi sover djupt",
+        "Vi kan medvetet bestämma många skelettmuskelrörelser, medan flera organfunktioner sköts automatiskt",
+        "Vi har ingen medveten kontroll över skelettmusklerna, men styr varje matsmältningsrörelse själva"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nervsystemet har både medvetna och automatiska styrfunktioner."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 3,
+      "replaces": "fysik-21-r35-extra-9",
+      "newId": "fysik-21-r35-extra-9-r259",
+      "question": "Hur tar du reda på om en metallbricka är magnetisk?",
+      "answer": "Håll en magnet nära och observera om den dras dit",
+      "oldOptions": [
+        "Se om den är blank",
+        "Håll en magnet nära och observera om den dras dit",
+        "Mät brickans bredd",
+        "Känn om den är kall"
+      ],
+      "options": [
+        "Håll en linjal nära och se om brickans längd förändras",
+        "Håll en magnet nära och observera om den dras dit",
+        "Håll en lampa nära och se om brickan reflekterar ljuset",
+        "Håll brickan bredvid en träbit och jämför deras färger"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alla metaller dras inte till en vanlig magnet, så det behöver undersökas."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 3,
+      "replaces": "fysik-21-r35-extra-11",
+      "newId": "fysik-21-r35-extra-11-r259",
+      "question": "Vilken slutsats passar när ett träblock flyter men en lika stor järnbit sjunker?",
+      "answer": "Materialets egenskaper spelar roll för om föremålet flyter",
+      "oldOptions": [
+        "Storlek ensam avgör alltid",
+        "Materialets egenskaper spelar roll för om föremålet flyter",
+        "Trä har ingen vikt",
+        "Vattnet drar bara i järn"
+      ],
+      "options": [
+        "Materialets färg bestämmer alltid om föremålet sjunker eller flyter",
+        "Materialets egenskaper spelar roll för om föremålet flyter",
+        "Föremålets volym ensam avgör om föremålet sjunker eller flyter",
+        "Vattnet påverkar bara metaller och ger ingen lyftkraft åt trä"
+      ],
+      "correctIndex": 1,
+      "explanation": "Föremål med samma volym kan ha olika massa och densitet."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 3,
+      "replaces": "fysik-22-r35-extra-10",
+      "newId": "fysik-22-r35-extra-10-r259",
+      "question": "Vilket slags el är lämpligt när barn provar en enkel lampkrets med en vuxen?",
+      "answer": "En lågspänningskrets med batteri avsedd för försök",
+      "oldOptions": [
+        "En lågspänningskrets med batteri avsedd för försök",
+        "Ett vägguttag",
+        "En skadad elkabel",
+        "En öppnad nätadapter"
+      ],
+      "options": [
+        "En lågspänningskrets med batteri avsedd för försök",
+        "En strömlös modellkrets för att enbart visa symbolerna",
+        "En bild av en lampkrets som inte innehåller någon strömkälla",
+        "En leksakslampa utan tillgång till någon strömkälla"
+      ],
+      "correctIndex": 0,
+      "explanation": "Batterisatser för skolförsök använder låg spänning; vägguttag är farliga."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 5,
+      "replaces": "fysik-10-p8-r35",
+      "newId": "fysik-10-p8-r35-r259",
+      "question": "Vad visar en ljusfläck som flyttas när en spegel vrids?",
+      "answer": "Reflekterat ljus byter riktning när spegelns vinkel ändras",
+      "oldOptions": [
+        "Reflekterat ljus byter riktning när spegelns vinkel ändras",
+        "Ljushastigheten fördubblas",
+        "Rummet ändrar form",
+        "Spegeln blir ett batteri"
+      ],
+      "options": [
+        "Reflekterat ljus byter riktning när spegelns vinkel ändras",
+        "Ljusets fart i luften ökar enbart när spegelns vinkel ändras",
+        "Ljusets färg ändras alltid till blått när spegelns vinkel ändras",
+        "Ljuskällans läge ändras fysiskt när spegelns vinkel ändras"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spegelns riktning avgör åt vilket håll ljuset studsar."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 5,
+      "replaces": "fysik-13-p6-r35",
+      "newId": "fysik-13-p6-r35-r259",
+      "question": "Varför inträffar solförmörkelse bara ibland vid nymåne?",
+      "answer": "Månens bana lutar så den oftast passerar över eller under solen sett från jorden",
+      "oldOptions": [
+        "Månen blir genomskinlig varje månad",
+        "Solen slocknar slumpmässigt",
+        "Jorden upphör att rotera",
+        "Månens bana lutar så den oftast passerar över eller under solen sett från jorden"
+      ],
+      "options": [
+        "Månens bana ligger exakt i samma plan men månen är osynlig när den passerar solen",
+        "Månens bana lutar så att jorden alltid hamnar mellan månen och solen vid nymåne",
+        "Månens bana är exakt cirkulär och varje nymåne inträffar därför bakom jorden",
+        "Månens bana lutar så den oftast passerar över eller under solen sett från jorden"
+      ],
+      "correctIndex": 3,
+      "explanation": "Solen, månen och jorden måste ligga tillräckligt nära samma linje."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "fysik",
+      "grade": 5,
+      "replaces": "fysik-25-r35-extra-11",
+      "newId": "fysik-25-r35-extra-11-r259",
+      "question": "Två väderprognoser för samma dag skiljer sig. Hur bör du bedöma dem?",
+      "answer": "Jämför tidpunkt, osäkerhet och vilka modeller eller observationer de bygger på",
+      "oldOptions": [
+        "Jämför tidpunkt, osäkerhet och vilka modeller eller observationer de bygger på",
+        "Radera alla mätdata",
+        "Anta att båda är exakta",
+        "Välj alltid den som visar mest sol"
+      ],
+      "options": [
+        "Jämför tidpunkt, osäkerhet och vilka modeller eller observationer de bygger på",
+        "Välj den som har flest decimaler och anta att den därför alltid har minst osäkerhet",
+        "Jämför endast prognosernas färger och utgå från att den ljusaste alltid stämmer",
+        "Gör ett medelvärde av prognoserna och anta att det måste bli exakt rätt värde"
+      ],
+      "correctIndex": 0,
+      "explanation": "Väderprognoser bygger på modeller som kan ge olika resultat och uppdateras."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 5,
+      "replaces": "kemi-8-p5-r36",
+      "newId": "kemi-8-p5-r36-r259",
+      "question": "Vad tillverkas många vanliga plaster huvudsakligen av?",
+      "answer": "Råvaror baserade på olja eller naturgas, ibland biomassa",
+      "oldOptions": [
+        "Råvaror baserade på olja eller naturgas, ibland biomassa",
+        "Enbart järnmalm",
+        "Enbart vanligt vatten",
+        "Enbart bordssalt"
+      ],
+      "options": [
+        "Råvaror baserade på olja eller naturgas, ibland biomassa",
+        "Råvaror baserade på malm som enbart innehåller metallen järn",
+        "Råvaror bestående av rent bordssalt utan andra ingredienser",
+        "Råvaror bestående av rent vatten utan kolhaltiga ämnen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Många plastmaterial tillverkas från kolbaserade råvaror."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 5,
+      "replaces": "kemi-26-r36-extra-11",
+      "newId": "kemi-26-r36-extra-11-r259",
+      "question": "Hur kan en elev på ett säkert sätt jämföra två okända etiketter i kemin?",
+      "answer": "Läsa och jämföra de tryckta säkerhetsuppgifterna utan att öppna produkterna",
+      "oldOptions": [
+        "Smaka en droppe från varje",
+        "Läsa och jämföra de tryckta säkerhetsuppgifterna utan att öppna produkterna",
+        "Öppna båda och lukta",
+        "Blanda deras innehåll"
+      ],
+      "options": [
+        "Läsa förpackningarnas färgnamn och jämföra dem utan att kontrollera säkerhetsuppgifterna",
+        "Läsa och jämföra de tryckta säkerhetsuppgifterna utan att öppna produkterna",
+        "Läsa produktnamnen och anta att två liknande namn alltid har samma säkerhetsrisker",
+        "Räkna antalet ord på förpackningarna utan att läsa vad varningstexterna betyder"
+      ],
+      "correctIndex": 1,
+      "explanation": "Märkning kan granskas utan att utsätta sig för ämnena."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 3,
+      "replaces": "kemi-4-p2-r36",
+      "newId": "kemi-4-p2-r36-r259",
+      "question": "Vad gör du först om du vill veta om ett material flyter?",
+      "answer": "Formulera vad du vill undersöka och observera materialet i vatten med en vuxen",
+      "oldOptions": [
+        "Skriv ett resultat utan att testa",
+        "Formulera vad du vill undersöka och observera materialet i vatten med en vuxen",
+        "Bestäm att alla saker flyter",
+        "Mät materialets färg med en linjal"
+      ],
+      "options": [
+        "Bestämma i förväg att alla material flyter och sedan skriva det som resultat",
+        "Formulera vad du vill undersöka och observera materialet i vatten med en vuxen",
+        "Jämföra materialens färg och anta att föremål med lika färg flyter på samma sätt",
+        "Mäta materialets längd och bestämma att längre föremål alltid flyter på vatten"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ett försök börjar med en fråga som det går att undersöka."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 3,
+      "replaces": "kemi-13-p2-r36",
+      "newId": "kemi-13-p2-r36-r259",
+      "question": "Vilket material behöver man bearbeta för att framställa en järnprodukt?",
+      "answer": "Järnhaltig malm eller återvunnet järn",
+      "oldOptions": [
+        "Järnhaltig malm eller återvunnet järn",
+        "Vattenånga",
+        "Rent sandpapper",
+        "Torrt bröd"
+      ],
+      "options": [
+        "Järnhaltig malm eller återvunnet järn",
+        "Kopparhaltig malm eller återvunnen ren koppar",
+        "Aluminiumhaltig malm eller återvunnet rent aluminium",
+        "Zinkhaltig malm eller återvunnen ren zink"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metall kan utvinnas ur malm eller återvinnas från tidigare produkter."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 3,
+      "replaces": "kemi-14-p8-r36",
+      "newId": "kemi-14-p8-r36-r259",
+      "question": "Vilket material passar ofta som botten på en lätt engångspapperspåse?",
+      "answer": "Stadigt papper anpassat för belastningen",
+      "oldOptions": [
+        "Lös jord",
+        "Stadigt papper anpassat för belastningen",
+        "Torrt salt",
+        "Vattenånga"
+      ],
+      "options": [
+        "Tunt silkespapper som lätt går sönder vid belastning",
+        "Stadigt papper anpassat för belastningen",
+        "Löst pappersdamm som inte håller ihop vid belastning",
+        "Mjukt papper som redan har rivits i små lösa bitar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Papperets styrka och konstruktion hjälper påsen bära föremål."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 6,
+      "replaces": "kemi-16-p3-r36",
+      "newId": "kemi-16-p3-r36-r259",
+      "question": "Vilken är reaktionsprodukten när järn reagerar med syre och vatten vid rostning?",
+      "answer": "Rost, en blandning av järnets oxider och närstående föreningar",
+      "oldOptions": [
+        "Rent vatten enbart",
+        "Rost, en blandning av järnets oxider och närstående föreningar",
+        "Bordssalt",
+        "Rent aluminium"
+      ],
+      "options": [
+        "En blandning av kopparoxider och deras närstående föreningar",
+        "Rost, en blandning av järnets oxider och närstående föreningar",
+        "Rent metalliskt järn utan några syre- eller vattenhaltiga föreningar",
+        "En blandning av aluminiumoxider och deras närstående föreningar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rost består huvudsakligen av järnföreningar som bildas genom korrosion."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 6,
+      "replaces": "kemi-16-p6-r36",
+      "newId": "kemi-16-p6-r36-r259",
+      "question": "Hur kan massans bevarande undersökas i en säker lärarledd jämförelse?",
+      "answer": "Jämför den sammanlagda massan före och efter och räkna med alla ämnen som lämnar eller tillförs",
+      "oldOptions": [
+        "Väg bara den synliga resten",
+        "Väg enbart den ena reaktanten",
+        "Jämför den sammanlagda massan före och efter och räkna med alla ämnen som lämnar eller tillförs",
+        "Jämför färgen i stället för massan"
+      ],
+      "options": [
+        "Jämför massan före och efter men bortse från alla ämnen som lämnar försöksbehållaren",
+        "Jämför endast den största fasta bitens massa och utelämna andra ämnen i jämförelsen",
+        "Jämför den sammanlagda massan före och efter och räkna med alla ämnen som lämnar eller tillförs",
+        "Jämför endast volymen före och efter och anta att lika volym alltid betyder lika massa"
+      ],
+      "correctIndex": 2,
+      "explanation": "För att pröva bevarandet måste all materia räknas med."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "kemi",
+      "grade": 6,
+      "replaces": "kemi-20-r36-extra-11",
+      "newId": "kemi-20-r36-extra-11-r259",
+      "question": "Vad kan hända med jästens näringsämnen när jäst arbetar i en deg?",
+      "answer": "Socker kan omvandlas och bilda bland annat koldioxid som får degen att jäsa",
+      "oldOptions": [
+        "Alla partiklar slutar röra sig",
+        "Socker kan omvandlas och bilda bland annat koldioxid som får degen att jäsa",
+        "Jästen gör degen till ren metall",
+        "Allt mjöl försvinner"
+      ],
+      "options": [
+        "Socker kan enbart lösas upp utan att jästens ämnesomsättning bildar några nya ämnen",
+        "Socker kan omvandlas och bilda bland annat koldioxid som får degen att jäsa",
+        "Socker kan omvandlas till rent syre som förbrukas direkt när degen expanderar",
+        "Socker kan enbart omvandlas till orörliga fasta partiklar utan att någon gas bildas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jäst kan jäsa socker och bilda koldioxid som ger gasbubblor i degen."
+    },
+    {
+      "source": "question-bank-teacher-review-v1.json",
+      "subject": "samhallskunskap",
+      "grade": 3,
+      "replaces": "samhällskunskap-1-p10",
+      "newId": "samhällskunskap-1-p10-r259",
+      "question": "Vad bör den som leder klassrådet göra när två elever vill tala?",
+      "answer": "Ge båda möjlighet att tala i tur och ordning",
+      "oldOptions": [
+        "Bara välja sin vän",
+        "Rösta åt dem",
+        "Ge båda möjlighet att tala i tur och ordning",
+        "Avbryta båda direkt"
+      ],
+      "options": [
+        "Ge den som pratar högst hela tiden resten av ordet",
+        "Ge bara en av eleverna ordet eftersom två bad om det",
+        "Ge båda möjlighet att tala i tur och ordning",
+        "Låta båda prata samtidigt även om ingen hör vad de säger"
+      ],
+      "correctIndex": 2,
+      "explanation": "Att lyssna på fler hjälper gruppen att förstå olika förslag."
+    },
+    {
+      "source": "adult-question-bank-v1.json",
+      "subject": "historia",
+      "grade": 20,
+      "replaces": "adult-historia-04-q01-a47",
+      "newId": "adult-historia-04-q01-a47-r259",
+      "question": "Vilket dokument antogs 1789 under franska revolutionen och formulerade medborgerliga rättigheter?",
+      "answer": "Förklaringen om människans och medborgarens rättigheter",
+      "oldOptions": [
+        "Förklaringen om människans och medborgarens rättigheter",
+        "Wienkongressens slutakt",
+        "Magna Carta",
+        "Versaillesfördraget"
+      ],
+      "options": [
+        "Förklaringen om människans och medborgarens rättigheter",
+        "Förklaringen om kvinnans och medborgarinnans rättigheter",
+        "Deklarationen om den amerikanska självständigheten",
+        "Förenta staternas tillägg om medborgerliga rättigheter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dokumentet uttryckte bland annat frihet och rättslig jämlikhet."
     }
   ]
 }

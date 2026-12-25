@@ -13,7 +13,7 @@ for r in rows:
  for effective_grade in ([3,5] if r['subject']=='matte' and r['grade'] in [3,5] else [r['grade']]):
   old=src[r['replaces']]
   vals.append('('+','.join([lit(r['subject']),str(effective_grade),lit(r['replaces']),lit(r['newId']),lit(key(old['question'])),lit(old['answer']),arr(old['options']),lit(key(r['question'])),lit(r['answer']),arr(r['options'])])+')')
-assert len(rows)==88 and len(vals)==128
+assert len(rows)==131 and len(vals)==171
 print("""-- 2.59 draft child-wallet revision. Execute only after CI and compatible client release preparation.
 -- Must run inside a single transaction. 2.36 and 2.46 stay immutable.
 create temporary table quality_child_edits_259(
