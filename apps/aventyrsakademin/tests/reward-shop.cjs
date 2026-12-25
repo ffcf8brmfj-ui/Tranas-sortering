@@ -40,6 +40,6 @@ const make=()=>createShop({client,inspect,storage,uuid:id,online:()=>network});
  assert.equal([...storageMap.keys()].filter(k=>k.startsWith(KEY)).length,0);assert.equal(balance+reserved+spent,10);check();
  const app=path.join(__dirname,'..'),html=fs.readFileSync(path.join(app,'spargris-konto.html'),'utf8'),index=fs.readFileSync(path.join(app,'index.html'),'utf8'),sw=fs.readFileSync(path.join(app,'sw.js'),'utf8');
  for(const id of ['parent-shop','parent-pending','parent-rewards','history-rows','child-rewards','child-requests','child-retry','refresh-shop'])assert(html.includes('id="'+id+'"'));
- assert(html.includes('reward-shop.js?rev=2.39'));assert(index.includes('Version 2.55'));assert(sw.includes('aventyrsakademin-v82'));assert(sw.includes('rev=2.46'));assert(sw.includes('reward-shop.js?rev=2.39'));assert(!html.includes('sb_secret_'));check();
+ assert(html.includes('reward-shop.js?rev=2.39'));assert(index.includes('Version 2.55.1'));assert(sw.includes('aventyrsakademin-v83'));assert(sw.includes('rev=2.46'));assert(sw.includes('reward-shop.js?rev=2.39'));assert(!html.includes('sb_secret_'));check();
  console.log('Reward shop regression: '+n+' passed');
 })().catch(e=>{console.error(e);process.exitCode=1});

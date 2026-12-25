@@ -300,7 +300,7 @@ async function boot(file,stored=null){
   click(){if(!this.disabled)this.onclick?.()}
  }
  const document={getElementById(id){if(!nodes.has(id))nodes.set(id,new Node(id));return nodes.get(id)},querySelectorAll(sel){const all=[...nodes.values()].flatMap(n=>n.children);if(sel==='.answer')return all.filter(n=>n.classList.contains('answer'));const k=sel.match(/\[data-([\w-]+)\]/)?.[1];return all.filter(n=>k in n.dataset&&(!sel.includes(':not(:disabled)')||!n.disabled))}};
- const context=vm.createContext({AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),AALearningOverview:require('../learning-overview.js'),checkpointRules,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
+ const context=vm.createContext({recoverWalletDiagnostics:require('../wallet-sync.js').recoverDiagnostics,AAAchievements:require('../achievements.js'),AARepetition:require('../repetition.js'),AALearningOverview:require('../learning-overview.js'),checkpointRules,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},fetch:async()=>({ok:true,json:async()=>JSON.parse(JSON.stringify(bank))}),navigator:{},window:{addEventListener(){}},confirm:()=>true,console,setTimeout:(fn,delay)=>{timers.set(++sequence,{fn,delay});return sequence},clearTimeout:id=>timers.delete(id)});
  const js=fs.readFileSync(file,'utf8').match(/<script>([\s\S]*)<\/script>/)[1];
  vm.runInContext(js.replace(/\ninit\(\);/,'\nthis.ready=init();'),context);await context.ready;
  const run=code=>vm.runInContext(code,context);
@@ -500,11 +500,17 @@ async function boot(file,stored=null){
  assert.equal(lr("languageText('L’ami !')"),"l'ami");
  assert.notEqual(lr("languageText('schule',true)"),lr("languageText('Schule',true)"));
  for(const [id,sid] of [['11','tyska'],['12','franska']]){
-  lr("data.active='"+id+"';data.subject='"+sid+"';progress().blockIndex=4;progress().questionIndex=0;progress().questionSet=null;renderAll();showQuestion();progress().questionIndex=6;showQuestion();startDiagnostic();globalThis.languageProofs=[];wallet={view:()=>null,enqueue:proof=>{languageProofs.push(JSON.parse(JSON.stringify(proof)));return 'queued'}}");
+  lr("data.active='"+id+"';data.subject='"+sid+"';progress().blockIndex=4;progress().questionIndex=0;progress().questionSet=null;renderAll();showQuestion();progress().questionIndex=6;showQuestion();startDiagnostic();globalThis.languageProofs=[];globalThis.walletSyncs=0;wallet={view:()=>null,enqueue:proof=>{languageProofs.push(JSON.parse(JSON.stringify(proof)));return 'awaiting-verification'},sync:()=>{walletSyncs++}}");
   assert.equal(lr("diagMode"),true);assert.equal(lr("diagnosticRevision(data.subject,diagQuestions)"),'2.46');
   for(let n=0;n<5;n++){langTest.answer();langTest.node('next').click()}
   assert.equal(lr("languageProofs[0]?.revision"),'2.46');
   assert.equal(lr("languageProofs[0]?.answers.length"),5);
+  assert.equal(lr('languageProofs[0].answeredAt.length'),5);assert.equal(lr('walletSyncs'),1);
+  const savedLanguage=JSON.stringify(langTest.state());
+  const restored=JSON.parse(lr("JSON.stringify(recoverWalletDiagnostics({bank,progress:player().progress,localKey:data.active,pairedAt:new Date(Date.now()-86400000).toISOString()}))"));
+  const recovered=restored.find(x=>x.subject===sid&&x.checkpoint===sid+'-block-5');assert(recovered,'recover actual completed language history');
+  assert.deepEqual(recovered.answers,JSON.parse(lr('JSON.stringify(languageProofs[0].answers)')));assert.equal(recovered.revision,'2.46');
+  assert.equal(JSON.stringify(langTest.state()),savedLanguage);
  }
  lr("data.active='9';data.subject='matte';renderAll();showQuestion()");
  // Profile and subject scroll, order in HTML, guarded auto/manual advance.

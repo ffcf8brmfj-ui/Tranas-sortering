@@ -19,6 +19,7 @@ jobs:
       - run: node apps/aventyrsakademin/tests/regression.cjs
       - run: node apps/aventyrsakademin/tests/wallet-auth.cjs
       - run: node apps/aventyrsakademin/tests/wallet-sync.cjs
+      - run: node apps/aventyrsakademin/tests/wallet-recovery.cjs
       - run: node apps/aventyrsakademin/tests/test-lab.cjs
       - run: node apps/aventyrsakademin/tests/reward-shop.cjs
       - run: node apps/aventyrsakademin/tests/reward-shop-ui.cjs

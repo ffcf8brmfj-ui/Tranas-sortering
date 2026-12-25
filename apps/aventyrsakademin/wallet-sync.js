@@ -8,9 +8,55 @@ const PROFILES={'9':3,'11':5,'12':6};
 function expect(r){if(!r||r.error)throw r?.error||new Error('Servern svarade inte');return r.data}
 function validProfile(p){return p&&UUID.test(p.id)&&PROFILES[p.local_key]===p.grade&&['earned','available','reserved','spent'].every(k=>Number.isSafeInteger(p[k])&&p[k]>=0)}
 function validAnswers(a){return Array.isArray(a)&&a.length===5&&a.every(x=>x&&typeof x.id==='string'&&x.id.length>0&&x.id.length<250&&typeof x.selected==='string'&&x.selected.length<2000)&&new Set(a.map(x=>x.id)).size===5}
-function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true,onVerifiedChild=null}){
+
+/* Recover only a completed checkpoint with all five real, consecutive local answers
+   after the current device was paired. No answer is inferred from a score or invented. */
+function textKey(value){return String(value||'').normalize('NFKC').toLowerCase().replace(/[“”‘’]/g,"'").replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
+function validRevision(revision,subject){return revision===REVISION||(revision==='2.46'&&['franska','tyska'].includes(subject))}
+function pairedTime(value){const t=typeof value==='string'?Date.parse(value):NaN;return Number.isFinite(t)?t:null}
+function recoverDiagnostics({bank,progress,localKey,pairedAt,now=Date.now()}){
+ const grade=PROFILES[localKey],since=pairedTime(pairedAt),out=[];
+ if(!grade||since===null||!Number.isFinite(now)||since>now||!bank?.subjects||!progress)return out;
+ for(const [subject,p] of Object.entries(progress)){
+  const blocks=bank.subjects[subject]?.blocks?.filter(b=>b.grade===grade)||[],pool=bank.__candidatePools?.[subject];
+  if(!blocks.length||!Array.isArray(p?.history)||!Array.isArray(p.completed))continue;
+  const records=pool?[...pool.byBlock.values()].flat().filter(r=>r.block.grade===grade||(subject==='matte'&&[3,5].includes(grade)&&[3,5].includes(r.block.grade))):bank.subjects[subject].blocks.filter(b=>b.grade===grade||(subject==='matte'&&[3,5].includes(grade)&&[3,5].includes(b.grade))).flatMap(block=>[...(block.practiceQuestions||[]),...(block.diagnostic?.questions||[])].map(q=>({q,block})));
+  const byId=new Map(records.map(r=>[r.q.id,r]));
+  const candidates=new Map();
+  for(let i=0;i<p.history.length;){
+   const first=p.history[i];if(first?.mode!=='diagnostic'){i++;continue}
+   let end=i+1;while(end<p.history.length&&p.history[end]?.mode==='diagnostic'&&p.history[end]?.blockId===first.blockId)end++;
+   const run=p.history.slice(i,end);i=end;
+   const checkpoint=first.blockId,index=blocks.findIndex(b=>b.id===checkpoint);
+   if(run.length!==5||index<0||((index+1)%5!==0&&index!==blocks.length-1)||!p.completed.includes(checkpoint))continue;
+   if(!run.every((h,j)=>h.subject===subject&&h.grade===grade&&Number.isSafeInteger(h.at)&&h.at>=since&&h.at<=now&&(!j||h.at>=run[j-1].at)&&typeof h.textKey==='string'&&h.textKey&&typeof h.correctAnswer==='string'&&typeof h.selectedAnswer==='string'&&typeof h.ok==='boolean'))continue;
+   const topics=new Set(blocks.slice(index-index%5,index+1).map(b=>b.title));
+   const answers=[],revisions=new Set(),seen=new Set();let correct=0;
+   for(const h of run){
+    const same=r=>r&&textKey(r.q.question)===h.textKey&&r.q.answer===h.correctAnswer&&r.q.options?.includes(h.selectedAnswer)&&h.ok===(h.selectedAnswer===r.q.answer)&&(!h.bankRevision||h.bankRevision===(r.q.bankRevision||REVISION));
+    let record=byId.get(h.sourceQuestionId||h.id);
+    // Older normalized runtime slots lacked source IDs. Only a unique matching
+    // question/answer/selected option in the original topic can identify one.
+    if(!record&&!h.sourceQuestionId&&typeof h.id==='string'&&h.id.startsWith('runtime-')&&typeof h.sourceTopic==='string'){
+     const matches=records.filter(r=>r.block.title===h.sourceTopic&&same(r));
+     if(matches.length===1)record=matches[0];
+    }
+    if(!same(record)||!topics.has(record.block.title)||seen.has(h.textKey))break;
+    seen.add(h.textKey);revisions.add(record.q.bankRevision||REVISION);answers.push({id:record.q.id,selected:h.selectedAnswer});if(h.ok)correct++;
+   }
+   const revision=[...revisions][0];
+   if(!validAnswers(answers)||revisions.size!==1||!validRevision(revision,subject)||correct<4)continue;
+   if(p.lastDiagnostic?.blockId===checkpoint&&(p.lastDiagnostic.passed!==true||p.lastDiagnostic.total!==5||p.lastDiagnostic.correct!==correct))continue;
+   candidates.set(checkpoint,{localKey,subject,checkpoint,revision,answers});
+  }
+  out.push(...candidates.values());
+ }
+ return out;
+}
+
+function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true,onVerifiedChild=null,getRecoveryReceipts=null}){
  let session=null,sessionUid=null,mode='loading',running=null,rerun=false,client=null,problem='',lastResult=null;
- function read(){try{const p=JSON.parse(storage.getItem(STATE)||'{}');return {binding:p.binding||null,items:Array.isArray(p.items)?p.items:[],notice:p.notice||null}}catch{return {binding:null,items:[],notice:null}}}
+ function read(){try{const p=JSON.parse(storage.getItem(STATE)||'{}');return {binding:p.binding||null,items:Array.isArray(p.items)?p.items:[],notice:p.notice||null,resolved:Array.isArray(p.resolved)?p.resolved:[]}}catch{return {binding:null,items:[],notice:null,resolved:[]}}}
  function write(state){storage.setItem(STATE,JSON.stringify(state))}
  function storedUser(){try{const u=JSON.parse(storage.getItem(AUTH)||'null')?.user;return u&&UUID.test(u.id)?u:null}catch{return null}}
  function authUid(){const u=storedUser();return u?.is_anonymous===true?u.id:null}
@@ -24,15 +70,26 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
  }
  function emit(){try{onChange()}catch{}}
  function clearBinding(){const r=read();r.binding=null;try{write(r)}catch{}}
- function enqueue({localKey,subject,checkpoint,answers,revision=REVISION}){
-  const b=binding();
+ function signature(answers){return JSON.stringify(answers.map(a=>[a.id,a.selected]).sort((a,b)=>a[0].localeCompare(b[0])))}
+ function addReceipt(r,b,{localKey,subject,checkpoint,answers,revision=REVISION},recovery=false){
   if(!b||b.profile.local_key!==localKey)return 'unpaired';
-  if(!validAnswers(answers)||typeof subject!=='string'||typeof checkpoint!=='string'||(revision!==REVISION&&!(revision==='2.46'&&['franska','tyska'].includes(subject))))return 'missing-proof';
-  const r=read(),key=subject+'|'+checkpoint;
-  if(r.items.some(i=>matches(i,b)&&i.key===key&&i.status==='pending'))return 'queued';
-  // Rejected records may be replaced by a new complete attempt, never by a different account.
+  if(!validAnswers(answers)||typeof subject!=='string'||typeof checkpoint!=='string'||!validRevision(revision,subject))return 'missing-proof';
+  const key=subject+'|'+checkpoint,prior=r.items.find(i=>matches(i,b)&&i.key===key),sig=signature(answers);
+  if(r.resolved.some(i=>matches(i,b)&&i.key===key&&(i.status!=='not_passed'||i.signature===sig)))return 'already-resolved';
+  if(prior?.status==='pending')return 'queued';
+  if(recovery&&prior?.status==='rejected'&&prior.revision===revision&&validAnswers(prior.answers)&&signature(prior.answers)===sig)return 'rejected';
   const item={key,uid:b.uid,profileId:b.profile.id,localKey,revision,subject,checkpoint,answers:answers.map(a=>({id:a.id,selected:a.selected})),status:'pending'};
-  r.items=r.items.filter(i=>!(matches(i,b)&&i.key===key));r.items.push(item);
+  r.items=r.items.filter(i=>!(matches(i,b)&&i.key===key));r.items.push(item);return 'queued';
+ }
+ function enqueue(proof){
+  const b=binding();
+  if(proof.answeredAt!==undefined){
+   const since=pairedTime(b?.pairedAt);
+   if(since===null)return 'awaiting-verification';
+   if(!Array.isArray(proof.answeredAt)||proof.answeredAt.length!==5||!proof.answeredAt.every(t=>Number.isSafeInteger(t)&&t>=since&&t<=Date.now()))return 'awaiting-verification';
+  }
+  const r=read(),result=addReceipt(r,b,proof);
+  if(result!=='queued')return result;
   try{write(r)}catch{return 'storage-error'}
   emit();void sync();return 'queued';
  }
@@ -52,8 +109,13 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
    if(!snap||!Array.isArray(snap.profiles)||!snap.profiles.every(validProfile)||snap.role!==(user.is_anonymous===true?'child':'parent')||(snap.role==='child'&&snap.profiles.length!==1))throw new Error('Ogiltigt kontosvar');
    session=snap;sessionUid=user.id;
    if(snap.role==='parent'){clearBinding();mode='online';problem='';return}
-   const b={uid:user.id,profile:snap.profiles[0]};let r=read();r.binding=b;write(r);
+   const b={uid:user.id,profile:snap.profiles[0],pairedAt:snap.paired_at||null};let r=read();r.binding=b;write(r);
    if(authUid()!==user.id){session=null;mode='unpaired';return}
+   // Recovery runs only with a server-confirmed current device and pairing time.
+   if(getRecoveryReceipts&&pairedTime(b.pairedAt)!==null){
+    let receipts=[];try{receipts=getRecoveryReceipts(b)}catch{}
+    if(Array.isArray(receipts)){for(const proof of receipts)addReceipt(r,b,proof,true);write(r)}
+   }
    const todo=r.items.filter(i=>matches(i,b)&&i.status==='pending');
    for(const item of todo){
     // Re-check the local session before each request. Backend additionally verifies active device.
@@ -67,12 +129,12 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
     }
     const status=response?.status;
     if(!['credited','already_credited','not_passed'].includes(status)||!Number.isInteger(response.correct)||(status==='credited'&&(response.stars!==5||response.correct<4))||(status==='already_credited'&&(response.stars!==0||response.correct<4))||(status==='not_passed'&&(response.stars!==0||response.correct>=4)))throw new Error('Ogiltigt svar från spargrisen');
-    const latest=read();latest.items=latest.items.filter(i=>!(matches(i,b)&&i.key===item.key));latest.notice={uid:b.uid,profileId:b.profile.id,localKey:item.localKey,status,stars:response.stars};write(latest);lastResult=status;
+    const latest=read();latest.items=latest.items.filter(i=>!(matches(i,b)&&i.key===item.key));latest.notice={uid:b.uid,profileId:b.profile.id,localKey:item.localKey,status,stars:response.stars};latest.resolved=latest.resolved.filter(i=>!(matches(i,b)&&i.key===item.key));latest.resolved.push({uid:b.uid,profileId:b.profile.id,localKey:item.localKey,key:item.key,status,signature:status==='not_passed'?signature(item.answers):null});write(latest);lastResult=status;
    }
    if(todo.length){
     const fresh=expect(await client.rpc('aa_wallet_snapshot'));
     if(fresh?.role!=='child'||fresh.profiles?.length!==1||!validProfile(fresh.profiles[0])||fresh.profiles[0].id!==b.profile.id)throw new Error('Kontot har ändrats');
-    session=fresh;r=read();r.binding={uid:b.uid,profile:fresh.profiles[0]};write(r);
+    session=fresh;r=read();r.binding={uid:b.uid,profile:fresh.profiles[0],pairedAt:fresh.paired_at||null};write(r);
    }
    if(authUid()!==b.uid){session=null;mode='unpaired';return}
    mode='online';problem='';
@@ -83,6 +145,6 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
  function sync(){if(running){rerun=true;return running}running=(async()=>{do{rerun=false;await refresh()}while(rerun)})().finally(()=>{running=null});return running}
  return {view,enqueue,sync};
 }
-const api={createWalletSync,validAnswers,REVISION,AUTH,STATE};
+const api={createWalletSync,recoverDiagnostics,validAnswers,REVISION,AUTH,STATE};
 if(typeof module==='object'&&module.exports)module.exports=api;else root.AAWalletSync=api;
 })(typeof globalThis==='object'?globalThis:this);
