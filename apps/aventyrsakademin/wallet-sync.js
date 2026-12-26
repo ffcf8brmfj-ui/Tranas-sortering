@@ -13,6 +13,7 @@ function validAnswers(a){return Array.isArray(a)&&a.length===5&&a.every(x=>x&&ty
    after the current device was paired. No answer is inferred from a score or invented. */
 function textKey(value){return String(value||'').normalize('NFKC').toLowerCase().replace(/[“”‘’]/g,"'").replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
 function validRevision(revision,subject){return revision===REVISION||revision==='2.59'||(revision==='2.46'&&['franska','tyska'].includes(subject))}
+function validTimes(times,since,now=Date.now()){return since!==null&&Array.isArray(times)&&times.length===5&&times.every(t=>Number.isSafeInteger(t)&&t>=since&&t<=now)}
 function pairedTime(value){const t=typeof value==='string'?Date.parse(value):NaN;return Number.isFinite(t)?t:null}
 function recoverDiagnostics({bank,progress,localKey,pairedAt,now=Date.now()}){
  const grade=PROFILES[localKey],since=pairedTime(pairedAt),out=[];
@@ -48,7 +49,7 @@ function recoverDiagnostics({bank,progress,localKey,pairedAt,now=Date.now()}){
    const revision=[...revisions][0];
    if(!validAnswers(answers)||revisions.size!==1||!validRevision(revision,subject)||correct<4)continue;
    if(p.lastDiagnostic?.blockId===checkpoint&&(p.lastDiagnostic.passed!==true||p.lastDiagnostic.total!==5||p.lastDiagnostic.correct!==correct))continue;
-   candidates.set(checkpoint,{localKey,subject,checkpoint,revision,answers});
+   candidates.set(checkpoint,{localKey,subject,checkpoint,revision,answers,answeredAt:run.map(h=>h.at)});
   }
   out.push(...candidates.values());
  }
@@ -57,7 +58,7 @@ function recoverDiagnostics({bank,progress,localKey,pairedAt,now=Date.now()}){
 
 function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true,onVerifiedChild=null,getRecoveryReceipts=null}){
  let session=null,sessionUid=null,mode='loading',running=null,rerun=false,client=null,problem='',lastResult=null;
- function read(){try{const p=JSON.parse(storage.getItem(STATE)||'{}');return {binding:p.binding||null,items:Array.isArray(p.items)?p.items:[],notice:p.notice||null,resolved:Array.isArray(p.resolved)?p.resolved:[]}}catch{return {binding:null,items:[],notice:null,resolved:[]}}}
+ function read(){try{const p=JSON.parse(storage.getItem(STATE)||'{}');return {binding:p.binding||null,items:Array.isArray(p.items)?p.items:[],notice:p.notice||null,resolved:Array.isArray(p.resolved)?p.resolved:[],verifiedBindings:Array.isArray(p.verifiedBindings)?p.verifiedBindings:[]}}catch{return {binding:null,items:[],notice:null,resolved:[],verifiedBindings:[]}}}
  function write(state){storage.setItem(STATE,JSON.stringify(state))}
  function storedUser(){try{const u=JSON.parse(storage.getItem(AUTH)||'null')?.user;return u&&UUID.test(u.id)?u:null}catch{return null}}
  function authUid(){const u=storedUser();return u?.is_anonymous===true?u.id:null}
@@ -72,14 +73,14 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
  function emit(){try{onChange()}catch{}}
  function clearBinding(){const r=read();r.binding=null;try{write(r)}catch{}}
  function signature(answers){return JSON.stringify(answers.map(a=>[a.id,a.selected]).sort((a,b)=>a[0].localeCompare(b[0])))}
- function addReceipt(r,b,{localKey,subject,checkpoint,answers,revision=REVISION},recovery=false){
+ function addReceipt(r,b,{localKey,subject,checkpoint,answers,revision=REVISION,answeredAt},recovery=false){
   if(!b||b.profile.local_key!==localKey)return 'unpaired';
   if(!validAnswers(answers)||typeof subject!=='string'||typeof checkpoint!=='string'||!validRevision(revision,subject))return 'missing-proof';
   const key=subject+'|'+checkpoint,prior=r.items.find(i=>matches(i,b)&&i.key===key),sig=signature(answers);
   if(r.resolved.some(i=>matches(i,b)&&i.key===key&&(i.status!=='not_passed'||i.signature===sig)))return 'already-resolved';
   if(prior?.status==='pending')return 'queued';
   if(recovery&&prior?.status==='rejected'&&prior.revision===revision&&validAnswers(prior.answers)&&signature(prior.answers)===sig)return 'rejected';
-  const item={key,uid:b.uid,profileId:b.profile.id,localKey,revision,subject,checkpoint,answers:answers.map(a=>({id:a.id,selected:a.selected})),status:'pending'};
+  const item={key,uid:b.uid,profileId:b.profile.id,localKey,revision,subject,checkpoint,answers:answers.map(a=>({id:a.id,selected:a.selected})),status:'pending',...(Array.isArray(answeredAt)?{answeredAt:[...answeredAt]}:{})};
   r.items=r.items.filter(i=>!(matches(i,b)&&i.key===key));r.items.push(item);return 'queued';
  }
  function enqueue(proof){
@@ -87,7 +88,7 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
   if(proof.answeredAt!==undefined){
    const since=pairedTime(b?.pairedAt);
    if(since===null)return 'awaiting-verification';
-   if(!Array.isArray(proof.answeredAt)||proof.answeredAt.length!==5||!proof.answeredAt.every(t=>Number.isSafeInteger(t)&&t>=since&&t<=Date.now()))return 'awaiting-verification';
+   if(!validTimes(proof.answeredAt,since))return 'awaiting-verification';
   }
   const r=read(),result=addReceipt(r,b,proof);
   if(result!=='queued')return result;
@@ -110,12 +111,22 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
    if(!snap||!Array.isArray(snap.profiles)||!snap.profiles.every(validProfile)||snap.role!==(user.is_anonymous===true?'child':'parent')||(snap.role==='child'&&snap.profiles.length!==1))throw new Error('Ogiltigt kontosvar');
    session=snap;sessionUid=user.id;
    if(snap.role==='parent'){clearBinding();mode='online';problem='';return}
-   const b={uid:user.id,profile:snap.profiles[0],pairedAt:snap.paired_at||null};let r=read();r.binding=b;write(r);
+   const b={uid:user.id,profile:snap.profiles[0],pairedAt:snap.paired_at||null,verifiedThrough:Date.now()};let r=read();
+   // Only the same server profile on this browser may reuse a previous verified pairing.
+   // Save evidence before a logout or a later pairing replaces the active binding.
+   const remember=old=>{if(!old||!UUID.test(old.uid)||!validProfile(old.profile)||pairedTime(old.pairedAt)===null||!Number.isSafeInteger(old.verifiedThrough)||old.verifiedThrough<pairedTime(old.pairedAt)||old.verifiedThrough>Date.now())return;const entry={uid:old.uid,profileId:old.profile.id,localKey:old.profile.local_key,pairedAt:old.pairedAt,verifiedThrough:old.verifiedThrough};const previous=r.verifiedBindings.find(v=>v&&v.uid===entry.uid&&v.profileId===entry.profileId&&v.localKey===entry.localKey&&v.pairedAt===entry.pairedAt);if(previous)previous.verifiedThrough=Math.max(previous.verifiedThrough||0,entry.verifiedThrough);else r.verifiedBindings.push(entry)};
+   remember(r.binding);remember(b);r.binding=b;write(r);
    if(authUid()!==user.id){session=null;mode='unpaired';return}
    // Recovery runs only with a server-confirmed current device and pairing time.
    if(getRecoveryReceipts&&pairedTime(b.pairedAt)!==null){
+    const prior=r.verifiedBindings.filter(v=>v&&v.profileId===b.profile.id&&v.localKey===b.profile.local_key&&UUID.test(v.uid)&&pairedTime(v.pairedAt)!==null&&Number.isSafeInteger(v.verifiedThrough)&&v.verifiedThrough>=pairedTime(v.pairedAt)&&v.verifiedThrough<=Date.now());
+    // Pending proof with original verified timestamps survives a new anonymous session on this profile.
+    for(const item of [...r.items]){if(item.uid===b.uid||item.profileId!==b.profile.id||item.localKey!==b.profile.local_key||item.status!=='pending')continue;const old=prior.find(v=>v.uid===item.uid&&validTimes(item.answeredAt,pairedTime(v.pairedAt)));if(old)addReceipt(r,b,item,true)}
     let receipts=[];try{receipts=getRecoveryReceipts(b)}catch{}
-    if(Array.isArray(receipts)){for(const proof of receipts)addReceipt(r,b,proof,true);write(r)}
+    if(Array.isArray(receipts))for(const proof of receipts)addReceipt(r,b,proof,true);
+    // Historical recovery from a previous pairing is bounded by the last online verification.
+    for(const old of prior){if(old.uid===b.uid)continue;let recovered=[];try{recovered=getRecoveryReceipts({...b,pairedAt:old.pairedAt})}catch{}if(Array.isArray(recovered))for(const proof of recovered)if(validTimes(proof.answeredAt,pairedTime(old.pairedAt),old.verifiedThrough))addReceipt(r,b,proof,true)}
+    write(r)
    }
    const todo=r.items.filter(i=>matches(i,b)&&i.status==='pending');
    for(const item of todo){
@@ -135,7 +146,7 @@ function createWalletSync({storage,clientFactory,onChange=()=>{},online=()=>true
    if(todo.length){
     const fresh=expect(await client.rpc('aa_wallet_snapshot'));
     if(fresh?.role!=='child'||fresh.profiles?.length!==1||!validProfile(fresh.profiles[0])||fresh.profiles[0].id!==b.profile.id)throw new Error('Kontot har ändrats');
-    session=fresh;r=read();r.binding={uid:b.uid,profile:fresh.profiles[0],pairedAt:fresh.paired_at||null};write(r);
+    session=fresh;r=read();r.binding={uid:b.uid,profile:fresh.profiles[0],pairedAt:fresh.paired_at||null,verifiedThrough:Date.now()};write(r);
    }
    if(authUid()!==b.uid){session=null;mode='unpaired';return}
    mode='online';problem='';

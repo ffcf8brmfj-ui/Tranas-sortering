@@ -81,5 +81,35 @@ const create=()=>createWalletSync({storage,online:()=>network,clientFactory:asyn
  session({id:uid,is_anonymous:true});revoked=true;await w.sync();check(!w.view('11').canEarn&&calls.length===n,'revoked device denied');
  revoked=false;await w.sync();check(calls.length===n,'persistent resolved marker');
  check(!JSON.stringify(JSON.parse(storage.getItem(STATE))).includes('access_token'),'no credentials copied');
+
+ // Re-pairing on the same browser: old proof or fully verified interval only,
+ // same actual server profile ID, never merely same local profile key.
+ for(const localKey of Object.keys(profiles)){
+  const proof=fixtures[localKey].receipts[0],grade=profiles[localKey];
+  for(const scenario of ['history','pending','different-profile','gap','fresh-browser']){
+   const st=new Map(),storage={getItem:k=>st.get(k)||null,setItem:(k,v)=>st.set(k,v)};
+   let current=uid,profileId=pid,pair=pairedAt,history=false,earned=0,attempts=0,lost=false;
+   const setUser=(id)=>{current=id;storage.setItem(AUTH,JSON.stringify({user:{id,is_anonymous:true}}))};setUser(uid);
+   const sdk={auth:{getSession:async()=>ok({session:{user:{id:current,is_anonymous:true}}}),getUser:async()=>ok({user:{id:current,is_anonymous:true}})},rpc:async(name,args)=>{
+    if(name==='aa_wallet_snapshot')return ok({role:'child',profiles:[{id:profileId,local_key:localKey,grade,earned,available:earned,reserved:0,spent:0}],paired_at:pair});
+    assert.equal(name,'aa_claim_diagnostic');assert.equal(args.p_checkpoint,proof.checkpoint);attempts++;
+    if(earned)return ok({status:'already_credited',correct:4,stars:0});earned=5;
+    if(scenario==='pending'&&!lost){lost=true;throw Error('response lost')}
+    return ok({status:'credited',correct:4,stars:5});
+   }};
+   const make=()=>createWalletSync({storage,clientFactory:async()=>sdk,getRecoveryReceipts:b=>history?recoverDiagnostics({bank,progress:{[proof.subject]:fixtures[localKey].progress[proof.subject]},localKey,pairedAt:b.pairedAt,now}).filter(r=>r.checkpoint===proof.checkpoint):[]});
+   let wallet=make();await wallet.sync();
+   if(scenario==='pending'){history=true;await wallet.sync();check(earned===5&&wallet.view(localKey).pending===1,'old pending '+localKey);history=false;}
+   else history=true;
+   if(scenario==='gap'){const state=JSON.parse(storage.getItem(STATE));state.verifiedBindings[0].verifiedThrough=start-1;state.binding.verifiedThrough=start-1;storage.setItem(STATE,JSON.stringify(state));}
+   if(scenario==='fresh-browser')st.delete(STATE);
+   if(scenario==='different-profile')profileId=pid2;
+   setUser(other);pair='2026-12-25T00:00:00Z';wallet=make();await wallet.sync();
+   const allowed=['history','pending'].includes(scenario);
+   check(earned===(allowed?5:0),scenario+' amount '+localKey);
+   check(attempts===(scenario==='pending'?2:allowed?1:0),scenario+' requests '+localKey);
+   const before=attempts;await wallet.sync();check(attempts===before,scenario+' retry '+localKey);
+  }
+ }
  console.log('PASS '+count+' wallet recovery checks, all 83 checkpoints in 12 subjects for grades 3/5/6');
 })().catch(e=>{console.error(e);process.exit(1)});

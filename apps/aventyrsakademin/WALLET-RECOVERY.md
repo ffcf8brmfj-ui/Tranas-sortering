@@ -20,3 +20,6 @@
 
 ## Verifiering hos användaren
 Öppna samma webapp på samma kopplade mobil, utan att nollställa eller koppla om. Version 2.55.1, tryck synka. Enbart verifierbara historiska svar från tiden efter just den enhetens koppling kan återhämtas. Kontrollera fem bokförda stjärnor och att omladdning inte ger dubbelbelöning. Om de inte dyker upp behövs ytterligare undersökning av verklig svarshistorik; gör inte om diagnosen eller radera data innan dess.
+
+## 2.61.1 – omkoppling
+En verifierad tidigare koppling på samma webbläsare bevaras lokalt med serverprofilens UUID och tid för senaste lyckade verifiering, utan tokens. Kvitton med fem faktiska svar och bevarade tidsstämplar kan skickas igen efter omkoppling till exakt samma verifierade serverprofil. Historisk återhämtning får bara täcka den tidigare verifierade tidsperioden; mellanrum eller annan profil kan inte ge belöning. Serverns befintliga kontroll av fem svar, unik checkpoint och idempotens gäller oförändrat. Äldre historik utan verifierbar kopplingstid lämnas för manuell felsökning. Separat engångskorrigering av ett bekräftat saknat resultat bokfördes i befintliga tabeller med särskild administrativ markör, utan att skapa fiktiva svar eller ändra RPC. Inga profilidentifierare i denna publika dokumentation.
