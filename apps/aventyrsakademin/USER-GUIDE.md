@@ -18,3 +18,6 @@
 - [Familjeuppdraget](https://ffcf8brmfj-ui.github.io/Tranas-sortering/apps/aventyrsakademin/family.html): gemensamma familjepoäng; [föräldrainställningar](https://ffcf8brmfj-ui.github.io/Tranas-sortering/apps/aventyrsakademin/family.html?parent=1) styr mål och belöning. Familjepoäng är separata från spargris och liga.
 ## Om något inte fungerar
 Rapportera spelläge, version, profil/årskurs, frågetext och vad som faktiskt hände. Skärmbild är bra, men dölj koder och annan privat information. Kontrollera internet och öppna appen igen innan större åtgärder. Inget behov av betaltjänst.
+
+## Navigation från 2.61
+Snabbmenyn längst ned leder till hem, lärande, spel, familj och konto. Förälderns kontosida börjar med barnens enheter och har genvägar till belöningar och resultat. Barn som redan har kopplat sin mobil till spargrisen deltar automatiskt i Familjeuppdraget; en separat engångskod behövs bara för ytterligare vuxna i Mästarligan. Återställning ligger under Avancerat.

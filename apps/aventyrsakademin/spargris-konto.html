@@ -9,11 +9,11 @@
 .shop-balance{font-size:2rem;color:#ffe0a6;font-weight:850;margin:.25rem 0}.shop-metrics{font-size:.92em;color:var(--muted);margin:0}.shop-card{border:1px solid var(--line);border-radius:16px;background:#202124;padding:14px;margin:10px 0;overflow-wrap:anywhere}.shop-card p{margin:6px 0}.shop-card h3{margin:0}.shop-price{color:#ffe0a6;font-weight:800;white-space:nowrap}.shop-state{font-size:.85em;font-weight:700;color:#c5d5ff}.shop-state.approved{color:#a7f3b1}.shop-state.rejected{color:#ffcaca}.shop-state.pending{color:#ffe0a6}details{margin-top:16px}summary{cursor:pointer;font-weight:700;padding:10px 0}input[type=checkbox]{min-height:24px;width:24px;vertical-align:middle;accent-color:#6290ff}#reward-form{margin:12px 0}#reward-form .label{margin-top:8px}.shop-jump{display:block;color:#c5d5ff;padding:10px 0} 
 </style>
 <link rel="stylesheet" href="./mobile.css?rev=2.48">
-</head><body><main>
+<link rel="stylesheet" href="./navigation-261.css?rev=2.61"><script defer src="./navigation-261.js?rev=2.61"></script></head><body><main>
 <a class="back" href="./">← Till Äventyrsakademin</a>
-<header class="hero"><div class="tag">🐷 SPARGRISEN</div><h1>Familjens konto</h1><p>Lärandeframsteg, belöningar och barnens mobiler.</p></header>
+<header class="hero" id="accountTop"><div class="tag">🐷 SPARGRISEN</div><h1>Familjens konto</h1><p>Logga in som förälder eller koppla barnets mobil. Vuxna spelare använder Mästarligan.</p></header>
 <p id="notice" class="status" role="status" aria-live="polite">Kontrollerar anslutningen…</p><button id="retry-connection" class="btn" hidden>Försök ansluta igen</button>
-<section class="panel" id="signed-out" hidden>
+<nav class="aa-account-links aa-signed-out" aria-label="Välj kontotyp"><a href="#signed-out">🔑 Förälder</a><a href="#pairing">🦊 Barn · engångskod</a><a href="./?mode=adult&amp;league=1">🏆 Vuxen · spelkod</a></nav><section class="panel" id="signed-out" hidden>
 <h2>Förälder</h2><p class="muted">Logga in med ditt separata föräldrakonto för Äventyrsakademin. Använd inte ditt ChatGPT-lösenord.</p>
 <form id="parent-form"><label class="label" for="email">E-post</label><input id="email" type="email" autocomplete="username" required><label class="label" for="password">Lösenord</label><input id="password" type="password" autocomplete="current-password" required><button class="btn primary" type="submit">Logga in som förälder</button></form>
 </section>
@@ -22,7 +22,7 @@
 <form id="pair-form"><label class="label" for="pair-code">Engångskod</label><input id="pair-code" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="64" required placeholder="Klistra in koden"><button class="btn primary" type="submit">Koppla mobilen</button></form>
 </section>
 <section class="panel" id="setup" hidden><h2>Välkommen, förälder!</h2><p>Skapa familjen med de tre befintliga äventyrarprofilerna. Spargrisen börjar på 0. Inga lärandestjärnor ändras.</p><button class="btn primary" id="create-family">Skapa familjen</button></section>
-<section class="panel" id="learning-parent" hidden>
+<nav class="aa-account-links aa-parent-links" aria-label="Föräldrapanel"><a href="#parent">👧 Barn och enheter</a><a href="#parent-shop">🎁 Belöningar</a><a href="#learning-parent">📚 Lärandeframsteg</a><a href="./family.html?parent=1">🏕️ Familjeuppdraget</a><a href="./spargris-test.html">🧪 Testkonto</a><a href="#session-actions">👤 Kontoinställningar</a></nav><section class="panel" id="parent" hidden><h2>Koppla barnens mobiler</h2><a class="back" href="./family.html?parent=1">🏕️ Familjeuppdraget – mål och inbjudningar</a><a class="back" href="./spargris-test.html">🧪 Öppna Testaren 20+ (separat testmiljö)</a><p class="muted">Välj barnet och skapa en engångskod (giltig i 15 minuter). Öppna Familjens konto på barnets mobil, välj Barn · engångskod och klistra in koden. Redan kopplade barn deltar automatiskt i Familjeuppdraget.</p><div id="profiles"></div><div id="invite" hidden class="profile"><h3 id="invite-label"></h3><span class="code" id="invite-code"></span><p class="small muted" id="invite-expiry"></p><button class="btn primary" id="copy-code">Kopiera kod</button><button class="btn" id="share-code" hidden>Dela kod till barnets mobil</button><p class="help">Dela bara koden privat med rätt barn. En ny kod gör tidigare oanvänd kod för samma barn ogiltig.</p></div><h2 style="margin-top:20px">Kopplade enheter</h2><div id="devices"></div><button class="btn" id="refresh-parent">Uppdatera enheter</button></section><section class="panel" id="learning-parent" hidden>
 <h2>📘 Barnens lärande</h2><p class="muted">Kunskaper och övningsresultat – separat från spargrisen. Sammanfattningar visas per kopplad mobil, inte som en sammanslagen historik.</p>
 <p id="learning-message" class="status" role="status">Kontrollerar delningen…</p>
 <button type="button" class="btn primary" id="learning-toggle" hidden>Aktivera delning</button><button type="button" class="btn" id="learning-refresh">Uppdatera lärandeframsteg</button>
@@ -45,14 +45,14 @@
 <button class="btn" id="refresh-shop">Uppdatera butik och saldon</button>
 <a class="shop-jump" href="#parent">Hantera barnens enheter ↓</a>
 </section>
-<section class="panel" id="parent" hidden><h2>Familjens äventyrare</h2><a class="back" href="./family.html?parent=1">🏕️ Familjeuppdraget – mål och inbjudningar</a><a class="back" href="./spargris-test.html">🧪 Öppna Testaren 20+ (separat testmiljö)</a><p class="muted">Välj barnet som ska få en egen kopplingskod. Koden gäller i 15 minuter och kan bara användas på en enhet.</p><div id="profiles"></div><div id="invite" hidden class="profile"><h3 id="invite-label"></h3><span class="code" id="invite-code"></span><p class="small muted" id="invite-expiry"></p><button class="btn primary" id="copy-code">Kopiera kod</button><button class="btn" id="share-code" hidden>Dela kod till barnets mobil</button><p class="help">Dela bara koden privat med rätt barn. En ny kod gör tidigare oanvänd kod för samma barn ogiltig.</p></div><h2 style="margin-top:20px">Kopplade enheter</h2><div id="devices"></div><button class="btn" id="refresh-parent">Uppdatera enheter</button></section>
+
 <section class="panel" id="child" hidden><h2>🎁 Belöningsbutiken</h2><p id="child-label" class="muted"></p><p class="help">Om din förälder aktiverar lärandeöversikten delas en sammanfattning av dina framsteg. Dina enskilda svar och räkneanteckningar skickas inte.</p><div id="child-balance"></div>
 <p class="muted">När du önskar en belöning reserveras stjärnorna tills en förälder svarar. Får du nej kommer stjärnorna tillbaka.</p>
 <div id="child-retry"></div><h3>Välj din belöning</h3><div id="child-rewards"></div><h3>Mina begäranden</h3><div id="child-requests"></div>
 <button class="btn" id="refresh-child">Uppdatera butik och saldo</button><a class="back" href="./">Fortsätt träna →</a></section>
 <section class="panel" id="session-actions" hidden><button class="btn" id="sign-out">Logga ut</button><p id="logout-hint" class="help"></p></section>
 <p class="muted small">Konto- och spargrisfunktionerna behöver internet. Lärandeappen och sparade framsteg påverkas inte av utloggning.</p>
-</main>
+</main><nav class="aa-bottom aa-account-bottom" aria-label="Kontonavigation"><a href="./#start"><span>⌂</span>Hem</a><a href="#accountTop"><span>👤</span>Konto</a><a href="./family.html"><span>🏕️</span>Familj</a><a href="./?mode=adult&amp;league=1"><span>🏆</span>Ligan</a></nav>
 <script id="wallet-auth-core">
 (function(root){
 'use strict';

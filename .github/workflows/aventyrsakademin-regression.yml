@@ -87,7 +87,7 @@ jobs:
           node apps/aventyrsakademin/tests/family-browser.cjs
           node apps/aventyrsakademin/tests/boss-browser.cjs
   mobile-webkit:
-    if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/aventyrsakademin-260-closing'
+    if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/aventyrsakademin-260-closing' || github.ref == 'refs/heads/aventyrsakademin-261-navigation'
     runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:

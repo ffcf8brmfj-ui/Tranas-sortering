@@ -63,6 +63,9 @@ async function audit(page,label,selector){
   try{
    await page.goto(origin+'/');
    await audit(page,width+' child math','#answers .answer');
+   assert.equal(await page.locator('.aa-bottom').isVisible(),true);
+   assert.equal(await page.locator('.aa-bottom [data-aa-family]').getAttribute('href'),'./family.html?profile=9');
+   assert.equal(await page.locator('.aa-bottom').evaluate(e=>getComputedStyle(e).position),'fixed');
    assert.equal(await page.locator('.academy-primary').getAttribute('href'),'#learningContent');
    await page.locator('#gameWorldNav').click();
    assert.equal(await page.locator('#millionaireLink').getAttribute('href'),'./millionaire.html?profile=9');
@@ -75,6 +78,7 @@ async function audit(page,label,selector){
    assert.equal(await page.locator('#mathNotes').inputValue(),'');
    await page.locator('[data-profile="11"]').click();
    assert.equal(await page.locator('#millionaireLink').getAttribute('href'),'./millionaire.html?profile=11');
+   await page.waitForFunction(()=>document.querySelector('.aa-bottom [data-aa-family]').getAttribute('href')==='./family.html?profile=11');
    await page.locator('[data-subject="tyska"]').click();
    await audit(page,width+' German practice','#answers .answer');
    await page.goto(origin+'/?mode=adult');
@@ -92,8 +96,13 @@ async function audit(page,label,selector){
    await audit(page,width+' weekly question','.weekly-answer');
    await page.goto(origin+'/spargris-konto.html');
    await audit(page,width+' parent login','#email');
+   assert.equal(await page.locator('.aa-signed-out').isVisible(),true);
+   await page.locator('.aa-signed-out a[href="#pairing"]').click();
+   assert.equal(await page.locator('#pair-code').isVisible(),true);
    await page.goto(origin+'/spargris-konto.html?layout=parent');
    await audit(page,width+' rewards','#parent-rewards .shop-card');
+   assert.equal(await page.locator('.aa-parent-links').isVisible(),true);
+   assert.equal(await page.locator('#parent').evaluate(e=>!!(e.compareDocumentPosition(document.getElementById('parent-shop'))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
    await audit(page,width+' learning overview','#learning-results .learn-card');
    await page.goto(origin+'/spargris-test.html');
    await audit(page,width+' test lab','#login');

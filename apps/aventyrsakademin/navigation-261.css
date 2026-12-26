@@ -1,0 +1,24 @@
+/* Mobile-first shortcuts, no account state or game rules. */
+:root{--aa-nav-bg:#162638;--aa-nav-line:#526e86;--aa-nav-text:#eef5ff;--aa-nav-accent:#ffdb8a}
+html{scroll-padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
+body:has(.aa-bottom){padding-bottom:calc(78px + env(safe-area-inset-bottom,0px))}
+.aa-bottom{position:fixed;z-index:90;bottom:0;left:0;right:0;display:flex;align-items:stretch;justify-content:center;gap:2px;background:var(--aa-nav-bg);border-top:1px solid var(--aa-nav-line);padding:5px max(5px,env(safe-area-inset-left,0px)) calc(5px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px #0005}
+.aa-bottom a,.aa-quick a,.aa-account-links a,.aa-home-link{color:var(--aa-nav-text);text-decoration:none;font-weight:650;line-height:1.25;overflow-wrap:anywhere;box-sizing:border-box}
+.aa-bottom a{flex:1 1 0;max-width:145px;min-width:0;min-height:54px;font-size:clamp(.65rem,2.8vw,.9rem);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;border-radius:9px;padding:3px}
+.aa-bottom a span{font-size:1.25rem;line-height:1.2}
+.aa-bottom a[aria-current]{background:#2b4660;color:var(--aa-nav-accent)}
+.aa-quick,.aa-account-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.aa-quick a,.aa-account-links a,.aa-home-link{display:flex;align-items:center;justify-content:center;text-align:center;background:#24394d;border:1px solid var(--aa-nav-line);border-radius:11px;min-height:46px;padding:9px;font-size:.88rem}
+.aa-home-link{display:inline-flex;margin:0 10px 8px 0;min-width:88px}
+.aa-quick a:focus-visible,.aa-account-links a:focus-visible,.aa-bottom a:focus-visible,.aa-home-link:focus-visible{outline:3px solid var(--aa-nav-accent);outline-offset:-3px}
+.aa-account-status{font-size:.87rem;color:#c0d2e6;margin:8px 0 0}
+.aa-signed-out,.aa-parent-links{display:none}
+main:has(#signed-out:not([hidden])) .aa-signed-out,main:has(#pairing:not([hidden])) .aa-signed-out,main:has(#parent:not([hidden])) .aa-parent-links{display:grid}
+.aa-advanced{margin:12px 0;padding:12px;border:1px solid #536174;border-radius:12px}
+.aa-advanced summary{cursor:pointer}
+#start,#accountTop,#homeProfiles,#learningContent,#leaguePanel,#leagueGameWorld,#leagueExisting,#parent,#parent-shop,#learning-parent,#signed-out,#pairing,#session-actions,#manage,#historyPanel,#settingsPanel,#worldPanel,#achievementPanel{scroll-margin-top:12px;scroll-margin-bottom:90px}
+#start.hero{padding:16px;margin-bottom:10px}
+#start.hero h1{font-size:clamp(1.35rem,5vw,2rem);margin:4px 0}
+#start.hero p{margin:4px 0;font-size:.9rem}
+[data-aa-adult] [data-aa-child]{display:none}
+@media(min-width:650px){.aa-quick,.aa-account-links{grid-template-columns:repeat(3,minmax(0,1fr))}}
